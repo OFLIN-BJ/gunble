@@ -1,0 +1,171 @@
+# Domaines lexicaux — Gunble Dictionnaire GOUN
+#
+# Ce fichier liste les domaines thématiques disponibles pour classifier
+# les entrées du dictionnaire. Chaque entrée peut appartenir à un ou plusieurs domaines.
+#
+# Format : domaine_id | Nom FR | Nom GOUN (si connu) | Description
+
+domaines:
+
+  # --- VIE QUOTIDIENNE ---
+  - id: "vie_quotidienne"
+    label_fr: "Vie quotidienne"
+    label_en: "Daily life"
+    description: "Expressions et mots de la vie de tous les jours"
+    parent: null
+
+  - id: "salutations"
+    label_fr: "Salutations et formules de politesse"
+    label_en: "Greetings"
+    parent: "vie_quotidienne"
+
+  - id: "famille"
+    label_fr: "Famille et relations sociales"
+    label_en: "Family"
+    parent: "vie_quotidienne"
+
+  - id: "corps_humain"
+    label_fr: "Corps humain"
+    label_en: "Human body"
+    parent: "vie_quotidienne"
+
+  - id: "sante"
+    label_fr: "Santé et médecine"
+    label_en: "Health and medicine"
+    parent: "vie_quotidienne"
+
+  - id: "vetements"
+    label_fr: "Vêtements et parures"
+    label_en: "Clothing"
+    parent: "vie_quotidienne"
+
+  - id: "habitat"
+    label_fr: "Habitat et maison"
+    label_en: "Housing"
+    parent: "vie_quotidienne"
+
+  # --- ALIMENTATION ---
+  - id: "alimentation"
+    label_fr: "Alimentation et boissons"
+    label_en: "Food and drinks"
+    parent: null
+
+  - id: "cuisine"
+    label_fr: "Cuisine et préparation"
+    label_en: "Cooking"
+    parent: "alimentation"
+
+  - id: "ingredients"
+    label_fr: "Ingrédients et épices"
+    label_en: "Ingredients"
+    parent: "alimentation"
+
+  # --- NATURE ET ENVIRONNEMENT ---
+  - id: "nature"
+    label_fr: "Nature et environnement"
+    label_en: "Nature"
+    parent: null
+
+  - id: "animaux"
+    label_fr: "Animaux"
+    label_en: "Animals"
+    parent: "nature"
+
+  - id: "plantes"
+    label_fr: "Plantes et végétation"
+    label_en: "Plants"
+    parent: "nature"
+
+  - id: "eau"
+    label_fr: "Eau et milieu aquatique"
+    label_en: "Water"
+    parent: "nature"
+
+  - id: "meteo"
+    label_fr: "Météo et phénomènes naturels"
+    label_en: "Weather"
+    parent: "nature"
+
+  - id: "sol_agriculture"
+    label_fr: "Sol et agriculture"
+    label_en: "Soil and agriculture"
+    parent: "nature"
+
+  # --- ACTIVITÉS ÉCONOMIQUES ---
+  - id: "economie"
+    label_fr: "Activités économiques"
+    label_en: "Economic activities"
+    parent: null
+
+  - id: "commerce"
+    label_fr: "Commerce et marché"
+    label_en: "Trade and market"
+    parent: "economie"
+
+  - id: "peche"
+    label_fr: "Pêche"
+    label_en: "Fishing"
+    parent: "economie"
+
+  - id: "artisanat"
+    label_fr: "Artisanat et métiers"
+    label_en: "Crafts and trades"
+    parent: "economie"
+
+  # --- CULTURE ET SOCIÉTÉ ---
+  - id: "culture"
+    label_fr: "Culture et société"
+    label_en: "Culture and society"
+    parent: null
+
+  - id: "religion"
+    label_fr: "Religion et spiritualité (Vodoun et autres)"
+    label_en: "Religion and spirituality"
+    parent: "culture"
+
+  - id: "musique"
+    label_fr: "Musique et arts du spectacle"
+    label_en: "Music and performing arts"
+    parent: "culture"
+
+  - id: "ceremonies"
+    label_fr: "Cérémonies et rites"
+    label_en: "Ceremonies and rites"
+    parent: "culture"
+
+  - id: "proverbes"
+    label_fr: "Proverbes et sagesse populaire"
+    label_en: "Proverbs"
+    parent: "culture"
+
+  # --- ESPACE ET TEMPS ---
+  - id: "espace_temps"
+    label_fr: "Espace et temps"
+    label_en: "Space and time"
+    parent: null
+
+  - id: "temps"
+    label_fr: "Temps et durée"
+    label_en: "Time"
+    parent: "espace_temps"
+
+  - id: "espace"
+    label_fr: "Espace et directions"
+    label_en: "Space and directions"
+    parent: "espace_temps"
+
+  - id: "nombres"
+    label_fr: "Nombres et quantités"
+    label_en: "Numbers and quantities"
+    parent: "espace_temps"
+
+  # --- LANGUES ET COMMUNICATION ---
+  - id: "communication"
+    label_fr: "Langues et communication"
+    label_en: "Language and communication"
+    parent: null
+
+  - id: "grammaire"
+    label_fr: "Grammaire et éléments fonctionnels"
+    label_en: "Grammar"
+    parent: "communication"

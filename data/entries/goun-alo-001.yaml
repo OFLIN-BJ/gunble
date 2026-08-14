@@ -1,0 +1,71 @@
+# Entrée de démonstration — Gunble Dictionnaire GOUN
+# Format : YAML (source de vérité)
+# Schema : /schema/entry.schema.json
+
+id: "goun-alo-001"
+headword: "alò"
+headword_ascii: "alo"
+phonetic: "/a.lò/"
+tone_pattern: "HB"
+syllables: "a.lò"
+
+pos: "interjection"
+
+senses:
+  - id: 1
+    definition_fr: "Bonjour. Salutation générale utilisée à toute heure de la journée."
+    definition_en: "Hello. General greeting used at any time of the day."
+    domain: "vie_quotidienne"
+    register: "neutre"
+    examples:
+      - goun: "Alò, mi doo nɛ?"
+        fr: "Bonjour, comment allez-vous ?"
+        en: "Hello, how are you?"
+      - goun: "Alò, mɛ ɖo sin?"
+        fr: "Bonjour, qui est là ?"
+
+    translations:
+      fr: "bonjour, salut"
+      en: "hello, hi"
+      fon: "alò"
+
+  - id: 2
+    definition_fr: "Allô. Formule utilisée au téléphone pour répondre (emprunt sémantique)."
+    definition_en: "Hello (phone greeting)."
+    domain: "vie_quotidienne"
+    register: "neutre"
+    usage_note: "Utilisé principalement dans le contexte des appels téléphoniques."
+    examples:
+      - goun: "Alò! Mɛ wɛ ɖo sin?"
+        fr: "Allô ! Qui est à l'appareil ?"
+
+    translations:
+      fr: "allô"
+      en: "hello (phone)"
+
+etymology:
+  notes: "Apparenté au Fon 'alò'. Salutation commune aux langues Gbe du Golfe du Bénin."
+
+variants:
+  - form: "alo"
+    note: "Orthographe sans marque de ton, usage courant non normé"
+
+audio:
+  - file: "samples/goun-alo-001-H-porto-novo.mp3"
+    speaker: "INF-001"
+    region: "Porto-Novo"
+    gender: "H"
+
+metadata:
+  contributor: "Jules Todjinou"
+  source: "Terrain — Porto-Novo 2026"
+  created_at: "2026-08-13"
+  updated_at: "2026-08-13"
+  version: 1
+  notes: "Entrée de démonstration pour valider le schéma."
+
+status: "draft"
+tags:
+  - "salutation"
+  - "vie_quotidienne"
+  - "entrée_démo"

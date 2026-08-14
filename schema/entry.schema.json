@@ -1,0 +1,337 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://gunble.org/schema/entry.schema.json",
+  "title": "Entrée du dictionnaire GOUN (Gunble)",
+  "description": "Schéma de données d'une entrée lexicale du dictionnaire de la langue GOUN du Bénin",
+  "type": "object",
+  "required": ["id", "headword", "pos", "senses", "status"],
+
+  "properties": {
+
+    "id": {
+      "type": "string",
+      "description": "Identifiant unique de l'entrée. Format: goun-{mot_ascii}-{numéro 3 chiffres}",
+      "pattern": "^goun-[a-z0-9_]+-[0-9]{3}$",
+      "examples": ["goun-alo-001", "goun-ji-001"]
+    },
+
+    "headword": {
+      "type": "string",
+      "description": "Mot vedette en langue GOUN (avec diacritiques et tons)",
+      "minLength": 1,
+      "examples": ["alò", "jì", "gbɛ"]
+    },
+
+    "headword_ascii": {
+      "type": "string",
+      "description": "Version ASCII du mot, pour les URLs et identifiants (sans diacritiques)",
+      "pattern": "^[a-z0-9]+$",
+      "examples": ["alo", "ji", "gbe"]
+    },
+
+    "phonetic": {
+      "type": "string",
+      "description": "Transcription phonétique IPA entre barres obliques",
+      "examples": ["/a.lò/", "/d͡ʒì/"]
+    },
+
+    "tone_pattern": {
+      "type": "string",
+      "description": "Schéma tonal du mot (H=haut, B=bas, M=moyen, HB=haut-bas, etc.)",
+      "examples": ["B", "H", "HB", "BH", "M"]
+    },
+
+    "syllables": {
+      "type": "string",
+      "description": "Découpage syllabique du mot",
+      "examples": ["a.lò", "gbɛ.mɛ"]
+    },
+
+    "pos": {
+      "type": "string",
+      "description": "Catégorie grammaticale (Part of Speech)",
+      "enum": [
+        "nom",
+        "verbe",
+        "adjectif",
+        "adverbe",
+        "pronom",
+        "conjonction",
+        "préposition",
+        "postposition",
+        "interjection",
+        "numéral",
+        "déterminant",
+        "particule",
+        "idéophone",
+        "locution"
+      ]
+    },
+
+    "pos_goun": {
+      "type": "string",
+      "description": "Catégorie grammaticale dans la terminologie GOUN (si différente)"
+    },
+
+    "gender": {
+      "type": "string",
+      "description": "Genre (si applicable à la catégorie)",
+      "enum": ["masculin", "féminin", "neutre", "non-applicable"]
+    },
+
+    "morphology": {
+      "type": "object",
+      "description": "Informations morphologiques",
+      "properties": {
+        "root": {
+          "type": "string",
+          "description": "Racine du mot"
+        },
+        "prefix": {
+          "type": "string",
+          "description": "Préfixe(s) éventuel(s)"
+        },
+        "suffix": {
+          "type": "string",
+          "description": "Suffixe(s) éventuel(s)"
+        },
+        "plural": {
+          "type": "string",
+          "description": "Forme du pluriel (pour les noms)"
+        },
+        "verb_class": {
+          "type": "string",
+          "description": "Classe verbale (pour les verbes)",
+          "enum": ["transitif", "intransitif", "bitransitif", "stative", "copule"]
+        }
+      }
+    },
+
+    "senses": {
+      "type": "array",
+      "description": "Liste des sens / acceptions du mot (au moins 1 obligatoire)",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "definition_fr"],
+        "properties": {
+
+          "id": {
+            "type": "integer",
+            "description": "Numéro d'ordre du sens (1, 2, 3...)"
+          },
+
+          "definition_fr": {
+            "type": "string",
+            "description": "Définition en français"
+          },
+
+          "definition_en": {
+            "type": "string",
+            "description": "Définition en anglais"
+          },
+
+          "definition_goun": {
+            "type": "string",
+            "description": "Auto-définition en langue GOUN (niveau avancé)"
+          },
+
+          "domain": {
+            "type": "string",
+            "description": "Domaine lexical ou thématique",
+            "examples": ["vie_quotidienne", "cuisine", "agriculture", "corps_humain", "religion", "commerce"]
+          },
+
+          "register": {
+            "type": "string",
+            "description": "Registre d'usage",
+            "enum": ["neutre", "formel", "familier", "argot", "vulgaire", "archaïque", "religieux", "technique"]
+          },
+
+          "usage_note": {
+            "type": "string",
+            "description": "Note d'usage ou restriction contextuelle"
+          },
+
+          "examples": {
+            "type": "array",
+            "description": "Exemples d'utilisation en contexte",
+            "items": {
+              "type": "object",
+              "required": ["goun", "fr"],
+              "properties": {
+                "goun": {
+                  "type": "string",
+                  "description": "Phrase exemple en GOUN"
+                },
+                "fr": {
+                  "type": "string",
+                  "description": "Traduction française de l'exemple"
+                },
+                "en": {
+                  "type": "string",
+                  "description": "Traduction anglaise de l'exemple"
+                },
+                "source": {
+                  "type": "string",
+                  "description": "Source de l'exemple (locuteur, texte, etc.)"
+                }
+              }
+            }
+          },
+
+          "translations": {
+            "type": "object",
+            "description": "Traductions dans d'autres langues",
+            "properties": {
+              "fr": { "type": "string" },
+              "en": { "type": "string" },
+              "fon": { "type": "string", "description": "Langue Fon (proche du GOUN)" },
+              "yoruba": { "type": "string" },
+              "gun": { "type": "string", "description": "Variante GUN" }
+            }
+          },
+
+          "synonyms": {
+            "type": "array",
+            "description": "Synonymes dans la même langue",
+            "items": { "type": "string" }
+          },
+
+          "antonyms": {
+            "type": "array",
+            "description": "Antonymes",
+            "items": { "type": "string" }
+          }
+        }
+      }
+    },
+
+    "etymology": {
+      "type": "object",
+      "description": "Informations étymologiques",
+      "properties": {
+        "origin": {
+          "type": "string",
+          "description": "Langue d'origine (si emprunt)",
+          "examples": ["yoruba", "fon", "français", "portugais", "hausa"]
+        },
+        "source_word": {
+          "type": "string",
+          "description": "Mot source dans la langue d'origine"
+        },
+        "notes": {
+          "type": "string",
+          "description": "Notes étymologiques"
+        }
+      }
+    },
+
+    "variants": {
+      "type": "array",
+      "description": "Variantes orthographiques ou dialectales",
+      "items": {
+        "type": "object",
+        "properties": {
+          "form": { "type": "string" },
+          "region": { "type": "string", "description": "Zone géographique de cette variante" },
+          "note": { "type": "string" }
+        }
+      }
+    },
+
+    "related_entries": {
+      "type": "array",
+      "description": "Entrées liées (même famille lexicale, dérivés...)",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string", "description": "ID de l'entrée liée" },
+          "headword": { "type": "string" },
+          "relation": {
+            "type": "string",
+            "enum": ["dérivé", "composé", "famille_lexicale", "voir_aussi"],
+            "description": "Type de relation"
+          }
+        }
+      }
+    },
+
+    "audio": {
+      "type": "array",
+      "description": "Fichiers audio de prononciation",
+      "items": {
+        "type": "object",
+        "properties": {
+          "file": { "type": "string", "description": "Chemin relatif du fichier audio (depuis /audio/)" },
+          "speaker": { "type": "string", "description": "Nom ou code du locuteur" },
+          "region": { "type": "string", "description": "Région du locuteur" },
+          "gender": { "type": "string", "enum": ["H", "F"] }
+        }
+      }
+    },
+
+    "image": {
+      "type": "string",
+      "description": "Chemin relatif d'une image illustrative (depuis /assets/images/)"
+    },
+
+    "metadata": {
+      "type": "object",
+      "description": "Métadonnées de gestion",
+      "properties": {
+        "contributor": {
+          "type": "string",
+          "description": "Contributeur principal (nom ou identifiant)"
+        },
+        "reviewers": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Liste des relecteurs"
+        },
+        "source": {
+          "type": "string",
+          "description": "Source principale (terrain, livre, informateur...)"
+        },
+        "informant": {
+          "type": "string",
+          "description": "Nom du locuteur natif informateur"
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date",
+          "description": "Date de création (YYYY-MM-DD)"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date",
+          "description": "Date de dernière modification"
+        },
+        "version": {
+          "type": "integer",
+          "description": "Numéro de version de l'entrée",
+          "minimum": 1
+        },
+        "notes": {
+          "type": "string",
+          "description": "Notes internes pour les contributeurs (non publiées)"
+        }
+      }
+    },
+
+    "status": {
+      "type": "string",
+      "description": "Statut de validation de l'entrée",
+      "enum": ["draft", "review", "validated", "deprecated"],
+      "default": "draft"
+    },
+
+    "tags": {
+      "type": "array",
+      "description": "Tags libres pour la recherche et le classement",
+      "items": { "type": "string" }
+    }
+  },
+
+  "additionalProperties": false
+}

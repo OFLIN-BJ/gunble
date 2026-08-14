@@ -2,7 +2,7 @@
 
 **Gunble** est un projet open-source visant à créer un dictionnaire numérique complet, structuré et évolutif de la langue GOUN du Bénin (Gun-Gbe).
 
-## 🎯 Objectifs du projet
+##  Objectifs du projet
 
 - Documenter le vocabulaire GOUN avec précision (tons, phonétique, étymologie).
 - Offrir une source de données structurée (JSON/YAML) interopérable.

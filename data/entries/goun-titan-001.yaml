@@ -1,0 +1,39 @@
+# Entrée initiale — mot pour « 1er »
+
+id: "goun-titan-001"
+headword: "Titan"
+headword_ascii: "titan"
+phonetic: "/ti.tan/"
+tone_pattern: "M"
+syllables: "ti.tan"
+
+pos: "numéral"
+
+senses:
+  - id: 1
+    definition_fr: "Un; premier; unité."
+    definition_en: "One; first; unit."
+    domain: "nombres"
+    register: "neutre"
+    exemples:
+      - goun: "Titan jẹ aotọ"
+        fr: "Du premier au dixième"
+        en: "For the first to the tenth"
+    translations:
+      fr: "Premier;un"
+      en: "first; one"
+
+metadata:
+  contributor: "Jules Mahounou"
+  source: "errain — Porto-Novo 2026"
+  created_at: "2026-08-14"
+  updated_at: "2026-08-14"
+  version: 1
+  notes: "Entrée initiale — à compléter."
+
+tags:
+  - "un"
+  - "numéral"
+  - "goun"
+
+status: "draft"
