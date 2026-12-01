@@ -63,15 +63,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: jẹte
-    verses: 51
+    verses: 355
     candidates_fr:
-    - descendit (0.36, 12)
-    - descendre (0.32, 10)
-    - descendirent (0.21, 6)
+    - descendit (0.33, 69)
+    - descendre (0.24, 46)
+    - descendirent (0.14, 25)
     candidates_en:
-    - down (0.57, 45)
-    - buy (0.15, 5)
-    - mount (0.14, 7)
+    - down (0.45, 314)
+    - went (0.10, 79)
+    - pit (0.09, 19)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

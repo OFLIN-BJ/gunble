@@ -51,15 +51,15 @@ provenance:
     sense: 1
     verdict: a_verifier
     form: ko
-    verses: 553
+    verses: 4754
     candidates_fr:
-    - a (0.34, 157)
-    - que (0.32, 220)
-    - dit (0.28, 169)
+    - a (0.31, 1230)
+    - que (0.30, 1666)
+    - l (0.28, 2228)
     candidates_en:
-    - have (0.42, 178)
-    - hath (0.40, 155)
-    - said (0.29, 183)
+    - have (0.46, 1794)
+    - hath (0.34, 1115)
+    - i (0.28, 1489)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

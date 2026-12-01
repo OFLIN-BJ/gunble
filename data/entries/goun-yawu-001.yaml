@@ -49,17 +49,17 @@ provenance:
   evidence:
   - corpus: bible-bwl23
     sense: 1
-    verdict: a_verifier
+    verdict: confirme
     form: yawu
-    verses: 16
+    verses: 119
     candidates_fr:
-    - cruche (0.25, 3)
-    - abaisser (0.24, 2)
-    - empressa (0.24, 2)
+    - hâte (0.24, 17)
+    - promptement (0.17, 11)
+    - hâta (0.14, 8)
     candidates_en:
-    - haste (0.40, 5)
-    - hasted (0.30, 3)
-    - pitcher (0.24, 3)
+    - haste (0.35, 30)
+    - hasted (0.29, 21)
+    - quickly (0.14, 11)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

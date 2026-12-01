@@ -51,15 +51,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: daho
-    verses: 54
+    verses: 863
     candidates_fr:
-    - grande (0.32, 13)
-    - chefs (0.27, 11)
-    - grand (0.26, 12)
+    - grande (0.37, 224)
+    - grand (0.28, 167)
+    - souverain (0.15, 70)
     candidates_en:
-    - great (0.62, 36)
-    - dukes (0.34, 11)
-    - duke (0.31, 10)
+    - great (0.68, 598)
+    - high (0.14, 90)
+    - priest (0.12, 77)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

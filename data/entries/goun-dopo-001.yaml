@@ -54,15 +54,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: dopo
-    verses: 295
+    verses: 1188
     candidates_fr:
-    - un (0.33, 182)
-    - une (0.24, 98)
-    - deux (0.22, 55)
+    - un (0.23, 666)
+    - seul (0.20, 138)
+    - une (0.17, 349)
     candidates_en:
-    - one (0.62, 184)
-    - offering (0.29, 89)
-    - a (0.25, 162)
+    - one (0.52, 750)
+    - offering (0.16, 132)
+    - a (0.14, 506)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

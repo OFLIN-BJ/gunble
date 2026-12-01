@@ -54,15 +54,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: hẹn
-    verses: 557
+    verses: 4323
     candidates_fr:
-    - et (0.24, 428)
-    - l (0.22, 284)
-    - je (0.22, 120)
+    - et (0.26, 2998)
+    - l (0.26, 2000)
+    - les (0.24, 1721)
     candidates_en:
-    - brought (0.36, 127)
-    - bring (0.34, 126)
-    - to (0.25, 220)
+    - to (0.27, 1883)
+    - brought (0.26, 654)
+    - and (0.25, 3517)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

@@ -52,15 +52,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: dona
-    verses: 72
+    verses: 266
     candidates_fr:
-    - bénit (0.46, 21)
-    - béni (0.31, 14)
-    - bénirai (0.25, 10)
+    - bénit (0.36, 55)
+    - bénédiction (0.20, 29)
+    - béni (0.19, 32)
     candidates_en:
-    - blessed (0.69, 42)
-    - bless (0.56, 27)
-    - blessing (0.21, 9)
+    - bless (0.58, 109)
+    - blessed (0.44, 121)
+    - blessing (0.21, 35)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

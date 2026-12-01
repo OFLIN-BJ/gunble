@@ -62,15 +62,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: jihàn
-    verses: 2
+    verses: 91
     candidates_fr:
-    - cantique (1.00, 2)
-    - alors (0.04, 2)
-    - israël (0.01, 2)
+    - chantez (0.36, 16)
+    - chanterai (0.21, 8)
+    - allégresse (0.19, 15)
     candidates_en:
-    - sang (1.00, 2)
-    - song (0.80, 2)
-    - sing (0.67, 2)
+    - sing (0.77, 74)
+    - praises (0.26, 15)
+    - praise (0.17, 26)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

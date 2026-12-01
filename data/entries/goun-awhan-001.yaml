@@ -60,15 +60,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: awhàn
-    verses: 20
+    verses: 302
     candidates_fr:
-    - armes (0.78, 14)
-    - état (0.78, 14)
-    - enregistra (0.73, 12)
+    - guerre (0.51, 121)
+    - combat (0.18, 31)
+    - armée (0.18, 45)
     candidates_en:
-    - war (0.93, 19)
-    - upward (0.53, 14)
-    - able (0.48, 14)
+    - war (0.64, 168)
+    - battle (0.36, 83)
+    - army (0.12, 23)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

@@ -61,15 +61,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: olọn
-    verses: 45
+    verses: 663
     candidates_fr:
-    - ciel (0.73, 31)
-    - cieux (0.50, 15)
-    - haut (0.20, 6)
+    - cieux (0.65, 306)
+    - ciel (0.59, 282)
+    - terre (0.24, 198)
     candidates_en:
-    - heaven (0.97, 43)
-    - earth (0.22, 20)
-    - firmament (0.19, 5)
+    - heaven (0.85, 512)
+    - heavens (0.31, 123)
+    - earth (0.26, 202)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

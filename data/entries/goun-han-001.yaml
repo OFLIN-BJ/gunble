@@ -55,16 +55,17 @@ provenance:
   evidence:
   - corpus: bible-bwl23
     sense: 1
-    verdict: a_verifier
+    verdict: confirme
     form: ohàn
-    verses: 3
+    verses: 95
     candidates_fr:
-    - son (0.01, 2)
-    - ne (0.01, 2)
-    - en (0.00, 2)
+    - cantique (0.25, 17)
+    - chants (0.24, 14)
+    - cantiques (0.23, 12)
     candidates_en:
-    - not (0.01, 2)
-    - and (0.00, 2)
+    - song (0.40, 34)
+    - songs (0.31, 18)
+    - swine (0.26, 15)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

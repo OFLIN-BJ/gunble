@@ -51,15 +51,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: ji
-    verses: 955
+    verses: 4930
     candidates_fr:
-    - sur (0.50, 380)
-    - et (0.35, 701)
-    - le (0.35, 484)
+    - sur (0.48, 1890)
+    - et (0.29, 3440)
+    - la (0.29, 2371)
     candidates_en:
-    - upon (0.54, 398)
-    - and (0.36, 871)
-    - the (0.35, 812)
+    - upon (0.45, 1626)
+    - and (0.29, 4179)
+    - the (0.29, 4198)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

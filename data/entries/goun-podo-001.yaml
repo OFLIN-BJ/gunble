@@ -51,15 +51,15 @@ provenance:
     sense: 1
     verdict: a_verifier
     form: podọ
-    verses: 1028
+    verses: 5797
     candidates_fr:
-    - et (0.40, 807)
-    - de (0.36, 657)
-    - l (0.35, 526)
+    - et (0.38, 4674)
+    - de (0.32, 3704)
+    - l (0.31, 2633)
     candidates_en:
-    - and (0.41, 1006)
-    - the (0.39, 904)
-    - shall (0.39, 458)
+    - and (0.38, 5671)
+    - the (0.33, 4898)
+    - of (0.33, 3886)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

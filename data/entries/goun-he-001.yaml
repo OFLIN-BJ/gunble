@@ -51,15 +51,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: hẹ
-    verses: 175
+    verses: 992
     candidates_fr:
-    - avec (0.31, 101)
-    - toi (0.15, 31)
-    - alliance (0.14, 15)
+    - avec (0.25, 461)
+    - contre (0.11, 109)
+    - moi (0.10, 136)
     candidates_en:
-    - with (0.35, 151)
-    - thee (0.15, 41)
-    - us (0.13, 20)
+    - with (0.25, 724)
+    - against (0.16, 195)
+    - fight (0.13, 73)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

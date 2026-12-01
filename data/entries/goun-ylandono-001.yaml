@@ -63,7 +63,17 @@ provenance:
   evidence:
   - corpus: bible-bwl23
     sense: 1
-    verdict: absent_bible
+    verdict: confirme
+    form: ylandonọ
+    verses: 67
+    candidates_fr:
+    - pécheurs (0.53, 28)
+    - pécheur (0.42, 18)
+    - publicains (0.20, 8)
+    candidates_en:
+    - sinners (0.67, 38)
+    - sinner (0.43, 19)
+    - publicans (0.19, 8)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

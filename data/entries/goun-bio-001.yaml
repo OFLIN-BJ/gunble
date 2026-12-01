@@ -49,17 +49,17 @@ provenance:
   evidence:
   - corpus: bible-bwl23
     sense: 1
-    verdict: a_verifier
+    verdict: confirme
     form: biọ
-    verses: 143
+    verses: 1125
     candidates_fr:
-    - dans (0.16, 71)
-    - vers (0.14, 20)
-    - maison (0.13, 19)
+    - dans (0.18, 574)
+    - maison (0.13, 173)
+    - entra (0.12, 67)
     candidates_en:
-    - into (0.45, 82)
-    - went (0.17, 29)
-    - go (0.14, 27)
+    - into (0.52, 759)
+    - enter (0.21, 133)
+    - entered (0.17, 103)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

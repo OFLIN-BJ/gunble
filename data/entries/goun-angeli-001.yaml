@@ -56,15 +56,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: angẹli
-    verses: 28
+    verses: 235
     candidates_fr:
-    - ange (0.86, 24)
-    - ânesse (0.26, 5)
-    - chemin (0.21, 6)
+    - ange (0.70, 146)
+    - anges (0.46, 72)
+    - ciel (0.09, 27)
     candidates_en:
-    - angel (0.87, 24)
-    - angels (0.20, 3)
-    - ass (0.18, 5)
+    - angel (0.74, 158)
+    - angels (0.47, 76)
+    - heaven (0.09, 34)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

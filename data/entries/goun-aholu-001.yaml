@@ -63,15 +63,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: ahọlu
-    verses: 49
+    verses: 2151
     candidates_fr:
-    - roi (0.90, 41)
-    - rois (0.28, 8)
-    - sodome (0.17, 6)
+    - roi (0.90, 1762)
+    - rois (0.24, 285)
+    - du (0.20, 673)
     candidates_en:
-    - king (0.91, 42)
-    - kings (0.28, 8)
-    - sodom (0.17, 6)
+    - king (0.92, 1850)
+    - kings (0.24, 298)
+    - judah (0.19, 268)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

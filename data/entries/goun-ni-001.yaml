@@ -55,15 +55,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: ni
-    verses: 271
+    verses: 2259
     candidates_fr:
-    - que (0.21, 115)
-    - qu (0.19, 78)
-    - aller (0.18, 27)
+    - que (0.24, 1045)
+    - qu (0.18, 534)
+    - vous (0.18, 519)
     candidates_en:
-    - let (0.63, 143)
-    - go (0.30, 77)
-    - thee (0.22, 72)
+    - let (0.54, 944)
+    - be (0.22, 857)
+    - said (0.17, 511)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

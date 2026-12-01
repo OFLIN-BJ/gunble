@@ -11,16 +11,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "oklunọ",
-     "verses": 1022,
+     "verses": 6534,
      "candidates_fr": [
-      "éternel (0.97, 945)",
-      "l (0.63, 943)",
-      "moïse (0.44, 317)"
+      "éternel (0.92, 5286)",
+      "l (0.60, 5290)",
+      "de (0.34, 4048)"
      ],
      "candidates_en": [
-      "lord (0.97, 1011)",
-      "unto (0.46, 549)",
-      "the (0.44, 1015)"
+      "lord (0.98, 6474)",
+      "the (0.41, 6241)",
+      "of (0.36, 4438)"
      ]
     }
    ]
@@ -31,11 +31,19 @@
    "senses": [
     {
      "sense": 1,
-     "verdict": "absent_bible",
-     "form": "",
-     "verses": 0,
-     "candidates_fr": [],
-     "candidates_en": []
+     "verdict": "confirme",
+     "form": "jesu",
+     "verses": 897,
+     "candidates_fr": [
+      "jésus (0.83, 829)",
+      "christ (0.34, 232)",
+      "seigneur (0.16, 164)"
+     ],
+     "candidates_en": [
+      "jesus (0.97, 893)",
+      "christ (0.35, 252)",
+      "our (0.13, 113)"
+     ]
     }
    ]
   },
@@ -45,11 +53,19 @@
    "senses": [
     {
      "sense": 1,
-     "verdict": "absent_bible",
-     "form": "",
-     "verses": 0,
-     "candidates_fr": [],
-     "candidates_en": []
+     "verdict": "confirme",
+     "form": "klisti",
+     "verses": 522,
+     "candidates_fr": [
+      "christ (0.95, 482)",
+      "jésus (0.30, 248)",
+      "notre (0.18, 94)"
+     ],
+     "candidates_en": [
+      "christ (0.98, 517)",
+      "jesus (0.35, 254)",
+      "our (0.16, 112)"
+     ]
     }
    ]
   },
@@ -61,16 +77,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "jiwheyẹwhe",
-     "verses": 366,
+     "verses": 3821,
      "candidates_fr": [
-      "dieu (0.96, 344)",
-      "je (0.24, 108)",
-      "suis (0.23, 54)"
+      "dieu (0.92, 3084)",
+      "éternel (0.30, 1318)",
+      "l (0.26, 1934)"
      ],
      "candidates_en": [
-      "god (0.99, 360)",
-      "said (0.25, 131)",
-      "i (0.24, 127)"
+      "god (0.98, 3741)",
+      "lord (0.30, 1570)",
+      "of (0.24, 2653)"
      ]
     }
    ]
@@ -111,16 +127,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "angẹli",
-     "verses": 28,
+     "verses": 235,
      "candidates_fr": [
-      "ange (0.86, 24)",
-      "ânesse (0.26, 5)",
-      "chemin (0.21, 6)"
+      "ange (0.70, 146)",
+      "anges (0.46, 72)",
+      "ciel (0.09, 27)"
      ],
      "candidates_en": [
-      "angel (0.87, 24)",
-      "angels (0.20, 3)",
-      "ass (0.18, 5)"
+      "angel (0.74, 158)",
+      "angels (0.47, 76)",
+      "heaven (0.09, 34)"
      ]
     }
    ]
@@ -145,11 +161,19 @@
    "senses": [
     {
      "sense": 1,
-     "verdict": "absent_bible",
-     "form": "",
-     "verses": 0,
-     "candidates_fr": [],
-     "candidates_en": []
+     "verdict": "confirme",
+     "form": "hosanna",
+     "verses": 3,
+     "candidates_fr": [
+      "hosanna (0.75, 3)",
+      "béni (0.06, 3)",
+      "vient (0.03, 3)"
+     ],
+     "candidates_en": [
+      "hosanna (0.75, 3)",
+      "cometh (0.02, 3)",
+      "blessed (0.02, 3)"
+     ]
     }
    ]
   },
@@ -161,16 +185,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "gbigbọ",
-     "verses": 27,
+     "verses": 616,
      "candidates_fr": [
-      "esprit (0.61, 14)",
-      "expira (0.26, 4)",
-      "recueilli (0.23, 4)"
+      "esprit (0.79, 424)",
+      "saint (0.21, 87)",
+      "esprits (0.13, 39)"
      ],
      "candidates_en": [
-      "spirit (0.67, 15)",
-      "ghost (0.26, 4)",
-      "familiar (0.20, 3)"
+      "spirit (0.77, 409)",
+      "ghost (0.27, 97)",
+      "holy (0.18, 102)"
      ]
     }
    ]
@@ -183,16 +207,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "agun",
-     "verses": 2,
+     "verses": 3,
      "candidates_fr": [
-      "assemblée (0.05, 2)",
-      "enfants (0.01, 2)",
-      "israël (0.01, 2)"
+      "assemblée (0.02, 2)",
+      "enfants (0.00, 2)",
+      "israël (0.00, 2)"
      ],
      "candidates_en": [
-      "congregation (0.02, 2)",
-      "israel (0.01, 2)",
-      "children (0.01, 2)"
+      "congregation (0.01, 2)",
+      "children (0.00, 2)",
+      "israel (0.00, 2)"
      ]
     }
    ]
@@ -205,16 +229,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "gigo",
-     "verses": 23,
+     "verses": 361,
      "candidates_fr": [
-      "gloire (0.84, 19)",
-      "apparut (0.27, 5)",
-      "nuée (0.17, 5)"
+      "gloire (0.78, 274)",
+      "honneur (0.10, 22)",
+      "puissance (0.09, 22)"
      ],
      "candidates_en": [
-      "glory (0.89, 20)",
-      "appeared (0.27, 6)",
-      "cloud (0.16, 5)"
+      "glory (0.88, 323)",
+      "honour (0.11, 28)",
+      "glorious (0.08, 16)"
      ]
     }
    ]
@@ -227,16 +251,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "huhlọn",
-     "verses": 26,
+     "verses": 541,
      "candidates_fr": [
-      "force (0.39, 6)",
-      "puissance (0.30, 5)",
-      "puissante (0.18, 3)"
+      "force (0.42, 147)",
+      "puissance (0.34, 109)",
+      "pouvoir (0.10, 27)"
      ],
      "candidates_en": [
-      "power (0.59, 11)",
-      "strength (0.54, 10)",
-      "pigeons (0.17, 3)"
+      "power (0.53, 211)",
+      "strength (0.51, 196)",
+      "glory (0.08, 36)"
      ]
     }
    ]
@@ -249,16 +273,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "wiwe",
-     "verses": 210,
+     "verses": 764,
      "candidates_fr": [
-      "sainte (0.27, 32)",
-      "pur (0.26, 35)",
-      "saint (0.25, 28)"
+      "saint (0.48, 238)",
+      "sainte (0.24, 99)",
+      "esprit (0.17, 101)"
      ],
      "candidates_en": [
-      "holy (0.74, 130)",
-      "clean (0.28, 37)",
-      "sanctify (0.25, 30)"
+      "holy (0.74, 486)",
+      "ghost (0.19, 84)",
+      "clean (0.15, 68)"
      ]
     }
    ]
@@ -269,11 +293,19 @@
    "senses": [
     {
      "sense": 1,
-     "verdict": "absent_bible",
-     "form": "",
-     "verses": 0,
-     "candidates_fr": [],
-     "candidates_en": []
+     "verdict": "confirme",
+     "form": "mẹwiwe",
+     "verses": 98,
+     "candidates_fr": [
+      "saints (0.61, 62)",
+      "fidèles (0.23, 14)",
+      "saluent (0.06, 3)"
+     ],
+     "candidates_en": [
+      "saints (0.83, 80)",
+      "salute (0.06, 4)",
+      "preserveth (0.06, 3)"
+     ]
     }
    ]
   },
@@ -285,16 +317,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "ylando",
-     "verses": 113,
+     "verses": 533,
      "candidates_fr": [
-      "expiation (0.65, 60)",
-      "sacrifice (0.46, 53)",
-      "péché (0.39, 30)"
+      "péchés (0.49, 165)",
+      "péché (0.43, 170)",
+      "expiation (0.26, 78)"
      ],
      "candidates_en": [
-      "sin (0.86, 102)",
-      "offering (0.38, 82)",
-      "atonement (0.31, 27)"
+      "sin (0.68, 311)",
+      "sins (0.46, 160)",
+      "offering (0.23, 120)"
      ]
     }
    ]
@@ -305,11 +337,19 @@
    "senses": [
     {
      "sense": 1,
-     "verdict": "absent_bible",
-     "form": "",
-     "verses": 0,
-     "candidates_fr": [],
-     "candidates_en": []
+     "verdict": "confirme",
+     "form": "ylandonọ",
+     "verses": 67,
+     "candidates_fr": [
+      "pécheurs (0.53, 28)",
+      "pécheur (0.42, 18)",
+      "publicains (0.20, 8)"
+     ],
+     "candidates_en": [
+      "sinners (0.67, 38)",
+      "sinner (0.43, 19)",
+      "publicans (0.19, 8)"
+     ]
     }
    ]
   },
@@ -319,11 +359,19 @@
    "senses": [
     {
      "sense": 1,
-     "verdict": "absent_bible",
-     "form": "",
-     "verses": 0,
-     "candidates_fr": [],
-     "candidates_en": []
+     "verdict": "a_verifier",
+     "form": "ylan",
+     "verses": 18,
+     "candidates_fr": [
+      "pire (0.21, 3)",
+      "qualité (0.16, 2)",
+      "abigaïl (0.11, 2)"
+     ],
+     "candidates_en": [
+      "worse (0.14, 3)",
+      "ill (0.12, 2)",
+      "abigail (0.11, 2)"
+     ]
     }
    ]
   },
@@ -333,11 +381,19 @@
    "senses": [
     {
      "sense": 1,
-     "verdict": "absent_bible",
-     "form": "",
-     "verses": 0,
-     "candidates_fr": [],
-     "candidates_en": []
+     "verdict": "confirme",
+     "form": "whlẹngantọ",
+     "verses": 30,
+     "candidates_fr": [
+      "sauveur (0.67, 22)",
+      "libérateur (0.17, 3)",
+      "crièrent (0.07, 2)"
+     ],
+     "candidates_en": [
+      "saviour (0.69, 23)",
+      "deliverer (0.25, 5)",
+      "tarrying (0.12, 2)"
+     ]
     }
    ]
   },
@@ -349,16 +405,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "whlẹn",
-     "verses": 25,
+     "verses": 487,
      "candidates_fr": [
-      "délivré (0.27, 4)",
-      "délivra (0.15, 2)",
-      "délivrer (0.15, 2)"
+      "délivre (0.17, 41)",
+      "sauve (0.16, 38)",
+      "sauver (0.16, 38)"
      ],
      "candidates_en": [
-      "delivered (0.34, 7)",
-      "saved (0.20, 3)",
-      "save (0.18, 3)"
+      "save (0.44, 155)",
+      "deliver (0.38, 147)",
+      "saved (0.26, 76)"
      ]
     }
    ]
@@ -371,16 +427,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "dona",
-     "verses": 72,
+     "verses": 266,
      "candidates_fr": [
-      "bénit (0.46, 21)",
-      "béni (0.31, 14)",
-      "bénirai (0.25, 10)"
+      "bénit (0.36, 55)",
+      "bénédiction (0.20, 29)",
+      "béni (0.19, 32)"
      ],
      "candidates_en": [
-      "blessed (0.69, 42)",
-      "bless (0.56, 27)",
-      "blessing (0.21, 9)"
+      "bless (0.58, 109)",
+      "blessed (0.44, 121)",
+      "blessing (0.21, 35)"
      ]
     }
    ]
@@ -393,16 +449,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "donanọ",
-     "verses": 11,
+     "verses": 175,
      "candidates_fr": [
-      "béni (0.62, 10)",
-      "haut (0.16, 2)",
-      "soit (0.12, 6)"
+      "béni (0.56, 72)",
+      "heureux (0.44, 61)",
+      "soit (0.16, 55)"
      ],
      "candidates_en": [
-      "blessed (0.35, 11)",
-      "delivered (0.14, 2)",
-      "high (0.13, 2)"
+      "blessed (0.71, 164)",
+      "happy (0.10, 10)",
+      "amen (0.06, 7)"
      ]
     }
    ]
@@ -415,16 +471,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "yise",
-     "verses": 5,
+     "verses": 378,
      "candidates_fr": [
-      "crut (0.57, 2)",
-      "peuple (0.02, 2)",
-      "israël (0.01, 3)"
+      "foi (0.70, 212)",
+      "cru (0.12, 26)",
+      "christ (0.11, 47)"
      ],
      "candidates_en": [
-      "believed (0.80, 4)",
-      "israel (0.02, 3)",
-      "people (0.01, 2)"
+      "faith (0.72, 219)",
+      "believe (0.31, 80)",
+      "believed (0.24, 58)"
      ]
     }
    ]
@@ -435,11 +491,19 @@
    "senses": [
     {
      "sense": 1,
-     "verdict": "absent_bible",
-     "form": "",
-     "verses": 0,
-     "candidates_fr": [],
-     "candidates_en": []
+     "verdict": "confirme",
+     "form": "yisenọ",
+     "verses": 10,
+     "candidates_fr": [
+      "fidèles (0.21, 4)",
+      "conduite (0.07, 2)",
+      "saints (0.05, 3)"
+     ],
+     "candidates_en": [
+      "believers (0.33, 2)",
+      "believing (0.22, 2)",
+      "faithful (0.11, 5)"
+     ]
     }
    ]
   },
@@ -449,11 +513,19 @@
    "senses": [
     {
      "sense": 1,
-     "verdict": "absent_bible",
-     "form": "",
-     "verses": 0,
-     "candidates_fr": [],
-     "candidates_en": []
+     "verdict": "confirme",
+     "form": "jẹgbakun",
+     "verses": 2,
+     "candidates_fr": [
+      "d (0.00, 2)",
+      "la (0.00, 2)",
+      "et (0.00, 2)"
+     ],
+     "candidates_en": [
+      "crown (0.06, 2)",
+      "to (0.00, 2)",
+      "and (0.00, 2)"
+     ]
     }
    ]
   },
@@ -463,18 +535,18 @@
    "senses": [
     {
      "sense": 1,
-     "verdict": "a_verifier",
+     "verdict": "confirme",
      "form": "madopodo",
-     "verses": 8,
+     "verses": 136,
      "candidates_fr": [
-      "perpétuité (0.44, 4)",
-      "perpétuelle (0.13, 3)",
-      "descendants (0.09, 2)"
+      "éternelle (0.68, 71)",
+      "éternité (0.13, 11)",
+      "vie (0.13, 44)"
      ],
      "candidates_en": [
-      "everlasting (0.53, 5)",
-      "sold (0.12, 2)",
-      "ever (0.08, 2)"
+      "everlasting (0.69, 78)",
+      "eternal (0.50, 46)",
+      "life (0.17, 46)"
      ]
     }
    ]
@@ -487,16 +559,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "pipa",
-     "verses": 8,
+     "verses": 157,
      "candidates_fr": [
-      "louanges (0.40, 2)",
-      "taillée (0.33, 2)",
-      "rougeâtre (0.31, 2)"
+      "louanges (0.26, 21)",
+      "louange (0.26, 21)",
+      "taillées (0.18, 13)"
      ],
      "candidates_en": [
-      "forehead (0.33, 2)",
-      "graven (0.33, 2)",
-      "bald (0.31, 2)"
+      "praise (0.42, 79)",
+      "graven (0.27, 28)",
+      "sing (0.26, 34)"
      ]
     }
    ]
@@ -509,16 +581,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "otọ",
-     "verses": 23,
+     "verses": 135,
      "candidates_fr": [
-      "pères (0.19, 8)",
-      "enregistra (0.17, 3)",
-      "maisons (0.14, 5)"
+      "père (0.15, 79)",
+      "pères (0.11, 32)",
+      "fleuve (0.06, 7)"
      ],
      "candidates_en": [
-      "fathers (0.18, 8)",
-      "families (0.12, 5)",
-      "father (0.11, 13)"
+      "father (0.15, 84)",
+      "fathers (0.11, 37)",
+      "river (0.06, 8)"
      ]
     }
    ]
@@ -530,16 +602,17 @@
     {
      "sense": 1,
      "verdict": "confirme",
-     "form": "vi",
-     "verses": 2,
+     "form": "ovi",
+     "verses": 2025,
      "candidates_fr": [
-      "fils (0.01, 2)",
-      "à (0.00, 2)",
-      "de (0.00, 2)"
+      "enfants (0.57, 856)",
+      "fils (0.40, 990)",
+      "israël (0.32, 660)"
      ],
      "candidates_en": [
-      "his (0.00, 2)",
-      "and (0.00, 2)"
+      "children (0.77, 1364)",
+      "israel (0.31, 674)",
+      "son (0.26, 504)"
      ]
     }
    ]
@@ -552,16 +625,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "ahọlu",
-     "verses": 49,
+     "verses": 2151,
      "candidates_fr": [
-      "roi (0.90, 41)",
-      "rois (0.28, 8)",
-      "sodome (0.17, 6)"
+      "roi (0.90, 1762)",
+      "rois (0.24, 285)",
+      "du (0.20, 673)"
      ],
      "candidates_en": [
-      "king (0.91, 42)",
-      "kings (0.28, 8)",
-      "sodom (0.17, 6)"
+      "king (0.92, 1850)",
+      "kings (0.24, 298)",
+      "judah (0.19, 268)"
      ]
     }
    ]
@@ -574,16 +647,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "aihọn",
-     "verses": 10,
+     "verses": 369,
      "candidates_fr": [
-      "nations (0.11, 2)",
-      "terre (0.11, 10)",
-      "ciel (0.08, 2)"
+      "monde (0.62, 174)",
+      "terre (0.21, 146)",
+      "siècle (0.08, 14)"
      ],
      "candidates_en": [
-      "earth (0.14, 10)",
-      "nations (0.12, 2)",
-      "heaven (0.11, 3)"
+      "world (0.68, 210)",
+      "earth (0.27, 172)",
+      "heaven (0.07, 31)"
      ]
     }
    ]
@@ -596,16 +669,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "olọn",
-     "verses": 45,
+     "verses": 663,
      "candidates_fr": [
-      "ciel (0.73, 31)",
-      "cieux (0.50, 15)",
-      "haut (0.20, 6)"
+      "cieux (0.65, 306)",
+      "ciel (0.59, 282)",
+      "terre (0.24, 198)"
      ],
      "candidates_en": [
-      "heaven (0.97, 43)",
-      "earth (0.22, 20)",
-      "firmament (0.19, 5)"
+      "heaven (0.85, 512)",
+      "heavens (0.31, 123)",
+      "earth (0.26, 202)"
      ]
     }
    ]
@@ -617,17 +690,17 @@
     {
      "sense": 1,
      "verdict": "confirme",
-     "form": "hinhọ́n",
-     "verses": 22,
+     "form": "hinhọn",
+     "verses": 21,
      "candidates_fr": [
-      "lumière (0.37, 5)",
-      "éclairer (0.37, 5)",
-      "lampes (0.37, 7)"
+      "lumière (0.16, 14)",
+      "clarté (0.15, 2)",
+      "brille (0.13, 2)"
      ],
      "candidates_en": [
-      "light (0.87, 20)",
-      "lamps (0.34, 6)",
-      "darkness (0.26, 4)"
+      "light (0.12, 16)",
+      "shining (0.12, 2)",
+      "candle (0.11, 2)"
      ]
     }
    ]
@@ -638,34 +711,34 @@
    "senses": [
     {
      "sense": 1,
-     "verdict": "a_verifier",
+     "verdict": "confirme",
      "form": "owhè",
-     "verses": 236,
+     "verses": 892,
      "candidates_fr": [
-      "ans (0.64, 113)",
-      "années (0.30, 41)",
-      "an (0.30, 41)"
+      "ans (0.55, 320)",
+      "année (0.42, 226)",
+      "soleil (0.25, 124)"
      ],
      "candidates_en": [
-      "years (0.75, 146)",
-      "year (0.52, 84)",
-      "old (0.31, 50)"
+      "years (0.65, 428)",
+      "year (0.49, 297)",
+      "sun (0.26, 135)"
      ]
     },
     {
      "sense": 2,
      "verdict": "confirme",
      "form": "owhè",
-     "verses": 236,
+     "verses": 892,
      "candidates_fr": [
-      "ans (0.64, 113)",
-      "années (0.30, 41)",
-      "an (0.30, 41)"
+      "ans (0.55, 320)",
+      "année (0.42, 226)",
+      "soleil (0.25, 124)"
      ],
      "candidates_en": [
-      "years (0.75, 146)",
-      "year (0.52, 84)",
-      "old (0.31, 50)"
+      "years (0.65, 428)",
+      "year (0.49, 297)",
+      "sun (0.26, 135)"
      ]
     }
    ]
@@ -678,16 +751,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "owhe",
-     "verses": 15,
+     "verses": 82,
      "candidates_fr": [
-      "enregistra (0.14, 2)",
-      "maisons (0.13, 4)",
-      "comptant (0.11, 2)"
+      "maisons (0.09, 12)",
+      "maison (0.06, 47)",
+      "simon (0.05, 4)"
      ],
      "candidates_en": [
-      "polls (0.21, 2)",
-      "ward (0.17, 2)",
-      "house (0.13, 12)"
+      "house (0.06, 57)",
+      "simon (0.05, 4)",
+      "midianitish (0.05, 2)"
      ]
     }
    ]
@@ -698,34 +771,34 @@
    "senses": [
     {
      "sense": 1,
-     "verdict": "a_verifier",
+     "verdict": "confirme",
      "form": "osùn",
-     "verses": 50,
+     "verses": 289,
      "candidates_fr": [
-      "mois (0.95, 47)",
-      "premier (0.22, 13)",
-      "quatorzième (0.21, 6)"
+      "mois (0.88, 217)",
+      "lune (0.25, 39)",
+      "année (0.22, 58)"
      ],
      "candidates_en": [
-      "month (0.94, 46)",
-      "fourteenth (0.21, 6)",
-      "first (0.19, 13)"
+      "month (0.76, 179)",
+      "months (0.30, 52)",
+      "moon (0.29, 49)"
      ]
     },
     {
      "sense": 2,
      "verdict": "confirme",
      "form": "osùn",
-     "verses": 50,
+     "verses": 289,
      "candidates_fr": [
-      "mois (0.95, 47)",
-      "premier (0.22, 13)",
-      "quatorzième (0.21, 6)"
+      "mois (0.88, 217)",
+      "lune (0.25, 39)",
+      "année (0.22, 58)"
      ],
      "candidates_en": [
-      "month (0.94, 46)",
-      "fourteenth (0.21, 6)",
-      "first (0.19, 13)"
+      "month (0.76, 179)",
+      "months (0.30, 52)",
+      "moon (0.29, 49)"
      ]
     }
    ]
@@ -738,16 +811,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "ohùn",
-     "verses": 101,
+     "verses": 373,
      "candidates_fr": [
-      "sang (0.97, 91)",
-      "pied (0.24, 15)",
-      "autel (0.23, 29)"
+      "sang (0.96, 337)",
+      "répandu (0.12, 24)",
+      "autel (0.12, 39)"
      ],
      "candidates_en": [
-      "blood (0.97, 97)",
-      "sprinkle (0.28, 18)",
-      "altar (0.22, 28)"
+      "blood (0.97, 364)",
+      "shed (0.19, 41)",
+      "altar (0.11, 37)"
      ]
     }
    ]
@@ -760,16 +833,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "alọ",
-     "verses": 235,
+     "verses": 1682,
      "candidates_fr": [
-      "main (0.68, 119)",
-      "mains (0.41, 58)",
-      "sa (0.21, 63)"
+      "main (0.59, 681)",
+      "mains (0.48, 495)",
+      "entre (0.20, 225)"
      ],
      "candidates_en": [
-      "hand (0.84, 181)",
-      "hands (0.31, 43)",
-      "upon (0.19, 71)"
+      "hand (0.75, 1107)",
+      "hands (0.36, 384)",
+      "into (0.17, 303)"
      ]
     }
    ]
@@ -780,18 +853,18 @@
    "senses": [
     {
      "sense": 1,
-     "verdict": "a_verifier",
+     "verdict": "confirme",
      "form": "nukun",
-     "verses": 111,
+     "verses": 930,
      "candidates_fr": [
-      "yeux (0.74, 73)",
-      "grâce (0.26, 18)",
-      "trouvé (0.17, 11)"
+      "yeux (0.74, 546)",
+      "œil (0.13, 61)",
+      "aux (0.13, 145)"
      ],
      "candidates_en": [
-      "eyes (0.59, 48)",
-      "sight (0.43, 35)",
-      "grace (0.18, 11)"
+      "eyes (0.64, 447)",
+      "sight (0.37, 232)",
+      "eye (0.17, 84)"
      ]
     }
    ]
@@ -804,16 +877,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "nukọn",
-     "verses": 318,
+     "verses": 1614,
      "candidates_fr": [
-      "devant (0.72, 218)",
-      "éternel (0.24, 153)",
-      "aaron (0.18, 50)"
+      "devant (0.68, 986)",
+      "éternel (0.16, 543)",
+      "l (0.13, 826)"
      ],
      "candidates_en": [
-      "before (0.84, 261)",
-      "lord (0.24, 163)",
-      "aaron (0.19, 55)"
+      "before (0.82, 1331)",
+      "lord (0.14, 600)",
+      "them (0.11, 370)"
      ]
     }
    ]
@@ -824,18 +897,18 @@
    "senses": [
     {
      "sense": 1,
-     "verdict": "a_verifier",
+     "verdict": "confirme",
      "form": "ali",
-     "verses": 8,
+     "verses": 121,
      "candidates_fr": [
-      "ar (0.40, 2)",
-      "moab (0.13, 2)",
-      "seigneur (0.08, 3)"
+      "voie (0.17, 26)",
+      "voies (0.16, 19)",
+      "ar (0.09, 5)"
      ],
      "candidates_en": [
-      "ar (0.40, 2)",
-      "master (0.16, 3)",
-      "send (0.15, 3)"
+      "way (0.15, 55)",
+      "ways (0.15, 24)",
+      "paths (0.11, 9)"
      ]
     }
    ]
@@ -848,16 +921,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "azán",
-     "verses": 284,
+     "verses": 1702,
      "candidates_fr": [
-      "jour (0.64, 154)",
-      "jours (0.57, 116)",
-      "pendant (0.26, 48)"
+      "jour (0.58, 812)",
+      "jours (0.46, 496)",
+      "temps (0.18, 198)"
      ],
      "candidates_en": [
-      "day (0.65, 169)",
-      "days (0.62, 133)",
-      "on (0.31, 84)"
+      "day (0.61, 987)",
+      "days (0.58, 724)",
+      "in (0.16, 899)"
      ]
     }
    ]
@@ -870,16 +943,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "ozán",
-     "verses": 46,
+     "verses": 254,
      "candidates_fr": [
-      "nuit (0.77, 37)",
-      "nuits (0.17, 4)",
-      "coucha (0.17, 4)"
+      "nuit (0.78, 209)",
+      "nuits (0.13, 17)",
+      "jour (0.12, 84)"
      ],
      "candidates_en": [
-      "night (0.82, 38)",
-      "nights (0.17, 4)",
-      "morning (0.13, 7)"
+      "night (0.84, 229)",
+      "nights (0.12, 16)",
+      "day (0.10, 89)"
      ]
     }
    ]
@@ -892,16 +965,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "okle",
-     "verses": 19,
+     "verses": 138,
      "candidates_fr": [
-      "nuit (0.38, 14)",
-      "nuits (0.35, 4)",
-      "nuée (0.25, 7)"
+      "nuit (0.39, 84)",
+      "nuits (0.20, 15)",
+      "jour (0.16, 108)"
      ],
      "candidates_en": [
-      "night (0.41, 14)",
-      "nights (0.35, 4)",
-      "cloud (0.25, 7)"
+      "night (0.41, 89)",
+      "nights (0.21, 16)",
+      "day (0.13, 112)"
      ]
     }
    ]
@@ -914,16 +987,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "zinvlu",
-     "verses": 10,
+     "verses": 162,
      "candidates_fr": [
-      "ténèbres (0.75, 6)",
-      "lumière (0.40, 3)",
-      "obscurité (0.31, 2)"
+      "ténèbres (0.86, 116)",
+      "lumière (0.36, 55)",
+      "obscurité (0.33, 30)"
      ],
      "candidates_en": [
-      "darkness (0.95, 9)",
-      "thick (0.27, 2)",
-      "deep (0.25, 2)"
+      "darkness (0.90, 137)",
+      "light (0.31, 61)",
+      "dark (0.22, 22)"
      ]
     }
    ]
@@ -936,16 +1009,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "whenu",
-     "verses": 21,
+     "verses": 276,
      "candidates_fr": [
-      "moisson (0.19, 3)",
-      "creusés (0.17, 2)",
-      "tellement (0.17, 2)"
+      "temps (0.19, 79)",
+      "moisson (0.10, 15)",
+      "peu (0.09, 17)"
      ],
      "candidates_en": [
-      "since (0.33, 5)",
-      "harvest (0.19, 3)",
-      "time (0.17, 6)"
+      "time (0.17, 73)",
+      "while (0.12, 28)",
+      "youth (0.09, 16)"
      ]
     }
    ]
@@ -958,16 +1031,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "azọn",
-     "verses": 12,
+     "verses": 64,
      "candidates_fr": [
-      "servile (0.22, 2)",
-      "convocation (0.18, 2)",
-      "travail (0.15, 2)"
+      "œuvres (0.14, 18)",
+      "travail (0.10, 7)",
+      "ouvrage (0.09, 6)"
      ],
      "candidates_en": [
-      "servile (0.22, 2)",
-      "works (0.22, 2)",
-      "convocation (0.19, 2)"
+      "works (0.19, 27)",
+      "work (0.10, 22)",
+      "cunning (0.06, 3)"
      ]
     }
    ]
@@ -980,16 +1053,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "onú",
-     "verses": 216,
+     "verses": 1843,
      "candidates_fr": [
-      "choses (0.27, 36)",
-      "ce (0.21, 82)",
-      "tout (0.19, 49)"
+      "choses (0.37, 440)",
+      "ce (0.23, 642)",
+      "tout (0.18, 324)"
      ],
      "candidates_en": [
-      "thing (0.60, 101)",
-      "things (0.39, 54)",
-      "any (0.21, 40)"
+      "things (0.62, 890)",
+      "thing (0.36, 419)",
+      "these (0.20, 298)"
      ]
     }
    ]
@@ -1002,16 +1075,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "nù",
-     "verses": 52,
+     "verses": 283,
      "candidates_fr": [
-      "boire (0.59, 22)",
-      "vin (0.26, 9)",
-      "eau (0.20, 14)"
+      "boire (0.45, 86)",
+      "vin (0.28, 62)",
+      "eau (0.23, 66)"
      ],
      "candidates_en": [
-      "drink (0.71, 38)",
-      "wine (0.25, 9)",
-      "water (0.23, 19)"
+      "drink (0.71, 216)",
+      "wine (0.25, 62)",
+      "water (0.22, 72)"
      ]
     }
    ]
@@ -1024,16 +1097,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "osìn",
-     "verses": 152,
+     "verses": 596,
      "candidates_fr": [
-      "eau (0.69, 81)",
-      "eaux (0.49, 49)",
-      "lavera (0.27, 24)"
+      "eau (0.65, 279)",
+      "eaux (0.57, 228)",
+      "boire (0.12, 39)"
      ],
      "candidates_en": [
-      "water (0.76, 102)",
-      "waters (0.43, 43)",
-      "wash (0.33, 34)"
+      "water (0.70, 334)",
+      "waters (0.55, 235)",
+      "drink (0.16, 73)"
      ]
     }
    ]
@@ -1046,16 +1119,16 @@
      "sense": 1,
      "verdict": "a_verifier",
      "form": "gbè",
-     "verses": 193,
+     "verses": 1128,
      "candidates_fr": [
-      "jour (0.55, 105)",
-      "maison (0.39, 64)",
-      "septième (0.26, 30)"
+      "jour (0.43, 483)",
+      "maison (0.31, 407)",
+      "dans (0.13, 402)"
      ],
      "candidates_en": [
-      "day (0.54, 116)",
-      "house (0.37, 68)",
-      "on (0.32, 74)"
+      "day (0.46, 607)",
+      "house (0.32, 450)",
+      "on (0.14, 200)"
      ]
     }
    ]
@@ -1067,17 +1140,17 @@
     {
      "sense": 1,
      "verdict": "confirme",
-     "form": "ogbe",
-     "verses": 3,
+     "form": "ogbè",
+     "verses": 763,
      "candidates_fr": [
-      "voix (0.14, 3)",
-      "enfant (0.11, 2)",
-      "car (0.01, 2)"
+      "voix (0.61, 339)",
+      "vie (0.23, 147)",
+      "cris (0.09, 42)"
      ],
      "candidates_en": [
-      "voice (0.13, 3)",
-      "her (0.02, 2)",
-      "thee (0.01, 2)"
+      "voice (0.67, 407)",
+      "life (0.24, 140)",
+      "heard (0.15, 107)"
      ]
     }
    ]
@@ -1088,17 +1161,18 @@
    "senses": [
     {
      "sense": 1,
-     "verdict": "a_verifier",
+     "verdict": "confirme",
      "form": "ohàn",
-     "verses": 3,
+     "verses": 95,
      "candidates_fr": [
-      "son (0.01, 2)",
-      "ne (0.01, 2)",
-      "en (0.00, 2)"
+      "cantique (0.25, 17)",
+      "chants (0.24, 14)",
+      "cantiques (0.23, 12)"
      ],
      "candidates_en": [
-      "not (0.01, 2)",
-      "and (0.00, 2)"
+      "song (0.40, 34)",
+      "songs (0.31, 18)",
+      "swine (0.26, 15)"
      ]
     }
    ]
@@ -1111,16 +1185,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "jihàn",
-     "verses": 2,
+     "verses": 91,
      "candidates_fr": [
-      "cantique (1.00, 2)",
-      "alors (0.04, 2)",
-      "israël (0.01, 2)"
+      "chantez (0.36, 16)",
+      "chanterai (0.21, 8)",
+      "allégresse (0.19, 15)"
      ],
      "candidates_en": [
-      "sang (1.00, 2)",
-      "song (0.80, 2)",
-      "sing (0.67, 2)"
+      "sing (0.77, 74)",
+      "praises (0.26, 15)",
+      "praise (0.17, 26)"
      ]
     }
    ]
@@ -1131,11 +1205,19 @@
    "senses": [
     {
      "sense": 1,
-     "verdict": "absent_bible",
-     "form": "",
-     "verses": 0,
-     "candidates_fr": [],
-     "candidates_en": []
+     "verdict": "confirme",
+     "form": "ayajẹ",
+     "verses": 159,
+     "candidates_fr": [
+      "joie (0.39, 77)",
+      "allégresse (0.19, 23)",
+      "réjouis (0.13, 12)"
+     ],
+     "candidates_en": [
+      "joy (0.45, 71)",
+      "rejoice (0.31, 53)",
+      "rejoiced (0.16, 16)"
+     ]
     }
    ]
   },
@@ -1145,11 +1227,19 @@
    "senses": [
     {
      "sense": 1,
-     "verdict": "absent_bible",
-     "form": "",
-     "verses": 0,
-     "candidates_fr": [],
-     "candidates_en": []
+     "verdict": "confirme",
+     "form": "wanyi",
+     "verses": 4,
+     "candidates_fr": [
+      "car (0.00, 3)",
+      "tous (0.00, 2)",
+      "s (0.00, 2)"
+     ],
+     "candidates_en": [
+      "love (0.02, 3)",
+      "from (0.00, 2)",
+      "all (0.00, 2)"
+     ]
     }
    ]
   },
@@ -1161,16 +1251,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "awhàn",
-     "verses": 20,
+     "verses": 302,
      "candidates_fr": [
-      "armes (0.78, 14)",
-      "état (0.78, 14)",
-      "enregistra (0.73, 12)"
+      "guerre (0.51, 121)",
+      "combat (0.18, 31)",
+      "armée (0.18, 45)"
      ],
      "candidates_en": [
-      "war (0.93, 19)",
-      "upward (0.53, 14)",
-      "able (0.48, 14)"
+      "war (0.64, 168)",
+      "battle (0.36, 83)",
+      "army (0.12, 23)"
      ]
     }
    ]
@@ -1183,16 +1273,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "kú",
-     "verses": 118,
+     "verses": 536,
      "candidates_fr": [
-      "mourut (0.43, 32)",
-      "meure (0.14, 9)",
-      "meurent (0.14, 9)"
+      "mourut (0.37, 119)",
+      "mort (0.20, 103)",
+      "mourra (0.18, 51)"
      ],
      "candidates_en": [
-      "die (0.68, 65)",
-      "died (0.54, 46)",
-      "lest (0.14, 11)"
+      "die (0.65, 273)",
+      "died (0.48, 175)",
+      "dead (0.16, 70)"
      ]
     }
    ]
@@ -1205,16 +1295,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "wá",
-     "verses": 623,
+     "verses": 4337,
      "candidates_fr": [
-      "et (0.26, 475)",
-      "à (0.25, 265)",
-      "le (0.24, 291)"
+      "et (0.27, 3138)",
+      "à (0.26, 1806)",
+      "de (0.26, 2793)"
      ],
      "candidates_en": [
-      "came (0.48, 214)",
-      "come (0.39, 161)",
-      "to (0.34, 309)"
+      "came (0.53, 1639)",
+      "come (0.44, 1361)",
+      "to (0.32, 2273)"
      ]
     }
    ]
@@ -1227,16 +1317,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "wà",
-     "verses": 240,
+     "verses": 1676,
      "candidates_fr": [
-      "ce (0.22, 90)",
-      "fait (0.21, 42)",
-      "que (0.19, 104)"
+      "fait (0.26, 379)",
+      "ce (0.22, 608)",
+      "que (0.17, 690)"
      ],
      "candidates_en": [
-      "do (0.52, 108)",
-      "done (0.32, 50)",
-      "did (0.30, 58)"
+      "do (0.47, 688)",
+      "done (0.32, 352)",
+      "did (0.25, 329)"
      ]
     }
    ]
@@ -1249,16 +1339,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "yì",
-     "verses": 411,
+     "verses": 2964,
      "candidates_fr": [
-      "vers (0.19, 51)",
-      "et (0.18, 315)",
-      "au (0.18, 83)"
+      "et (0.20, 2239)",
+      "en (0.20, 876)",
+      "à (0.19, 1213)"
      ],
      "candidates_en": [
-      "go (0.58, 191)",
-      "went (0.40, 121)",
-      "up (0.25, 85)"
+      "go (0.48, 1032)",
+      "went (0.44, 927)",
+      "to (0.24, 1492)"
      ]
     }
    ]
@@ -1270,17 +1360,17 @@
     {
      "sense": 1,
      "verdict": "confirme",
-     "form": "yi",
-     "verses": 120,
+     "form": "yì",
+     "verses": 2964,
      "candidates_fr": [
-      "aller (0.10, 8)",
-      "lui (0.08, 24)",
-      "mon (0.08, 14)"
+      "et (0.20, 2239)",
+      "en (0.20, 876)",
+      "à (0.19, 1213)"
      ],
      "candidates_en": [
-      "take (0.14, 23)",
-      "with (0.11, 45)",
-      "put (0.10, 19)"
+      "go (0.48, 1032)",
+      "went (0.44, 927)",
+      "to (0.24, 1492)"
      ]
     }
    ]
@@ -1291,18 +1381,18 @@
    "senses": [
     {
      "sense": 1,
-     "verdict": "a_verifier",
+     "verdict": "confirme",
      "form": "mọ",
-     "verses": 385,
+     "verses": 2984,
      "candidates_fr": [
-      "ne (0.26, 126)",
-      "vit (0.24, 51)",
-      "point (0.22, 78)"
+      "ne (0.25, 932)",
+      "n (0.20, 562)",
+      "que (0.19, 913)"
      ],
      "candidates_en": [
-      "saw (0.36, 84)",
-      "neither (0.30, 72)",
-      "not (0.24, 122)"
+      "saw (0.29, 502)",
+      "neither (0.26, 496)",
+      "see (0.23, 402)"
      ]
     }
    ]
@@ -1315,16 +1405,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "pọn",
-     "verses": 17,
+     "verses": 116,
      "candidates_fr": [
-      "examinera (0.21, 4)",
-      "lèpre (0.16, 4)",
-      "explorer (0.16, 2)"
+      "tenté (0.06, 4)",
+      "examinera (0.06, 4)",
+      "regardez (0.06, 4)"
      ],
      "candidates_en": [
-      "spy (0.20, 2)",
-      "look (0.18, 5)",
-      "looked (0.14, 3)"
+      "lo (0.14, 20)",
+      "look (0.10, 14)",
+      "looked (0.09, 11)"
      ]
     }
    ]
@@ -1337,16 +1427,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "sè",
-     "verses": 114,
+     "verses": 1317,
      "candidates_fr": [
-      "entendu (0.34, 23)",
-      "voix (0.24, 18)",
-      "entendit (0.16, 10)"
+      "entendu (0.24, 166)",
+      "voix (0.15, 124)",
+      "paroles (0.15, 130)"
      ],
      "candidates_en": [
-      "heard (0.62, 52)",
-      "hear (0.32, 22)",
-      "voice (0.22, 17)"
+      "heard (0.58, 561)",
+      "hear (0.48, 443)",
+      "voice (0.16, 144)"
      ]
     }
    ]
@@ -1359,15 +1449,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "sẹn",
-     "verses": 2,
+     "verses": 24,
      "candidates_fr": [
-      "israël (0.01, 2)",
-      "d (0.00, 2)"
+      "méprisera (0.14, 2)",
+      "servir (0.11, 6)",
+      "prosterner (0.11, 3)"
      ],
      "candidates_en": [
-      "serve (0.10, 2)",
-      "israel (0.01, 2)",
-      "children (0.01, 2)"
+      "serve (0.14, 15)",
+      "either (0.06, 2)",
+      "thorns (0.06, 2)"
      ]
     }
    ]
@@ -1380,16 +1471,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "pa",
-     "verses": 8,
+     "verses": 131,
      "candidates_fr": [
-      "juda (0.09, 2)",
-      "pourquoi (0.05, 2)",
-      "frères (0.04, 2)"
+      "louez (0.26, 19)",
+      "loue (0.19, 11)",
+      "louent (0.15, 8)"
      ],
      "candidates_en": [
-      "forbid (0.36, 2)",
-      "praise (0.36, 2)",
-      "judah (0.09, 2)"
+      "praise (0.47, 82)",
+      "praised (0.13, 10)",
+      "sing (0.09, 10)"
      ]
     }
    ]
@@ -1400,18 +1491,18 @@
    "senses": [
     {
      "sense": 1,
-     "verdict": "a_verifier",
+     "verdict": "confirme",
      "form": "jaya",
-     "verses": 2,
+     "verses": 171,
      "candidates_fr": [
-      "des (0.00, 2)",
-      "éternel (0.00, 2)",
-      "le (0.00, 2)"
+      "allégresse (0.31, 36)",
+      "joie (0.28, 55)",
+      "réjouissez (0.22, 18)"
      ],
      "candidates_en": [
-      "lord (0.00, 2)",
-      "of (0.00, 2)",
-      "the (0.00, 2)"
+      "rejoice (0.65, 115)",
+      "glad (0.27, 35)",
+      "rejoiced (0.27, 29)"
      ]
     }
    ]
@@ -1424,16 +1515,16 @@
      "sense": 1,
      "verdict": "a_verifier",
      "form": "de",
-     "verses": 1299,
+     "verses": 8029,
      "candidates_fr": [
-      "un (0.50, 515)",
-      "de (0.42, 811)",
-      "et (0.41, 876)"
+      "un (0.44, 2669)",
+      "et (0.41, 5469)",
+      "de (0.40, 5058)"
      ],
      "candidates_en": [
-      "a (0.66, 747)",
-      "the (0.43, 1048)",
-      "and (0.42, 1084)"
+      "a (0.58, 4141)",
+      "and (0.41, 6515)",
+      "the (0.40, 6373)"
      ]
     }
    ]
@@ -1446,16 +1537,16 @@
      "sense": 1,
      "verdict": "a_verifier",
      "form": "blo",
-     "verses": 101,
+     "verses": 1068,
      "candidates_fr": [
-      "ne (0.23, 82)",
-      "pas (0.20, 39)",
-      "point (0.19, 43)"
+      "ne (0.29, 816)",
+      "pas (0.27, 594)",
+      "point (0.17, 236)"
      ],
      "candidates_en": [
-      "not (0.24, 87)",
-      "fear (0.20, 13)",
-      "let (0.20, 28)"
+      "not (0.26, 877)",
+      "let (0.22, 253)",
+      "neither (0.14, 129)"
      ]
     }
    ]
@@ -1466,18 +1557,18 @@
    "senses": [
     {
      "sense": 1,
-     "verdict": "a_verifier",
+     "verdict": "confirme",
      "form": "jlo",
-     "verses": 17,
+     "verses": 410,
      "candidates_fr": [
-      "surveillé (0.21, 2)",
-      "frapper (0.20, 2)",
-      "auparavant (0.15, 2)"
+      "veux (0.19, 53)",
+      "voulut (0.12, 26)",
+      "veut (0.12, 27)"
      ],
      "candidates_en": [
-      "would (0.42, 8)",
-      "wont (0.21, 2)",
-      "push (0.20, 2)"
+      "would (0.38, 153)",
+      "desire (0.13, 35)",
+      "desired (0.08, 19)"
      ]
     }
    ]
@@ -1490,16 +1581,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "ylọ",
-     "verses": 158,
+     "verses": 862,
      "candidates_fr": [
-      "appela (0.53, 55)",
-      "nom (0.47, 61)",
-      "donna (0.28, 32)"
+      "appela (0.27, 127)",
+      "nom (0.23, 172)",
+      "appelé (0.21, 95)"
      ],
      "candidates_en": [
-      "called (0.83, 115)",
-      "name (0.48, 67)",
-      "pronounce (0.23, 20)"
+      "called (0.75, 545)",
+      "call (0.32, 166)",
+      "name (0.23, 195)"
      ]
     }
    ]
@@ -1510,18 +1601,18 @@
    "senses": [
     {
      "sense": 1,
-     "verdict": "a_verifier",
+     "verdict": "confirme",
      "form": "fọ́n",
-     "verses": 66,
+     "verses": 508,
      "candidates_fr": [
-      "leva (0.38, 20)",
-      "lève (0.24, 10)",
-      "bon (0.23, 11)"
+      "leva (0.21, 69)",
+      "lève (0.13, 40)",
+      "se (0.11, 192)"
      ],
      "candidates_en": [
-      "rose (0.43, 21)",
-      "arise (0.33, 13)",
-      "early (0.28, 11)"
+      "rise (0.29, 92)",
+      "arose (0.20, 66)",
+      "rose (0.18, 57)"
      ]
     }
    ]
@@ -1532,18 +1623,18 @@
    "senses": [
     {
      "sense": 1,
-     "verdict": "a_verifier",
+     "verdict": "confirme",
      "form": "zé",
-     "verses": 230,
+     "verses": 1404,
      "candidates_fr": [
-      "devant (0.14, 36)",
-      "sur (0.14, 56)",
-      "tête (0.14, 20)"
+      "sur (0.12, 286)",
+      "il (0.10, 484)",
+      "la (0.10, 642)"
      ],
      "candidates_en": [
-      "up (0.25, 64)",
-      "set (0.22, 37)",
-      "bear (0.22, 31)"
+      "set (0.32, 328)",
+      "up (0.30, 542)",
+      "lifted (0.16, 122)"
      ]
     }
    ]
@@ -1556,16 +1647,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "hẹn",
-     "verses": 557,
+     "verses": 4323,
      "candidates_fr": [
-      "et (0.24, 428)",
-      "l (0.22, 284)",
-      "je (0.22, 120)"
+      "et (0.26, 2998)",
+      "l (0.26, 2000)",
+      "les (0.24, 1721)"
      ],
      "candidates_en": [
-      "brought (0.36, 127)",
-      "bring (0.34, 126)",
-      "to (0.25, 220)"
+      "to (0.27, 1883)",
+      "brought (0.26, 654)",
+      "and (0.25, 3517)"
      ]
     }
    ]
@@ -1578,16 +1669,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "jo",
-     "verses": 39,
+     "verses": 315,
      "candidates_fr": [
-      "expira (0.19, 4)",
-      "recueilli (0.17, 4)",
-      "laissé (0.15, 4)"
+      "laisse (0.09, 18)",
+      "péchés (0.08, 20)",
+      "livré (0.08, 16)"
      ],
      "candidates_en": [
-      "left (0.22, 9)",
-      "ghost (0.19, 4)",
-      "leave (0.19, 5)"
+      "left (0.19, 62)",
+      "leave (0.17, 36)",
+      "delivered (0.12, 36)"
      ]
     }
    ]
@@ -1598,18 +1689,18 @@
    "senses": [
     {
      "sense": 1,
-     "verdict": "a_verifier",
+     "verdict": "confirme",
      "form": "biọ",
-     "verses": 143,
+     "verses": 1125,
      "candidates_fr": [
-      "dans (0.16, 71)",
-      "vers (0.14, 20)",
-      "maison (0.13, 19)"
+      "dans (0.18, 574)",
+      "maison (0.13, 173)",
+      "entra (0.12, 67)"
      ],
      "candidates_en": [
-      "into (0.45, 82)",
-      "went (0.17, 29)",
-      "go (0.14, 27)"
+      "into (0.52, 759)",
+      "enter (0.21, 133)",
+      "entered (0.17, 103)"
      ]
     }
    ]
@@ -1622,16 +1713,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "sọgan",
-     "verses": 104,
+     "verses": 908,
      "candidates_fr": [
-      "armes (0.23, 13)",
-      "état (0.23, 13)",
-      "porter (0.22, 15)"
+      "peut (0.25, 134)",
+      "ne (0.15, 419)",
+      "pas (0.11, 230)"
      ],
      "candidates_en": [
-      "able (0.39, 27)",
-      "could (0.30, 18)",
-      "cannot (0.22, 13)"
+      "can (0.34, 192)",
+      "cannot (0.28, 152)",
+      "could (0.26, 141)"
      ]
     }
    ]
@@ -1644,16 +1735,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "yọnẹn",
-     "verses": 13,
+     "verses": 538,
      "candidates_fr": [
-      "habiter (0.22, 2)",
-      "sais (0.16, 2)",
-      "ayant (0.11, 2)"
+      "sais (0.20, 62)",
+      "sauront (0.15, 41)",
+      "suis (0.13, 83)"
      ],
      "candidates_en": [
-      "know (0.18, 6)",
-      "knew (0.13, 2)",
-      "pray (0.08, 3)"
+      "know (0.52, 324)",
+      "knew (0.17, 59)",
+      "am (0.14, 95)"
      ]
     }
    ]
@@ -1666,16 +1757,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "dù",
-     "verses": 170,
+     "verses": 702,
      "candidates_fr": [
-      "mangerez (0.42, 45)",
-      "mangera (0.34, 34)",
-      "manger (0.20, 19)"
+      "manger (0.21, 85)",
+      "mangerez (0.19, 73)",
+      "pain (0.17, 77)"
      ],
      "candidates_en": [
-      "eat (0.84, 132)",
-      "bread (0.24, 29)",
-      "eaten (0.20, 20)"
+      "eat (0.75, 484)",
+      "bread (0.22, 113)",
+      "drink (0.17, 89)"
      ]
     }
    ]
@@ -1687,15 +1778,17 @@
     {
      "sense": 1,
      "verdict": "a_verifier",
-     "form": "zọn",
-     "verses": 2,
+     "form": "zòn",
+     "verses": 8,
      "candidates_fr": [
-      "de (0.00, 2)"
+      "bien (0.01, 2)",
+      "ta (0.00, 2)",
+      "j (0.00, 2)"
      ],
      "candidates_en": [
-      "not (0.01, 2)",
-      "it (0.00, 2)",
-      "the (0.00, 2)"
+      "bountifully (0.31, 2)",
+      "down (0.00, 2)",
+      "into (0.00, 3)"
      ]
     }
    ]
@@ -1706,18 +1799,18 @@
    "senses": [
     {
      "sense": 1,
-     "verdict": "confirme",
-     "form": "vò",
-     "verses": 10,
+     "verdict": "a_verifier",
+     "form": "vó",
+     "verses": 182,
      "candidates_fr": [
-      "fini (0.27, 2)",
-      "sous (0.06, 2)",
-      "quand (0.05, 3)"
+      "nouveau (0.25, 38)",
+      "ramènerai (0.09, 9)",
+      "encore (0.07, 28)"
      ],
      "candidates_en": [
-      "under (0.07, 2)",
-      "pray (0.05, 2)",
-      "again (0.05, 2)"
+      "again (0.32, 131)",
+      "pray (0.05, 12)",
+      "captivity (0.05, 7)"
      ]
     }
    ]
@@ -1730,16 +1823,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "kọn",
-     "verses": 12,
+     "verses": 56,
      "candidates_fr": [
-      "répandra (0.29, 3)",
-      "cornes (0.19, 3)",
-      "holocaustes (0.17, 3)"
+      "répandra (0.11, 4)",
+      "sacrifiées (0.06, 2)",
+      "répandu (0.06, 3)"
      ],
      "candidates_en": [
-      "bottom (0.27, 3)",
-      "horns (0.21, 3)",
-      "pour (0.21, 3)"
+      "pour (0.10, 6)",
+      "bottom (0.08, 3)",
+      "poured (0.06, 4)"
      ]
     }
    ]
@@ -1752,16 +1845,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "jẹte",
-     "verses": 51,
+     "verses": 355,
      "candidates_fr": [
-      "descendit (0.36, 12)",
-      "descendre (0.32, 10)",
-      "descendirent (0.21, 6)"
+      "descendit (0.33, 69)",
+      "descendre (0.24, 46)",
+      "descendirent (0.14, 25)"
      ],
      "candidates_en": [
-      "down (0.57, 45)",
-      "buy (0.15, 5)",
-      "mount (0.14, 7)"
+      "down (0.45, 314)",
+      "went (0.10, 79)",
+      "pit (0.09, 19)"
      ]
     }
    ]
@@ -1774,16 +1867,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "tin",
-     "verses": 609,
+     "verses": 4743,
      "candidates_fr": [
-      "qui (0.30, 217)",
-      "il (0.28, 272)",
-      "y (0.27, 122)"
+      "qui (0.29, 1699)",
+      "il (0.28, 1804)",
+      "et (0.27, 3231)"
      ],
      "candidates_en": [
-      "is (0.37, 233)",
-      "that (0.32, 304)",
-      "in (0.32, 303)"
+      "is (0.33, 1704)",
+      "there (0.33, 1137)",
+      "in (0.31, 2222)"
      ]
     }
    ]
@@ -1795,17 +1888,17 @@
     {
      "sense": 1,
      "verdict": "confirme",
-     "form": "yín",
-     "verses": 1057,
+     "form": "yin",
+     "verses": 291,
      "candidates_fr": [
-      "sera (0.37, 254)",
-      "de (0.37, 677)",
-      "et (0.34, 697)"
+      "non (0.06, 18)",
+      "sera (0.05, 34)",
+      "ou (0.04, 18)"
      ],
      "candidates_en": [
-      "be (0.67, 680)",
-      "shall (0.49, 591)",
-      "the (0.37, 879)"
+      "be (0.05, 131)",
+      "if (0.04, 37)",
+      "or (0.04, 24)"
      ]
     }
    ]
@@ -1818,16 +1911,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "gọ",
-     "verses": 6,
+     "verses": 49,
      "candidates_fr": [
-      "plat (0.21, 2)",
-      "bassin (0.20, 2)",
-      "pleins (0.19, 2)"
+      "pleins (0.11, 5)",
+      "sicle (0.08, 3)",
+      "vieil (0.08, 2)"
      ],
      "candidates_en": [
-      "bowl (0.21, 2)",
-      "charger (0.21, 2)",
-      "shekel (0.18, 3)"
+      "full (0.12, 18)",
+      "filled (0.09, 9)",
+      "shekel (0.07, 3)"
      ]
     }
    ]
@@ -1840,16 +1933,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "nọte",
-     "verses": 18,
+     "verses": 320,
      "candidates_fr": [
-      "tiendra (0.20, 2)",
-      "debout (0.15, 2)",
-      "tint (0.15, 2)"
+      "ferme (0.08, 14)",
+      "demeure (0.07, 18)",
+      "debout (0.07, 12)"
      ],
      "candidates_en": [
-      "stand (0.24, 5)",
-      "stood (0.21, 6)",
-      "stay (0.17, 2)"
+      "stand (0.35, 102)",
+      "stood (0.17, 54)",
+      "continue (0.08, 14)"
      ]
     }
    ]
@@ -1862,16 +1955,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "gbọ",
-     "verses": 156,
+     "verses": 950,
      "candidates_fr": [
-      "aller (0.27, 25)",
-      "pharaon (0.17, 26)",
-      "laisse (0.17, 14)"
+      "soit (0.14, 97)",
+      "que (0.12, 466)",
+      "qu (0.12, 279)"
      ],
      "candidates_en": [
-      "let (0.82, 139)",
-      "go (0.30, 60)",
-      "us (0.23, 32)"
+      "let (0.77, 831)",
+      "us (0.19, 195)",
+      "go (0.16, 185)"
      ]
     }
    ]
@@ -1884,16 +1977,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "daho",
-     "verses": 54,
+     "verses": 863,
      "candidates_fr": [
-      "grande (0.32, 13)",
-      "chefs (0.27, 11)",
-      "grand (0.26, 12)"
+      "grande (0.37, 224)",
+      "grand (0.28, 167)",
+      "souverain (0.15, 70)"
      ],
      "candidates_en": [
-      "great (0.62, 36)",
-      "dukes (0.34, 11)",
-      "duke (0.31, 10)"
+      "great (0.68, 598)",
+      "high (0.14, 90)",
+      "priest (0.12, 77)"
      ]
     }
    ]
@@ -1906,16 +1999,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "dagbe",
-     "verses": 40,
+     "verses": 610,
      "candidates_fr": [
-      "bien (0.42, 16)",
-      "mal (0.32, 11)",
-      "bon (0.19, 7)"
+      "bien (0.34, 184)",
+      "bon (0.26, 109)",
+      "bonne (0.16, 56)"
      ],
      "candidates_en": [
-      "good (0.58, 29)",
-      "bad (0.33, 8)",
-      "evil (0.19, 7)"
+      "good (0.72, 453)",
+      "well (0.17, 73)",
+      "evil (0.16, 91)"
      ]
     }
    ]
@@ -1928,16 +2021,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "vivi",
-     "verses": 49,
+     "verses": 149,
      "candidates_fr": [
-      "odeur (0.62, 23)",
-      "agréable (0.61, 23)",
-      "consumé (0.35, 13)"
+      "odeur (0.36, 32)",
+      "agréable (0.33, 34)",
+      "consumé (0.19, 17)"
      ],
      "candidates_en": [
-      "sweet (0.85, 39)",
-      "savour (0.64, 25)",
-      "burn (0.25, 12)"
+      "sweet (0.69, 87)",
+      "savour (0.41, 41)",
+      "offering (0.11, 37)"
      ]
     }
    ]
@@ -1950,16 +2043,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "susu",
-     "verses": 33,
+     "verses": 734,
      "candidates_fr": [
-      "plusieurs (0.22, 4)",
-      "nombreux (0.20, 4)",
-      "longtemps (0.20, 4)"
+      "beaucoup (0.34, 156)",
+      "plusieurs (0.22, 90)",
+      "grand (0.11, 61)"
      ],
      "candidates_en": [
-      "many (0.44, 11)",
-      "much (0.20, 6)",
-      "colours (0.17, 3)"
+      "many (0.59, 368)",
+      "much (0.22, 111)",
+      "great (0.12, 96)"
      ]
     }
    ]
@@ -1970,18 +2063,18 @@
    "senses": [
     {
      "sense": 1,
-     "verdict": "a_verifier",
+     "verdict": "confirme",
      "form": "yawu",
-     "verses": 16,
+     "verses": 119,
      "candidates_fr": [
-      "cruche (0.25, 3)",
-      "abaisser (0.24, 2)",
-      "empressa (0.24, 2)"
+      "hâte (0.24, 17)",
+      "promptement (0.17, 11)",
+      "hâta (0.14, 8)"
      ],
      "candidates_en": [
-      "haste (0.40, 5)",
-      "hasted (0.30, 3)",
-      "pitcher (0.24, 3)"
+      "haste (0.35, 30)",
+      "hasted (0.29, 21)",
+      "quickly (0.14, 11)"
      ]
     }
    ]
@@ -1994,16 +2087,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "dopo",
-     "verses": 295,
+     "verses": 1188,
      "candidates_fr": [
-      "un (0.33, 182)",
-      "une (0.24, 98)",
-      "deux (0.22, 55)"
+      "un (0.23, 666)",
+      "seul (0.20, 138)",
+      "une (0.17, 349)"
      ],
      "candidates_en": [
-      "one (0.62, 184)",
-      "offering (0.29, 89)",
-      "a (0.25, 162)"
+      "one (0.52, 750)",
+      "offering (0.16, 132)",
+      "a (0.14, 506)"
      ]
     }
    ]
@@ -2016,16 +2109,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "lẹpo",
-     "verses": 624,
+     "verses": 3827,
      "candidates_fr": [
-      "tous (0.50, 237)",
-      "tout (0.45, 208)",
-      "les (0.34, 349)"
+      "tous (0.47, 1356)",
+      "tout (0.46, 1253)",
+      "toutes (0.29, 667)"
      ],
      "candidates_en": [
-      "all (0.85, 554)",
-      "that (0.30, 290)",
-      "of (0.27, 454)"
+      "all (0.81, 3424)",
+      "that (0.25, 1704)",
+      "of (0.24, 2582)"
      ]
     }
    ]
@@ -2038,16 +2131,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "godo",
-     "verses": 126,
+     "verses": 832,
      "candidates_fr": [
-      "après (0.49, 68)",
-      "naissance (0.22, 16)",
-      "vécut (0.21, 15)"
+      "après (0.39, 333)",
+      "derrière (0.15, 66)",
+      "jours (0.09, 60)"
      ],
      "candidates_en": [
-      "after (0.49, 82)",
-      "begat (0.20, 17)",
-      "lived (0.18, 15)"
+      "after (0.50, 477)",
+      "back (0.14, 70)",
+      "behind (0.14, 63)"
      ]
     }
    ]
@@ -2060,16 +2153,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "aga",
-     "verses": 71,
+     "verses": 490,
      "candidates_fr": [
-      "sommet (0.36, 16)",
-      "ciel (0.22, 12)",
-      "haut (0.16, 7)"
+      "haut (0.21, 66)",
+      "sommet (0.17, 47)",
+      "ciel (0.15, 60)"
      ],
      "candidates_en": [
-      "top (0.38, 17)",
-      "above (0.21, 12)",
-      "air (0.20, 8)"
+      "above (0.22, 77)",
+      "top (0.21, 59)",
+      "up (0.17, 220)"
      ]
     }
    ]
@@ -2082,16 +2175,16 @@
      "sense": 1,
      "verdict": "a_verifier",
      "form": "podọ",
-     "verses": 1028,
+     "verses": 5797,
      "candidates_fr": [
-      "et (0.40, 807)",
-      "de (0.36, 657)",
-      "l (0.35, 526)"
+      "et (0.38, 4674)",
+      "de (0.32, 3704)",
+      "l (0.31, 2633)"
      ],
      "candidates_en": [
-      "and (0.41, 1006)",
-      "the (0.39, 904)",
-      "shall (0.39, 458)"
+      "and (0.38, 5671)",
+      "the (0.33, 4898)",
+      "of (0.33, 3886)"
      ]
     }
    ]
@@ -2104,16 +2197,16 @@
      "sense": 1,
      "verdict": "a_verifier",
      "form": "lẹ",
-     "verses": 2099,
+     "verses": 15039,
      "candidates_fr": [
-      "les (0.61, 1074)",
-      "et (0.61, 1553)",
-      "de (0.56, 1309)"
+      "les (0.62, 7544)",
+      "et (0.61, 10257)",
+      "de (0.58, 9170)"
      ],
      "candidates_en": [
-      "the (0.65, 1856)",
-      "of (0.64, 1546)",
-      "and (0.62, 1862)"
+      "the (0.67, 13007)",
+      "and (0.63, 12214)",
+      "of (0.62, 10313)"
      ]
     }
    ]
@@ -2126,16 +2219,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "lọ",
-     "verses": 2305,
+     "verses": 8874,
      "candidates_fr": [
-      "l (0.65, 1387)",
-      "et (0.60, 1603)",
-      "le (0.57, 1175)"
+      "l (0.47, 4695)",
+      "et (0.46, 6326)",
+      "le (0.45, 4573)"
      ],
      "candidates_en": [
-      "the (0.76, 2264)",
-      "and (0.65, 2018)",
-      "of (0.64, 1616)"
+      "the (0.52, 8627)",
+      "and (0.46, 7531)",
+      "of (0.45, 6124)"
      ]
     }
    ]
@@ -2148,16 +2241,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "tọn",
-     "verses": 2770,
+     "verses": 17873,
      "candidates_fr": [
-      "de (0.75, 1999)",
-      "et (0.66, 1915)",
-      "d (0.61, 1269)"
+      "de (0.74, 12794)",
+      "et (0.64, 11561)",
+      "la (0.58, 8397)"
      ],
      "candidates_en": [
-      "of (0.88, 2423)",
-      "the (0.79, 2540)",
-      "and (0.73, 2420)"
+      "of (0.87, 15624)",
+      "the (0.78, 16245)",
+      "and (0.67, 13948)"
      ]
     }
    ]
@@ -2170,16 +2263,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "po",
-     "verses": 1230,
+     "verses": 7755,
      "candidates_fr": [
-      "et (0.51, 1086)",
-      "de (0.40, 769)",
-      "les (0.39, 523)"
+      "et (0.50, 6631)",
+      "de (0.39, 4913)",
+      "les (0.38, 3319)"
      ],
      "candidates_en": [
-      "and (0.47, 1199)",
-      "the (0.43, 1037)",
-      "of (0.41, 819)"
+      "and (0.47, 7473)",
+      "the (0.41, 6467)",
+      "of (0.40, 5113)"
      ]
     }
    ]
@@ -2192,16 +2285,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "bo",
-     "verses": 1557,
+     "verses": 9619,
      "candidates_fr": [
-      "et (0.60, 1370)",
-      "de (0.45, 922)",
-      "l (0.43, 762)"
+      "et (0.57, 8018)",
+      "de (0.43, 5693)",
+      "le (0.40, 4111)"
      ],
      "candidates_en": [
-      "and (0.57, 1542)",
-      "the (0.49, 1280)",
-      "of (0.43, 918)"
+      "and (0.56, 9344)",
+      "the (0.45, 7619)",
+      "of (0.40, 5530)"
      ]
     }
    ]
@@ -2214,16 +2307,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "hẹ",
-     "verses": 175,
+     "verses": 992,
      "candidates_fr": [
-      "avec (0.31, 101)",
-      "toi (0.15, 31)",
-      "alliance (0.14, 15)"
+      "avec (0.25, 461)",
+      "contre (0.11, 109)",
+      "moi (0.10, 136)"
      ],
      "candidates_en": [
-      "with (0.35, 151)",
-      "thee (0.15, 41)",
-      "us (0.13, 20)"
+      "with (0.25, 724)",
+      "against (0.16, 195)",
+      "fight (0.13, 73)"
      ]
     }
    ]
@@ -2236,16 +2329,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "he",
-     "verses": 1299,
+     "verses": 9906,
      "candidates_fr": [
-      "qui (0.53, 557)",
-      "et (0.42, 907)",
-      "de (0.41, 803)"
+      "qui (0.58, 4800)",
+      "et (0.46, 6548)",
+      "de (0.45, 6013)"
      ],
      "candidates_en": [
-      "that (0.58, 747)",
-      "which (0.47, 419)",
-      "the (0.44, 1094)"
+      "that (0.59, 5833)",
+      "the (0.48, 8131)",
+      "which (0.47, 3244)"
      ]
     }
    ]
@@ -2258,16 +2351,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "mẹhe",
-     "verses": 113,
+     "verses": 1544,
      "candidates_fr": [
-      "ceux (0.18, 20)",
-      "qui (0.13, 60)",
-      "celui (0.12, 14)"
+      "qui (0.22, 955)",
+      "celui (0.22, 292)",
+      "ceux (0.17, 241)"
      ],
      "candidates_en": [
-      "whom (0.48, 42)",
-      "who (0.16, 13)",
-      "whose (0.12, 8)"
+      "whom (0.42, 467)",
+      "who (0.30, 360)",
+      "that (0.13, 760)"
      ]
     }
    ]
@@ -2280,16 +2373,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "ma",
-     "verses": 760,
+     "verses": 6758,
      "candidates_fr": [
-      "ne (0.77, 517)",
-      "point (0.59, 321)",
-      "pas (0.48, 245)"
+      "ne (0.68, 3745)",
+      "pas (0.58, 2838)",
+      "n (0.55, 2560)"
      ],
      "candidates_en": [
-      "not (0.80, 551)",
-      "shall (0.33, 345)",
-      "be (0.30, 256)"
+      "not (0.78, 4792)",
+      "but (0.35, 1847)",
+      "that (0.33, 2743)"
      ]
     }
    ]
@@ -2302,32 +2395,32 @@
      "sense": 1,
      "verdict": "a_verifier",
      "form": "na",
-     "verses": 2479,
+     "verses": 16147,
      "candidates_fr": [
-      "et (0.61, 1674)",
-      "de (0.59, 1486)",
-      "l (0.57, 1248)"
+      "et (0.59, 10111)",
+      "de (0.57, 9354)",
+      "l (0.51, 6846)"
      ],
      "candidates_en": [
-      "the (0.66, 2027)",
-      "shall (0.66, 1255)",
-      "and (0.66, 2083)"
+      "the (0.62, 12538)",
+      "and (0.61, 12133)",
+      "for (0.57, 6566)"
      ]
     },
     {
      "sense": 2,
-     "verdict": "a_verifier",
+     "verdict": "confirme",
      "form": "na",
-     "verses": 2479,
+     "verses": 16147,
      "candidates_fr": [
-      "et (0.61, 1674)",
-      "de (0.59, 1486)",
-      "l (0.57, 1248)"
+      "et (0.59, 10111)",
+      "de (0.57, 9354)",
+      "l (0.51, 6846)"
      ],
      "candidates_en": [
-      "the (0.66, 2027)",
-      "shall (0.66, 1255)",
-      "and (0.66, 2083)"
+      "the (0.62, 12538)",
+      "and (0.61, 12133)",
+      "for (0.57, 6566)"
      ]
     }
    ]
@@ -2340,16 +2433,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "ni",
-     "verses": 271,
+     "verses": 2259,
      "candidates_fr": [
-      "que (0.21, 115)",
-      "qu (0.19, 78)",
-      "aller (0.18, 27)"
+      "que (0.24, 1045)",
+      "qu (0.18, 534)",
+      "vous (0.18, 519)"
      ],
      "candidates_en": [
-      "let (0.63, 143)",
-      "go (0.30, 77)",
-      "thee (0.22, 72)"
+      "let (0.54, 944)",
+      "be (0.22, 857)",
+      "said (0.17, 511)"
      ]
     }
    ]
@@ -2362,16 +2455,16 @@
      "sense": 1,
      "verdict": "a_verifier",
      "form": "ko",
-     "verses": 553,
+     "verses": 4754,
      "candidates_fr": [
-      "a (0.34, 157)",
-      "que (0.32, 220)",
-      "dit (0.28, 169)"
+      "a (0.31, 1230)",
+      "que (0.30, 1666)",
+      "l (0.28, 2228)"
      ],
      "candidates_en": [
-      "have (0.42, 178)",
-      "hath (0.40, 155)",
-      "said (0.29, 183)"
+      "have (0.46, 1794)",
+      "hath (0.34, 1115)",
+      "i (0.28, 1489)"
      ]
     }
    ]
@@ -2382,18 +2475,18 @@
    "senses": [
     {
      "sense": 1,
-     "verdict": "a_verifier",
-     "form": "nọ",
-     "verses": 314,
+     "verdict": "confirme",
+     "form": "nò",
+     "verses": 254,
      "candidates_fr": [
-      "vous (0.19, 78)",
-      "les (0.18, 161)",
-      "ce (0.17, 77)"
+      "engendra (0.09, 16)",
+      "ans (0.08, 22)",
+      "habitaient (0.07, 11)"
      ],
      "candidates_en": [
-      "shall (0.17, 142)",
-      "ye (0.17, 60)",
-      "keep (0.16, 32)"
+      "dwell (0.26, 74)",
+      "dwelt (0.19, 45)",
+      "lived (0.12, 18)"
      ]
     }
    ]
@@ -2406,32 +2499,32 @@
      "sense": 1,
      "verdict": "a_verifier",
      "form": "to",
-     "verses": 2086,
+     "verses": 16277,
      "candidates_fr": [
-      "et (0.58, 1480)",
-      "de (0.56, 1310)",
-      "le (0.54, 1035)"
+      "et (0.62, 10705)",
+      "de (0.60, 9787)",
+      "la (0.52, 7094)"
      ],
      "candidates_en": [
-      "in (0.64, 1087)",
-      "the (0.64, 1828)",
-      "and (0.61, 1826)"
+      "the (0.66, 13309)",
+      "and (0.64, 12828)",
+      "in (0.64, 8189)"
      ]
     },
     {
      "sense": 2,
      "verdict": "a_verifier",
      "form": "to",
-     "verses": 2086,
+     "verses": 16277,
      "candidates_fr": [
-      "et (0.58, 1480)",
-      "de (0.56, 1310)",
-      "le (0.54, 1035)"
+      "et (0.62, 10705)",
+      "de (0.60, 9787)",
+      "la (0.52, 7094)"
      ],
      "candidates_en": [
-      "in (0.64, 1087)",
-      "the (0.64, 1828)",
-      "and (0.61, 1826)"
+      "the (0.66, 13309)",
+      "and (0.64, 12828)",
+      "in (0.64, 8189)"
      ]
     }
    ]
@@ -2444,32 +2537,32 @@
      "sense": 1,
      "verdict": "a_verifier",
      "form": "do",
-     "verses": 1447,
+     "verses": 10676,
      "candidates_fr": [
-      "et (0.49, 1086)",
-      "l (0.48, 811)",
-      "de (0.44, 886)"
+      "et (0.49, 7248)",
+      "de (0.46, 6361)",
+      "l (0.42, 4592)"
      ],
      "candidates_en": [
-      "and (0.49, 1312)",
-      "the (0.49, 1233)",
-      "of (0.44, 928)"
+      "and (0.49, 8506)",
+      "the (0.49, 8479)",
+      "of (0.44, 6261)"
      ]
     },
     {
      "sense": 2,
-     "verdict": "confirme",
-     "form": "dò",
-     "verses": 4,
+     "verdict": "a_verifier",
+     "form": "do",
+     "verses": 10676,
      "candidates_fr": [
-      "on (0.01, 2)",
-      "du (0.00, 2)",
-      "un (0.00, 2)"
+      "et (0.49, 7248)",
+      "de (0.46, 6361)",
+      "l (0.42, 4592)"
      ],
      "candidates_en": [
-      "put (0.02, 2)",
-      "an (0.01, 2)",
-      "shall (0.00, 3)"
+      "and (0.49, 8506)",
+      "the (0.49, 8479)",
+      "of (0.44, 6261)"
      ]
     }
    ]
@@ -2482,32 +2575,32 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "mẹ",
-     "verses": 1681,
+     "verses": 12832,
      "candidates_fr": [
-      "de (0.53, 1123)",
-      "et (0.49, 1151)",
-      "la (0.49, 789)"
+      "de (0.56, 8312)",
+      "et (0.54, 8419)",
+      "la (0.49, 5856)"
      ],
      "candidates_en": [
-      "in (0.62, 920)",
-      "of (0.57, 1251)",
-      "the (0.57, 1500)"
+      "in (0.66, 7341)",
+      "the (0.59, 10826)",
+      "of (0.58, 8888)"
      ]
     },
     {
      "sense": 2,
      "verdict": "a_verifier",
      "form": "mẹ",
-     "verses": 1681,
+     "verses": 12832,
      "candidates_fr": [
-      "de (0.53, 1123)",
-      "et (0.49, 1151)",
-      "la (0.49, 789)"
+      "de (0.56, 8312)",
+      "et (0.54, 8419)",
+      "la (0.49, 5856)"
      ],
      "candidates_en": [
-      "in (0.62, 920)",
-      "of (0.57, 1251)",
-      "the (0.57, 1500)"
+      "in (0.66, 7341)",
+      "the (0.59, 10826)",
+      "of (0.58, 8888)"
      ]
     }
    ]
@@ -2520,16 +2613,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "wẹ",
-     "verses": 1355,
+     "verses": 10060,
      "candidates_fr": [
-      "de (0.44, 873)",
-      "et (0.42, 922)",
-      "est (0.40, 396)"
+      "et (0.44, 6270)",
+      "de (0.44, 5858)",
+      "l (0.41, 4315)"
      ],
      "candidates_en": [
-      "the (0.47, 1166)",
-      "of (0.44, 897)",
-      "and (0.44, 1144)"
+      "the (0.48, 8128)",
+      "and (0.45, 7595)",
+      "of (0.44, 6227)"
      ]
     }
    ]
@@ -2542,16 +2635,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "ji",
-     "verses": 955,
+     "verses": 4930,
      "candidates_fr": [
-      "sur (0.50, 380)",
-      "et (0.35, 701)",
-      "le (0.35, 484)"
+      "sur (0.48, 1890)",
+      "et (0.29, 3440)",
+      "la (0.29, 2371)"
      ],
      "candidates_en": [
-      "upon (0.54, 398)",
-      "and (0.36, 871)",
-      "the (0.35, 812)"
+      "upon (0.45, 1626)",
+      "and (0.29, 4179)",
+      "the (0.29, 4198)"
      ]
     }
    ]
@@ -2562,18 +2655,18 @@
    "senses": [
     {
      "sense": 1,
-     "verdict": "a_verifier",
+     "verdict": "confirme",
      "form": "hlan",
-     "verses": 1271,
+     "verses": 7720,
      "candidates_fr": [
-      "à (0.56, 761)",
-      "dit (0.48, 460)",
-      "éternel (0.45, 499)"
+      "à (0.45, 3870)",
+      "dit (0.40, 2163)",
+      "et (0.40, 5267)"
      ],
      "candidates_en": [
-      "unto (0.78, 1021)",
-      "lord (0.47, 544)",
-      "said (0.45, 437)"
+      "unto (0.70, 5287)",
+      "to (0.43, 3739)",
+      "said (0.41, 2290)"
      ]
     }
    ]
@@ -2586,16 +2679,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "sọn",
-     "verses": 1000,
+     "verses": 6084,
      "candidates_fr": [
-      "de (0.42, 758)",
-      "d (0.35, 430)",
-      "la (0.34, 436)"
+      "de (0.39, 4538)",
+      "et (0.33, 4108)",
+      "la (0.31, 2772)"
      ],
      "candidates_en": [
-      "from (0.56, 397)",
-      "of (0.46, 853)",
-      "the (0.38, 892)"
+      "from (0.62, 2852)",
+      "of (0.40, 4818)",
+      "out (0.36, 1516)"
      ]
     }
    ]
@@ -2608,16 +2701,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "gbọn",
-     "verses": 313,
+     "verses": 2282,
      "candidates_fr": [
-      "par (0.43, 125)",
-      "feu (0.24, 48)",
-      "selon (0.21, 46)"
+      "par (0.46, 1034)",
+      "la (0.16, 1109)",
+      "l (0.15, 1059)"
      ],
      "candidates_en": [
-      "by (0.58, 183)",
-      "fire (0.25, 54)",
-      "generations (0.23, 44)"
+      "by (0.56, 1263)",
+      "through (0.20, 276)",
+      "of (0.15, 1567)"
      ]
     }
    ]
@@ -2630,16 +2723,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "di",
-     "verses": 148,
+     "verses": 1606,
      "candidates_fr": [
-      "comme (0.37, 79)",
-      "toi (0.11, 21)",
-      "une (0.10, 36)"
+      "comme (0.46, 865)",
+      "un (0.15, 452)",
+      "une (0.14, 315)"
      ],
      "candidates_en": [
-      "as (0.37, 84)",
-      "like (0.15, 13)",
-      "have (0.12, 26)"
+      "as (0.46, 1018)",
+      "like (0.23, 246)",
+      "a (0.15, 598)"
      ]
     }
    ]
@@ -2652,16 +2745,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "nado",
-     "verses": 512,
+     "verses": 3971,
      "candidates_fr": [
-      "pour (0.39, 274)",
-      "faire (0.21, 65)",
-      "l (0.21, 268)"
+      "pour (0.40, 1692)",
+      "à (0.26, 1759)",
+      "de (0.25, 2632)"
      ],
      "candidates_en": [
-      "to (0.56, 482)",
-      "that (0.21, 190)",
-      "the (0.21, 437)"
+      "to (0.54, 3662)",
+      "the (0.23, 3243)",
+      "and (0.23, 3155)"
      ]
     }
    ]
@@ -2674,16 +2767,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "sọ",
-     "verses": 2110,
+     "verses": 14357,
      "candidates_fr": [
-      "et (0.64, 1641)",
-      "de (0.52, 1216)",
-      "à (0.48, 855)"
+      "et (0.66, 10811)",
+      "de (0.54, 8292)",
+      "l (0.47, 5858)"
      ],
      "candidates_en": [
-      "and (0.69, 2061)",
-      "the (0.58, 1670)",
-      "of (0.47, 1137)"
+      "and (0.70, 13386)",
+      "the (0.59, 11285)",
+      "of (0.51, 8290)"
      ]
     }
    ]
@@ -2696,16 +2789,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "yẹn",
-     "verses": 687,
+     "verses": 5805,
      "candidates_fr": [
-      "je (0.85, 514)",
-      "j (0.43, 182)",
-      "dit (0.41, 273)"
+      "je (0.85, 4211)",
+      "j (0.43, 1501)",
+      "ai (0.36, 1182)"
      ],
      "candidates_en": [
-      "i (0.95, 656)",
-      "will (0.51, 262)",
-      "said (0.43, 298)"
+      "i (0.95, 5612)",
+      "will (0.45, 1927)",
+      "my (0.38, 1701)"
      ]
     }
    ]
@@ -2717,17 +2810,17 @@
     {
      "sense": 1,
      "verdict": "confirme",
-     "form": "ṣie",
-     "verses": 403,
+     "form": "sie",
+     "verses": 7,
      "candidates_fr": [
-      "mon (0.70, 219)",
-      "ma (0.40, 99)",
-      "je (0.40, 187)"
+      "ma (0.01, 3)",
+      "mes (0.00, 2)",
+      "ai (0.00, 3)"
      ],
      "candidates_en": [
-      "my (0.91, 341)",
-      "i (0.43, 233)",
-      "me (0.42, 159)"
+      "mine (0.01, 3)",
+      "made (0.00, 3)",
+      "saith (0.00, 2)"
      ]
     }
    ]
@@ -2740,16 +2833,16 @@
      "sense": 1,
      "verdict": "a_verifier",
      "form": "a",
-     "verses": 52,
+     "verses": 509,
      "candidates_fr": [
-      "crains (0.20, 6)",
-      "seigneur (0.14, 8)",
-      "prie (0.14, 6)"
+      "crains (0.20, 53)",
+      "pas (0.14, 271)",
+      "ne (0.14, 354)"
      ],
      "candidates_en": [
-      "fear (0.15, 6)",
-      "knowest (0.14, 4)",
-      "thee (0.12, 27)"
+      "let (0.15, 131)",
+      "not (0.13, 405)",
+      "fear (0.11, 49)"
      ]
     }
    ]
@@ -2762,16 +2855,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "we",
-     "verses": 367,
+     "verses": 2724,
      "candidates_fr": [
-      "te (0.56, 147)",
-      "toi (0.46, 134)",
-      "je (0.37, 169)"
+      "te (0.54, 1020)",
+      "toi (0.41, 873)",
+      "t (0.36, 663)"
      ],
      "candidates_en": [
-      "thee (0.82, 307)",
-      "i (0.38, 203)",
-      "thy (0.35, 136)"
+      "thee (0.81, 2203)",
+      "thou (0.35, 1151)",
+      "thy (0.34, 989)"
      ]
     }
    ]
@@ -2784,16 +2877,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "hiẹ",
-     "verses": 668,
+     "verses": 3969,
      "candidates_fr": [
-      "tu (0.87, 556)",
-      "toi (0.32, 139)",
-      "ton (0.30, 132)"
+      "tu (0.84, 2833)",
+      "toi (0.39, 1016)",
+      "ton (0.34, 869)"
      ],
      "candidates_en": [
-      "thou (0.93, 618)",
-      "shalt (0.72, 380)",
-      "thee (0.41, 212)"
+      "thou (0.91, 3574)",
+      "shalt (0.45, 1163)",
+      "thee (0.42, 1421)"
      ]
     }
    ]
@@ -2806,16 +2899,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "towe",
-     "verses": 471,
+     "verses": 3540,
      "candidates_fr": [
-      "ton (0.66, 223)",
-      "ta (0.49, 145)",
-      "tu (0.41, 221)"
+      "ton (0.64, 1519)",
+      "tes (0.50, 1064)",
+      "ta (0.47, 975)"
      ],
      "candidates_en": [
-      "thy (0.93, 406)",
-      "thee (0.44, 186)",
-      "thou (0.41, 231)"
+      "thy (0.90, 2950)",
+      "thou (0.45, 1653)",
+      "thee (0.44, 1362)"
      ]
     }
    ]
@@ -2828,16 +2921,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "é",
-     "verses": 941,
+     "verses": 5942,
      "candidates_fr": [
-      "il (0.51, 576)",
-      "et (0.34, 670)",
-      "de (0.33, 579)"
+      "il (0.52, 3676)",
+      "et (0.32, 4031)",
+      "le (0.31, 2644)"
      ],
      "candidates_en": [
-      "he (0.57, 612)",
-      "it (0.44, 413)",
-      "and (0.35, 842)"
+      "he (0.57, 3856)",
+      "it (0.36, 1924)",
+      "and (0.32, 4741)"
      ]
     }
    ]
@@ -2850,16 +2943,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "ewọ",
-     "verses": 627,
+     "verses": 4003,
      "candidates_fr": [
-      "il (0.38, 369)",
-      "qui (0.28, 205)",
-      "son (0.26, 147)"
+      "il (0.36, 2240)",
+      "lui (0.28, 1022)",
+      "celui (0.26, 659)"
      ],
      "candidates_en": [
-      "he (0.55, 506)",
-      "him (0.35, 222)",
-      "shall (0.34, 331)"
+      "he (0.53, 3086)",
+      "him (0.33, 1497)",
+      "his (0.27, 1356)"
      ]
     }
    ]
@@ -2872,16 +2965,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "etọn",
-     "verses": 1311,
+     "verses": 7305,
      "candidates_fr": [
-      "son (0.52, 466)",
-      "et (0.46, 996)",
-      "il (0.44, 575)"
+      "son (0.49, 2354)",
+      "sa (0.44, 2024)",
+      "ses (0.43, 1941)"
      ],
      "candidates_en": [
-      "his (0.85, 1007)",
-      "and (0.46, 1199)",
-      "he (0.44, 549)"
+      "his (0.84, 5578)",
+      "and (0.39, 5997)",
+      "he (0.38, 2822)"
      ]
     }
    ]
@@ -2894,48 +2987,48 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "mi",
-     "verses": 297,
+     "verses": 2682,
      "candidates_fr": [
-      "m (0.46, 91)",
-      "moi (0.45, 117)",
-      "me (0.38, 77)"
+      "m (0.45, 760)",
+      "me (0.44, 792)",
+      "moi (0.40, 830)"
      ],
      "candidates_en": [
-      "me (0.75, 244)",
-      "my (0.32, 105)",
-      "i (0.32, 156)"
+      "me (0.74, 2131)",
+      "i (0.31, 1348)",
+      "my (0.29, 827)"
      ]
     },
     {
      "sense": 2,
      "verdict": "confirme",
      "form": "mí",
-     "verses": 184,
+     "verses": 1609,
      "candidates_fr": [
-      "nous (0.83, 152)",
-      "dirent (0.28, 33)",
-      "notre (0.28, 30)"
+      "nous (0.78, 1283)",
+      "notre (0.24, 241)",
+      "avons (0.23, 213)"
      ],
      "candidates_en": [
-      "us (0.77, 119)",
-      "we (0.66, 102)",
-      "our (0.42, 52)"
+      "us (0.71, 962)",
+      "we (0.62, 901)",
+      "our (0.33, 414)"
      ]
     },
     {
      "sense": 3,
      "verdict": "confirme",
      "form": "mì",
-     "verses": 505,
+     "verses": 4174,
      "candidates_fr": [
-      "vous (0.76, 390)",
-      "vos (0.28, 87)",
-      "je (0.25, 131)"
+      "vous (0.78, 3000)",
+      "que (0.29, 1530)",
+      "je (0.25, 1062)"
      ],
      "candidates_en": [
-      "ye (0.65, 291)",
-      "you (0.64, 250)",
-      "your (0.45, 168)"
+      "ye (0.64, 2260)",
+      "you (0.60, 1857)",
+      "your (0.34, 917)"
      ]
     }
    ]
@@ -2947,17 +3040,17 @@
     {
      "sense": 1,
      "verdict": "confirme",
-     "form": "mìtọn",
-     "verses": 164,
+     "form": "mitọn",
+     "verses": 177,
      "candidates_fr": [
-      "vos (0.61, 87)",
-      "votre (0.50, 68)",
-      "vous (0.39, 132)"
+      "vos (0.22, 93)",
+      "votre (0.15, 63)",
+      "écoutez (0.09, 14)"
      ],
      "candidates_en": [
-      "your (0.77, 156)",
-      "ye (0.38, 106)",
-      "you (0.36, 79)"
+      "your (0.19, 138)",
+      "doings (0.10, 11)",
+      "fathers (0.07, 23)"
      ]
     }
    ]
@@ -2970,16 +3063,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "mìwlẹ",
-     "verses": 138,
+     "verses": 1270,
      "candidates_fr": [
-      "vous (0.37, 123)",
-      "vos (0.22, 29)",
-      "mangerez (0.20, 18)"
+      "vous (0.37, 908)",
+      "nous (0.28, 430)",
+      "avez (0.22, 189)"
      ],
      "candidates_en": [
-      "ye (0.45, 121)",
-      "your (0.29, 54)",
-      "you (0.27, 57)"
+      "ye (0.43, 876)",
+      "we (0.32, 410)",
+      "you (0.24, 395)"
      ]
     }
    ]
@@ -2992,16 +3085,16 @@
      "sense": 1,
      "verdict": "confirme",
      "form": "yé",
-     "verses": 1133,
+     "verses": 8645,
      "candidates_fr": [
-      "ils (0.54, 433)",
-      "les (0.45, 575)",
-      "et (0.40, 841)"
+      "ils (0.57, 3417)",
+      "les (0.46, 4181)",
+      "et (0.44, 6073)"
      ],
      "candidates_en": [
-      "they (0.70, 627)",
-      "them (0.69, 634)",
-      "and (0.42, 1045)"
+      "they (0.72, 5057)",
+      "them (0.67, 4513)",
+      "and (0.45, 7273)"
      ]
     }
    ]

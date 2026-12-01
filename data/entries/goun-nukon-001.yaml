@@ -54,15 +54,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: nukọn
-    verses: 318
+    verses: 1614
     candidates_fr:
-    - devant (0.72, 218)
-    - éternel (0.24, 153)
-    - aaron (0.18, 50)
+    - devant (0.68, 986)
+    - éternel (0.16, 543)
+    - l (0.13, 826)
     candidates_en:
-    - before (0.84, 261)
-    - lord (0.24, 163)
-    - aaron (0.19, 55)
+    - before (0.82, 1331)
+    - lord (0.14, 600)
+    - them (0.11, 370)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

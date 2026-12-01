@@ -54,7 +54,17 @@ provenance:
   evidence:
   - corpus: bible-bwl23
     sense: 1
-    verdict: absent_bible
+    verdict: confirme
+    form: mẹwiwe
+    verses: 98
+    candidates_fr:
+    - saints (0.61, 62)
+    - fidèles (0.23, 14)
+    - saluent (0.06, 3)
+    candidates_en:
+    - saints (0.83, 80)
+    - salute (0.06, 4)
+    - preserveth (0.06, 3)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

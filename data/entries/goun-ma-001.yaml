@@ -54,15 +54,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: ma
-    verses: 760
+    verses: 6758
     candidates_fr:
-    - ne (0.77, 517)
-    - point (0.59, 321)
-    - pas (0.48, 245)
+    - ne (0.68, 3745)
+    - pas (0.58, 2838)
+    - n (0.55, 2560)
     candidates_en:
-    - not (0.80, 551)
-    - shall (0.33, 345)
-    - be (0.30, 256)
+    - not (0.78, 4792)
+    - but (0.35, 1847)
+    - that (0.33, 2743)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

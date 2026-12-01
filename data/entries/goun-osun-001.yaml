@@ -58,30 +58,30 @@ provenance:
   evidence:
   - corpus: bible-bwl23
     sense: 1
-    verdict: a_verifier
+    verdict: confirme
     form: osùn
-    verses: 50
+    verses: 289
     candidates_fr:
-    - mois (0.95, 47)
-    - premier (0.22, 13)
-    - quatorzième (0.21, 6)
+    - mois (0.88, 217)
+    - lune (0.25, 39)
+    - année (0.22, 58)
     candidates_en:
-    - month (0.94, 46)
-    - fourteenth (0.21, 6)
-    - first (0.19, 13)
+    - month (0.76, 179)
+    - months (0.30, 52)
+    - moon (0.29, 49)
   - corpus: bible-bwl23
     sense: 2
     verdict: confirme
     form: osùn
-    verses: 50
+    verses: 289
     candidates_fr:
-    - mois (0.95, 47)
-    - premier (0.22, 13)
-    - quatorzième (0.21, 6)
+    - mois (0.88, 217)
+    - lune (0.25, 39)
+    - année (0.22, 58)
     candidates_en:
-    - month (0.94, 46)
-    - fourteenth (0.21, 6)
-    - first (0.19, 13)
+    - month (0.76, 179)
+    - months (0.30, 52)
+    - moon (0.29, 49)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

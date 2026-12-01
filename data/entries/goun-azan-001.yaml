@@ -58,15 +58,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: azán
-    verses: 284
+    verses: 1702
     candidates_fr:
-    - jour (0.64, 154)
-    - jours (0.57, 116)
-    - pendant (0.26, 48)
+    - jour (0.58, 812)
+    - jours (0.46, 496)
+    - temps (0.18, 198)
     candidates_en:
-    - day (0.65, 169)
-    - days (0.62, 133)
-    - on (0.31, 84)
+    - day (0.61, 987)
+    - days (0.58, 724)
+    - in (0.16, 899)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

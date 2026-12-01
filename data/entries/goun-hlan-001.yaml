@@ -52,17 +52,17 @@ provenance:
   evidence:
   - corpus: bible-bwl23
     sense: 1
-    verdict: a_verifier
+    verdict: confirme
     form: hlan
-    verses: 1271
+    verses: 7720
     candidates_fr:
-    - à (0.56, 761)
-    - dit (0.48, 460)
-    - éternel (0.45, 499)
+    - à (0.45, 3870)
+    - dit (0.40, 2163)
+    - et (0.40, 5267)
     candidates_en:
-    - unto (0.78, 1021)
-    - lord (0.47, 544)
-    - said (0.45, 437)
+    - unto (0.70, 5287)
+    - to (0.43, 3739)
+    - said (0.41, 2290)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

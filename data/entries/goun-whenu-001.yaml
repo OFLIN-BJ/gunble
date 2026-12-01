@@ -54,15 +54,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: whenu
-    verses: 21
+    verses: 276
     candidates_fr:
-    - moisson (0.19, 3)
-    - creusés (0.17, 2)
-    - tellement (0.17, 2)
+    - temps (0.19, 79)
+    - moisson (0.10, 15)
+    - peu (0.09, 17)
     candidates_en:
-    - since (0.33, 5)
-    - harvest (0.19, 3)
-    - time (0.17, 6)
+    - time (0.17, 73)
+    - while (0.12, 28)
+    - youth (0.09, 16)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

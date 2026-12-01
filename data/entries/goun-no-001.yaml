@@ -56,17 +56,17 @@ provenance:
   evidence:
   - corpus: bible-bwl23
     sense: 1
-    verdict: a_verifier
-    form: nọ
-    verses: 314
+    verdict: confirme
+    form: nò
+    verses: 254
     candidates_fr:
-    - vous (0.19, 78)
-    - les (0.18, 161)
-    - ce (0.17, 77)
+    - engendra (0.09, 16)
+    - ans (0.08, 22)
+    - habitaient (0.07, 11)
     candidates_en:
-    - shall (0.17, 142)
-    - ye (0.17, 60)
-    - keep (0.16, 32)
+    - dwell (0.26, 74)
+    - dwelt (0.19, 45)
+    - lived (0.12, 18)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

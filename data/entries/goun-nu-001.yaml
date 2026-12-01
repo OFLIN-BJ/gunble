@@ -52,15 +52,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: onú
-    verses: 216
+    verses: 1843
     candidates_fr:
-    - choses (0.27, 36)
-    - ce (0.21, 82)
-    - tout (0.19, 49)
+    - choses (0.37, 440)
+    - ce (0.23, 642)
+    - tout (0.18, 324)
     candidates_en:
-    - thing (0.60, 101)
-    - things (0.39, 54)
-    - any (0.21, 40)
+    - things (0.62, 890)
+    - thing (0.36, 419)
+    - these (0.20, 298)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

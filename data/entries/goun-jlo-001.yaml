@@ -52,17 +52,17 @@ provenance:
   evidence:
   - corpus: bible-bwl23
     sense: 1
-    verdict: a_verifier
+    verdict: confirme
     form: jlo
-    verses: 17
+    verses: 410
     candidates_fr:
-    - surveillé (0.21, 2)
-    - frapper (0.20, 2)
-    - auparavant (0.15, 2)
+    - veux (0.19, 53)
+    - voulut (0.12, 26)
+    - veut (0.12, 27)
     candidates_en:
-    - would (0.42, 8)
-    - wont (0.21, 2)
-    - push (0.20, 2)
+    - would (0.38, 153)
+    - desire (0.13, 35)
+    - desired (0.08, 19)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

@@ -51,15 +51,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: godo
-    verses: 126
+    verses: 832
     candidates_fr:
-    - après (0.49, 68)
-    - naissance (0.22, 16)
-    - vécut (0.21, 15)
+    - après (0.39, 333)
+    - derrière (0.15, 66)
+    - jours (0.09, 60)
     candidates_en:
-    - after (0.49, 82)
-    - begat (0.20, 17)
-    - lived (0.18, 15)
+    - after (0.50, 477)
+    - back (0.14, 70)
+    - behind (0.14, 63)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

@@ -51,15 +51,15 @@ provenance:
     sense: 1
     verdict: a_verifier
     form: de
-    verses: 1299
+    verses: 8029
     candidates_fr:
-    - un (0.50, 515)
-    - de (0.42, 811)
-    - et (0.41, 876)
+    - un (0.44, 2669)
+    - et (0.41, 5469)
+    - de (0.40, 5058)
     candidates_en:
-    - a (0.66, 747)
-    - the (0.43, 1048)
-    - and (0.42, 1084)
+    - a (0.58, 4141)
+    - and (0.41, 6515)
+    - the (0.40, 6373)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

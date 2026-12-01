@@ -57,15 +57,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: sọgan
-    verses: 104
+    verses: 908
     candidates_fr:
-    - armes (0.23, 13)
-    - état (0.23, 13)
-    - porter (0.22, 15)
+    - peut (0.25, 134)
+    - ne (0.15, 419)
+    - pas (0.11, 230)
     candidates_en:
-    - able (0.39, 27)
-    - could (0.30, 18)
-    - cannot (0.22, 13)
+    - can (0.34, 192)
+    - cannot (0.28, 152)
+    - could (0.26, 141)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

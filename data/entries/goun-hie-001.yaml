@@ -57,15 +57,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: hiẹ
-    verses: 668
+    verses: 3969
     candidates_fr:
-    - tu (0.87, 556)
-    - toi (0.32, 139)
-    - ton (0.30, 132)
+    - tu (0.84, 2833)
+    - toi (0.39, 1016)
+    - ton (0.34, 869)
     candidates_en:
-    - thou (0.93, 618)
-    - shalt (0.72, 380)
-    - thee (0.41, 212)
+    - thou (0.91, 3574)
+    - shalt (0.45, 1163)
+    - thee (0.42, 1421)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

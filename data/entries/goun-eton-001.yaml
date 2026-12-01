@@ -60,15 +60,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: etọn
-    verses: 1311
+    verses: 7305
     candidates_fr:
-    - son (0.52, 466)
-    - et (0.46, 996)
-    - il (0.44, 575)
+    - son (0.49, 2354)
+    - sa (0.44, 2024)
+    - ses (0.43, 1941)
     candidates_en:
-    - his (0.85, 1007)
-    - and (0.46, 1199)
-    - he (0.44, 549)
+    - his (0.84, 5578)
+    - and (0.39, 5997)
+    - he (0.38, 2822)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

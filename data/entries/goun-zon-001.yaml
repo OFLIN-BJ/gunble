@@ -56,14 +56,16 @@ provenance:
   - corpus: bible-bwl23
     sense: 1
     verdict: a_verifier
-    form: zọn
-    verses: 2
+    form: zòn
+    verses: 8
     candidates_fr:
-    - de (0.00, 2)
+    - bien (0.01, 2)
+    - ta (0.00, 2)
+    - j (0.00, 2)
     candidates_en:
-    - not (0.01, 2)
-    - it (0.00, 2)
-    - the (0.00, 2)
+    - bountifully (0.31, 2)
+    - down (0.00, 2)
+    - into (0.00, 3)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

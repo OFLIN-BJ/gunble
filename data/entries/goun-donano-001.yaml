@@ -55,15 +55,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: donanọ
-    verses: 11
+    verses: 175
     candidates_fr:
-    - béni (0.62, 10)
-    - haut (0.16, 2)
-    - soit (0.12, 6)
+    - béni (0.56, 72)
+    - heureux (0.44, 61)
+    - soit (0.16, 55)
     candidates_en:
-    - blessed (0.35, 11)
-    - delivered (0.14, 2)
-    - high (0.13, 2)
+    - blessed (0.71, 164)
+    - happy (0.10, 10)
+    - amen (0.06, 7)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

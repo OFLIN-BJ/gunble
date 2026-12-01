@@ -51,15 +51,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: yé
-    verses: 1133
+    verses: 8645
     candidates_fr:
-    - ils (0.54, 433)
-    - les (0.45, 575)
-    - et (0.40, 841)
+    - ils (0.57, 3417)
+    - les (0.46, 4181)
+    - et (0.44, 6073)
     candidates_en:
-    - they (0.70, 627)
-    - them (0.69, 634)
-    - and (0.42, 1045)
+    - they (0.72, 5057)
+    - them (0.67, 4513)
+    - and (0.45, 7273)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

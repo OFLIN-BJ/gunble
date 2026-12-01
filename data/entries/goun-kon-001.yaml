@@ -51,15 +51,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: kọn
-    verses: 12
+    verses: 56
     candidates_fr:
-    - répandra (0.29, 3)
-    - cornes (0.19, 3)
-    - holocaustes (0.17, 3)
+    - répandra (0.11, 4)
+    - sacrifiées (0.06, 2)
+    - répandu (0.06, 3)
     candidates_en:
-    - bottom (0.27, 3)
-    - horns (0.21, 3)
-    - pour (0.21, 3)
+    - pour (0.10, 6)
+    - bottom (0.08, 3)
+    - poured (0.06, 4)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

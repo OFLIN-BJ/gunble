@@ -49,17 +49,17 @@ provenance:
   evidence:
   - corpus: bible-bwl23
     sense: 1
-    verdict: a_verifier
+    verdict: confirme
     form: jaya
-    verses: 2
+    verses: 171
     candidates_fr:
-    - des (0.00, 2)
-    - éternel (0.00, 2)
-    - le (0.00, 2)
+    - allégresse (0.31, 36)
+    - joie (0.28, 55)
+    - réjouissez (0.22, 18)
     candidates_en:
-    - lord (0.00, 2)
-    - of (0.00, 2)
-    - the (0.00, 2)
+    - rejoice (0.65, 115)
+    - glad (0.27, 35)
+    - rejoiced (0.27, 29)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

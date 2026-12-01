@@ -62,15 +62,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: jiwheyẹwhe
-    verses: 366
+    verses: 3821
     candidates_fr:
-    - dieu (0.96, 344)
-    - je (0.24, 108)
-    - suis (0.23, 54)
+    - dieu (0.92, 3084)
+    - éternel (0.30, 1318)
+    - l (0.26, 1934)
     candidates_en:
-    - god (0.99, 360)
-    - said (0.25, 131)
-    - i (0.24, 127)
+    - god (0.98, 3741)
+    - lord (0.30, 1570)
+    - of (0.24, 2653)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

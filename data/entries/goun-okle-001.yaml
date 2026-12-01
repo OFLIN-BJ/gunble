@@ -49,15 +49,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: okle
-    verses: 19
+    verses: 138
     candidates_fr:
-    - nuit (0.38, 14)
-    - nuits (0.35, 4)
-    - nuée (0.25, 7)
+    - nuit (0.39, 84)
+    - nuits (0.20, 15)
+    - jour (0.16, 108)
     candidates_en:
-    - night (0.41, 14)
-    - nights (0.35, 4)
-    - cloud (0.25, 7)
+    - night (0.41, 89)
+    - nights (0.21, 16)
+    - day (0.13, 112)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

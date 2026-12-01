@@ -51,7 +51,17 @@ provenance:
   evidence:
   - corpus: bible-bwl23
     sense: 1
-    verdict: absent_bible
+    verdict: confirme
+    form: hosanna
+    verses: 3
+    candidates_fr:
+    - hosanna (0.75, 3)
+    - béni (0.06, 3)
+    - vient (0.03, 3)
+    candidates_en:
+    - hosanna (0.75, 3)
+    - cometh (0.02, 3)
+    - blessed (0.02, 3)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

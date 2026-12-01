@@ -53,7 +53,17 @@ provenance:
   evidence:
   - corpus: bible-bwl23
     sense: 1
-    verdict: absent_bible
+    verdict: confirme
+    form: jẹgbakun
+    verses: 2
+    candidates_fr:
+    - d (0.00, 2)
+    - la (0.00, 2)
+    - et (0.00, 2)
+    candidates_en:
+    - crown (0.06, 2)
+    - to (0.00, 2)
+    - and (0.00, 2)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

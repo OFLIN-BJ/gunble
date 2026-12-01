@@ -57,14 +57,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: sẹn
-    verses: 2
+    verses: 24
     candidates_fr:
-    - israël (0.01, 2)
-    - d (0.00, 2)
+    - méprisera (0.14, 2)
+    - servir (0.11, 6)
+    - prosterner (0.11, 3)
     candidates_en:
-    - serve (0.10, 2)
-    - israel (0.01, 2)
-    - children (0.01, 2)
+    - serve (0.14, 15)
+    - either (0.06, 2)
+    - thorns (0.06, 2)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

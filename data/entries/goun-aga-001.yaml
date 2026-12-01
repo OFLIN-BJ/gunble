@@ -51,15 +51,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: aga
-    verses: 71
+    verses: 490
     candidates_fr:
-    - sommet (0.36, 16)
-    - ciel (0.22, 12)
-    - haut (0.16, 7)
+    - haut (0.21, 66)
+    - sommet (0.17, 47)
+    - ciel (0.15, 60)
     candidates_en:
-    - top (0.38, 17)
-    - above (0.21, 12)
-    - air (0.20, 8)
+    - above (0.22, 77)
+    - top (0.21, 59)
+    - up (0.17, 220)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

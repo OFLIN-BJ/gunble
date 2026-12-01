@@ -53,16 +53,16 @@ provenance:
   - corpus: bible-bwl23
     sense: 1
     verdict: confirme
-    form: hinhọ́n
-    verses: 22
+    form: hinhọn
+    verses: 21
     candidates_fr:
-    - lumière (0.37, 5)
-    - éclairer (0.37, 5)
-    - lampes (0.37, 7)
+    - lumière (0.16, 14)
+    - clarté (0.15, 2)
+    - brille (0.13, 2)
     candidates_en:
-    - light (0.87, 20)
-    - lamps (0.34, 6)
-    - darkness (0.26, 4)
+    - light (0.12, 16)
+    - shining (0.12, 2)
+    - candle (0.11, 2)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

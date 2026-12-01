@@ -51,15 +51,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: gbọ
-    verses: 156
+    verses: 950
     candidates_fr:
-    - aller (0.27, 25)
-    - pharaon (0.17, 26)
-    - laisse (0.17, 14)
+    - soit (0.14, 97)
+    - que (0.12, 466)
+    - qu (0.12, 279)
     candidates_en:
-    - let (0.82, 139)
-    - go (0.30, 60)
-    - us (0.23, 32)
+    - let (0.77, 831)
+    - us (0.19, 195)
+    - go (0.16, 185)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

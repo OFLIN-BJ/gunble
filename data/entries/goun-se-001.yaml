@@ -51,15 +51,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: sè
-    verses: 114
+    verses: 1317
     candidates_fr:
-    - entendu (0.34, 23)
-    - voix (0.24, 18)
-    - entendit (0.16, 10)
+    - entendu (0.24, 166)
+    - voix (0.15, 124)
+    - paroles (0.15, 130)
     candidates_en:
-    - heard (0.62, 52)
-    - hear (0.32, 22)
-    - voice (0.22, 17)
+    - heard (0.58, 561)
+    - hear (0.48, 443)
+    - voice (0.16, 144)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

@@ -54,15 +54,15 @@ provenance:
     sense: 1
     verdict: a_verifier
     form: blo
-    verses: 101
+    verses: 1068
     candidates_fr:
-    - ne (0.23, 82)
-    - pas (0.20, 39)
-    - point (0.19, 43)
+    - ne (0.29, 816)
+    - pas (0.27, 594)
+    - point (0.17, 236)
     candidates_en:
-    - not (0.24, 87)
-    - fear (0.20, 13)
-    - let (0.20, 28)
+    - not (0.26, 877)
+    - let (0.22, 253)
+    - neither (0.14, 129)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

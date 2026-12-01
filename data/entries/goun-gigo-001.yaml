@@ -54,15 +54,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: gigo
-    verses: 23
+    verses: 361
     candidates_fr:
-    - gloire (0.84, 19)
-    - apparut (0.27, 5)
-    - nuée (0.17, 5)
+    - gloire (0.78, 274)
+    - honneur (0.10, 22)
+    - puissance (0.09, 22)
     candidates_en:
-    - glory (0.89, 20)
-    - appeared (0.27, 6)
-    - cloud (0.16, 5)
+    - glory (0.88, 323)
+    - honour (0.11, 28)
+    - glorious (0.08, 16)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

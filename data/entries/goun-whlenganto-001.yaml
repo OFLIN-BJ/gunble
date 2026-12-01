@@ -63,7 +63,17 @@ provenance:
   evidence:
   - corpus: bible-bwl23
     sense: 1
-    verdict: absent_bible
+    verdict: confirme
+    form: whlẹngantọ
+    verses: 30
+    candidates_fr:
+    - sauveur (0.67, 22)
+    - libérateur (0.17, 3)
+    - crièrent (0.07, 2)
+    candidates_en:
+    - saviour (0.69, 23)
+    - deliverer (0.25, 5)
+    - tarrying (0.12, 2)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

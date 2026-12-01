@@ -90,41 +90,41 @@ provenance:
     sense: 1
     verdict: confirme
     form: mi
-    verses: 297
+    verses: 2682
     candidates_fr:
-    - m (0.46, 91)
-    - moi (0.45, 117)
-    - me (0.38, 77)
+    - m (0.45, 760)
+    - me (0.44, 792)
+    - moi (0.40, 830)
     candidates_en:
-    - me (0.75, 244)
-    - my (0.32, 105)
-    - i (0.32, 156)
+    - me (0.74, 2131)
+    - i (0.31, 1348)
+    - my (0.29, 827)
   - corpus: bible-bwl23
     sense: 2
     verdict: confirme
     form: mí
-    verses: 184
+    verses: 1609
     candidates_fr:
-    - nous (0.83, 152)
-    - dirent (0.28, 33)
-    - notre (0.28, 30)
+    - nous (0.78, 1283)
+    - notre (0.24, 241)
+    - avons (0.23, 213)
     candidates_en:
-    - us (0.77, 119)
-    - we (0.66, 102)
-    - our (0.42, 52)
+    - us (0.71, 962)
+    - we (0.62, 901)
+    - our (0.33, 414)
   - corpus: bible-bwl23
     sense: 3
     verdict: confirme
     form: mì
-    verses: 505
+    verses: 4174
     candidates_fr:
-    - vous (0.76, 390)
-    - vos (0.28, 87)
-    - je (0.25, 131)
+    - vous (0.78, 3000)
+    - que (0.29, 1530)
+    - je (0.25, 1062)
     candidates_en:
-    - ye (0.65, 291)
-    - you (0.64, 250)
-    - your (0.45, 168)
+    - ye (0.64, 2260)
+    - you (0.60, 1857)
+    - your (0.34, 917)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

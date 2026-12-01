@@ -53,16 +53,16 @@ provenance:
   - corpus: bible-bwl23
     sense: 1
     verdict: confirme
-    form: mìtọn
-    verses: 164
+    form: mitọn
+    verses: 177
     candidates_fr:
-    - vos (0.61, 87)
-    - votre (0.50, 68)
-    - vous (0.39, 132)
+    - vos (0.22, 93)
+    - votre (0.15, 63)
+    - écoutez (0.09, 14)
     candidates_en:
-    - your (0.77, 156)
-    - ye (0.38, 106)
-    - you (0.36, 79)
+    - your (0.19, 138)
+    - doings (0.10, 11)
+    - fathers (0.07, 23)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

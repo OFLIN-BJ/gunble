@@ -58,15 +58,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: é
-    verses: 941
+    verses: 5942
     candidates_fr:
-    - il (0.51, 576)
-    - et (0.34, 670)
-    - de (0.33, 579)
+    - il (0.52, 3676)
+    - et (0.32, 4031)
+    - le (0.31, 2644)
     candidates_en:
-    - he (0.57, 612)
-    - it (0.44, 413)
-    - and (0.35, 842)
+    - he (0.57, 3856)
+    - it (0.36, 1924)
+    - and (0.32, 4741)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

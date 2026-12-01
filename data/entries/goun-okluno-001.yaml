@@ -69,15 +69,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: oklunọ
-    verses: 1022
+    verses: 6534
     candidates_fr:
-    - éternel (0.97, 945)
-    - l (0.63, 943)
-    - moïse (0.44, 317)
+    - éternel (0.92, 5286)
+    - l (0.60, 5290)
+    - de (0.34, 4048)
     candidates_en:
-    - lord (0.97, 1011)
-    - unto (0.46, 549)
-    - the (0.44, 1015)
+    - lord (0.98, 6474)
+    - the (0.41, 6241)
+    - of (0.36, 4438)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

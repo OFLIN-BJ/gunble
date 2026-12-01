@@ -51,15 +51,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: susu
-    verses: 33
+    verses: 734
     candidates_fr:
-    - plusieurs (0.22, 4)
-    - nombreux (0.20, 4)
-    - longtemps (0.20, 4)
+    - beaucoup (0.34, 156)
+    - plusieurs (0.22, 90)
+    - grand (0.11, 61)
     candidates_en:
-    - many (0.44, 11)
-    - much (0.20, 6)
-    - colours (0.17, 3)
+    - many (0.59, 368)
+    - much (0.22, 111)
+    - great (0.12, 96)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

@@ -49,15 +49,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: nù
-    verses: 52
+    verses: 283
     candidates_fr:
-    - boire (0.59, 22)
-    - vin (0.26, 9)
-    - eau (0.20, 14)
+    - boire (0.45, 86)
+    - vin (0.28, 62)
+    - eau (0.23, 66)
     candidates_en:
-    - drink (0.71, 38)
-    - wine (0.25, 9)
-    - water (0.23, 19)
+    - drink (0.71, 216)
+    - wine (0.25, 62)
+    - water (0.22, 72)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

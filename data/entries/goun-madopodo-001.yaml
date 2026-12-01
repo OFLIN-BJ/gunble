@@ -60,17 +60,17 @@ provenance:
   evidence:
   - corpus: bible-bwl23
     sense: 1
-    verdict: a_verifier
+    verdict: confirme
     form: madopodo
-    verses: 8
+    verses: 136
     candidates_fr:
-    - perpétuité (0.44, 4)
-    - perpétuelle (0.13, 3)
-    - descendants (0.09, 2)
+    - éternelle (0.68, 71)
+    - éternité (0.13, 11)
+    - vie (0.13, 44)
     candidates_en:
-    - everlasting (0.53, 5)
-    - sold (0.12, 2)
-    - ever (0.08, 2)
+    - everlasting (0.69, 78)
+    - eternal (0.50, 46)
+    - life (0.17, 46)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

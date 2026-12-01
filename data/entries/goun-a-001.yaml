@@ -51,15 +51,15 @@ provenance:
     sense: 1
     verdict: a_verifier
     form: a
-    verses: 52
+    verses: 509
     candidates_fr:
-    - crains (0.20, 6)
-    - seigneur (0.14, 8)
-    - prie (0.14, 6)
+    - crains (0.20, 53)
+    - pas (0.14, 271)
+    - ne (0.14, 354)
     candidates_en:
-    - fear (0.15, 6)
-    - knowest (0.14, 4)
-    - thee (0.12, 27)
+    - let (0.15, 131)
+    - not (0.13, 405)
+    - fear (0.11, 49)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

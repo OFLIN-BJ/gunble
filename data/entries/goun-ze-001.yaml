@@ -61,17 +61,17 @@ provenance:
   evidence:
   - corpus: bible-bwl23
     sense: 1
-    verdict: a_verifier
+    verdict: confirme
     form: zé
-    verses: 230
+    verses: 1404
     candidates_fr:
-    - devant (0.14, 36)
-    - sur (0.14, 56)
-    - tête (0.14, 20)
+    - sur (0.12, 286)
+    - il (0.10, 484)
+    - la (0.10, 642)
     candidates_en:
-    - up (0.25, 64)
-    - set (0.22, 37)
-    - bear (0.22, 31)
+    - set (0.32, 328)
+    - up (0.30, 542)
+    - lifted (0.16, 122)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

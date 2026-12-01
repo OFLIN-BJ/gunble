@@ -68,28 +68,28 @@ provenance:
     sense: 1
     verdict: a_verifier
     form: to
-    verses: 2086
+    verses: 16277
     candidates_fr:
-    - et (0.58, 1480)
-    - de (0.56, 1310)
-    - le (0.54, 1035)
+    - et (0.62, 10705)
+    - de (0.60, 9787)
+    - la (0.52, 7094)
     candidates_en:
-    - in (0.64, 1087)
-    - the (0.64, 1828)
-    - and (0.61, 1826)
+    - the (0.66, 13309)
+    - and (0.64, 12828)
+    - in (0.64, 8189)
   - corpus: bible-bwl23
     sense: 2
     verdict: a_verifier
     form: to
-    verses: 2086
+    verses: 16277
     candidates_fr:
-    - et (0.58, 1480)
-    - de (0.56, 1310)
-    - le (0.54, 1035)
+    - et (0.62, 10705)
+    - de (0.60, 9787)
+    - la (0.52, 7094)
     candidates_en:
-    - in (0.64, 1087)
-    - the (0.64, 1828)
-    - and (0.61, 1826)
+    - the (0.66, 13309)
+    - and (0.64, 12828)
+    - in (0.64, 8189)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

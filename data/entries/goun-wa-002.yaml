@@ -54,15 +54,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: wà
-    verses: 240
+    verses: 1676
     candidates_fr:
-    - ce (0.22, 90)
-    - fait (0.21, 42)
-    - que (0.19, 104)
+    - fait (0.26, 379)
+    - ce (0.22, 608)
+    - que (0.17, 690)
     candidates_en:
-    - do (0.52, 108)
-    - done (0.32, 50)
-    - did (0.30, 58)
+    - do (0.47, 688)
+    - done (0.32, 352)
+    - did (0.25, 329)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

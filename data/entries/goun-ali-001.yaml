@@ -49,17 +49,17 @@ provenance:
   evidence:
   - corpus: bible-bwl23
     sense: 1
-    verdict: a_verifier
+    verdict: confirme
     form: ali
-    verses: 8
+    verses: 121
     candidates_fr:
-    - ar (0.40, 2)
-    - moab (0.13, 2)
-    - seigneur (0.08, 3)
+    - voie (0.17, 26)
+    - voies (0.16, 19)
+    - ar (0.09, 5)
     candidates_en:
-    - ar (0.40, 2)
-    - master (0.16, 3)
-    - send (0.15, 3)
+    - way (0.15, 55)
+    - ways (0.15, 24)
+    - paths (0.11, 9)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

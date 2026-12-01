@@ -54,15 +54,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: huhlọn
-    verses: 26
+    verses: 541
     candidates_fr:
-    - force (0.39, 6)
-    - puissance (0.30, 5)
-    - puissante (0.18, 3)
+    - force (0.42, 147)
+    - puissance (0.34, 109)
+    - pouvoir (0.10, 27)
     candidates_en:
-    - power (0.59, 11)
-    - strength (0.54, 10)
-    - pigeons (0.17, 3)
+    - power (0.53, 211)
+    - strength (0.51, 196)
+    - glory (0.08, 36)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

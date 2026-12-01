@@ -51,15 +51,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: yise
-    verses: 5
+    verses: 378
     candidates_fr:
-    - crut (0.57, 2)
-    - peuple (0.02, 2)
-    - israël (0.01, 3)
+    - foi (0.70, 212)
+    - cru (0.12, 26)
+    - christ (0.11, 47)
     candidates_en:
-    - believed (0.80, 4)
-    - israel (0.02, 3)
-    - people (0.01, 2)
+    - faith (0.72, 219)
+    - believe (0.31, 80)
+    - believed (0.24, 58)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

@@ -52,17 +52,17 @@ provenance:
   evidence:
   - corpus: bible-bwl23
     sense: 1
-    verdict: a_verifier
+    verdict: confirme
     form: mọ
-    verses: 385
+    verses: 2984
     candidates_fr:
-    - ne (0.26, 126)
-    - vit (0.24, 51)
-    - point (0.22, 78)
+    - ne (0.25, 932)
+    - n (0.20, 562)
+    - que (0.19, 913)
     candidates_en:
-    - saw (0.36, 84)
-    - neither (0.30, 72)
-    - not (0.24, 122)
+    - saw (0.29, 502)
+    - neither (0.26, 496)
+    - see (0.23, 402)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

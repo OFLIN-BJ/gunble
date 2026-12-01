@@ -60,15 +60,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: dù
-    verses: 170
+    verses: 702
     candidates_fr:
-    - mangerez (0.42, 45)
-    - mangera (0.34, 34)
-    - manger (0.20, 19)
+    - manger (0.21, 85)
+    - mangerez (0.19, 73)
+    - pain (0.17, 77)
     candidates_en:
-    - eat (0.84, 132)
-    - bread (0.24, 29)
-    - eaten (0.20, 20)
+    - eat (0.75, 484)
+    - bread (0.22, 113)
+    - drink (0.17, 89)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

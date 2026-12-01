@@ -51,15 +51,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: pọn
-    verses: 17
+    verses: 116
     candidates_fr:
-    - examinera (0.21, 4)
-    - lèpre (0.16, 4)
-    - explorer (0.16, 2)
+    - tenté (0.06, 4)
+    - examinera (0.06, 4)
+    - regardez (0.06, 4)
     candidates_en:
-    - spy (0.20, 2)
-    - look (0.18, 5)
-    - looked (0.14, 3)
+    - lo (0.14, 20)
+    - look (0.10, 14)
+    - looked (0.09, 11)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

@@ -51,16 +51,16 @@ provenance:
   - corpus: bible-bwl23
     sense: 1
     verdict: confirme
-    form: yi
-    verses: 120
+    form: yì
+    verses: 2964
     candidates_fr:
-    - aller (0.10, 8)
-    - lui (0.08, 24)
-    - mon (0.08, 14)
+    - et (0.20, 2239)
+    - en (0.20, 876)
+    - à (0.19, 1213)
     candidates_en:
-    - take (0.14, 23)
-    - with (0.11, 45)
-    - put (0.10, 19)
+    - go (0.48, 1032)
+    - went (0.44, 927)
+    - to (0.24, 1492)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

@@ -53,16 +53,16 @@ provenance:
   - corpus: bible-bwl23
     sense: 1
     verdict: confirme
-    form: yín
-    verses: 1057
+    form: yin
+    verses: 291
     candidates_fr:
-    - sera (0.37, 254)
-    - de (0.37, 677)
-    - et (0.34, 697)
+    - non (0.06, 18)
+    - sera (0.05, 34)
+    - ou (0.04, 18)
     candidates_en:
-    - be (0.67, 680)
-    - shall (0.49, 591)
-    - the (0.37, 879)
+    - be (0.05, 131)
+    - if (0.04, 37)
+    - or (0.04, 24)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

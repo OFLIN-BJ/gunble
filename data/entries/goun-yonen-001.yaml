@@ -51,15 +51,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: yọnẹn
-    verses: 13
+    verses: 538
     candidates_fr:
-    - habiter (0.22, 2)
-    - sais (0.16, 2)
-    - ayant (0.11, 2)
+    - sais (0.20, 62)
+    - sauront (0.15, 41)
+    - suis (0.13, 83)
     candidates_en:
-    - know (0.18, 6)
-    - knew (0.13, 2)
-    - pray (0.08, 3)
+    - know (0.52, 324)
+    - knew (0.17, 59)
+    - am (0.14, 95)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

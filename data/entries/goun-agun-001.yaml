@@ -61,15 +61,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: agun
-    verses: 2
+    verses: 3
     candidates_fr:
-    - assemblée (0.05, 2)
-    - enfants (0.01, 2)
-    - israël (0.01, 2)
+    - assemblée (0.02, 2)
+    - enfants (0.00, 2)
+    - israël (0.00, 2)
     candidates_en:
-    - congregation (0.02, 2)
-    - israel (0.01, 2)
-    - children (0.01, 2)
+    - congregation (0.01, 2)
+    - children (0.00, 2)
+    - israel (0.00, 2)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

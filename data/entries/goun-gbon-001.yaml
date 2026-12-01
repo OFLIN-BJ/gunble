@@ -51,15 +51,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: gbọn
-    verses: 313
+    verses: 2282
     candidates_fr:
-    - par (0.43, 125)
-    - feu (0.24, 48)
-    - selon (0.21, 46)
+    - par (0.46, 1034)
+    - la (0.16, 1109)
+    - l (0.15, 1059)
     candidates_en:
-    - by (0.58, 183)
-    - fire (0.25, 54)
-    - generations (0.23, 44)
+    - by (0.56, 1263)
+    - through (0.20, 276)
+    - of (0.15, 1567)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

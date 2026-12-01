@@ -52,15 +52,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: otọ
-    verses: 23
+    verses: 135
     candidates_fr:
-    - pères (0.19, 8)
-    - enregistra (0.17, 3)
-    - maisons (0.14, 5)
+    - père (0.15, 79)
+    - pères (0.11, 32)
+    - fleuve (0.06, 7)
     candidates_en:
-    - fathers (0.18, 8)
-    - families (0.12, 5)
-    - father (0.11, 13)
+    - father (0.15, 84)
+    - fathers (0.11, 37)
+    - river (0.06, 8)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

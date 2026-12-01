@@ -55,15 +55,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: ohùn
-    verses: 101
+    verses: 373
     candidates_fr:
-    - sang (0.97, 91)
-    - pied (0.24, 15)
-    - autel (0.23, 29)
+    - sang (0.96, 337)
+    - répandu (0.12, 24)
+    - autel (0.12, 39)
     candidates_en:
-    - blood (0.97, 97)
-    - sprinkle (0.28, 18)
-    - altar (0.22, 28)
+    - blood (0.97, 364)
+    - shed (0.19, 41)
+    - altar (0.11, 37)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

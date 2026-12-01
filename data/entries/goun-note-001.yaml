@@ -51,15 +51,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: nọte
-    verses: 18
+    verses: 320
     candidates_fr:
-    - tiendra (0.20, 2)
-    - debout (0.15, 2)
-    - tint (0.15, 2)
+    - ferme (0.08, 14)
+    - demeure (0.07, 18)
+    - debout (0.07, 12)
     candidates_en:
-    - stand (0.24, 5)
-    - stood (0.21, 6)
-    - stay (0.17, 2)
+    - stand (0.35, 102)
+    - stood (0.17, 54)
+    - continue (0.08, 14)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

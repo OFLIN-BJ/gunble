@@ -54,15 +54,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: tin
-    verses: 609
+    verses: 4743
     candidates_fr:
-    - qui (0.30, 217)
-    - il (0.28, 272)
-    - y (0.27, 122)
+    - qui (0.29, 1699)
+    - il (0.28, 1804)
+    - et (0.27, 3231)
     candidates_en:
-    - is (0.37, 233)
-    - that (0.32, 304)
-    - in (0.32, 303)
+    - is (0.33, 1704)
+    - there (0.33, 1137)
+    - in (0.31, 2222)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

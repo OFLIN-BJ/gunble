@@ -53,16 +53,16 @@ provenance:
   - corpus: bible-bwl23
     sense: 1
     verdict: confirme
-    form: ṣie
-    verses: 403
+    form: sie
+    verses: 7
     candidates_fr:
-    - mon (0.70, 219)
-    - ma (0.40, 99)
-    - je (0.40, 187)
+    - ma (0.01, 3)
+    - mes (0.00, 2)
+    - ai (0.00, 3)
     candidates_en:
-    - my (0.91, 341)
-    - i (0.43, 233)
-    - me (0.42, 159)
+    - mine (0.01, 3)
+    - made (0.00, 3)
+    - saith (0.00, 2)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

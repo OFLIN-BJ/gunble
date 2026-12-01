@@ -54,15 +54,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: vivi
-    verses: 49
+    verses: 149
     candidates_fr:
-    - odeur (0.62, 23)
-    - agréable (0.61, 23)
-    - consumé (0.35, 13)
+    - odeur (0.36, 32)
+    - agréable (0.33, 34)
+    - consumé (0.19, 17)
     candidates_en:
-    - sweet (0.85, 39)
-    - savour (0.64, 25)
-    - burn (0.25, 12)
+    - sweet (0.69, 87)
+    - savour (0.41, 41)
+    - offering (0.11, 37)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

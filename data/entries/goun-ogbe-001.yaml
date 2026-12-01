@@ -50,16 +50,16 @@ provenance:
   - corpus: bible-bwl23
     sense: 1
     verdict: confirme
-    form: ogbe
-    verses: 3
+    form: ogbè
+    verses: 763
     candidates_fr:
-    - voix (0.14, 3)
-    - enfant (0.11, 2)
-    - car (0.01, 2)
+    - voix (0.61, 339)
+    - vie (0.23, 147)
+    - cris (0.09, 42)
     candidates_en:
-    - voice (0.13, 3)
-    - her (0.02, 2)
-    - thee (0.01, 2)
+    - voice (0.67, 407)
+    - life (0.24, 140)
+    - heard (0.15, 107)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

@@ -49,7 +49,17 @@ provenance:
   evidence:
   - corpus: bible-bwl23
     sense: 1
-    verdict: absent_bible
+    verdict: confirme
+    form: wanyi
+    verses: 4
+    candidates_fr:
+    - car (0.00, 3)
+    - tous (0.00, 2)
+    - s (0.00, 2)
+    candidates_en:
+    - love (0.02, 3)
+    - from (0.00, 2)
+    - all (0.00, 2)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

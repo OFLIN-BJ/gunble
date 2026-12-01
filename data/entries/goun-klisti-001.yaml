@@ -56,7 +56,17 @@ provenance:
   evidence:
   - corpus: bible-bwl23
     sense: 1
-    verdict: absent_bible
+    verdict: confirme
+    form: klisti
+    verses: 522
+    candidates_fr:
+    - christ (0.95, 482)
+    - jésus (0.30, 248)
+    - notre (0.18, 94)
+    candidates_en:
+    - christ (0.98, 517)
+    - jesus (0.35, 254)
+    - our (0.16, 112)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

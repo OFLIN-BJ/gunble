@@ -54,15 +54,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: nado
-    verses: 512
+    verses: 3971
     candidates_fr:
-    - pour (0.39, 274)
-    - faire (0.21, 65)
-    - l (0.21, 268)
+    - pour (0.40, 1692)
+    - à (0.26, 1759)
+    - de (0.25, 2632)
     candidates_en:
-    - to (0.56, 482)
-    - that (0.21, 190)
-    - the (0.21, 437)
+    - to (0.54, 3662)
+    - the (0.23, 3243)
+    - and (0.23, 3155)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

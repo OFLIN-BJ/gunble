@@ -54,15 +54,16 @@ provenance:
   - corpus: bible-bwl23
     sense: 1
     verdict: confirme
-    form: vi
-    verses: 2
+    form: ovi
+    verses: 2025
     candidates_fr:
-    - fils (0.01, 2)
-    - à (0.00, 2)
-    - de (0.00, 2)
+    - enfants (0.57, 856)
+    - fils (0.40, 990)
+    - israël (0.32, 660)
     candidates_en:
-    - his (0.00, 2)
-    - and (0.00, 2)
+    - children (0.77, 1364)
+    - israel (0.31, 674)
+    - son (0.26, 504)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

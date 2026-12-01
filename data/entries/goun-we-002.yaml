@@ -55,15 +55,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: we
-    verses: 367
+    verses: 2724
     candidates_fr:
-    - te (0.56, 147)
-    - toi (0.46, 134)
-    - je (0.37, 169)
+    - te (0.54, 1020)
+    - toi (0.41, 873)
+    - t (0.36, 663)
     candidates_en:
-    - thee (0.82, 307)
-    - i (0.38, 203)
-    - thy (0.35, 136)
+    - thee (0.81, 2203)
+    - thou (0.35, 1151)
+    - thy (0.34, 989)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

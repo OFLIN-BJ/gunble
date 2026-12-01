@@ -54,15 +54,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: jo
-    verses: 39
+    verses: 315
     candidates_fr:
-    - expira (0.19, 4)
-    - recueilli (0.17, 4)
-    - laissé (0.15, 4)
+    - laisse (0.09, 18)
+    - péchés (0.08, 20)
+    - livré (0.08, 16)
     candidates_en:
-    - left (0.22, 9)
-    - ghost (0.19, 4)
-    - leave (0.19, 5)
+    - left (0.19, 62)
+    - leave (0.17, 36)
+    - delivered (0.12, 36)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

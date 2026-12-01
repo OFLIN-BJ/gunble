@@ -69,15 +69,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: whlẹn
-    verses: 25
+    verses: 487
     candidates_fr:
-    - délivré (0.27, 4)
-    - délivra (0.15, 2)
-    - délivrer (0.15, 2)
+    - délivre (0.17, 41)
+    - sauve (0.16, 38)
+    - sauver (0.16, 38)
     candidates_en:
-    - delivered (0.34, 7)
-    - saved (0.20, 3)
-    - save (0.18, 3)
+    - save (0.44, 155)
+    - deliver (0.38, 147)
+    - saved (0.26, 76)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

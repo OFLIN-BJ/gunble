@@ -61,17 +61,17 @@ provenance:
   evidence:
   - corpus: bible-bwl23
     sense: 1
-    verdict: a_verifier
+    verdict: confirme
     form: nukun
-    verses: 111
+    verses: 930
     candidates_fr:
-    - yeux (0.74, 73)
-    - grâce (0.26, 18)
-    - trouvé (0.17, 11)
+    - yeux (0.74, 546)
+    - œil (0.13, 61)
+    - aux (0.13, 145)
     candidates_en:
-    - eyes (0.59, 48)
-    - sight (0.43, 35)
-    - grace (0.18, 11)
+    - eyes (0.64, 447)
+    - sight (0.37, 232)
+    - eye (0.17, 84)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

@@ -45,13 +45,13 @@ provenance:
   - ecc-cantiques:goun_17#3.3
   - ecc-cantiques:goun_20#2.6
   - ecc-cantiques:goun_48#1.2
-  - ecc-cantiques:goun_22#3.2
-  - ecc-cantiques:goun_48#1.4
-  - ecc-cantiques:goun_161#4.1
-  - ecc-cantiques:goun_161#4.2
-  - ecc-cantiques:goun_259#2.4
-  - ecc-cantiques:goun_317#7.3
-  - ecc-cantiques:goun_318#1.3
+  - ecc-cantiques:goun_20#3.1
+  - ecc-cantiques:goun_20#3.2
+  - ecc-cantiques:goun_22#2.1
+  - ecc-cantiques:goun_210#13.2
+  - ecc-cantiques:goun_210#17.2
+  - ecc-cantiques:goun_233#1.3
+  - ecc-cantiques:goun_241#2.4
   confidence: 0.85
   open_questions:
   - Tons et transcription phonétique à établir par des locuteurs.
@@ -60,15 +60,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: kú
-    verses: 118
+    verses: 536
     candidates_fr:
-    - mourut (0.43, 32)
-    - meure (0.14, 9)
-    - meurent (0.14, 9)
+    - mourut (0.37, 119)
+    - mort (0.20, 103)
+    - mourra (0.18, 51)
     candidates_en:
-    - die (0.68, 65)
-    - died (0.54, 46)
-    - lest (0.14, 11)
+    - die (0.65, 273)
+    - died (0.48, 175)
+    - dead (0.16, 70)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

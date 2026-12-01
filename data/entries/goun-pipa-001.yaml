@@ -53,15 +53,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: pipa
-    verses: 8
+    verses: 157
     candidates_fr:
-    - louanges (0.40, 2)
-    - taillée (0.33, 2)
-    - rougeâtre (0.31, 2)
+    - louanges (0.26, 21)
+    - louange (0.26, 21)
+    - taillées (0.18, 13)
     candidates_en:
-    - forehead (0.33, 2)
-    - graven (0.33, 2)
-    - bald (0.31, 2)
+    - praise (0.42, 79)
+    - graven (0.27, 28)
+    - sing (0.26, 34)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

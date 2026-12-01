@@ -55,15 +55,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: owhe
-    verses: 15
+    verses: 82
     candidates_fr:
-    - enregistra (0.14, 2)
-    - maisons (0.13, 4)
-    - comptant (0.11, 2)
+    - maisons (0.09, 12)
+    - maison (0.06, 47)
+    - simon (0.05, 4)
     candidates_en:
-    - polls (0.21, 2)
-    - ward (0.17, 2)
-    - house (0.13, 12)
+    - house (0.06, 57)
+    - simon (0.05, 4)
+    - midianitish (0.05, 2)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

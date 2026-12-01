@@ -83,28 +83,28 @@ provenance:
     sense: 1
     verdict: a_verifier
     form: do
-    verses: 1447
+    verses: 10676
     candidates_fr:
-    - et (0.49, 1086)
-    - l (0.48, 811)
-    - de (0.44, 886)
+    - et (0.49, 7248)
+    - de (0.46, 6361)
+    - l (0.42, 4592)
     candidates_en:
-    - and (0.49, 1312)
-    - the (0.49, 1233)
-    - of (0.44, 928)
+    - and (0.49, 8506)
+    - the (0.49, 8479)
+    - of (0.44, 6261)
   - corpus: bible-bwl23
     sense: 2
-    verdict: confirme
-    form: dò
-    verses: 4
+    verdict: a_verifier
+    form: do
+    verses: 10676
     candidates_fr:
-    - on (0.01, 2)
-    - du (0.00, 2)
-    - un (0.00, 2)
+    - et (0.49, 7248)
+    - de (0.46, 6361)
+    - l (0.42, 4592)
     candidates_en:
-    - put (0.02, 2)
-    - an (0.01, 2)
-    - shall (0.00, 3)
+    - and (0.49, 8506)
+    - the (0.49, 8479)
+    - of (0.44, 6261)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

@@ -57,15 +57,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: dagbe
-    verses: 40
+    verses: 610
     candidates_fr:
-    - bien (0.42, 16)
-    - mal (0.32, 11)
-    - bon (0.19, 7)
+    - bien (0.34, 184)
+    - bon (0.26, 109)
+    - bonne (0.16, 56)
     candidates_en:
-    - good (0.58, 29)
-    - bad (0.33, 8)
-    - evil (0.19, 7)
+    - good (0.72, 453)
+    - well (0.17, 73)
+    - evil (0.16, 91)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

@@ -57,15 +57,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: mẹhe
-    verses: 113
+    verses: 1544
     candidates_fr:
-    - ceux (0.18, 20)
-    - qui (0.13, 60)
-    - celui (0.12, 14)
+    - qui (0.22, 955)
+    - celui (0.22, 292)
+    - ceux (0.17, 241)
     candidates_en:
-    - whom (0.48, 42)
-    - who (0.16, 13)
-    - whose (0.12, 8)
+    - whom (0.42, 467)
+    - who (0.30, 360)
+    - that (0.13, 760)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

@@ -74,28 +74,28 @@ provenance:
     sense: 1
     verdict: confirme
     form: mẹ
-    verses: 1681
+    verses: 12832
     candidates_fr:
-    - de (0.53, 1123)
-    - et (0.49, 1151)
-    - la (0.49, 789)
+    - de (0.56, 8312)
+    - et (0.54, 8419)
+    - la (0.49, 5856)
     candidates_en:
-    - in (0.62, 920)
-    - of (0.57, 1251)
-    - the (0.57, 1500)
+    - in (0.66, 7341)
+    - the (0.59, 10826)
+    - of (0.58, 8888)
   - corpus: bible-bwl23
     sense: 2
     verdict: a_verifier
     form: mẹ
-    verses: 1681
+    verses: 12832
     candidates_fr:
-    - de (0.53, 1123)
-    - et (0.49, 1151)
-    - la (0.49, 789)
+    - de (0.56, 8312)
+    - et (0.54, 8419)
+    - la (0.49, 5856)
     candidates_en:
-    - in (0.62, 920)
-    - of (0.57, 1251)
-    - the (0.57, 1500)
+    - in (0.66, 7341)
+    - the (0.59, 10826)
+    - of (0.58, 8888)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

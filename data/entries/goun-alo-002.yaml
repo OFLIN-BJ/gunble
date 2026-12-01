@@ -52,15 +52,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: alọ
-    verses: 235
+    verses: 1682
     candidates_fr:
-    - main (0.68, 119)
-    - mains (0.41, 58)
-    - sa (0.21, 63)
+    - main (0.59, 681)
+    - mains (0.48, 495)
+    - entre (0.20, 225)
     candidates_en:
-    - hand (0.84, 181)
-    - hands (0.31, 43)
-    - upon (0.19, 71)
+    - hand (0.75, 1107)
+    - hands (0.36, 384)
+    - into (0.17, 303)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

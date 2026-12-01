@@ -51,15 +51,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: wẹ
-    verses: 1355
+    verses: 10060
     candidates_fr:
-    - de (0.44, 873)
-    - et (0.42, 922)
-    - est (0.40, 396)
+    - et (0.44, 6270)
+    - de (0.44, 5858)
+    - l (0.41, 4315)
     candidates_en:
-    - the (0.47, 1166)
-    - of (0.44, 897)
-    - and (0.44, 1144)
+    - the (0.48, 8128)
+    - and (0.45, 7595)
+    - of (0.44, 6227)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

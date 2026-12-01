@@ -51,15 +51,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: lẹpo
-    verses: 624
+    verses: 3827
     candidates_fr:
-    - tous (0.50, 237)
-    - tout (0.45, 208)
-    - les (0.34, 349)
+    - tous (0.47, 1356)
+    - tout (0.46, 1253)
+    - toutes (0.29, 667)
     candidates_en:
-    - all (0.85, 554)
-    - that (0.30, 290)
-    - of (0.27, 454)
+    - all (0.81, 3424)
+    - that (0.25, 1704)
+    - of (0.24, 2582)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

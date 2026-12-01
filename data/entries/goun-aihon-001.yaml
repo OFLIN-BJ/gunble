@@ -54,15 +54,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: aihọn
-    verses: 10
+    verses: 369
     candidates_fr:
-    - nations (0.11, 2)
-    - terre (0.11, 10)
-    - ciel (0.08, 2)
+    - monde (0.62, 174)
+    - terre (0.21, 146)
+    - siècle (0.08, 14)
     candidates_en:
-    - earth (0.14, 10)
-    - nations (0.12, 2)
-    - heaven (0.11, 3)
+    - world (0.68, 210)
+    - earth (0.27, 172)
+    - heaven (0.07, 31)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

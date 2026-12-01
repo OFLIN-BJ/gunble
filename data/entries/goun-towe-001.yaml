@@ -54,15 +54,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: towe
-    verses: 471
+    verses: 3540
     candidates_fr:
-    - ton (0.66, 223)
-    - ta (0.49, 145)
-    - tu (0.41, 221)
+    - ton (0.64, 1519)
+    - tes (0.50, 1064)
+    - ta (0.47, 975)
     candidates_en:
-    - thy (0.93, 406)
-    - thee (0.44, 186)
-    - thou (0.41, 231)
+    - thy (0.90, 2950)
+    - thou (0.45, 1653)
+    - thee (0.44, 1362)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

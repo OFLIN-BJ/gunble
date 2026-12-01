@@ -61,15 +61,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: azọn
-    verses: 12
+    verses: 64
     candidates_fr:
-    - servile (0.22, 2)
-    - convocation (0.18, 2)
-    - travail (0.15, 2)
+    - œuvres (0.14, 18)
+    - travail (0.10, 7)
+    - ouvrage (0.09, 6)
     candidates_en:
-    - servile (0.22, 2)
-    - works (0.22, 2)
-    - convocation (0.19, 2)
+    - works (0.19, 27)
+    - work (0.10, 22)
+    - cunning (0.06, 3)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

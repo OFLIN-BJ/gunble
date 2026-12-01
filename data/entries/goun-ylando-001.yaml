@@ -51,15 +51,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: ylando
-    verses: 113
+    verses: 533
     candidates_fr:
-    - expiation (0.65, 60)
-    - sacrifice (0.46, 53)
-    - péché (0.39, 30)
+    - péchés (0.49, 165)
+    - péché (0.43, 170)
+    - expiation (0.26, 78)
     candidates_en:
-    - sin (0.86, 102)
-    - offering (0.38, 82)
-    - atonement (0.31, 27)
+    - sin (0.68, 311)
+    - sins (0.46, 160)
+    - offering (0.23, 120)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

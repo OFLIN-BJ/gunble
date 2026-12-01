@@ -54,15 +54,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: ylọ
-    verses: 158
+    verses: 862
     candidates_fr:
-    - appela (0.53, 55)
-    - nom (0.47, 61)
-    - donna (0.28, 32)
+    - appela (0.27, 127)
+    - nom (0.23, 172)
+    - appelé (0.21, 95)
     candidates_en:
-    - called (0.83, 115)
-    - name (0.48, 67)
-    - pronounce (0.23, 20)
+    - called (0.75, 545)
+    - call (0.32, 166)
+    - name (0.23, 195)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

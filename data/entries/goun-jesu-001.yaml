@@ -52,7 +52,17 @@ provenance:
   evidence:
   - corpus: bible-bwl23
     sense: 1
-    verdict: absent_bible
+    verdict: confirme
+    form: jesu
+    verses: 897
+    candidates_fr:
+    - jésus (0.83, 829)
+    - christ (0.34, 232)
+    - seigneur (0.16, 164)
+    candidates_en:
+    - jesus (0.97, 893)
+    - christ (0.35, 252)
+    - our (0.13, 113)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

@@ -57,15 +57,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: pa
-    verses: 8
+    verses: 131
     candidates_fr:
-    - juda (0.09, 2)
-    - pourquoi (0.05, 2)
-    - frères (0.04, 2)
+    - louez (0.26, 19)
+    - loue (0.19, 11)
+    - louent (0.15, 8)
     candidates_en:
-    - forbid (0.36, 2)
-    - praise (0.36, 2)
-    - judah (0.09, 2)
+    - praise (0.47, 82)
+    - praised (0.13, 10)
+    - sing (0.09, 10)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

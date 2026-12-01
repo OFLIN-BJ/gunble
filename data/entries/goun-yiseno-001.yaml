@@ -54,7 +54,17 @@ provenance:
   evidence:
   - corpus: bible-bwl23
     sense: 1
-    verdict: absent_bible
+    verdict: confirme
+    form: yisenọ
+    verses: 10
+    candidates_fr:
+    - fidèles (0.21, 4)
+    - conduite (0.07, 2)
+    - saints (0.05, 3)
+    candidates_en:
+    - believers (0.33, 2)
+    - believing (0.22, 2)
+    - faithful (0.11, 5)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

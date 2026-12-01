@@ -61,7 +61,17 @@ provenance:
   evidence:
   - corpus: bible-bwl23
     sense: 1
-    verdict: absent_bible
+    verdict: confirme
+    form: ayajẹ
+    verses: 159
+    candidates_fr:
+    - joie (0.39, 77)
+    - allégresse (0.19, 23)
+    - réjouis (0.13, 12)
+    candidates_en:
+    - joy (0.45, 71)
+    - rejoice (0.31, 53)
+    - rejoiced (0.16, 16)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

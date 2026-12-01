@@ -51,15 +51,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: di
-    verses: 148
+    verses: 1606
     candidates_fr:
-    - comme (0.37, 79)
-    - toi (0.11, 21)
-    - une (0.10, 36)
+    - comme (0.46, 865)
+    - un (0.15, 452)
+    - une (0.14, 315)
     candidates_en:
-    - as (0.37, 84)
-    - like (0.15, 13)
-    - have (0.12, 26)
+    - as (0.46, 1018)
+    - like (0.23, 246)
+    - a (0.15, 598)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

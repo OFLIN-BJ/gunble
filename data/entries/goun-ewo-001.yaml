@@ -51,15 +51,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: ewọ
-    verses: 627
+    verses: 4003
     candidates_fr:
-    - il (0.38, 369)
-    - qui (0.28, 205)
-    - son (0.26, 147)
+    - il (0.36, 2240)
+    - lui (0.28, 1022)
+    - celui (0.26, 659)
     candidates_en:
-    - he (0.55, 506)
-    - him (0.35, 222)
-    - shall (0.34, 331)
+    - he (0.53, 3086)
+    - him (0.33, 1497)
+    - his (0.27, 1356)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

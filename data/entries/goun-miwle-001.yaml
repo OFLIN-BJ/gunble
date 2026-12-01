@@ -60,15 +60,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: mìwlẹ
-    verses: 138
+    verses: 1270
     candidates_fr:
-    - vous (0.37, 123)
-    - vos (0.22, 29)
-    - mangerez (0.20, 18)
+    - vous (0.37, 908)
+    - nous (0.28, 430)
+    - avez (0.22, 189)
     candidates_en:
-    - ye (0.45, 121)
-    - your (0.29, 54)
-    - you (0.27, 57)
+    - ye (0.43, 876)
+    - we (0.32, 410)
+    - you (0.24, 395)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

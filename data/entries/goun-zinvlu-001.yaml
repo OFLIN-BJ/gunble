@@ -52,15 +52,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: zinvlu
-    verses: 10
+    verses: 162
     candidates_fr:
-    - ténèbres (0.75, 6)
-    - lumière (0.40, 3)
-    - obscurité (0.31, 2)
+    - ténèbres (0.86, 116)
+    - lumière (0.36, 55)
+    - obscurité (0.33, 30)
     candidates_en:
-    - darkness (0.95, 9)
-    - thick (0.27, 2)
-    - deep (0.25, 2)
+    - darkness (0.90, 137)
+    - light (0.31, 61)
+    - dark (0.22, 22)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

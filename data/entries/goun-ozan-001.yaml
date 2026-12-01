@@ -45,15 +45,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: ozán
-    verses: 46
+    verses: 254
     candidates_fr:
-    - nuit (0.77, 37)
-    - nuits (0.17, 4)
-    - coucha (0.17, 4)
+    - nuit (0.78, 209)
+    - nuits (0.13, 17)
+    - jour (0.12, 84)
     candidates_en:
-    - night (0.82, 38)
-    - nights (0.17, 4)
-    - morning (0.13, 7)
+    - night (0.84, 229)
+    - nights (0.12, 16)
+    - day (0.10, 89)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

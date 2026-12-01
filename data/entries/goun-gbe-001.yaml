@@ -55,15 +55,15 @@ provenance:
     sense: 1
     verdict: a_verifier
     form: gbè
-    verses: 193
+    verses: 1128
     candidates_fr:
-    - jour (0.55, 105)
-    - maison (0.39, 64)
-    - septième (0.26, 30)
+    - jour (0.43, 483)
+    - maison (0.31, 407)
+    - dans (0.13, 402)
     candidates_en:
-    - day (0.54, 116)
-    - house (0.37, 68)
-    - on (0.32, 74)
+    - day (0.46, 607)
+    - house (0.32, 450)
+    - on (0.14, 200)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

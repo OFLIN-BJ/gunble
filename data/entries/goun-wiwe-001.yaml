@@ -58,15 +58,15 @@ provenance:
     sense: 1
     verdict: confirme
     form: wiwe
-    verses: 210
+    verses: 764
     candidates_fr:
-    - sainte (0.27, 32)
-    - pur (0.26, 35)
-    - saint (0.25, 28)
+    - saint (0.48, 238)
+    - sainte (0.24, 99)
+    - esprit (0.17, 101)
     candidates_en:
-    - holy (0.74, 130)
-    - clean (0.28, 37)
-    - sanctify (0.25, 30)
+    - holy (0.74, 486)
+    - ghost (0.19, 84)
+    - clean (0.15, 68)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/
