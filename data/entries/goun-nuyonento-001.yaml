@@ -1,0 +1,81 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-nuyonento-001
+headword: nuyɔnɛntɔ
+headword_ascii: nuyonento
+pos: nom
+senses:
+- id: 1
+  definition_fr: sage (personne)
+  definition_en: wise man
+  domain: culture
+  examples:
+  - goun: Nuyonẹnto lẹ fie wẹ yé te
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_265#1.2
+  - goun: Yiylọ yéde nuyọnẹntọ, yé lẹzun nulunọ,
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:ROM.1.22
+    fr: Se vantant d’être sages, ils sont devenus fous;
+    en: Professing themselves to be wise, they became fools,
+    translation_status: proposed
+  - goun: Yọnnu nuyọnẹntọ etọn le gblọnna ẹn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JDG.5.29
+  translations:
+    fr: sage
+    en: wise man
+attested_forms:
+- form: nuyonẹnto
+  source: ecc-cantiques
+  count: 1
+- form: nuyọnẹntọ
+  source: bible-bwl23
+  count: 154
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_265#1.2
+  - bible-bwl23:JDG.5.29
+  - bible-bwl23:2SA.14.2
+  - bible-bwl23:1KI.2.9
+  - bible-bwl23:2CH.2.12
+  - bible-bwl23:EST.1.13
+  - bible-bwl23:EST.6.13
+  - bible-bwl23:JOB.5.13
+  - bible-bwl23:JOB.15.2
+  - bible-bwl23:JOB.15.18
+  confidence: 0.65
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: nuyọnẹntọ
+    verses: 146
+    candidates_fr:
+    - sages (0.58, 66)
+    - sage (0.45, 53)
+    - insensé (0.16, 18)
+    candidates_en:
+    - wise (0.73, 139)
+    - foolish (0.15, 15)
+    - fools (0.14, 13)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

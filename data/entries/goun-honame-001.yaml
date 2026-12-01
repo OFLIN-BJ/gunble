@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-honame-001
+headword: hónamɛ
+headword_ascii: honame
+pos: nom
+senses:
+- id: 1
+  definition_fr: conseil
+  definition_en: counsel
+  domain: communication
+  examples:
+  - goun: … tọn lẹ lọ, gbọn hónamẹ Balaami tọn mẹ, nado …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.31.16
+  - goun: Na akọta gbọ́agba hónamẹ tọn de wẹ ye, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:DEU.32.28
+  - goun: … bo ma sọ kàn hónamẹ biọ tò onù OKLUNỌ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOS.9.14
+  translations:
+    fr: conseil
+    en: counsel
+attested_forms:
+- form: hónamẹ
+  source: bible-bwl23
+  count: 81
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:NUM.31.16
+  - bible-bwl23:DEU.32.28
+  - bible-bwl23:JOS.9.14
+  - bible-bwl23:JDG.18.5
+  - bible-bwl23:JDG.19.30
+  - bible-bwl23:JDG.20.7
+  - bible-bwl23:JDG.20.18
+  - bible-bwl23:1SA.14.37
+  - bible-bwl23:2SA.15.31
+  - bible-bwl23:2SA.15.34
+  confidence: 0.54
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: hónamẹ
+    verses: 73
+    candidates_fr:
+    - conseil (0.40, 24)
+    - achitophel (0.16, 7)
+    - consulta (0.14, 6)
+    candidates_en:
+    - counsel (0.57, 60)
+    - ahithophel (0.16, 7)
+    - advice (0.10, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- bible

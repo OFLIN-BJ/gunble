@@ -1,0 +1,84 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-okun-001
+headword: okún
+headword_ascii: okun
+pos: nom
+senses:
+- id: 1
+  definition_fr: semence ; descendance
+  definition_en: seed; offspring
+  domain: sol_agriculture
+  examples:
+  - goun: Mi okun Islaẹl ton yè dé
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_398#3.1
+  - goun: t'okün 'ho Eton ton gba pé
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_320#1.2
+  - goun: T'okün lo do , jibèto lo na wà
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_246#1.2
+  translations:
+    fr: semence
+    en: seed
+attested_forms:
+- form: okûn
+  source: ecc-cantiques
+  count: 3
+- form: okün
+  source: ecc-cantiques
+  count: 2
+- form: okun
+  source: ecc-cantiques
+  count: 1
+- form: okún
+  source: bible-bwl23
+  count: 261
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_398#3.1
+  - ecc-cantiques:goun_320#1.2
+  - ecc-cantiques:goun_246#1.2
+  - ecc-cantiques:goun_324#2.1
+  - ecc-cantiques:goun_324#4.1
+  - ecc-cantiques:goun_324#6.1
+  - bible-bwl23:GEN.1.11
+  - bible-bwl23:GEN.1.12
+  - bible-bwl23:GEN.1.29
+  - bible-bwl23:GEN.3.15
+  confidence: 0.65
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: okún
+    verses: 233
+    candidates_fr:
+    - postérité (0.58, 104)
+    - race (0.24, 34)
+    - semence (0.22, 29)
+    candidates_en:
+    - seed (0.90, 218)
+    - abraham (0.11, 26)
+    - isaac (0.06, 11)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

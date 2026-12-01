@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-degbena-001
+headword: degbèna
+headword_ascii: degbena
+pos: verbe
+senses:
+- id: 1
+  definition_fr: ordonner, commander
+  definition_en: to command
+  domain: communication
+  examples:
+  - goun: Whenẹnu wẹ Jọsua degbèna omẹ ewlẹ, dọmọ,
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOS.1.10
+    fr: 'Josué donna cet ordre aux officiers du peuple:'
+    en: ¶ Then Joshua commanded the officers of the people, saying,
+    translation_status: proposed
+  - goun: OKLUNỌ Jiwheyẹwhe sọ degbèna sunnu lọ, dọmọ, atin …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.2.16
+  - goun: … dile ahọlu Egipti tọn degbèna yé do gba, ṣigba …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.1.17
+  translations:
+    fr: ordonner, commander
+    en: to command
+attested_forms:
+- form: degbèna
+  source: bible-bwl23
+  count: 385
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.2.16
+  - bible-bwl23:GEN.6.22
+  - bible-bwl23:GEN.7.9
+  - bible-bwl23:GEN.32.17
+  - bible-bwl23:GEN.32.19
+  - bible-bwl23:GEN.40.4
+  - bible-bwl23:GEN.43.17
+  - bible-bwl23:GEN.44.1
+  - bible-bwl23:GEN.45.19
+  - bible-bwl23:GEN.50.2
+  confidence: 0.55
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: degbèna
+    verses: 372
+    candidates_fr:
+    - ordonné (0.41, 108)
+    - ordre (0.21, 63)
+    - moïse (0.18, 99)
+    candidates_en:
+    - commanded (0.68, 269)
+    - command (0.28, 66)
+    - moses (0.19, 107)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- bible

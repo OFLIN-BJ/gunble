@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-whedida-001
+headword: whɛ̀dida
+headword_ascii: whedida
+pos: nom
+senses:
+- id: 1
+  definition_fr: jugement, justice
+  definition_en: judgment
+  domain: culture
+  examples:
+  - goun: '… nọ wà dódo po whẹ̀dida po: ná OKLUNỌ nido …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.18.19
+  - goun: '… do fli mì, po whẹ̀dida daho lẹ po:'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.6.6
+  - goun: '… asẹdai ṣie lẹ, po whẹ̀dida ṣie ẹ po: ehe …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.18.5
+  translations:
+    fr: jugement, justice
+    en: judgment
+attested_forms:
+- form: whẹ̀dida
+  source: bible-bwl23
+  count: 385
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.18.19
+  - bible-bwl23:EXO.6.6
+  - bible-bwl23:EXO.7.4
+  - bible-bwl23:EXO.12.12
+  - bible-bwl23:EXO.21.31
+  - bible-bwl23:EXO.23.2
+  - bible-bwl23:EXO.23.6
+  - bible-bwl23:EXO.24.3
+  - bible-bwl23:EXO.28.15
+  - bible-bwl23:EXO.28.29
+  confidence: 0.5
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: whẹ̀dida
+    verses: 374
+    candidates_fr:
+    - justice (0.33, 114)
+    - lois (0.25, 59)
+    - ordonnances (0.25, 58)
+    candidates_en:
+    - judgment (0.71, 234)
+    - judgments (0.47, 118)
+    - statutes (0.23, 57)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- bible

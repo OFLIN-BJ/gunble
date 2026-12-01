@@ -1,0 +1,84 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-osen-001
+headword: osén
+headword_ascii: osen
+pos: nom
+senses:
+- id: 1
+  definition_fr: loi
+  definition_en: law
+  domain: culture
+  examples:
+  - goun: Bo so do ayi osẹn Kluno ton lẹ go
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_299#2.3
+  - goun: Ehe wẹ osén daho tintan lọ.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:MAT.22.38
+    fr: C’est le premier et le plus grand commandement.
+    en: This is the first and great commandment.
+    translation_status: proposed
+  - goun: … me, bo sọ sá osẹ́n do e to homẹ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.6.14
+  translations:
+    fr: loi
+    en: law
+attested_forms:
+- form: osẹn
+  source: ecc-cantiques
+  count: 1
+- form: osén
+  source: bible-bwl23
+  count: 324
+- form: osẹ́n
+  source: bible-bwl23
+  count: 192
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_299#2.3
+  - bible-bwl23:EXO.12.49
+  - bible-bwl23:EXO.13.9
+  - bible-bwl23:EXO.18.16
+  - bible-bwl23:EXO.18.20
+  - bible-bwl23:EXO.24.12
+  - bible-bwl23:LEV.6.25
+  - bible-bwl23:LEV.7.1
+  - bible-bwl23:LEV.7.7
+  - bible-bwl23:LEV.7.11
+  confidence: 0.64
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: osén
+    verses: 275
+    candidates_fr:
+    - loi (0.57, 195)
+    - commandement (0.11, 18)
+    - ordonnances (0.08, 15)
+    candidates_en:
+    - law (0.57, 207)
+    - commandment (0.19, 41)
+    - commandments (0.09, 20)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

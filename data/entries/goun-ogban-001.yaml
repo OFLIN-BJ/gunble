@@ -1,0 +1,79 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-ogban-001
+headword: ogbàn
+headword_ascii: ogban
+pos: numéral
+senses:
+- id: 1
+  definition_fr: trente
+  definition_en: thirty
+  domain: nombres
+  examples:
+  - goun: Ṣela sọ nò owhè ogbàn, bo ji Ebali.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.11.14
+    fr: Schélach, âgé de trente ans, engendra Héber.
+    en: 'And Salah lived thirty years, and begat Eber:'
+    translation_status: proposed
+  - goun: podọ kẹtẹkẹtẹ lẹ fọtọ́n ogbàn po fòwekanweko po,
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.31.45
+    fr: trente mille cinq cents ânes,
+    en: And thirty thousand asses and five hundred,
+    translation_status: proposed
+  - goun: … ewo na na ṣẹkle ogbàn fataka tọn hlan mẹmẹnu …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.21.32
+  translations:
+    fr: trente
+    en: thirty
+attested_forms:
+- form: ogbàn
+  source: bible-bwl23
+  count: 90
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.6.15
+  - bible-bwl23:GEN.11.14
+  - bible-bwl23:GEN.11.18
+  - bible-bwl23:GEN.11.22
+  - bible-bwl23:GEN.18.30
+  - bible-bwl23:GEN.32.15
+  - bible-bwl23:GEN.41.46
+  - bible-bwl23:EXO.21.32
+  - bible-bwl23:EXO.26.8
+  - bible-bwl23:EXO.36.15
+  confidence: 0.65
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: ogbàn
+    verses: 81
+    candidates_fr:
+    - trente (0.58, 71)
+    - fonction (0.15, 7)
+    - exercer (0.14, 7)
+    candidates_en:
+    - thirty (0.59, 70)
+    - upward (0.12, 8)
+    - fifty (0.09, 10)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- bible

@@ -1,0 +1,78 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-ohi-001
+headword: ohi
+headword_ascii: ohi
+pos: nom
+senses:
+- id: 1
+  definition_fr: épée
+  definition_en: sword
+  domain: artisanat
+  examples:
+  - goun: Ze ohi towe wiwe d'aga
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_157#3.7
+  - goun: Zé Ohi t'wé d'aga bo
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_46#7.3
+  - goun: … Kelubimi lọ po jiji ohi de tọn po he …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.3.24
+  translations:
+    fr: épée
+    en: sword
+attested_forms:
+- form: ohi
+  source: ecc-cantiques
+  count: 2
+- form: ohi
+  source: bible-bwl23
+  count: 442
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_157#3.7
+  - ecc-cantiques:goun_46#7.3
+  - bible-bwl23:GEN.3.24
+  - bible-bwl23:GEN.22.6
+  - bible-bwl23:GEN.22.10
+  - bible-bwl23:GEN.27.40
+  - bible-bwl23:GEN.31.26
+  - bible-bwl23:GEN.34.25
+  - bible-bwl23:GEN.48.22
+  - bible-bwl23:GEN.49.5
+  confidence: 0.85
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: ohi
+    verses: 401
+    candidates_fr:
+    - épée (0.91, 314)
+    - famine (0.17, 38)
+    - glaive (0.15, 31)
+    candidates_en:
+    - sword (0.94, 366)
+    - famine (0.16, 39)
+    - slain (0.16, 45)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

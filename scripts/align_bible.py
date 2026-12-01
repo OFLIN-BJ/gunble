@@ -301,7 +301,7 @@ def main():
     print(f"[OK] {c['gun_tokens']} tokens, {c['gun_forms']} formes, {c['forms_aligned']} alignées, "
           f"{c['hymn_forms_bridged']} formes de cantiques reliées à la Bible")
     if verdicts:
-        print(f"     Lot 1 : " + ", ".join(f"{k} = {v}" for k, v in verdicts.most_common()))
+        print(f"     {args.lot.stem} : " + ", ".join(f"{k} = {v}" for k, v in verdicts.most_common()))
     print(f"     -> {OUT_DIR.relative_to(ROOT)}")
 
 

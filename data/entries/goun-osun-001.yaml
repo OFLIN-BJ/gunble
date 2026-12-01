@@ -28,6 +28,16 @@ senses:
   definition_fr: mois
   definition_en: month
   domain: temps
+  examples:
+  - goun: … gbwhenu tọn tọn, to osùn awetọ mẹ to azán …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.7.11
+  - goun: … wẹ, é whlá ẹ osùn atọ̀n.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.2.2
+  - goun: '… kakadoi hlan mì: to osùn sinawetọ lọ; mẹ, to …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.16.29
   translations:
     fr: mois
     en: month

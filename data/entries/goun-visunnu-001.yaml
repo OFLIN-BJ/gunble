@@ -1,0 +1,82 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-visunnu-001
+headword: visunnu
+headword_ascii: visunnu
+pos: nom
+senses:
+- id: 1
+  definition_fr: fils
+  definition_en: son
+  domain: famille
+  examples:
+  - goun: Visunnu Etani tọn lẹ; Azalia.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.2.8
+    fr: 'Fils d’Éthan: Azaria.'
+    en: And the sons of Ethan; Azariah.
+    translation_status: proposed
+  - goun: Po visunnu Dani tọn lẹ po; Husimi.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.46.23
+    fr: 'Fils de Dan: Huschim.'
+    en: ¶ And the sons of Dan; Hushim.
+    translation_status: proposed
+  - goun: Podọ visunnu Pallu tọn lẹ lọ; Eliabi.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.26.8
+    fr: 'Fils de Pallu: Éliab.'
+    en: And the sons of Pallu; Eliab.
+    translation_status: proposed
+  translations:
+    fr: fils
+    en: son
+attested_forms:
+- form: visunnu
+  source: bible-bwl23
+  count: 2916
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.4.17
+  - bible-bwl23:GEN.4.25
+  - bible-bwl23:GEN.4.26
+  - bible-bwl23:GEN.5.4
+  - bible-bwl23:GEN.5.7
+  - bible-bwl23:GEN.5.10
+  - bible-bwl23:GEN.5.13
+  - bible-bwl23:GEN.5.16
+  - bible-bwl23:GEN.5.19
+  - bible-bwl23:GEN.5.22
+  confidence: 0.77
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: visunnu
+    verses: 2183
+    candidates_fr:
+    - fils (0.79, 2024)
+    - d (0.20, 897)
+    - de (0.17, 1681)
+    candidates_en:
+    - son (0.68, 1343)
+    - sons (0.55, 857)
+    - of (0.18, 1803)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- bible

@@ -1,0 +1,78 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-ayiha-001
+headword: ayiha
+headword_ascii: ayiha
+pos: nom
+senses:
+- id: 1
+  definition_fr: cœur, esprit (siège de la pensée)
+  definition_en: heart, mind
+  domain: corps_humain
+  examples:
+  - goun: Sèn p'ayiha dôdô tọn po
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_23#3.4
+  - goun: Mi zé ayiha miton do aga,
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_157#1.7
+  - goun: T'ayiha yopo-eton ton mẹ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_392#1.3
+  translations:
+    fr: cœur, esprit
+    en: heart, mind
+attested_forms:
+- form: ayiha
+  source: ecc-cantiques
+  count: 21
+- form: ayiha
+  source: bible-bwl23
+  count: 1288
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_23#3.4
+  - ecc-cantiques:goun_157#1.7
+  - ecc-cantiques:goun_392#1.3
+  - ecc-cantiques:goun_20#3.11
+  - ecc-cantiques:goun_23#5.3
+  - ecc-cantiques:goun_107#3.2
+  - ecc-cantiques:goun_121#2.2
+  - ecc-cantiques:goun_165#2.4
+  - ecc-cantiques:goun_184#1.4
+  - ecc-cantiques:goun_202#2.7
+  confidence: 0.73
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: ayiha
+    verses: 1188
+    candidates_fr:
+    - cœur (0.71, 630)
+    - âme (0.23, 152)
+    - mon (0.14, 191)
+    candidates_en:
+    - heart (0.74, 718)
+    - soul (0.28, 229)
+    - hearts (0.16, 104)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

@@ -1,0 +1,81 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-nuyonen-001
+headword: nuyɔnɛn
+headword_ascii: nuyonen
+pos: nom
+senses:
+- id: 1
+  definition_fr: sagesse
+  definition_en: wisdom
+  domain: culture
+  examples:
+  - goun: P'agbàn owé nuyonẹn ton po
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_265#9.2
+  - goun: Ṣigba yè sùwhena nuyọnẹn sọn ovi etọn lẹpo de.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LUK.7.35
+    fr: Mais la sagesse a été justifiée par tous ses enfants.
+    en: But wisdom is justified of all her children.
+    translation_status: proposed
+  - goun: … yẹn ko yí gbigbọ nuyọnẹn tọn do gó lẹ, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.28.3
+  translations:
+    fr: sagesse
+    en: wisdom
+attested_forms:
+- form: nuyonẹn
+  source: ecc-cantiques
+  count: 1
+- form: nuyọnẹn
+  source: bible-bwl23
+  count: 320
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_265#9.2
+  - bible-bwl23:EXO.28.3
+  - bible-bwl23:EXO.31.3
+  - bible-bwl23:EXO.31.6
+  - bible-bwl23:EXO.35.26
+  - bible-bwl23:EXO.35.31
+  - bible-bwl23:EXO.35.35
+  - bible-bwl23:EXO.36.1
+  - bible-bwl23:DEU.4.6
+  - bible-bwl23:DEU.29.9
+  confidence: 0.72
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: nuyọnẹn
+    verses: 301
+    candidates_fr:
+    - sagesse (0.70, 177)
+    - intelligence (0.34, 73)
+    - science (0.21, 37)
+    candidates_en:
+    - wisdom (0.74, 194)
+    - knowledge (0.31, 72)
+    - understanding (0.30, 68)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

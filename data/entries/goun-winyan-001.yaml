@@ -1,0 +1,78 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-winyan-001
+headword: winyan
+headword_ascii: winyan
+pos: verbe
+senses:
+- id: 1
+  definition_fr: avoir honte
+  definition_en: to be ashamed
+  domain: culture
+  examples:
+  - goun: Satan na mo winyan zan lo gbé
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_25#3.3
+  - goun: Azéto lẹ ko mo winyan
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_38#9.1
+  - goun: Adiké m'mo winyan blo,
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_173#1.2
+  translations:
+    fr: avoir honte
+    en: to be ashamed
+attested_forms:
+- form: winyan
+  source: ecc-cantiques
+  count: 6
+- form: winyan
+  source: bible-bwl23
+  count: 127
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_25#3.3
+  - ecc-cantiques:goun_38#9.1
+  - ecc-cantiques:goun_173#1.2
+  - ecc-cantiques:goun_157#4.8
+  - ecc-cantiques:goun_265#11.1
+  - ecc-cantiques:goun_392#3.6
+  - bible-bwl23:GEN.2.25
+  - bible-bwl23:JDG.18.7
+  - bible-bwl23:1SA.20.30
+  - bible-bwl23:2CH.32.21
+  confidence: 0.55
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: winyan
+    verses: 117
+    candidates_fr:
+    - honte (0.42, 40)
+    - confus (0.30, 21)
+    - ignominie (0.15, 9)
+    candidates_en:
+    - ashamed (0.51, 58)
+    - shame (0.47, 51)
+    - confounded (0.17, 14)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

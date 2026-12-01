@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-nugbonugbo-001
+headword: nugbonugbo
+headword_ascii: nugbonugbo
+pos: adverbe
+senses:
+- id: 1
+  definition_fr: vraiment, certainement
+  definition_en: surely, truly
+  domain: communication
+  examples:
+  - goun: Gbogbena asusiọsi he yin asusiọsi nugbonugbo lẹ.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1TI.5.3
+    fr: Honore les veuves qui sont véritablement veuves.
+    en: Honour widows that are widows indeed.
+    translation_status: proposed
+  - goun: Nugbonugbo ohùn mítọn mẹtọnmẹtọn wẹ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.9.5
+  - goun: … sọ dibú, bo dọmọ, Nugbonugbo onú lo yín yinyónẹn.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.2.14
+  translations:
+    fr: vraiment, certainement
+    en: surely, truly
+attested_forms:
+- form: nugbonugbo
+  source: bible-bwl23
+  count: 226
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.9.5
+  - bible-bwl23:GEN.17.16
+  - bible-bwl23:GEN.18.20
+  - bible-bwl23:GEN.20.11
+  - bible-bwl23:GEN.20.12
+  - bible-bwl23:GEN.28.16
+  - bible-bwl23:GEN.29.14
+  - bible-bwl23:GEN.29.32
+  - bible-bwl23:GEN.31.42
+  - bible-bwl23:GEN.32.12
+  confidence: 0.37
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: nugbonugbo
+    verses: 218
+    candidates_fr:
+    - certainement (0.11, 13)
+    - vivra (0.08, 10)
+    - mourras (0.08, 9)
+    candidates_en:
+    - surely (0.54, 134)
+    - indeed (0.15, 21)
+    - certainly (0.10, 13)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- bible

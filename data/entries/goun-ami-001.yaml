@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-ami-001
+headword: amì
+headword_ascii: ami
+pos: nom
+senses:
+- id: 1
+  definition_fr: huile
+  definition_en: oil
+  domain: alimentation
+  examples:
+  - goun: … na kódòtin, bo kọ̀n amì do aga etọn ji.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.28.18
+  - goun: amì na hinhọ́n, núyónwán na …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.25.6
+  - goun: … tọn; é na kọ̀n amì do e ji, bo …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.2.1
+  translations:
+    fr: huile
+    en: oil
+attested_forms:
+- form: amì
+  source: bible-bwl23
+  count: 190
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.28.18
+  - bible-bwl23:GEN.31.13
+  - bible-bwl23:GEN.35.14
+  - bible-bwl23:EXO.25.6
+  - bible-bwl23:EXO.27.20
+  - bible-bwl23:EXO.29.2
+  - bible-bwl23:EXO.29.7
+  - bible-bwl23:EXO.29.21
+  - bible-bwl23:EXO.29.23
+  - bible-bwl23:EXO.29.40
+  confidence: 0.85
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: amì
+    verses: 176
+    candidates_fr:
+    - huile (0.92, 158)
+    - farine (0.37, 41)
+    - fleur (0.33, 37)
+    candidates_en:
+    - oil (0.91, 164)
+    - flour (0.38, 44)
+    - mingled (0.31, 35)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- bible

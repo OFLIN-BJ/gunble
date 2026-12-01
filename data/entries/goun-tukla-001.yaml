@@ -1,0 +1,78 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-tukla-001
+headword: tukla
+headword_ascii: tukla
+pos: nom
+senses:
+- id: 1
+  definition_fr: détresse, trouble
+  definition_en: trouble, distress
+  domain: culture
+  examples:
+  - goun: Sẹnsẹn kẹnto po tukla po mẹ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_18#3.1
+  - goun: To 'finẹ tukla de ma tin
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_295#4.1
+  - goun: F'avi tukla po ma jẹ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_303#3.11
+  translations:
+    fr: détresse, trouble
+    en: trouble, distress
+attested_forms:
+- form: tukla
+  source: ecc-cantiques
+  count: 17
+- form: tukla
+  source: bible-bwl23
+  count: 101
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_18#3.1
+  - ecc-cantiques:goun_295#4.1
+  - ecc-cantiques:goun_303#3.11
+  - ecc-cantiques:goun_22#3.3
+  - ecc-cantiques:goun_121#3.1
+  - ecc-cantiques:goun_228#2.2
+  - ecc-cantiques:goun_300#2.2
+  - ecc-cantiques:goun_320#3.6
+  - ecc-cantiques:goun_365#1.5
+  - ecc-cantiques:goun_373#1.1
+  confidence: 0.49
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: tukla
+    verses: 98
+    candidates_fr:
+    - détresse (0.32, 27)
+    - angoisse (0.18, 11)
+    - angoisses (0.13, 6)
+    candidates_en:
+    - trouble (0.60, 62)
+    - troubles (0.15, 8)
+    - tribulation (0.10, 6)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

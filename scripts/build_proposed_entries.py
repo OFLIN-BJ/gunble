@@ -37,10 +37,11 @@ except ImportError:
     sys.exit(1)
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from extract_ecc_corpus import skeleton  # noqa: E402
+from extract_ecc_corpus import skeleton, tokenize  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 CORPUS_DIR = ROOT / "data" / "corpus" / "ecc-cantiques"
+BIBLE_DIR = ROOT / "data" / "corpus" / "bible-bwl23"
 ENTRIES_DIR = ROOT / "data" / "entries"
 PHRASES_DIR = ROOT / "data" / "phrases"
 MAX_EXAMPLES = 3
@@ -55,6 +56,105 @@ def load_corpus():
     with open(CORPUS_DIR / "concordance.json", encoding="utf-8") as f:
         concordance = json.load(f)
     return verses, freq, concordance
+
+
+def load_bible():
+    """Données dérivées de la Bible (formes + références), si GunbleAligner a tourné."""
+    if not (BIBLE_DIR / "formes.tsv").exists():
+        return {}, {}
+    with open(BIBLE_DIR / "formes.tsv", encoding="utf-8") as f:
+        freq = {r["forme"]: int(r["frequence"]) for r in csv.DictReader(f, delimiter="\t")}
+    with open(BIBLE_DIR / "concordance.json", encoding="utf-8") as f:
+        concordance = json.load(f)
+    return freq, concordance
+
+
+class BibleTexts:
+    """Texte local des bibles (dépôt ../bible, jamais publié en entier) pour de COURTS extraits.
+
+    - verset court (≤ SHORT_VERSE mots) : cité en entier, avec Louis Segond / King James ;
+    - sinon : fenêtre de quelques mots autour du mot, sans traduction.
+    """
+    SHORT_VERSE = 9
+    WINDOW = 4
+
+    def __init__(self, bible_dir: Path):
+        self.ok = False
+        gun_path = bible_dir / "BWL23" / "verses.jsonl"
+        if not gun_path.exists():
+            return
+        self.gun, self.rank = {}, {}
+        for i, line in enumerate(open(gun_path, encoding="utf-8")):
+            r = json.loads(line)
+            self.gun[r["ref"]] = r["text"]
+            self.rank[r["ref"]] = i
+        self.tr = {}
+        sizes = self._sizes(self.gun)
+        for abbr in ("LSG", "KJV"):
+            p = bible_dir / abbr / "verses.jsonl"
+            if not p.exists():
+                continue
+            rows = {}
+            for line in open(p, encoding="utf-8"):
+                r = json.loads(line)
+                rows[r["ref"]] = r["text"]
+            other = self._sizes(rows)
+            same = {ch for ch in sizes if other.get(ch) == sizes[ch]}  # même découpage en versets
+            self.tr[abbr] = (rows, same)
+        self.ok = True
+
+    @staticmethod
+    def _sizes(rows: dict) -> dict:
+        sizes = {}
+        for ref in rows:
+            ch = ref.rsplit(".", 1)[0]
+            sizes[ch] = sizes.get(ch, 0) + 1
+        return sizes
+
+    def examples(self, forms: set, refs: list, n: int, used: set) -> list:
+        if not self.ok or n <= 0:
+            return []
+        short, longer = [], []
+        for ref in refs:
+            if ref in used or ref not in self.gun:
+                continue
+            toks = [t["form"] for t in tokenize(self.gun[ref])]
+            (short if len(toks) <= self.SHORT_VERSE else longer).append(ref)
+        short.sort(key=lambda r: (len(self.gun[r].split()), self.rank[r]))
+        longer.sort(key=lambda r: self.rank[r])
+        out, books = [], set()
+        for ref in short + longer:            # versets courts d'abord, un par livre
+            book = ref.split(".")[0]
+            if book in books:
+                continue
+            ex = self._example(ref, forms, full=ref in short)
+            if ex:
+                out.append(ex)
+                books.add(book)
+                used.add(ref)
+            if len(out) == n:
+                break
+        return out
+
+    def _example(self, ref: str, forms: set, full: bool):
+        text = self.gun[ref]
+        ex = {"goun": text, "source": "Bible gun 1923 (extrait)", "ref": f"bible-bwl23:{ref}"}
+        if full:
+            ch = ref.rsplit(".", 1)[0]
+            for abbr, key in (("LSG", "fr"), ("KJV", "en")):
+                rows, same = self.tr.get(abbr, ({}, set()))
+                if ch in same and ref in rows:
+                    ex[key] = rows[ref]
+            if "fr" in ex:
+                ex["translation_status"] = "proposed"
+            return ex
+        words = text.split()
+        for i, w in enumerate(words):
+            if {t["form"] for t in tokenize(w)} & forms:
+                a, b = max(0, i - self.WINDOW), min(len(words), i + self.WINDOW + 1)
+                ex["goun"] = ("… " if a > 0 else "") + " ".join(words[a:b]) + (" …" if b < len(words) else "")
+                return ex
+        return None
 
 
 def pick_examples(verses, forms=None, pattern=None, n=MAX_EXAMPLES):
@@ -90,11 +190,15 @@ def ascii_of(hw: str) -> str:
 
 
 # --- Entrées existantes -----------------------------------------------------------
-def existing_status(path: Path):
+def existing_meta(path: Path) -> dict:
     try:
-        return (yaml.safe_load(path.read_text(encoding="utf-8")) or {}).get("status")
+        return yaml.safe_load(path.read_text(encoding="utf-8")) or {}
     except Exception:
-        return "unknown"
+        return {"status": "unknown"}
+
+
+def existing_status(path: Path):
+    return existing_meta(path).get("status")
 
 
 def dump_yaml(path: Path, header: str, data: dict):
@@ -106,6 +210,8 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("lot", type=Path, help="Fichier de propositions (data/proposals/....yaml)")
     ap.add_argument("--update", action="store_true", help="Réécrire les entrées encore en statut proposed")
+    ap.add_argument("--bible-dir", type=Path, default=ROOT.parent / "bible" / "data",
+                    help="Bibles locales pour les courts extraits (défaut ../bible/data ; ignoré si absent)")
     ap.add_argument("--evidence", type=Path,
                     help="Vérification issue de align_bible.py (défaut : data/corpus/bible-bwl23/verification-<lot>.json)")
     args = ap.parse_args()
@@ -117,6 +223,10 @@ def main():
     assistant = lot.get("assistant")
     today = lot.get("date") or date.today().isoformat()
     verses, freq, concordance = load_corpus()
+    b_freq, b_conc = load_bible()
+    bible_texts = BibleTexts(args.bible_dir)
+    if not bible_texts.ok:
+        print(f"[INFO] Bibles locales absentes ({args.bible_dir}) : pas d'extraits bibliques.")
     lot_rel = args.lot.resolve().relative_to(ROOT).as_posix()
 
     # Preuves bibliques (facultatives), produites par scripts/align_bible.py
@@ -129,10 +239,11 @@ def main():
         ev_corpus = ev.get("corpus", "bible")
         print(f"[INFO] Preuves chargées : {ev_path.relative_to(ROOT).as_posix()} ({len(evidence)} entrées)")
 
-    # IDs réservés : entrées humaines (non proposed)
+    # IDs réservés : entrées humaines (non proposed) et entrées des AUTRES lots
     reserved = set()
     for p in ENTRIES_DIR.glob("*.yaml"):
-        if existing_status(p) != "proposed":
+        m = existing_meta(p)
+        if m.get("status") != "proposed" or lot_name not in (m.get("tags") or []):
             reserved.add(p.stem)
 
     header = (f"# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.\n"
@@ -159,6 +270,7 @@ def main():
         # sens
         raw_senses = item.get("senses") or [{"fr": item["fr"], "en": item.get("en"), "match": item.get("match")}]
         senses, all_refs = [], []
+        used_bible_refs = set()
         for i, s in enumerate(raw_senses, 1):
             s_forms = set(s["f"]) & set(freq) if s.get("f") else forms
             if i > 1 and not (s.get("match") or s.get("f")):
@@ -166,7 +278,14 @@ def main():
                 exs, n_cands = [], 0
             else:
                 exs, n_cands = pick_examples(verses, s_forms, s.get("match"))
-            if not exs:
+            # compléter avec de courts extraits bibliques : seulement si le sens a ses propres
+            # formes bibliques (clé `bible` du sens), ou si l'entrée n'a qu'un seul sens
+            s_bible = s.get("bible") if s.get("bible") is not None else (
+                item.get("bible") if len(raw_senses) == 1 else [])
+            s_bible = [b for b in (s_bible or []) if b in b_freq]
+            b_refs = [r for b in sorted(s_bible, key=lambda x: -b_freq[x]) for r in b_conc.get(b, [])]
+            bex = bible_texts.examples(set(s_bible), b_refs, MAX_EXAMPLES - len(exs), used_bible_refs)
+            if not exs and not bex:
                 warnings.append(f"{hw} sens {i} : aucun exemple trouvé")
             sense = {"id": i, "definition_fr": s["fr"]}
             if s.get("en"):
@@ -174,8 +293,8 @@ def main():
             sense["domain"] = s.get("d") or item.get("d", "grammaire")
             if item.get("reg"):
                 sense["register"] = item["reg"]
-            if exs:
-                sense["examples"] = [example_obj(v) for v in exs]
+            if exs or bex:
+                sense["examples"] = [example_obj(v) for v in exs] + bex
                 all_refs += [v["ref"] for v in exs]
             sense["translations"] = {"fr": s["fr"].split(" (")[0].split(" ;")[0]}
             if s.get("en"):
@@ -189,6 +308,13 @@ def main():
                     break
                 if r not in all_refs:
                     all_refs.append(r)
+        refs = [f"ecc-cantiques:{r}" for r in all_refs[:MAX_REFS]]
+
+        # formes bibliques (clé `bible`) : attestations + références de versets (sans texte)
+        b_forms = [b for b in item.get("bible", []) if b in b_freq]
+        for b in sorted(b_forms, key=lambda x: -b_freq[x]):
+            for r in b_conc.get(b, [])[:max(0, MAX_REFS - len(refs))]:
+                refs.append(f"bible-bwl23:{r}")
 
         questions = list(item.get("q", []))
         questions.append("Tons et transcription phonétique à établir par des locuteurs.")
@@ -213,12 +339,15 @@ def main():
         entry["attested_forms"] = [
             {"form": f, "source": "ecc-cantiques", "count": freq[f]}
             for f in sorted(forms, key=lambda x: (-freq[x], x))
+        ] + [
+            {"form": b, "source": "bible-bwl23", "count": b_freq[b]}
+            for b in sorted(b_forms, key=lambda x: (-b_freq[x], x))
         ]
         entry["provenance"] = {
             "origin": "generateur",
             "generator": generator,
             **({"assistant": assistant} if assistant else {}),
-            "corpus_refs": [f"ecc-cantiques:{r}" for r in all_refs[:MAX_REFS]],
+            "corpus_refs": refs,
             "confidence": item.get("c", 0.5),
             "open_questions": questions,
         }
@@ -239,15 +368,20 @@ def main():
                 entry["provenance"]["evidence"] = ev_list
         elif evidence:
             warnings.append(f"{hw} : preuves désalignées (relancer align_bible.py après modification du lot)")
+        sources = []
+        if forms:
+            sources.append("ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/")
+        if b_forms:
+            sources.append("Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/")
         entry["metadata"] = {
             "contributor": author,
-            "source": "ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/",
+            "source": " ; ".join(sources) or "inconnue",
             "created_at": today,
             "updated_at": today,
             "version": 1,
         }
         entry["status"] = "proposed"
-        entry["tags"] = [lot_name, "cantique"]
+        entry["tags"] = [lot_name] + (["cantique"] if forms else []) + (["bible"] if b_forms else [])
 
         path = ENTRIES_DIR / f"{entry_id}.yaml"
         if path.exists() and not args.update:

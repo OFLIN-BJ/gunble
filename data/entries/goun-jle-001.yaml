@@ -1,0 +1,87 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-jle-001
+headword: jlɛ
+headword_ascii: jle
+pos: verbe
+senses:
+- id: 1
+  definition_fr: mesurer
+  definition_en: to measure
+  domain: nombres
+  examples:
+  - goun: Oto, to jlè' he lo mè
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_156#1.1
+  - goun: Jlẹ godo ton na mo Jesu
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_179#3.4
+  - goun: Jlé wanyi ton lo ko so
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_233#2.1
+  translations:
+    fr: mesurer
+    en: to measure
+attested_forms:
+- form: jlẹ
+  source: ecc-cantiques
+  count: 32
+- form: jlè
+  source: ecc-cantiques
+  count: 11
+- form: jlé
+  source: ecc-cantiques
+  count: 2
+- form: jlè'
+  source: ecc-cantiques
+  count: 1
+- form: jlẹ
+  source: bible-bwl23
+  count: 94
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_156#1.1
+  - ecc-cantiques:goun_179#3.4
+  - ecc-cantiques:goun_233#2.1
+  - ecc-cantiques:goun_38#5.2
+  - ecc-cantiques:goun_38#7.2
+  - ecc-cantiques:goun_173#4.4
+  - ecc-cantiques:goun_179#3.6
+  - ecc-cantiques:goun_207#3.1
+  - ecc-cantiques:goun_244#1.1
+  - ecc-cantiques:goun_244#1.2
+  confidence: 0.61
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: jlẹ
+    verses: 89
+    candidates_fr:
+    - mesura (0.52, 32)
+    - largeur (0.18, 15)
+    - coudées (0.17, 19)
+    candidates_en:
+    - measured (0.51, 34)
+    - weighed (0.26, 14)
+    - cubits (0.16, 17)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

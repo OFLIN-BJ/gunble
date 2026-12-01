@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-lala-001
+headword: lala
+headword_ascii: lala
+pos: interjection
+senses:
+- id: 1
+  definition_fr: non
+  definition_en: no, nay
+  domain: communication
+  examples:
+  - goun: Jiwheyẹwhe sọ dọmo, Lala, ṣigba Sala, asi towe, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.17.19
+  - goun: … dike mì ni yì, lala, é ma gbọn alọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.3.19
+  - goun: … sé hlan we kavi lala.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.11.23
+  translations:
+    fr: non
+    en: no, nay
+attested_forms:
+- form: lala
+  source: bible-bwl23
+  count: 134
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.17.19
+  - bible-bwl23:GEN.18.15
+  - bible-bwl23:GEN.19.2
+  - bible-bwl23:GEN.23.11
+  - bible-bwl23:GEN.27.21
+  - bible-bwl23:GEN.33.10
+  - bible-bwl23:GEN.37.32
+  - bible-bwl23:GEN.42.10
+  - bible-bwl23:GEN.42.12
+  - bible-bwl23:EXO.3.19
+  confidence: 0.45
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: lala
+    verses: 130
+    candidates_fr:
+    - non (0.25, 56)
+    - sinon (0.10, 8)
+    - nullement (0.06, 4)
+    candidates_en:
+    - nay (0.53, 48)
+    - no (0.06, 44)
+    - whether (0.05, 7)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- bible

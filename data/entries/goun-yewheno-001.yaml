@@ -1,0 +1,84 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-yewheno-001
+headword: yɛwhenɔ
+headword_ascii: yewheno
+pos: nom
+senses:
+- id: 1
+  definition_fr: prêtre, sacrificateur
+  definition_en: priest
+  domain: religion
+  examples:
+  - goun: Fie yẹwheno nuaweno lẹ te
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_265#9.1
+  - goun: 'Maazia, Bilgai, Ṣemaia: ehelẹ wẹ yẹwhenọ lẹ.'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NEH.10.8
+    fr: Maazia, Bilgaï, Schemaeja, sacrificateurs.
+    en: 'Maaziah, Bilgai, Shemaiah: these were the priests.'
+    translation_status: proposed
+  - goun: Ila ga Jailinu lọ sọ yín yẹwhenọ hlan Davidi.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2SA.20.26
+    fr: et Ira de Jaïr était ministre d’état de David.
+    en: And Ira also the Jairite was a chief ruler about David.
+    translation_status: proposed
+  translations:
+    fr: prêtre, sacrificateur
+    en: priest
+attested_forms:
+- form: yẹwheno
+  source: ecc-cantiques
+  count: 1
+- form: yẹwhenọ
+  source: bible-bwl23
+  count: 877
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_265#9.1
+  - bible-bwl23:GEN.14.18
+  - bible-bwl23:GEN.41.45
+  - bible-bwl23:GEN.41.50
+  - bible-bwl23:GEN.46.20
+  - bible-bwl23:GEN.47.22
+  - bible-bwl23:GEN.47.26
+  - bible-bwl23:EXO.2.16
+  - bible-bwl23:EXO.3.1
+  - bible-bwl23:EXO.19.6
+  confidence: 0.68
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: yẹwhenọ
+    verses: 782
+    candidates_fr:
+    - sacrificateur (0.64, 368)
+    - sacrificateurs (0.58, 321)
+    - lévites (0.19, 93)
+    candidates_en:
+    - priest (0.71, 441)
+    - priests (0.60, 343)
+    - levites (0.19, 94)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

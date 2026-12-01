@@ -28,6 +28,9 @@ attested_forms:
 - form: oklé
   source: ecc-cantiques
   count: 7
+- form: okle
+  source: bible-bwl23
+  count: 144
 provenance:
   origin: generateur
   generator: GunbleGenerator
@@ -40,6 +43,9 @@ provenance:
   - ecc-cantiques:goun_361#3.1
   - ecc-cantiques:goun_382#2.5
   - ecc-cantiques:goun_423#1.3
+  - bible-bwl23:GEN.1.5
+  - bible-bwl23:GEN.1.14
+  - bible-bwl23:GEN.1.16
   confidence: 0.6
   open_questions:
   - 'Gen 1:5 : la lumière est appelée « okle », les ténèbres « ozán ». « To oklé t''ozan » = de jour et de nuit ?'
@@ -60,7 +66,7 @@ provenance:
     - day (0.13, 112)
 metadata:
   contributor: Jules TODJINOU
-  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
   created_at: '2026-12-01'
   updated_at: '2026-12-01'
   version: 1
@@ -68,3 +74,4 @@ status: proposed
 tags:
 - ecc-lot-01
 - cantique
+- bible

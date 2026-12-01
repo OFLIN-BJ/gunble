@@ -1,0 +1,81 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-dindon-001
+headword: dindɔn
+headword_ascii: dindon
+pos: nom
+senses:
+- id: 1
+  definition_fr: malheur
+  definition_en: woe
+  domain: culture
+  examples:
+  - goun: Dindon hlan mẹhe tin t'emẹ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_281#2.2
+  - goun: Dindòn na yew' mẹ hod-é lẹpo
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_95#3.9
+  - goun: Dindẹn d'e na yin mẹh 'dindon
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_316#1.4
+  translations:
+    fr: malheur
+    en: woe
+attested_forms:
+- form: dindon
+  source: ecc-cantiques
+  count: 11
+- form: dindòn
+  source: ecc-cantiques
+  count: 4
+- form: dindọn
+  source: bible-bwl23
+  count: 123
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_281#2.2
+  - ecc-cantiques:goun_95#3.9
+  - ecc-cantiques:goun_316#1.4
+  - ecc-cantiques:goun_281#1.3
+  - ecc-cantiques:goun_296#1.5
+  - ecc-cantiques:goun_379#2.4
+  - ecc-cantiques:goun_395#1.1
+  - ecc-cantiques:goun_395#1.7
+  - ecc-cantiques:goun_398#3.2
+  - ecc-cantiques:goun_398#3.3
+  confidence: 0.56
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: dindọn
+    verses: 114
+    candidates_fr:
+    - malheur (0.44, 67)
+    - ruine (0.18, 17)
+    - hypocrites (0.11, 7)
+    candidates_en:
+    - woe (0.64, 68)
+    - destruction (0.24, 25)
+    - hypocrites (0.12, 8)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-huwaji-001
+headword: hùwaji
+headword_ascii: huwaji
+pos: nom
+senses:
+- id: 1
+  definition_fr: sud, midi
+  definition_en: south
+  domain: espace
+  examples:
+  - goun: … lọ, owhlẹ oko na hùwaji hlan hùwaji dali.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.26.18
+  - goun: … gbọn aliho he to hùwaji mẹ, bo yì aga …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.13.17
+  - goun: … tindo whèyihọ dali po hùwaji po.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:DEU.33.23
+  translations:
+    fr: sud, midi
+    en: south
+attested_forms:
+- form: hùwaji
+  source: bible-bwl23
+  count: 79
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:EXO.26.18
+  - bible-bwl23:EXO.27.9
+  - bible-bwl23:EXO.38.9
+  - bible-bwl23:EXO.40.24
+  - bible-bwl23:NUM.13.17
+  - bible-bwl23:DEU.33.23
+  - bible-bwl23:JOS.10.40
+  - bible-bwl23:JOS.11.16
+  - bible-bwl23:JOS.12.3
+  - bible-bwl23:JOS.12.8
+  confidence: 0.61
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: hùwaji
+    verses: 68
+    candidates_fr:
+    - midi (0.52, 51)
+    - nord (0.22, 12)
+    - extrémité (0.12, 7)
+    candidates_en:
+    - south (0.63, 61)
+    - southward (0.29, 13)
+    - north (0.21, 20)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- bible

@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-hoavun-001
+headword: hòavùn
+headword_ascii: hoavun
+pos: verbe
+senses:
+- id: 1
+  definition_fr: combattre
+  definition_en: to fight
+  domain: culture
+  examples:
+  - goun: … Esẹki ; na yé hòavùn hẹ ẹ wutu.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.26.20
+  - goun: … kẹ̀ntọ mítọn lẹ, bo hòavùn hẹ mí, bo hẹn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.1.10
+  - goun: '… de tọn: na OKLUNỌ hòavùn na Islaeli.'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOS.10.14
+  translations:
+    fr: combattre
+    en: to fight
+attested_forms:
+- form: hòavùn
+  source: bible-bwl23
+  count: 99
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.26.20
+  - bible-bwl23:GEN.45.24
+  - bible-bwl23:EXO.1.10
+  - bible-bwl23:EXO.14.14
+  - bible-bwl23:JOS.10.14
+  - bible-bwl23:JOS.10.29
+  - bible-bwl23:JOS.10.31
+  - bible-bwl23:JOS.10.34
+  - bible-bwl23:JOS.10.36
+  - bible-bwl23:JOS.10.38
+  confidence: 0.4
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: hòavùn
+    verses: 98
+    candidates_fr:
+    - combattre (0.16, 13)
+    - attaqua (0.14, 7)
+    - guerre (0.12, 18)
+    candidates_en:
+    - fight (0.52, 52)
+    - fought (0.45, 36)
+    - jephthah (0.11, 7)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- bible

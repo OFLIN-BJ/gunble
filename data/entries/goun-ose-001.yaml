@@ -1,0 +1,78 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-ose-001
+headword: osé
+headword_ascii: ose
+pos: nom
+senses:
+- id: 1
+  definition_fr: montagne
+  definition_en: mountain
+  domain: nature
+  examples:
+  - goun: T'osé lo ji do bio Jelusalem
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_326#1.8
+  - goun: Osé daho de so yin
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_330#1.4
+  - goun: Awinyan sie, Osé Zionni ton
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_381#2.5
+  translations:
+    fr: montagne
+    en: mountain
+attested_forms:
+- form: osé
+  source: ecc-cantiques
+  count: 5
+- form: osé
+  source: bible-bwl23
+  count: 598
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_326#1.8
+  - ecc-cantiques:goun_330#1.4
+  - ecc-cantiques:goun_381#2.5
+  - ecc-cantiques:goun_330#3.2
+  - ecc-cantiques:goun_381#2.7
+  - bible-bwl23:GEN.2.12
+  - bible-bwl23:GEN.7.19
+  - bible-bwl23:GEN.7.20
+  - bible-bwl23:GEN.8.4
+  - bible-bwl23:GEN.8.5
+  confidence: 0.58
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: osé
+    verses: 535
+    candidates_fr:
+    - montagne (0.46, 198)
+    - montagnes (0.30, 101)
+    - rocher (0.17, 49)
+    candidates_en:
+    - mount (0.36, 140)
+    - mountains (0.29, 102)
+    - rock (0.23, 74)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

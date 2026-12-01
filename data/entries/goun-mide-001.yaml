@@ -1,0 +1,78 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-mide-001
+headword: mìde
+headword_ascii: mide
+pos: pronom
+senses:
+- id: 1
+  definition_fr: vous-mêmes
+  definition_en: yourselves
+  domain: grammaire
+  examples:
+  - goun: Jesu do mi yinwan na mide
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_281#3.1
+  - goun: Nu he mi do na mide lẹ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_123#2.1
+  - goun: … lẹ só, bo le mìde wó, bo diọ avọ̀ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.35.2
+  translations:
+    fr: vous-mêmes
+    en: yourselves
+attested_forms:
+- form: mide
+  source: ecc-cantiques
+  count: 2
+- form: mìde
+  source: bible-bwl23
+  count: 176
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_281#3.1
+  - ecc-cantiques:goun_123#2.1
+  - bible-bwl23:GEN.35.2
+  - bible-bwl23:GEN.49.1
+  - bible-bwl23:GEN.49.2
+  - bible-bwl23:EXO.5.11
+  - bible-bwl23:EXO.12.21
+  - bible-bwl23:EXO.19.12
+  - bible-bwl23:EXO.30.37
+  - bible-bwl23:EXO.32.29
+  confidence: 0.42
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: mìde
+    verses: 168
+    candidates_fr:
+    - mêmes (0.20, 34)
+    - veillez (0.12, 11)
+    - prenez (0.10, 13)
+    candidates_en:
+    - yourselves (0.55, 96)
+    - ourselves (0.24, 25)
+    - heed (0.15, 18)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

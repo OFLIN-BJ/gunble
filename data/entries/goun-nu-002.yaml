@@ -28,6 +28,9 @@ attested_forms:
 - form: nù
   source: ecc-cantiques
   count: 7
+- form: nù
+  source: bible-bwl23
+  count: 317
 provenance:
   origin: generateur
   generator: GunbleGenerator
@@ -40,6 +43,9 @@ provenance:
   - ecc-cantiques:goun_237#3.2
   - ecc-cantiques:goun_416#1.4
   - ecc-cantiques:goun_424#5.3
+  - bible-bwl23:GEN.4.11
+  - bible-bwl23:GEN.9.21
+  - bible-bwl23:GEN.19.32
   confidence: 0.75
   open_questions:
   - 'Bible 1923 : nù = « boire » (0.59).'
@@ -60,7 +66,7 @@ provenance:
     - water (0.22, 72)
 metadata:
   contributor: Jules TODJINOU
-  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
   created_at: '2026-12-01'
   updated_at: '2026-12-01'
   version: 1
@@ -68,3 +74,4 @@ status: proposed
 tags:
 - ecc-lot-01
 - cantique
+- bible

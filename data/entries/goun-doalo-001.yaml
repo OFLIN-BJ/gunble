@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-doalo-001
+headword: doalɔ
+headword_ascii: doalo
+pos: verbe
+senses:
+- id: 1
+  definition_fr: toucher (litt. « mettre la main »)
+  definition_en: to touch
+  domain: corps_humain
+  examples:
+  - goun: … mọ mì ma na doalọ e go, mì nikã …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.3.3
+  - goun: … yína Moṣe whenuena é doalọ hódidọ hẹ ẹ tọn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.31.18
+  - goun: Mẹdepope he na doalọ olàn etọn go na …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.6.27
+  translations:
+    fr: toucher
+    en: to touch
+attested_forms:
+- form: doalọ
+  source: bible-bwl23
+  count: 83
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.3.3
+  - bible-bwl23:GEN.26.11
+  - bible-bwl23:GEN.26.29
+  - bible-bwl23:GEN.27.12
+  - bible-bwl23:GEN.27.22
+  - bible-bwl23:GEN.32.25
+  - bible-bwl23:GEN.32.31
+  - bible-bwl23:GEN.37.22
+  - bible-bwl23:EXO.31.18
+  - bible-bwl23:LEV.6.27
+  confidence: 0.59
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: doalọ
+    verses: 81
+    candidates_fr:
+    - touchera (0.48, 25)
+    - impur (0.23, 22)
+    - lavera (0.17, 9)
+    candidates_en:
+    - toucheth (0.44, 26)
+    - touch (0.39, 25)
+    - unclean (0.22, 26)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- bible

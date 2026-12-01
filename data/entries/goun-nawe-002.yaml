@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-nawe-002
+headword: nawe
+headword_ascii: nawe
+pos: nom
+senses:
+- id: 1
+  definition_fr: femme
+  definition_en: woman
+  domain: famille
+  examples:
+  - goun: Nawe yẹn na hodẹdo do, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.23.8
+  - goun: Nawe lọ sọ bẹ dawe …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOS.2.4
+  - goun: Nawe de sọ bli gilisé …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JDG.9.53
+  translations:
+    fr: femme
+    en: woman
+attested_forms:
+- form: nawe
+  source: bible-bwl23
+  count: 152
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:NUM.23.8
+  - bible-bwl23:NUM.25.15
+  - bible-bwl23:JOS.2.4
+  - bible-bwl23:JOS.6.22
+  - bible-bwl23:JDG.9.53
+  - bible-bwl23:JDG.13.3
+  - bible-bwl23:JDG.13.6
+  - bible-bwl23:JDG.13.9
+  - bible-bwl23:JDG.13.10
+  - bible-bwl23:JDG.13.11
+  confidence: 0.47
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: nawe
+    verses: 145
+    candidates_fr:
+    - femme (0.29, 121)
+    - mari (0.08, 10)
+    - cette (0.07, 34)
+    candidates_en:
+    - woman (0.51, 124)
+    - she (0.08, 35)
+    - her (0.07, 50)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- bible

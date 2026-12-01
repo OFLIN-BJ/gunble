@@ -1,0 +1,78 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-agbado-001
+headword: agbàdo
+headword_ascii: agbado
+pos: nom
+senses:
+- id: 1
+  definition_fr: vallée
+  definition_en: valley
+  domain: nature
+  examples:
+  - goun: Agbado Edẹn ton mẹ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_304#3.4
+  - goun: Agbado so hunhomẹ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_365#1.8
+  - goun: … pó wẹ hòplídopọ to agbàdo Siddimi tọn mẹ (enẹ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.14.3
+  translations:
+    fr: vallée
+    en: valley
+attested_forms:
+- form: agbado
+  source: ecc-cantiques
+  count: 2
+- form: agbàdo
+  source: bible-bwl23
+  count: 107
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_304#3.4
+  - ecc-cantiques:goun_365#1.8
+  - bible-bwl23:GEN.14.3
+  - bible-bwl23:GEN.14.8
+  - bible-bwl23:GEN.14.10
+  - bible-bwl23:GEN.14.17
+  - bible-bwl23:GEN.26.17
+  - bible-bwl23:GEN.26.19
+  - bible-bwl23:GEN.35.8
+  - bible-bwl23:GEN.37.14
+  confidence: 0.71
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: agbàdo
+    verses: 96
+    candidates_fr:
+    - vallée (0.69, 77)
+    - vallées (0.19, 11)
+    - hinnom (0.13, 7)
+    candidates_en:
+    - valley (0.60, 67)
+    - valleys (0.21, 13)
+    - hinnom (0.13, 7)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

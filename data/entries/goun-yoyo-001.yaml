@@ -1,0 +1,78 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-yoyo-001
+headword: yɔ́yɔ́
+headword_ascii: yoyo
+pos: adjectif
+senses:
+- id: 1
+  definition_fr: nouveau
+  definition_en: new
+  domain: grammaire
+  examples:
+  - goun: T'ojlè he 'whé yoyo mẹ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_184#2.3
+  - goun: Mi ko jẹ hẹ lon yoyo
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_352#3.7
+  - goun: Yẹn so mo Olon yoyo
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_203#1.1
+  translations:
+    fr: nouveau
+    en: new
+attested_forms:
+- form: yoyo
+  source: ecc-cantiques
+  count: 9
+- form: yọ́yọ́
+  source: bible-bwl23
+  count: 132
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_184#2.3
+  - ecc-cantiques:goun_352#3.7
+  - ecc-cantiques:goun_203#1.1
+  - ecc-cantiques:goun_167#3.7
+  - ecc-cantiques:goun_203#1.2
+  - ecc-cantiques:goun_339#2.5
+  - ecc-cantiques:goun_426#3.1
+  - ecc-cantiques:goun_427#1.5
+  - ecc-cantiques:goun_427#3.1
+  - bible-bwl23:GEN.8.11
+  confidence: 0.44
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: yọ́yọ́
+    verses: 120
+    candidates_fr:
+    - nouveau (0.24, 30)
+    - nouvelle (0.22, 25)
+    - nouvelles (0.16, 12)
+    candidates_en:
+    - new (0.80, 100)
+    - moons (0.12, 8)
+    - moon (0.12, 10)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

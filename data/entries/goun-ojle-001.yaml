@@ -1,0 +1,84 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-ojle-001
+headword: ojlɛ
+headword_ascii: ojle
+pos: nom
+senses:
+- id: 1
+  definition_fr: temps, moment
+  definition_en: time
+  domain: temps
+  examples:
+  - goun: To ojlẹ ylankan hé lo mẹ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_102#1.5
+  - goun: Ojlẹ lo so n'aihon lẹpo
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_156#2.2
+  - goun: Jète t'ojlẹ dinvie ton mẹ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_178#3.3
+  translations:
+    fr: temps, moment
+    en: time
+attested_forms:
+- form: ojlẹ
+  source: ecc-cantiques
+  count: 15
+- form: ojlè
+  source: ecc-cantiques
+  count: 11
+- form: ojlé
+  source: ecc-cantiques
+  count: 2
+- form: ojlẹ
+  source: bible-bwl23
+  count: 659
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_102#1.5
+  - ecc-cantiques:goun_156#2.2
+  - ecc-cantiques:goun_178#3.3
+  - ecc-cantiques:goun_28#1.1
+  - ecc-cantiques:goun_28#3.1
+  - ecc-cantiques:goun_113#1.3
+  - ecc-cantiques:goun_167#1.4
+  - ecc-cantiques:goun_176#1.2
+  - ecc-cantiques:goun_237#5.1
+  - ecc-cantiques:goun_238#2.4
+  confidence: 0.55
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: ojlẹ
+    verses: 603
+    candidates_fr:
+    - temps (0.41, 232)
+    - heure (0.20, 66)
+    - là (0.08, 69)
+    candidates_en:
+    - time (0.60, 347)
+    - hour (0.17, 58)
+    - at (0.15, 153)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

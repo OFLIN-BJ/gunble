@@ -1,0 +1,82 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-wiawe-001
+headword: wiawe
+headword_ascii: wiawe
+pos: numéral
+senses:
+- id: 1
+  definition_fr: douze
+  definition_en: twelve
+  domain: nombres
+  examples:
+  - goun: Pô Aposteli wiawe lẹ po
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_281#3.3
+  - goun: Yé gbẹtọ lẹpo yì sunnusi wiawe nkọ.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:ACT.19.7
+    en: And all the men were about twelve.
+  - goun: ozẹnvla dopo, po oyín wiawe po to e glọ.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2CH.4.15
+    fr: la mer, et les douze bœufs sous elle;
+    en: One sea, and twelve oxen under it.
+    translation_status: proposed
+  translations:
+    fr: douze
+    en: twelve
+attested_forms:
+- form: wiawe
+  source: ecc-cantiques
+  count: 1
+- form: wiawe
+  source: bible-bwl23
+  count: 165
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_281#3.3
+  - bible-bwl23:GEN.14.4
+  - bible-bwl23:GEN.17.20
+  - bible-bwl23:GEN.25.16
+  - bible-bwl23:GEN.35.22
+  - bible-bwl23:GEN.42.13
+  - bible-bwl23:GEN.42.32
+  - bible-bwl23:GEN.49.28
+  - bible-bwl23:EXO.15.27
+  - bible-bwl23:EXO.24.4
+  confidence: 0.85
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: wiawe
+    verses: 150
+    candidates_fr:
+    - douze (0.91, 140)
+    - tribus (0.12, 15)
+    - judas (0.08, 7)
+    candidates_en:
+    - twelve (0.93, 147)
+    - tribes (0.12, 15)
+    - brethren (0.08, 27)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

@@ -1,0 +1,78 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-fataka-001
+headword: fataka
+headword_ascii: fataka
+pos: nom
+senses:
+- id: 1
+  definition_fr: argent (métal)
+  definition_en: silver
+  domain: economie
+  examples:
+  - goun: Kavi fataka m'ton?
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_333#1.4
+  - goun: … to whékanlin mẹ, to fataka mẹ, podọ to sika …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.13.2
+  - goun: … dopodopo na biọ asọdonú fataka tọnlẹ, po asọdọnú sika …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.3.22
+  translations:
+    fr: argent
+    en: silver
+attested_forms:
+- form: fataka
+  source: ecc-cantiques
+  count: 1
+- form: fataka
+  source: bible-bwl23
+  count: 308
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_333#1.4
+  - bible-bwl23:GEN.13.2
+  - bible-bwl23:GEN.20.16
+  - bible-bwl23:GEN.23.15
+  - bible-bwl23:GEN.23.16
+  - bible-bwl23:GEN.24.35
+  - bible-bwl23:GEN.24.53
+  - bible-bwl23:GEN.44.2
+  - bible-bwl23:GEN.44.8
+  - bible-bwl23:GEN.45.22
+  confidence: 0.79
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: fataka
+    verses: 272
+    candidates_fr:
+    - argent (0.82, 258)
+    - or (0.39, 157)
+    - sicles (0.26, 44)
+    candidates_en:
+    - silver (0.97, 264)
+    - gold (0.50, 156)
+    - shekels (0.21, 35)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

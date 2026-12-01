@@ -1,0 +1,79 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-viyonnu-001
+headword: viyɔnnu
+headword_ascii: viyonnu
+pos: nom
+senses:
+- id: 1
+  definition_fr: fille
+  definition_en: daughter
+  domain: famille
+  examples:
+  - goun: Basẹmati, viyọnnu Iṣmaeli tọn, viyọnnu Nẹbajoti tọn.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.36.3
+    fr: et Basmath, fille d’Ismaël, sœur de Nebajoth.
+    en: And Bashemath Ishmael’s daughter, sister of Nebajoth.
+    translation_status: proposed
+  - goun: Podọ oyín viyọnnu Aṣeli tọn lọ tọn wẹ Ṣela.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.26.46
+    fr: Le nom de la fille d’Aser était Sérach.
+    en: And the name of the daughter of Asher was Sarah.
+    translation_status: proposed
+  - goun: … ṣigba eyín é yín viyọnnu, ewọ na nọgbó.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.1.16
+  translations:
+    fr: fille
+    en: daughter
+attested_forms:
+- form: viyọnnu
+  source: bible-bwl23
+  count: 518
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.5.4
+  - bible-bwl23:GEN.5.7
+  - bible-bwl23:GEN.5.10
+  - bible-bwl23:GEN.5.13
+  - bible-bwl23:GEN.5.16
+  - bible-bwl23:GEN.5.19
+  - bible-bwl23:GEN.5.22
+  - bible-bwl23:GEN.5.26
+  - bible-bwl23:GEN.5.30
+  - bible-bwl23:GEN.6.1
+  confidence: 0.68
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: viyọnnu
+    verses: 456
+    candidates_fr:
+    - fille (0.63, 237)
+    - filles (0.57, 194)
+    - femme (0.15, 85)
+    candidates_en:
+    - daughter (0.67, 250)
+    - daughters (0.58, 196)
+    - wife (0.17, 69)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- bible

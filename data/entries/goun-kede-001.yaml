@@ -1,0 +1,81 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-kede-001
+headword: kɛdɛ
+headword_ascii: kede
+pos: adverbe
+senses:
+- id: 1
+  definition_fr: seulement
+  definition_en: only
+  domain: grammaire
+  examples:
+  - goun: Kẹdẹ wẹ na jẹ finẹ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_303#5.11
+  - goun: Ylandono 'yin Klist' ton kẹdẹ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_317#2.3
+  - goun: Kẹdẹ di le h'Asé odè Elijah ton
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_166#4.3
+  translations:
+    fr: seulement
+    en: only
+attested_forms:
+- form: kẹdẹ
+  source: ecc-cantiques
+  count: 8
+- form: kẹde
+  source: ecc-cantiques
+  count: 1
+- form: kẹdẹ
+  source: bible-bwl23
+  count: 151
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_303#5.11
+  - ecc-cantiques:goun_317#2.3
+  - ecc-cantiques:goun_166#4.3
+  - ecc-cantiques:goun_166#1.3
+  - ecc-cantiques:goun_166#2.3
+  - ecc-cantiques:goun_166#3.3
+  - ecc-cantiques:goun_184#4.2
+  - ecc-cantiques:goun_271#1.5
+  - ecc-cantiques:goun_426#2.3
+  - bible-bwl23:GEN.18.21
+  confidence: 0.54
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: kẹdẹ
+    verses: 148
+    candidates_fr:
+    - seulement (0.40, 59)
+    - seul (0.13, 25)
+    - non (0.11, 25)
+    candidates_en:
+    - only (0.55, 110)
+    - alone (0.11, 14)
+    - dew (0.04, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-waylando-001
+headword: wàylando
+headword_ascii: waylando
+pos: verbe
+senses:
+- id: 1
+  definition_fr: pécher (litt. « faire le péché »)
+  definition_en: to sin
+  domain: religion
+  examples:
+  - goun: … hlan mì, dọmọ, Mì wàylando do ovi lọ go …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.42.22
+  - goun: '… yé, dọ, Yẹn ko wàylando to ojlẹ he mẹ: …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.9.27
+  - goun: … Eyín omẹ depope na wàylando gbọn nusiwà mẹ, to …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.4.2
+  translations:
+    fr: pécher
+    en: to sin
+attested_forms:
+- form: wàylando
+  source: bible-bwl23
+  count: 188
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.42.22
+  - bible-bwl23:EXO.9.27
+  - bible-bwl23:EXO.10.16
+  - bible-bwl23:EXO.20.20
+  - bible-bwl23:EXO.23.33
+  - bible-bwl23:EXO.32.30
+  - bible-bwl23:EXO.32.31
+  - bible-bwl23:EXO.32.33
+  - bible-bwl23:LEV.4.2
+  - bible-bwl23:LEV.4.3
+  confidence: 0.53
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: wàylando
+    verses: 174
+    candidates_fr:
+    - péché (0.39, 90)
+    - pécher (0.22, 21)
+    - commis (0.22, 25)
+    candidates_en:
+    - sinned (0.64, 92)
+    - sin (0.29, 80)
+    - jeroboam (0.14, 19)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- bible

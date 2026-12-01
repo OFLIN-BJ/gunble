@@ -1,0 +1,78 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-ene-001
+headword: ɛnɛ
+headword_ascii: ene
+pos: numéral
+senses:
+- id: 1
+  definition_fr: quatre
+  definition_en: four
+  domain: nombres
+  examples:
+  - goun: Enẹ wẹ do-ale na mi hugan
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_123#2.4
+  - goun: Na enẹ we yin-alokẹyi
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_353#5.3
+  - goun: Bé homẹ towe ma so hun na enẹ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_346#1.7
+  translations:
+    fr: quatre
+    en: four
+attested_forms:
+- form: enẹ
+  source: ecc-cantiques
+  count: 3
+- form: ẹnẹ
+  source: bible-bwl23
+  count: 202
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_123#2.4
+  - ecc-cantiques:goun_353#5.3
+  - ecc-cantiques:goun_346#1.7
+  - bible-bwl23:GEN.2.10
+  - bible-bwl23:GEN.14.9
+  - bible-bwl23:EXO.22.1
+  - bible-bwl23:EXO.25.12
+  - bible-bwl23:EXO.25.26
+  - bible-bwl23:EXO.25.34
+  - bible-bwl23:EXO.26.2
+  confidence: 0.69
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: ẹnẹ
+    verses: 169
+    candidates_fr:
+    - quatre (0.65, 161)
+    - coins (0.13, 13)
+    - coudées (0.11, 17)
+    candidates_en:
+    - four (0.72, 162)
+    - corners (0.17, 18)
+    - cubits (0.11, 17)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

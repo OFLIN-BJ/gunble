@@ -32,6 +32,18 @@ senses:
   - goun: Owhè susu yi son' whè go
     source: ECC-Cantiques
     ref: ecc-cantiques:goun_235#1.3
+  - goun: Nado lá owhè alọkẹyi Oklunọ tọn.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LUK.4.19
+    fr: Pour publier une année de grâce du Seigneur.
+    en: To preach the acceptable year of the Lord.
+    translation_status: proposed
+  - goun: Azán Isaki tọn sọ yín owhè kẹ̀nnẹko
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.35.28
+    fr: Les jours d’Isaac furent de cent quatre-vingts ans.
+    en: And the days of Isaac were an hundred and fourscore years.
+    translation_status: proposed
   translations:
     fr: année, an
     en: year

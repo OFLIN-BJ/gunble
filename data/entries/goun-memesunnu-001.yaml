@@ -1,0 +1,82 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-memesunnu-001
+headword: mɛmɛsunnu
+headword_ascii: memesunnu
+pos: nom
+senses:
+- id: 1
+  definition_fr: frères (de la même famille ou du même peuple)
+  definition_en: brethren
+  domain: famille
+  examples:
+  - goun: Mẹmẹsunnu, mì nọ hodè na mí.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1TH.5.25
+    fr: Frères, priez pour nous.
+    en: Brethren, pray for us.
+    translation_status: proposed
+  - goun: Mì buali blo, mì mẹmẹsunnu ṣie yiwanna emi.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JAS.1.16
+    fr: 'Ne vous y trompez pas, mes frères bien-aimés:'
+    en: Do not err, my beloved brethren.
+    translation_status: proposed
+  - goun: GBỌ owanyi mẹmẹsunnu tọn ni tin to ote jeijei.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:HEB.13.1
+    fr: Persévérez dans l’amour fraternel.
+    en: Let brotherly love continue.
+    translation_status: proposed
+  translations:
+    fr: frères
+    en: brethren
+attested_forms:
+- form: mẹmẹsunnu
+  source: bible-bwl23
+  count: 616
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.9.5
+  - bible-bwl23:GEN.9.25
+  - bible-bwl23:GEN.16.12
+  - bible-bwl23:GEN.19.7
+  - bible-bwl23:GEN.24.27
+  - bible-bwl23:GEN.25.18
+  - bible-bwl23:GEN.27.29
+  - bible-bwl23:GEN.27.37
+  - bible-bwl23:GEN.29.4
+  - bible-bwl23:GEN.31.23
+  confidence: 0.82
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: mẹmẹsunnu
+    verses: 579
+    candidates_fr:
+    - frères (0.86, 471)
+    - frère (0.20, 88)
+    - ses (0.10, 143)
+    candidates_en:
+    - brethren (0.87, 489)
+    - brother (0.20, 93)
+    - sons (0.09, 66)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- bible

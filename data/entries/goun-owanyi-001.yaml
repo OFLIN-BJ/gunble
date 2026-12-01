@@ -1,0 +1,84 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-owanyi-001
+headword: owanyi
+headword_ascii: owanyi
+pos: nom
+senses:
+- id: 1
+  definition_fr: amour, charité
+  definition_en: love
+  domain: culture
+  examples:
+  - goun: Owanyi mẹ wẹ-azon lo te
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_281#3.4
+  - goun: 'matin wùntùntùn, alẹgbatọ, matin owanyi jọwamọ, madolẹblanunọ:'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:ROM.1.31
+    fr: de loyauté, d’affection naturelle, de miséricorde.
+    en: 'Without understanding, covenantbreakers, without natural affection, implacable, unmerciful:'
+    translation_status: proposed
+  - goun: Wọhẹ gbangba tọn pọ́nte Hú owanyi he whlá.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:PRO.27.5
+    fr: Mieux vaut une réprimande ouverte Qu’une amitié cachée.
+    en: Open rebuke is better than secret love.
+    translation_status: proposed
+  translations:
+    fr: amour, charité
+    en: love
+attested_forms:
+- form: owanyi
+  source: ecc-cantiques
+  count: 1
+- form: owanyi
+  source: bible-bwl23
+  count: 169
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_281#3.4
+  - bible-bwl23:1SA.20.17
+  - bible-bwl23:2SA.1.26
+  - bible-bwl23:2SA.13.15
+  - bible-bwl23:1KI.11.2
+  - bible-bwl23:PSA.91.14
+  - bible-bwl23:PSA.109.4
+  - bible-bwl23:PSA.109.5
+  - bible-bwl23:PRO.5.19
+  - bible-bwl23:PRO.5.20
+  confidence: 0.64
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: owanyi
+    verses: 153
+    candidates_fr:
+    - amour (0.57, 74)
+    - charité (0.50, 49)
+    - foi (0.13, 24)
+    candidates_en:
+    - love (0.53, 116)
+    - charity (0.26, 23)
+    - faith (0.13, 25)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

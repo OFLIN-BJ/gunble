@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-agewaji-001
+headword: agéwaji
+headword_ascii: agewaji
+pos: nom
+senses:
+- id: 1
+  definition_fr: nord
+  definition_en: north
+  domain: espace
+  examples:
+  - goun: … lẹ tọn ji, to agéwaji dali.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:ISA.14.13
+  - goun: … nukunmẹ finẹtọn tin pannukọn agéwaji.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JER.1.13
+  - goun: … oyú jẹhọn de sọn agéwaji wá, aslọ daho de, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EZK.1.4
+  translations:
+    fr: nord
+    en: north
+attested_forms:
+- form: agéwaji
+  source: bible-bwl23
+  count: 85
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:ISA.14.13
+  - bible-bwl23:ISA.41.25
+  - bible-bwl23:ISA.43.6
+  - bible-bwl23:ISA.49.12
+  - bible-bwl23:JER.1.13
+  - bible-bwl23:JER.1.14
+  - bible-bwl23:JER.1.15
+  - bible-bwl23:JER.3.12
+  - bible-bwl23:JER.3.18
+  - bible-bwl23:JER.4.6
+  confidence: 0.8
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: agéwaji
+    verses: 78
+    candidates_fr:
+    - septentrion (0.84, 62)
+    - midi (0.14, 15)
+    - septentrionale (0.13, 6)
+    candidates_en:
+    - north (0.73, 74)
+    - south (0.19, 19)
+    - west (0.13, 9)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- bible

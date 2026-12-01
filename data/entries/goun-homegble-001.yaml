@@ -1,0 +1,84 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-homegble-001
+headword: homɛgble
+headword_ascii: homegble
+pos: nom
+senses:
+- id: 1
+  definition_fr: colère, courroux
+  definition_en: wrath
+  domain: culture
+  examples:
+  - goun: Homẹgble 'Kluno ton na jẹte
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_266#2.2
+  - goun: Yawu nado jo hòmẹgble do
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_273#1.4
+  - goun: Son homẹgblé he jâ mẹ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_282#5.4
+  translations:
+    fr: colère, courroux
+    en: wrath
+attested_forms:
+- form: homẹgble
+  source: ecc-cantiques
+  count: 2
+- form: homẹgblé
+  source: ecc-cantiques
+  count: 1
+- form: hòmẹgble
+  source: ecc-cantiques
+  count: 1
+- form: homẹgble
+  source: bible-bwl23
+  count: 242
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_266#2.2
+  - ecc-cantiques:goun_273#1.4
+  - ecc-cantiques:goun_282#5.4
+  - ecc-cantiques:goun_273#1.8
+  - bible-bwl23:GEN.27.45
+  - bible-bwl23:GEN.39.19
+  - bible-bwl23:EXO.32.10
+  - bible-bwl23:EXO.32.11
+  - bible-bwl23:EXO.32.12
+  - bible-bwl23:EXO.32.19
+  confidence: 0.62
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: homẹgble
+    verses: 231
+    candidates_fr:
+    - colère (0.53, 139)
+    - fureur (0.25, 39)
+    - enflamma (0.08, 10)
+    candidates_en:
+    - wrath (0.66, 139)
+    - anger (0.21, 48)
+    - indignation (0.19, 25)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

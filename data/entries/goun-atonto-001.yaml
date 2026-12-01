@@ -1,0 +1,84 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-atonto-001
+headword: atɔ̀ntɔ
+headword_ascii: atonto
+pos: numéral
+senses:
+- id: 1
+  definition_fr: troisième
+  definition_en: third
+  domain: nombres
+  examples:
+  - goun: Sigba-azân eton atonto gbe Jesu fon
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_330#1.6
+  - goun: Nẹtanẹli ẹnẹtọ, Ladai atọ̀ntọ;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.2.14
+    fr: Nethaneel le quatrième, Raddaï le cinquième,
+    en: Nethaneel the fourth, Raddai the fifth,
+    translation_status: proposed
+  - goun: Whèjai wá, afọnnu sọ wá, azán atọ̀ntọ.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.1.13
+    fr: 'Ainsi, il y eut un soir, et il y eut un matin: ce fut le troisième jour.'
+    en: And the evening and the morning were the third day.
+    translation_status: proposed
+  translations:
+    fr: troisième
+    en: third
+attested_forms:
+- form: atonto
+  source: ecc-cantiques
+  count: 1
+- form: atọ̀ntọ
+  source: bible-bwl23
+  count: 150
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_330#1.6
+  - bible-bwl23:GEN.1.13
+  - bible-bwl23:GEN.2.14
+  - bible-bwl23:GEN.22.4
+  - bible-bwl23:GEN.31.22
+  - bible-bwl23:GEN.32.19
+  - bible-bwl23:GEN.34.25
+  - bible-bwl23:GEN.42.18
+  - bible-bwl23:EXO.19.1
+  - bible-bwl23:EXO.19.11
+  confidence: 0.76
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: atọ̀ntọ
+    verses: 138
+    candidates_fr:
+    - troisième (0.76, 101)
+    - quatrième (0.17, 17)
+    - cinquième (0.15, 14)
+    candidates_en:
+    - third (0.80, 118)
+    - fourth (0.16, 17)
+    - fifth (0.14, 14)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

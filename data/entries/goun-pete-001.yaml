@@ -1,0 +1,78 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-pete-001
+headword: pete
+headword_ascii: pete
+pos: adverbe
+senses:
+- id: 1
+  definition_fr: entièrement, tout entier
+  definition_en: wholly
+  domain: grammaire
+  examples:
+  - goun: Mẹh' yise bo jo-aihon do pete
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_257#5.3
+  - goun: Dè pete do whlẹnganto de
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_413#2.4
+  - goun: … ṣẹnṣẹn; to yọ́whé whanpẹnọ pete mítọn mẹ wẹ a …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.23.6
+  translations:
+    fr: entièrement, tout entier
+    en: wholly
+attested_forms:
+- form: pete
+  source: ecc-cantiques
+  count: 2
+- form: pete
+  source: bible-bwl23
+  count: 174
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_257#5.3
+  - ecc-cantiques:goun_413#2.4
+  - bible-bwl23:GEN.23.6
+  - bible-bwl23:EXO.16.2
+  - bible-bwl23:EXO.16.3
+  - bible-bwl23:EXO.16.10
+  - bible-bwl23:EXO.19.18
+  - bible-bwl23:EXO.25.36
+  - bible-bwl23:EXO.29.18
+  - bible-bwl23:EXO.29.24
+  confidence: 0.37
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: pete
+    verses: 169
+    candidates_fr:
+    - entier (0.12, 12)
+    - toute (0.11, 55)
+    - assemblée (0.11, 21)
+    candidates_en:
+    - whole (0.57, 116)
+    - wholly (0.12, 12)
+    - congregation (0.07, 18)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

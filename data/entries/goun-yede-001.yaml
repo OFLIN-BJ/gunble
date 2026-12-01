@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-yede-001
+headword: yéde
+headword_ascii: yede
+pos: pronom
+senses:
+- id: 1
+  definition_fr: eux-mêmes
+  definition_en: themselves
+  domain: grammaire
+  examples:
+  - goun: Yiylọ yéde nuyọnẹntọ, yé lẹzun nulunọ,
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:ROM.1.22
+    fr: Se vantant d’être sages, ils sont devenus fous;
+    en: Professing themselves to be wise, they became fools,
+    translation_status: proposed
+  - goun: … bo basi vantẹ na yéde.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.3.7
+  - goun: … bọ yówlẹ ga kòn yéde dopọ hlan kẹ̀ntọ mítọn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.1.10
+  translations:
+    fr: eux-mêmes
+    en: themselves
+attested_forms:
+- form: yéde
+  source: bible-bwl23
+  count: 374
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.3.7
+  - bible-bwl23:GEN.3.8
+  - bible-bwl23:GEN.6.2
+  - bible-bwl23:GEN.11.29
+  - bible-bwl23:GEN.13.11
+  - bible-bwl23:GEN.19.11
+  - bible-bwl23:GEN.21.28
+  - bible-bwl23:GEN.21.29
+  - bible-bwl23:GEN.33.6
+  - bible-bwl23:GEN.33.7
+  confidence: 0.35
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: yéde
+    verses: 349
+    candidates_fr:
+    - se (0.11, 188)
+    - eux (0.09, 66)
+    - mêmes (0.09, 23)
+    candidates_en:
+    - themselves (0.74, 273)
+    - gathered (0.15, 44)
+    - together (0.13, 54)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- bible

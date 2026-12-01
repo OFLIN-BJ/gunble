@@ -1,0 +1,78 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-nukundagbe-001
+headword: nukundagbe
+headword_ascii: nukundagbe
+pos: nom
+senses:
+- id: 1
+  definition_fr: faveur, grâce (litt. « bon œil »)
+  definition_en: favour
+  domain: culture
+  examples:
+  - goun: Nukundagbe eton Mi to na mo
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_405#2.2
+  - goun: Bo yi nukundagbe
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_379#1.7
+  - goun: … Mẹdaho, eyín yẹn mọ nukundagbe to nukun towe mẹ, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.18.3
+  translations:
+    fr: faveur, grâce
+    en: favour
+attested_forms:
+- form: nukundagbe
+  source: ecc-cantiques
+  count: 2
+- form: nukundagbe
+  source: bible-bwl23
+  count: 94
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_405#2.2
+  - ecc-cantiques:goun_379#1.7
+  - bible-bwl23:GEN.18.3
+  - bible-bwl23:GEN.19.19
+  - bible-bwl23:GEN.32.5
+  - bible-bwl23:GEN.33.5
+  - bible-bwl23:GEN.33.8
+  - bible-bwl23:GEN.33.10
+  - bible-bwl23:GEN.33.11
+  - bible-bwl23:GEN.33.15
+  confidence: 0.47
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: nukundagbe
+    verses: 94
+    candidates_fr:
+    - grâce (0.28, 46)
+    - trouvé (0.17, 17)
+    - faveur (0.17, 13)
+    candidates_en:
+    - favour (0.69, 56)
+    - sight (0.15, 31)
+    - grace (0.15, 19)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

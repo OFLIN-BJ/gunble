@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-gblagbla-001
+headword: gblagbla
+headword_ascii: gblagbla
+pos: postposition
+senses:
+- id: 1
+  definition_fr: au milieu de
+  definition_en: in the midst of
+  domain: espace
+  examples:
+  - goun: Ṣigba é gbọn gblagbla yeton mẹ bo sọ yì.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LUK.4.30
+    fr: Mais Jésus, passant au milieu d’eux, s’en alla.
+    en: But he passing through the midst of them went his way,
+    translation_status: proposed
+  - goun: … dè awutuzòn só sọn gblagbla towe mẹ.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.23.25
+  - goun: … ṣie he tin to gblagbla yé tọn mẹ.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.15.31
+  translations:
+    fr: au milieu de
+    en: in the midst of
+attested_forms:
+- form: gblagbla
+  source: bible-bwl23
+  count: 249
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:EXO.23.25
+  - bible-bwl23:EXO.24.16
+  - bible-bwl23:EXO.24.18
+  - bible-bwl23:EXO.26.28
+  - bible-bwl23:EXO.28.32
+  - bible-bwl23:EXO.33.3
+  - bible-bwl23:EXO.33.5
+  - bible-bwl23:EXO.34.9
+  - bible-bwl23:EXO.34.12
+  - bible-bwl23:EXO.36.33
+  confidence: 0.5
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: gblagbla
+    verses: 237
+    candidates_fr:
+    - milieu (0.40, 188)
+    - au (0.09, 155)
+    - feu (0.07, 24)
+    candidates_en:
+    - midst (0.63, 185)
+    - among (0.08, 42)
+    - fire (0.07, 27)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- bible

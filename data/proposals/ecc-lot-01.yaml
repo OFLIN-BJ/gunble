@@ -82,7 +82,7 @@ entries:
   - {hw: "hinhɔn", pos: nom, fr: "lumière", en: "light", sk: [hinhon], d: nature, c: 0.9}
   - {hw: "owhè", pos: nom, d: nature, c: 0.7, f: [whé, owhé, owhè],
      senses: [
-       {fr: "soleil", en: "sun", match: "(?i)\\bo?wh[éè] po (sùn|osun)", bible: [owhè]},
+       {fr: "soleil", en: "sun", match: "(?i)\\bo?wh[éè] po (sùn|osun)", bible: []},
        {fr: "année, an", en: "year", match: "(?i)\\bo?wh[éè] susu", d: temps, bible: [owhè]}],
      q: ["owhè (soleil, année) et owhé (maison) : bien distingués par le ton ?",
          "Bible 1923 : owhè = « ans / années » (score 0.64) ; le sens « soleil » reste à confirmer dans la Bible."]}
@@ -90,7 +90,7 @@ entries:
      q: ["« to 'whé » = dans la maison ?"]}
   - {hw: "osùn", pos: nom, d: nature, c: 0.8, f: [osun, sùn],
      senses: [
-       {fr: "lune", en: "moon", bible: [osùn]},
+       {fr: "lune", en: "moon", bible: []},
        {fr: "mois", en: "month", d: temps, bible: [osùn]}],
      q: ["Bible 1923 : osùn = « mois » (score 0.95). Lune et mois partagent le même mot, comme soleil et année (owhè)."]}
   - {hw: "ohun", pos: nom, fr: "sang", en: "blood", f: [ohùn, hùn], d: corps_humain, c: 0.75,

@@ -1,0 +1,84 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-enewutu-001
+headword: enɛwutu
+headword_ascii: enewutu
+pos: conjonction
+senses:
+- id: 1
+  definition_fr: c'est pourquoi
+  definition_en: therefore
+  domain: grammaire
+  examples:
+  - goun: Enẹwutu wẹ yẹn so wa
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_48#1.5
+  - goun: 'Enẹwutu, hiẹ ogàlotọ È, sè ohó OKLUNỌ tọn:'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EZK.16.35
+    fr: C’est pourquoi, prostituée, écoute la parole de l’Éternel!
+    en: '¶ Wherefore, O harlot, hear the word of the LORD:'
+    translation_status: proposed
+  - goun: Enẹwutu yẹn Vẹ mì, mì yín mẹhodotọ ṣie.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CO.4.16
+    fr: Je vous en conjure donc, soyez mes imitateurs.
+    en: Wherefore I beseech you, be ye followers of me.
+    translation_status: proposed
+  translations:
+    fr: c'est pourquoi
+    en: therefore
+attested_forms:
+- form: enẹwutu
+  source: ecc-cantiques
+  count: 1
+- form: enẹwutu
+  source: bible-bwl23
+  count: 1289
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_48#1.5
+  - bible-bwl23:GEN.2.24
+  - bible-bwl23:GEN.3.23
+  - bible-bwl23:GEN.10.9
+  - bible-bwl23:GEN.11.9
+  - bible-bwl23:GEN.12.12
+  - bible-bwl23:GEN.12.19
+  - bible-bwl23:GEN.16.14
+  - bible-bwl23:GEN.18.12
+  - bible-bwl23:GEN.19.22
+  confidence: 0.5
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: enẹwutu
+    verses: 1268
+    candidates_fr:
+    - pourquoi (0.34, 323)
+    - donc (0.26, 234)
+    - c (0.23, 374)
+    candidates_en:
+    - therefore (0.78, 965)
+    - wherefore (0.22, 175)
+    - now (0.14, 179)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

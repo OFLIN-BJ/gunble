@@ -1,0 +1,78 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-mima-001
+headword: mimá
+headword_ascii: mima
+pos: nom
+senses:
+- id: 1
+  definition_fr: part, portion
+  definition_en: portion, share
+  domain: culture
+  examples:
+  - goun: E ma do mima dé
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_259#4.4
+  - goun: … Okosi lẹ tọn yín mimá to aigba yetọn lẹ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.10.5
+  - goun: … bo sọ nọ ṣinyan mimá azán dopo tọn egbésọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.16.4
+  translations:
+    fr: part, portion
+    en: portion, share
+attested_forms:
+- form: mima
+  source: ecc-cantiques
+  count: 1
+- form: mimá
+  source: bible-bwl23
+  count: 174
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_259#4.4
+  - bible-bwl23:GEN.10.5
+  - bible-bwl23:GEN.14.24
+  - bible-bwl23:GEN.15.10
+  - bible-bwl23:GEN.15.17
+  - bible-bwl23:GEN.43.34
+  - bible-bwl23:GEN.47.22
+  - bible-bwl23:GEN.48.22
+  - bible-bwl23:EXO.16.4
+  - bible-bwl23:EXO.29.26
+  confidence: 0.46
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: mimá
+    verses: 161
+    candidates_fr:
+    - portion (0.27, 27)
+    - part (0.27, 53)
+    - sort (0.15, 20)
+    candidates_en:
+    - portion (0.54, 68)
+    - lot (0.22, 29)
+    - portions (0.16, 14)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

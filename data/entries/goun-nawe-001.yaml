@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-nawe-001
+headword: nawɛ
+headword_ascii: nawe
+pos: adverbe
+senses:
+- id: 1
+  definition_fr: comment ?
+  definition_en: how
+  domain: grammaire
+  examples:
+  - goun: nawẹ devizònwiwà gbigbọ tọn na nọma yín gigonọ hú?
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2CO.3.8
+    fr: combien le ministère de l’esprit ne sera-t-il pas plus glorieux!
+    en: How shall not the ministration of the spirit be rather glorious?
+    translation_status: proposed
+  - goun: … sọ dọmọ, OKLUNỌ JIWHEYẸWHE, nawẹ yẹn na yónẹn do …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.15.8
+  - goun: … yetọn de, é domọ, Nawẹ é yín bọ mì …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.2.18
+  translations:
+    fr: comment ?
+    en: how
+attested_forms:
+- form: nawẹ
+  source: bible-bwl23
+  count: 202
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.15.8
+  - bible-bwl23:GEN.27.20
+  - bible-bwl23:GEN.44.8
+  - bible-bwl23:GEN.44.16
+  - bible-bwl23:GEN.44.34
+  - bible-bwl23:EXO.2.18
+  - bible-bwl23:EXO.6.12
+  - bible-bwl23:EXO.6.30
+  - bible-bwl23:EXO.16.28
+  - bible-bwl23:NUM.13.20
+  confidence: 0.58
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: nawẹ
+    verses: 177
+    candidates_fr:
+    - comment (0.47, 92)
+    - jusques (0.13, 13)
+    - eh (0.11, 11)
+    candidates_en:
+    - how (0.50, 165)
+    - long (0.14, 27)
+    - can (0.09, 17)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- bible

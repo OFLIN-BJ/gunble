@@ -1,0 +1,84 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-adusi-001
+headword: adusi
+headword_ascii: adusi
+pos: nom
+senses:
+- id: 1
+  definition_fr: droite (côté droit)
+  definition_en: right (hand)
+  domain: espace
+  examples:
+  - goun: A dan yi adusi amion blo,
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_429#3.2
+  - goun: Hiẹ dlẹn adusilọ towe tón, Aigba zé yé mì
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.15.12
+    fr: 'Tu as étendu ta droite: La terre les a engloutis.'
+    en: Thou stretchedst out thy right hand, the earth swallowed them.
+    translation_status: proposed
+  - goun: … yẹn ni gò do adusi pawhe kavi do amiyọn.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.24.49
+  translations:
+    fr: droite
+    en: right
+attested_forms:
+- form: adusi
+  source: ecc-cantiques
+  count: 1
+- form: adusi
+  source: bible-bwl23
+  count: 123
+- form: adusilọ
+  source: bible-bwl23
+  count: 96
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_429#3.2
+  - bible-bwl23:GEN.24.49
+  - bible-bwl23:GEN.48.13
+  - bible-bwl23:GEN.48.14
+  - bible-bwl23:GEN.48.17
+  - bible-bwl23:GEN.48.18
+  - bible-bwl23:EXO.14.22
+  - bible-bwl23:EXO.14.29
+  - bible-bwl23:EXO.29.20
+  - bible-bwl23:EXO.29.22
+  confidence: 0.67
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: adusi
+    verses: 104
+    candidates_fr:
+    - droite (0.61, 83)
+    - gauche (0.54, 46)
+    - droit (0.16, 23)
+    candidates_en:
+    - right (0.48, 104)
+    - left (0.23, 50)
+    - tip (0.12, 7)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

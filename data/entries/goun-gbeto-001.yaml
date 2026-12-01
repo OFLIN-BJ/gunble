@@ -1,0 +1,84 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-gbeto-001
+headword: gbɛtɔ
+headword_ascii: gbeto
+pos: nom
+senses:
+- id: 1
+  definition_fr: être humain, personne ; peuple
+  definition_en: person, human being; people
+  domain: vie_quotidienne
+  examples:
+  - goun: Lẹ hlan ovi gbẹto ton lẹ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_17#3.2
+  - goun: E na n'dùdù gbèto lẹ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_46#3.1
+  - goun: Gbèto ma do hunhlon dé
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_16#1.3
+  translations:
+    fr: être humain, personne
+    en: person, human being
+attested_forms:
+- form: gbẹto
+  source: ecc-cantiques
+  count: 14
+- form: gbeto
+  source: ecc-cantiques
+  count: 4
+- form: gbèto
+  source: ecc-cantiques
+  count: 4
+- form: gbẹtọ
+  source: bible-bwl23
+  count: 2484
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_17#3.2
+  - ecc-cantiques:goun_46#3.1
+  - ecc-cantiques:goun_16#1.3
+  - ecc-cantiques:goun_27#1.3
+  - ecc-cantiques:goun_27#2.3
+  - ecc-cantiques:goun_27#3.3
+  - ecc-cantiques:goun_27#4.3
+  - ecc-cantiques:goun_90#3.2
+  - ecc-cantiques:goun_203#1.8
+  - ecc-cantiques:goun_327#1.6
+  confidence: 0.58
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: gbẹtọ
+    verses: 2228
+    candidates_fr:
+    - peuple (0.47, 838)
+    - homme (0.30, 544)
+    - hommes (0.25, 398)
+    candidates_en:
+    - people (0.51, 1059)
+    - man (0.33, 761)
+    - men (0.29, 532)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

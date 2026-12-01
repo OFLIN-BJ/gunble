@@ -1,0 +1,81 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-adokun-001
+headword: adɔkun
+headword_ascii: adokun
+pos: nom
+senses:
+- id: 1
+  definition_fr: richesse
+  definition_en: riches, wealth
+  domain: economie
+  examples:
+  - goun: Eton do na gbè sin-adokun lẹ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_232#3.2
+  - goun: Adokun wiwé lon ton
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_32#2.1
+  - goun: Adọkun mìtọn gble, avọ̀ mìtọn lẹzun dùdù na odó
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JAS.5.2
+    fr: Vos richesses sont pourries, et vos vêtements sont rongés par les teignes.
+    en: Your riches are corrupted, and your garments are motheaten.
+    translation_status: proposed
+  translations:
+    fr: richesse
+    en: riches, wealth
+attested_forms:
+- form: adokun
+  source: ecc-cantiques
+  count: 2
+- form: adọkun
+  source: bible-bwl23
+  count: 118
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_232#3.2
+  - ecc-cantiques:goun_32#2.1
+  - bible-bwl23:GEN.26.14
+  - bible-bwl23:GEN.31.16
+  - bible-bwl23:GEN.34.29
+  - bible-bwl23:GEN.43.23
+  - bible-bwl23:JOS.22.8
+  - bible-bwl23:RUT.2.1
+  - bible-bwl23:1SA.2.32
+  - bible-bwl23:1SA.17.25
+  confidence: 0.59
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: adọkun
+    verses: 113
+    candidates_fr:
+    - richesses (0.48, 40)
+    - richesse (0.43, 30)
+    - biens (0.16, 16)
+    candidates_en:
+    - riches (0.80, 83)
+    - wealth (0.21, 15)
+    - honour (0.12, 15)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

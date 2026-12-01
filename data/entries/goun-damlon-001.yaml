@@ -1,0 +1,81 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-damlon-001
+headword: damlɔn
+headword_ascii: damlon
+pos: verbe
+senses:
+- id: 1
+  definition_fr: se coucher, dormir
+  definition_en: to lie down, to sleep
+  domain: vie_quotidienne
+  examples:
+  - goun: He ko damlon lẹ fon ga
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_330#3.5
+  - goun: E ma so no damlon gba
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_396#1.9
+  - goun: Le asisunọ dẹn, ye omẹ pó samlọngọ́, bo damlọn.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:MAT.25.5
+    fr: Comme l’époux tardait, toutes s’assoupirent et s’endormirent.
+    en: While the bridegroom tarried, they all slumbered and slept.
+    translation_status: proposed
+  translations:
+    fr: se coucher, dormir
+    en: to lie down, to sleep
+attested_forms:
+- form: damlon
+  source: ecc-cantiques
+  count: 2
+- form: damlọn
+  source: bible-bwl23
+  count: 93
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_330#3.5
+  - ecc-cantiques:goun_396#1.9
+  - bible-bwl23:GEN.28.11
+  - bible-bwl23:GEN.41.5
+  - bible-bwl23:GEN.47.30
+  - bible-bwl23:DEU.24.12
+  - bible-bwl23:DEU.24.13
+  - bible-bwl23:DEU.31.16
+  - bible-bwl23:JDG.16.19
+  - bible-bwl23:2SA.7.12
+  confidence: 0.59
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: damlọn
+    verses: 92
+    candidates_fr:
+    - coucha (0.49, 33)
+    - régna (0.24, 27)
+    - enterré (0.24, 14)
+    candidates_en:
+    - slept (0.67, 47)
+    - sleep (0.38, 31)
+    - stead (0.33, 30)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

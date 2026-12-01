@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-sekeli-001
+headword: ṣekɛli
+headword_ascii: sekeli
+pos: nom
+senses:
+- id: 1
+  definition_fr: sicle (monnaie)
+  definition_en: shekel
+  domain: economie
+  examples:
+  - goun: ṣivi sikanọ dopo ṣekẹli dopo tọn, gọ́ na nuyọnwán;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.7.14
+    fr: une coupe d’or de dix sicles, pleine de parfum;
+    en: 'One spoon of ten shekels of gold, full of incense:'
+    translation_status: proposed
+  - goun: '… mi: aigba lọ hò ṣekẹli jijlẹ fowe fataka tọn, …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.23.15
+  - goun: … yísọhana lẹ de, (odá ṣekẹli tọn dopo kẹdẹdi ṣekẹli …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.30.13
+  translations:
+    fr: sicle
+    en: shekel
+attested_forms:
+- form: ṣekẹli
+  source: bible-bwl23
+  count: 81
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.23.15
+  - bible-bwl23:GEN.23.16
+  - bible-bwl23:GEN.24.22
+  - bible-bwl23:EXO.30.13
+  - bible-bwl23:EXO.30.15
+  - bible-bwl23:EXO.30.23
+  - bible-bwl23:EXO.30.24
+  - bible-bwl23:LEV.27.3
+  - bible-bwl23:LEV.27.4
+  - bible-bwl23:LEV.27.5
+  confidence: 0.7
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: ṣekẹli
+    verses: 49
+    candidates_fr:
+    - sicles (0.67, 45)
+    - sicle (0.59, 24)
+    - bassin (0.39, 13)
+    candidates_en:
+    - shekels (0.72, 44)
+    - shekel (0.60, 25)
+    - bowl (0.39, 13)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- bible

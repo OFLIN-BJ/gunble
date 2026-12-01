@@ -1,0 +1,84 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-novisunnu-001
+headword: nɔvisunnu
+headword_ascii: novisunnu
+pos: nom
+senses:
+- id: 1
+  definition_fr: frère
+  definition_en: brother
+  domain: famille
+  examples:
+  - goun: Eté m'na lẹn novisunnu
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_278#2.1
+  - goun: Joẹli nọvisunnu Natani tọn, Mabhali visunnu Hagli tọn;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.11.38
+    fr: Joël, frère de Nathan. Mibchar, fils d’Hagri.
+    en: Joel the brother of Nathan, Mibhar the son of Haggeri,
+    translation_status: proposed
+  - goun: Na nọvisunnu etọn lẹ lọsu ma yí i se.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JHN.7.5
+    fr: Car ses frères non plus ne croyaient pas en lui.
+    en: For neither did his brethren believe in him.
+    translation_status: proposed
+  translations:
+    fr: frère
+    en: brother
+attested_forms:
+- form: novisunnu
+  source: ecc-cantiques
+  count: 1
+- form: nọvisunnu
+  source: bible-bwl23
+  count: 324
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_278#2.1
+  - bible-bwl23:GEN.4.2
+  - bible-bwl23:GEN.4.8
+  - bible-bwl23:GEN.4.9
+  - bible-bwl23:GEN.4.10
+  - bible-bwl23:GEN.4.11
+  - bible-bwl23:GEN.4.21
+  - bible-bwl23:GEN.9.22
+  - bible-bwl23:GEN.10.21
+  - bible-bwl23:GEN.10.25
+  confidence: 0.76
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: nọvisunnu
+    verses: 283
+    candidates_fr:
+    - frère (0.76, 226)
+    - frères (0.11, 43)
+    - jacques (0.09, 14)
+    candidates_en:
+    - brother (0.78, 245)
+    - brethren (0.10, 41)
+    - james (0.09, 14)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

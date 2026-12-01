@@ -1,0 +1,99 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-sensen-001
+headword: ṣɛnṣɛn
+headword_ascii: sensen
+pos: postposition
+senses:
+- id: 1
+  definition_fr: au milieu de, parmi
+  definition_en: among
+  domain: espace
+  examples:
+  - goun: Sẹnsẹn kẹnto po tukla po mẹ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_18#3.1
+  - goun: Zé mi daga kẹnto lẹ ṣẹnṣẹn
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_152#9.3
+  - goun: ṣẹnsẹn kẹnto tukla po mẹ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_121#3.1
+  translations:
+    fr: au milieu de, parmi
+    en: among
+attested_forms:
+- form: sénsén
+  source: ecc-cantiques
+  count: 3
+- form: sẹnsẹn
+  source: ecc-cantiques
+  count: 3
+- form: ṣẹnṣẹn
+  source: ecc-cantiques
+  count: 2
+- form: sensén
+  source: ecc-cantiques
+  count: 1
+- form: sénsèn
+  source: ecc-cantiques
+  count: 1
+- form: sénsẹn
+  source: ecc-cantiques
+  count: 1
+- form: ṣenṣẹn
+  source: ecc-cantiques
+  count: 1
+- form: ṣẹnsẹn
+  source: ecc-cantiques
+  count: 1
+- form: ṣẹnṣẹn
+  source: bible-bwl23
+  count: 1048
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_18#3.1
+  - ecc-cantiques:goun_152#9.3
+  - ecc-cantiques:goun_121#3.1
+  - ecc-cantiques:goun_88#1.2
+  - ecc-cantiques:goun_347#1.4
+  - ecc-cantiques:goun_320#2.2
+  - ecc-cantiques:goun_347#1.6
+  - ecc-cantiques:goun_347#1.9
+  - ecc-cantiques:goun_352#2.2
+  - ecc-cantiques:goun_173#1.1
+  confidence: 0.51
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: ṣẹnṣẹn
+    verses: 964
+    candidates_fr:
+    - milieu (0.35, 288)
+    - parmi (0.34, 253)
+    - entre (0.26, 209)
+    candidates_en:
+    - among (0.61, 554)
+    - between (0.33, 195)
+    - midst (0.17, 113)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

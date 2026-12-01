@@ -1,0 +1,81 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-ovese-001
+headword: ovɛ̀se
+headword_ascii: ovese
+pos: nom
+senses:
+- id: 1
+  definition_fr: expiation
+  definition_en: atonement
+  domain: religion
+  examples:
+  - goun: Hun ovẹsẹ 'lon ton, na dona t'we ni
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_427#3.3
+  - goun: alunkun dopo nado basi ovẹ̀se na mì.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.28.30
+    fr: Vous offrirez un bouc, afin de faire pour vous l’expiation.
+    en: And one kid of the goats, to make an atonement for you.
+    translation_status: proposed
+  - goun: … yè yí do basi ovẹ̀se, nado klandowiwe podọ nado …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.29.33
+  translations:
+    fr: expiation
+    en: atonement
+attested_forms:
+- form: ovẹsẹ
+  source: ecc-cantiques
+  count: 1
+- form: ovẹ̀se
+  source: bible-bwl23
+  count: 87
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_427#3.3
+  - bible-bwl23:EXO.29.33
+  - bible-bwl23:EXO.29.36
+  - bible-bwl23:EXO.29.37
+  - bible-bwl23:EXO.30.10
+  - bible-bwl23:EXO.30.15
+  - bible-bwl23:EXO.30.16
+  - bible-bwl23:EXO.32.30
+  - bible-bwl23:LEV.1.4
+  - bible-bwl23:LEV.4.20
+  confidence: 0.68
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: ovẹ̀se
+    verses: 75
+    candidates_fr:
+    - expiation (0.63, 57)
+    - expiatoire (0.23, 11)
+    - fera (0.20, 31)
+    candidates_en:
+    - atonement (0.92, 67)
+    - forgiven (0.21, 12)
+    - sin (0.13, 30)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

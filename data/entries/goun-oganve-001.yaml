@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-oganve-001
+headword: ogànvɛ̃
+headword_ascii: oganve
+pos: nom
+senses:
+- id: 1
+  definition_fr: airain, bronze
+  definition_en: brass, bronze
+  domain: artisanat
+  examples:
+  - goun: … po fataka po, po ogànvẹ̃ po;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.25.3
+  - goun: … yín sisọakúsìn to núzinzán ogànvẹ̃ tọn de mẹ, é …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.6.28
+  - goun: … é pọ́n hlan odàn ogànvẹ̃ tọn lọ de, é …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.21.9
+  translations:
+    fr: airain, bronze
+    en: brass, bronze
+attested_forms:
+- form: ogànvẹ̃
+  source: bible-bwl23
+  count: 74
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:EXO.25.3
+  - bible-bwl23:EXO.26.11
+  - bible-bwl23:EXO.26.37
+  - bible-bwl23:EXO.27.2
+  - bible-bwl23:EXO.27.3
+  - bible-bwl23:EXO.27.6
+  - bible-bwl23:EXO.27.11
+  - bible-bwl23:EXO.27.17
+  - bible-bwl23:EXO.30.18
+  - bible-bwl23:EXO.31.4
+  confidence: 0.67
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: ogànvẹ̃
+    verses: 68
+    candidates_fr:
+    - airain (0.62, 63)
+    - fer (0.23, 17)
+    - bases (0.21, 12)
+    candidates_en:
+    - brass (0.65, 59)
+    - iron (0.24, 19)
+    - brasen (0.21, 10)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- bible

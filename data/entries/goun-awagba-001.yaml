@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-awagba-001
+headword: awàgbà
+headword_ascii: awagba
+pos: nom
+senses:
+- id: 1
+  definition_fr: coudée (mesure)
+  definition_en: cubit
+  domain: nombres
+  examples:
+  - goun: … awagba fọdekanwèko, gbigblo etọn awàgba kandeao, podọ jiyìyì etọn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.6.15
+  - goun: '… alki akasia tọn de: awàgba awe po odá po …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.25.10
+  - goun: … lọ pé, podọ sọ awàgba awe to nukunmẹ aigba …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.11.31
+  translations:
+    fr: coudée
+    en: cubit
+attested_forms:
+- form: awàgbà
+  source: bible-bwl23
+  count: 171
+- form: awàgba
+  source: bible-bwl23
+  count: 80
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:1KI.6.2
+  - bible-bwl23:1KI.6.3
+  - bible-bwl23:1KI.6.6
+  - bible-bwl23:1KI.6.10
+  - bible-bwl23:1KI.6.16
+  - bible-bwl23:1KI.6.17
+  - bible-bwl23:1KI.6.20
+  - bible-bwl23:1KI.6.23
+  - bible-bwl23:1KI.6.24
+  - bible-bwl23:1KI.6.25
+  confidence: 0.77
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: awàgbà
+    verses: 94
+    candidates_fr:
+    - coudées (0.78, 88)
+    - largeur (0.43, 37)
+    - longueur (0.32, 27)
+    candidates_en:
+    - cubits (0.79, 88)
+    - breadth (0.39, 34)
+    - length (0.30, 25)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- bible

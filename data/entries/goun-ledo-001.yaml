@@ -1,0 +1,78 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-ledo-001
+headword: lédo
+headword_ascii: ledo
+pos: postposition
+senses:
+- id: 1
+  definition_fr: autour de
+  definition_en: around
+  domain: espace
+  examples:
+  - goun: Yi whlẹngan T'we lẹdo mi
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_46#6.2
+  - goun: Yin odo miyon ton lẹdo mi
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_384#3.5
+  - goun: Hànji lẹdo agba T'we
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_59#1.2
+  translations:
+    fr: autour de
+    en: around
+attested_forms:
+- form: lẹdo
+  source: ecc-cantiques
+  count: 8
+- form: lédo
+  source: bible-bwl23
+  count: 270
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_46#6.2
+  - ecc-cantiques:goun_384#3.5
+  - ecc-cantiques:goun_59#1.2
+  - ecc-cantiques:goun_178#4.1
+  - ecc-cantiques:goun_239#1.2
+  - ecc-cantiques:goun_256#4.2
+  - ecc-cantiques:goun_419#2.3
+  - ecc-cantiques:goun_430#1.2
+  - bible-bwl23:GEN.2.11
+  - bible-bwl23:GEN.2.13
+  confidence: 0.53
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: lédo
+    verses: 259
+    candidates_fr:
+    - autour (0.39, 77)
+    - environs (0.10, 13)
+    - entourent (0.09, 12)
+    candidates_en:
+    - round (0.57, 158)
+    - about (0.46, 194)
+    - throughout (0.11, 23)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

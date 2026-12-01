@@ -1,0 +1,81 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-awhanpa-001
+headword: awhànpa
+headword_ascii: awhanpa
+pos: nom
+senses:
+- id: 1
+  definition_fr: armée
+  definition_en: army, host
+  domain: culture
+  examples:
+  - goun: Podo awhànpa 'lon ton lẹ po
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_262#1.4
+  - goun: Okluno awhànpa lẹ ton ylo we
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_273#1.1
+  - goun: Na wa p'awhànpa lon ton lẹpo
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_357#1.6
+  translations:
+    fr: armée
+    en: army, host
+attested_forms:
+- form: awhànpa
+  source: ecc-cantiques
+  count: 10
+- form: awhanpa
+  source: ecc-cantiques
+  count: 1
+- form: awhànpa
+  source: bible-bwl23
+  count: 475
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_262#1.4
+  - ecc-cantiques:goun_273#1.1
+  - ecc-cantiques:goun_357#1.6
+  - ecc-cantiques:goun_32#1.1
+  - ecc-cantiques:goun_97#1.1
+  - ecc-cantiques:goun_178#3.1
+  - ecc-cantiques:goun_184#3.2
+  - ecc-cantiques:goun_262#1.2
+  - ecc-cantiques:goun_378#1.4
+  - ecc-cantiques:goun_387#6.1
+  confidence: 0.74
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: awhànpa
+    verses: 446
+    candidates_fr:
+    - armées (0.73, 250)
+    - armée (0.40, 129)
+    - parle (0.17, 84)
+    candidates_en:
+    - hosts (0.75, 271)
+    - host (0.44, 137)
+    - saith (0.17, 138)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

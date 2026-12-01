@@ -1,0 +1,81 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-zungbo-001
+headword: zùngbo
+headword_ascii: zungbo
+pos: nom
+senses:
+- id: 1
+  definition_fr: désert, brousse
+  definition_en: wilderness
+  domain: nature
+  examples:
+  - goun: Hi'wè do Mose to zungbo mẹ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_88#4.3
+  - goun: Zungbo daho mẹ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_351#1.4
+  - goun: To zùngbo mẹ, Bẹti-alabahi, Middini, po Sikakahi po;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOS.15.61
+    fr: 'Dans le désert: Beth-Araba, Middin, Secaca,'
+    en: In the wilderness, Beth-arabah, Middin, and Secacah,
+    translation_status: proposed
+  translations:
+    fr: désert, brousse
+    en: wilderness
+attested_forms:
+- form: zungbo
+  source: ecc-cantiques
+  count: 2
+- form: zùngbo
+  source: bible-bwl23
+  count: 276
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_88#4.3
+  - ecc-cantiques:goun_351#1.4
+  - bible-bwl23:GEN.16.7
+  - bible-bwl23:GEN.21.21
+  - bible-bwl23:GEN.24.62
+  - bible-bwl23:GEN.36.24
+  - bible-bwl23:EXO.3.1
+  - bible-bwl23:EXO.3.18
+  - bible-bwl23:EXO.4.27
+  - bible-bwl23:EXO.5.1
+  confidence: 0.77
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: zùngbo
+    verses: 264
+    candidates_fr:
+    - désert (0.79, 221)
+    - sinaï (0.10, 14)
+    - chemin (0.09, 21)
+    candidates_en:
+    - wilderness (0.85, 237)
+    - desert (0.18, 27)
+    - sinai (0.08, 12)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

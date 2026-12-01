@@ -1,0 +1,78 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-noviyonnu-001
+headword: nɔviyɔnnu
+headword_ascii: noviyonnu
+pos: nom
+senses:
+- id: 1
+  definition_fr: sœur
+  definition_en: sister
+  domain: famille
+  examples:
+  - goun: Eté m'na lẹn noviyonnu
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_278#2.2
+  - goun: '… po mẹ tọn lẹpo: nọviyọnnu Tubali-Kaini tọn wẹ Naama.'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.4.22
+  - goun: Nọviyọnnu etọn site to aganu, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.2.4
+  translations:
+    fr: sœur
+    en: sister
+attested_forms:
+- form: noviyonnu
+  source: ecc-cantiques
+  count: 1
+- form: nọviyọnnu
+  source: bible-bwl23
+  count: 104
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_278#2.2
+  - bible-bwl23:GEN.4.22
+  - bible-bwl23:GEN.12.13
+  - bible-bwl23:GEN.12.19
+  - bible-bwl23:GEN.20.5
+  - bible-bwl23:GEN.20.12
+  - bible-bwl23:GEN.24.30
+  - bible-bwl23:GEN.25.20
+  - bible-bwl23:GEN.26.7
+  - bible-bwl23:GEN.26.9
+  confidence: 0.8
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: nọviyọnnu
+    verses: 97
+    candidates_fr:
+    - sœur (0.84, 86)
+    - sœurs (0.19, 11)
+    - tamar (0.14, 8)
+    candidates_en:
+    - sister (0.85, 87)
+    - sisters (0.19, 11)
+    - tamar (0.13, 8)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

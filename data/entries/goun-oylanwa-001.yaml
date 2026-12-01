@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-oylanwa-001
+headword: oylanwà
+headword_ascii: oylanwa
+pos: nom
+senses:
+- id: 1
+  definition_fr: iniquité, mauvaise action
+  definition_en: iniquity
+  domain: religion
+  examples:
+  - goun: … lo, yẹn vè we, oylanwà mẹmẹsunnu towe lẹ tọn, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.50.17
+  - goun: … Aalọn nasọ nọ zé oylanwà onú wiwe lẹ lọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.28.38
+  - goun: … tọn ji, bo yigbè oylanwà ovi Islaeli tọn tọn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.16.21
+  translations:
+    fr: iniquité, mauvaise action
+    en: iniquity
+attested_forms:
+- form: oylanwà
+  source: bible-bwl23
+  count: 166
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.50.17
+  - bible-bwl23:EXO.28.38
+  - bible-bwl23:EXO.28.43
+  - bible-bwl23:LEV.16.21
+  - bible-bwl23:LEV.16.22
+  - bible-bwl23:LEV.17.16
+  - bible-bwl23:LEV.18.25
+  - bible-bwl23:LEV.19.8
+  - bible-bwl23:NUM.14.18
+  - bible-bwl23:NUM.14.19
+  confidence: 0.61
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: oylanwà
+    verses: 155
+    candidates_fr:
+    - iniquité (0.51, 81)
+    - iniquités (0.35, 38)
+    - mourra (0.12, 12)
+    candidates_en:
+    - iniquity (0.58, 121)
+    - iniquities (0.25, 26)
+    - sins (0.11, 18)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- bible

@@ -50,6 +50,18 @@ python scripts/build_proposed_entries.py data/proposals/ecc-lot-01.yaml --update
 python scripts/validate_entries.py
 ```
 
+Pour un lot récolté dans la Bible (texte local dans `../bible`, voir `data/corpus/bible-bwl23/README.md`) :
+
+```bash
+python scripts/align_bible.py                                         # lexique aligné gun / français / anglais
+python scripts/harvest_bible.py --lot bible-lot-02                    # brouillon + relecture (bible-lot-02-relecture.yaml)
+python scripts/align_bible.py --lot data/proposals/bible-lot-02.yaml  # preuves par sens
+python scripts/build_proposed_entries.py data/proposals/bible-lot-02.yaml
+```
+
+Les exemples bibliques sont de **courts extraits** : un verset de 9 mots au plus (avec la Louis Segond et la King James,
+du domaine public), ou une fenêtre de quelques mots autour du mot, toujours avec sa référence.
+
 - `data/proposals/` : les hypothèses, en format compact (sens, catégorie, confiance, questions).
 - Les entrées générées ne touchent jamais une entrée humaine (statut autre que `proposed`).
 - **Vous corrigez une entrée proposée ? Passez son statut à `draft` ou `review`**, sinon `--update` l'écrasera.
@@ -90,6 +102,7 @@ Projet initié et mené par **Jules TODJINOU** — julestodjinou1@gmail.com
 |---|---|---|
 | **GunbleTokenizer** | `scripts/extract_ecc_corpus.py` | Extrait des cantiques un corpus attesté (vers, formes, fréquences, concordance) |
 | **GunbleAligner** | `scripts/align_bible.py` | Aligne la Bible gun avec le français et l'anglais, et vérifie les propositions |
+| **GunbleHarvester** | `scripts/harvest_bible.py` | Récolte dans la Bible alignée les mots absents du dictionnaire et prépare un brouillon de lot |
 | **GunbleGenerator** | `scripts/build_proposed_entries.py` | Génère les entrées `proposed` à partir des lots d'hypothèses et des preuves |
 
 Chaque entrée proposée indique l'outil qui l'a produite (`provenance.generator`) et l'assistant

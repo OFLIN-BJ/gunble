@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-aganu-001
+headword: aganu
+headword_ascii: aganu
+pos: adverbe
+senses:
+- id: 1
+  definition_fr: au loin, de loin
+  definition_en: afar
+  domain: espace
+  examples:
+  - goun: … sinai pànnukọn ẹn to aganu bobo, e sò ogá …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.21.16
+  - goun: Nọviyọnnu etọn site to aganu, nado pọ́n onú he …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.2.4
+  - goun: … gbéjizọnlin de mẹ to aganu boboe, gãnṣo é na …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.9.10
+  translations:
+    fr: au loin, de loin
+    en: afar
+attested_forms:
+- form: aganu
+  source: bible-bwl23
+  count: 85
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.21.16
+  - bible-bwl23:GEN.22.4
+  - bible-bwl23:GEN.37.18
+  - bible-bwl23:EXO.2.4
+  - bible-bwl23:EXO.20.18
+  - bible-bwl23:EXO.20.21
+  - bible-bwl23:EXO.24.1
+  - bible-bwl23:NUM.9.10
+  - bible-bwl23:DEU.28.49
+  - bible-bwl23:JOS.3.16
+  confidence: 0.47
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: aganu
+    verses: 84
+    candidates_fr:
+    - loin (0.28, 40)
+    - éloignés (0.14, 7)
+    - lointaine (0.14, 6)
+    candidates_en:
+    - afar (0.67, 45)
+    - far (0.25, 31)
+    - off (0.21, 59)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- bible

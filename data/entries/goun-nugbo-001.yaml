@@ -1,0 +1,81 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-nugbo-001
+headword: nugbo
+headword_ascii: nugbo
+pos: nom
+senses:
+- id: 1
+  definition_fr: vérité
+  definition_en: truth
+  domain: communication
+  examples:
+  - goun: Yonẹn, yẹn so yonẹn nugbo do
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_279#2.1
+  - goun: Jesu dopo wẹ-Ahol' ogbẹ nugbo
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_415#3.5
+  - goun: M'wàzon nugbo lo, halleluyah
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_20#3.10
+  translations:
+    fr: vérité
+    en: truth
+attested_forms:
+- form: nugbo
+  source: ecc-cantiques
+  count: 13
+- form: nügbo
+  source: ecc-cantiques
+  count: 1
+- form: nugbo
+  source: bible-bwl23
+  count: 796
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_279#2.1
+  - ecc-cantiques:goun_415#3.5
+  - ecc-cantiques:goun_20#3.10
+  - ecc-cantiques:goun_88#7.2
+  - ecc-cantiques:goun_90#2.4
+  - ecc-cantiques:goun_248#2.4
+  - ecc-cantiques:goun_299#2.1
+  - ecc-cantiques:goun_300#3.3
+  - ecc-cantiques:goun_313#2.1
+  - ecc-cantiques:goun_313#2.5
+  confidence: 0.58
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: nugbo
+    verses: 732
+    candidates_fr:
+    - vérité (0.47, 200)
+    - dis (0.16, 91)
+    - fidélité (0.13, 47)
+    candidates_en:
+    - truth (0.44, 210)
+    - yea (0.27, 140)
+    - verily (0.23, 95)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

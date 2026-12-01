@@ -1,0 +1,78 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-medagun-001
+headword: mɛdagun
+headword_ascii: medagun
+pos: nom
+senses:
+- id: 1
+  definition_fr: messager
+  definition_en: messenger
+  domain: communication
+  examples:
+  - goun: Do Mẹdagun awhàngbato
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_58#1.7
+  - goun: Yé sọ do mẹdagun de hlan Josefu, dọmọ, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.50.16
+  - goun: Moṣe sọ do mẹdagun lẹ hlan Kadẹsi mẹ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.20.14
+  translations:
+    fr: messager
+    en: messenger
+attested_forms:
+- form: mẹdagun
+  source: ecc-cantiques
+  count: 1
+- form: mẹdagun
+  source: bible-bwl23
+  count: 117
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_58#1.7
+  - bible-bwl23:GEN.50.16
+  - bible-bwl23:NUM.20.14
+  - bible-bwl23:NUM.22.5
+  - bible-bwl23:NUM.24.12
+  - bible-bwl23:DEU.2.26
+  - bible-bwl23:JOS.6.17
+  - bible-bwl23:JOS.6.25
+  - bible-bwl23:JOS.7.22
+  - bible-bwl23:JOS.9.4
+  confidence: 0.69
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: mẹdagun
+    verses: 113
+    candidates_fr:
+    - messagers (0.65, 58)
+    - messager (0.26, 17)
+    - envoya (0.22, 37)
+    candidates_en:
+    - messengers (0.72, 65)
+    - messenger (0.32, 23)
+    - sent (0.16, 60)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

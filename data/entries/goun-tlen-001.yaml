@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-tlen-001
+headword: tlɛn
+headword_ascii: tlen
+pos: verbe
+senses:
+- id: 1
+  definition_fr: déchirer
+  definition_en: to tear
+  domain: artisanat
+  examples:
+  - goun: Ehe okanlin lẹ hẹn tlẹn yẹn ma hẹn ẹn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.31.39
+  - goun: … é ma na do tlẹn.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.28.32
+  - goun: é bo nasọ tlẹn ẹn gbọn awàfún etọn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.1.17
+  translations:
+    fr: déchirer
+    en: to tear
+attested_forms:
+- form: tlẹn
+  source: bible-bwl23
+  count: 89
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.31.39
+  - bible-bwl23:GEN.37.29
+  - bible-bwl23:GEN.37.33
+  - bible-bwl23:GEN.37.34
+  - bible-bwl23:GEN.44.28
+  - bible-bwl23:EXO.28.32
+  - bible-bwl23:LEV.1.17
+  - bible-bwl23:LEV.10.6
+  - bible-bwl23:LEV.13.56
+  - bible-bwl23:LEV.21.10
+  confidence: 0.59
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: tlẹn
+    verses: 85
+    candidates_fr:
+    - déchira (0.49, 27)
+    - vêtements (0.21, 31)
+    - déchiré (0.21, 10)
+    candidates_en:
+    - rent (0.62, 46)
+    - clothes (0.31, 28)
+    - rend (0.25, 13)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- bible

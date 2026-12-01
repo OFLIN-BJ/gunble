@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-kunnudeto-001
+headword: kunnudetɔ
+headword_ascii: kunnudeto
+pos: nom
+senses:
+- id: 1
+  definition_fr: témoin
+  definition_en: witness
+  domain: culture
+  examples:
+  - goun: Mìwlẹ wẹ kunnudetọ onu helẹ tọn.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LUK.24.48
+    fr: Vous êtes témoins de ces choses.
+    en: And ye are witnesses of these things.
+    translation_status: proposed
+  - goun: … dọmọ, Okiti he we kunnudetọ to yẹn po hiẹ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.31.48
+  - goun: … tọn te, ewọ yínyín kunnudetọ de, eyín ewọ mọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.5.1
+  translations:
+    fr: témoin
+    en: witness
+attested_forms:
+- form: kunnudetọ
+  source: bible-bwl23
+  count: 92
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.31.48
+  - bible-bwl23:GEN.31.50
+  - bible-bwl23:GEN.31.52
+  - bible-bwl23:LEV.5.1
+  - bible-bwl23:NUM.35.30
+  - bible-bwl23:DEU.17.6
+  - bible-bwl23:DEU.17.7
+  - bible-bwl23:DEU.19.15
+  - bible-bwl23:DEU.19.16
+  - bible-bwl23:DEU.19.18
+  confidence: 0.67
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: kunnudetọ
+    verses: 83
+    candidates_fr:
+    - témoins (0.62, 39)
+    - témoin (0.53, 34)
+    - faux (0.19, 12)
+    candidates_en:
+    - witnesses (0.62, 40)
+    - witness (0.38, 38)
+    - false (0.20, 14)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- bible

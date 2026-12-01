@@ -1,0 +1,81 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-kento-001
+headword: kɛ̀ntɔ
+headword_ascii: kento
+pos: nom
+senses:
+- id: 1
+  definition_fr: ennemi
+  definition_en: enemy
+  domain: culture
+  examples:
+  - goun: Sẹnsẹn kẹnto po tukla po mẹ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_18#3.1
+  - goun: N'adogbo mi nado pannukon kẹnto
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_90#3.3
+  - goun: Zé mi daga kẹnto lẹ ṣẹnṣẹn
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_152#9.3
+  translations:
+    fr: ennemi
+    en: enemy
+attested_forms:
+- form: kẹnto
+  source: ecc-cantiques
+  count: 13
+- form: kento
+  source: ecc-cantiques
+  count: 3
+- form: kẹ̀ntọ
+  source: bible-bwl23
+  count: 261
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_18#3.1
+  - ecc-cantiques:goun_90#3.3
+  - ecc-cantiques:goun_152#9.3
+  - ecc-cantiques:goun_121#3.1
+  - ecc-cantiques:goun_157#4.8
+  - ecc-cantiques:goun_158#1.3
+  - ecc-cantiques:goun_205#1.3
+  - ecc-cantiques:goun_265#7.2
+  - ecc-cantiques:goun_327#3.5
+  - ecc-cantiques:goun_330#1.1
+  confidence: 0.67
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: kẹ̀ntọ
+    verses: 247
+    candidates_fr:
+    - ennemis (0.61, 128)
+    - ennemi (0.36, 55)
+    - adversaires (0.08, 9)
+    candidates_en:
+    - enemies (0.66, 168)
+    - enemy (0.40, 71)
+    - mine (0.13, 55)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

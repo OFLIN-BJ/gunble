@@ -1,0 +1,78 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-oven-001
+headword: ovɛ̃n
+headword_ascii: oven
+pos: nom
+senses:
+- id: 1
+  definition_fr: vin
+  definition_en: wine
+  domain: alimentation
+  examples:
+  - goun: Asi towe na tayi di ovẹn
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_256#3.3
+  - goun: ewọ sọ nù sọn ovẹ̃n lọ mẹ, bo sọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.9.21
+  - goun: … flusọ; po madẹnẹtọ hinni ovẹ̃n tọn de po na …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.29.40
+  translations:
+    fr: vin
+    en: wine
+attested_forms:
+- form: ovẹn
+  source: ecc-cantiques
+  count: 1
+- form: ovẹ̃n
+  source: bible-bwl23
+  count: 228
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_256#3.3
+  - bible-bwl23:GEN.9.21
+  - bible-bwl23:GEN.9.24
+  - bible-bwl23:GEN.14.18
+  - bible-bwl23:GEN.19.32
+  - bible-bwl23:GEN.19.33
+  - bible-bwl23:GEN.19.34
+  - bible-bwl23:GEN.19.35
+  - bible-bwl23:GEN.27.25
+  - bible-bwl23:GEN.27.28
+  confidence: 0.74
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: ovẹ̃n
+    verses: 210
+    candidates_fr:
+    - vin (0.74, 135)
+    - moût (0.21, 24)
+    - huile (0.16, 31)
+    candidates_en:
+    - wine (0.78, 162)
+    - drink (0.23, 61)
+    - vine (0.20, 27)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

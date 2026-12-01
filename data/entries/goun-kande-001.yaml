@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-kande-001
+headword: kande
+headword_ascii: kande
+pos: numéral
+senses:
+- id: 1
+  definition_fr: quarante
+  definition_en: forty
+  domain: nombres
+  examples:
+  - goun: Yé he nùalẹ he lẹ hú gbẹtọ kande.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:ACT.23.13
+    fr: Ceux qui formèrent ce complot étaient plus de quarante,
+    en: And they were more than forty which had made this conspiracy.
+    translation_status: proposed
+  - goun: … aigba ji, to okle kande po ozán kande po; …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.7.4
+  - goun: … mana lọ hò owhè kande, kaka ye do wa …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.16.35
+  translations:
+    fr: quarante
+    en: forty
+attested_forms:
+- form: kande
+  source: bible-bwl23
+  count: 99
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.7.4
+  - bible-bwl23:GEN.7.12
+  - bible-bwl23:GEN.7.17
+  - bible-bwl23:GEN.18.29
+  - bible-bwl23:GEN.25.20
+  - bible-bwl23:GEN.26.34
+  - bible-bwl23:GEN.32.15
+  - bible-bwl23:GEN.50.3
+  - bible-bwl23:EXO.16.35
+  - bible-bwl23:EXO.24.18
+  confidence: 0.72
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: kande
+    verses: 86
+    candidates_fr:
+    - quarante (0.70, 81)
+    - nuits (0.21, 11)
+    - ans (0.16, 34)
+    candidates_en:
+    - forty (0.71, 81)
+    - nights (0.22, 11)
+    - years (0.16, 42)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- bible

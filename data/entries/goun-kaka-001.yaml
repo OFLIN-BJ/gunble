@@ -1,0 +1,78 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-kaka-001
+headword: kaka
+headword_ascii: kaka
+pos: préposition
+senses:
+- id: 1
+  definition_fr: jusqu'à
+  definition_en: until
+  domain: temps
+  examples:
+  - goun: Kaka huhlon lo na do wâ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_343#1.4
+  - goun: Oyin Wiwe t'we kaka doyi
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_344#3.4
+  - goun: Kaka Yẹn na lẹgo wa
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_238#1.4
+  translations:
+    fr: jusqu'à
+    en: until
+attested_forms:
+- form: kaka
+  source: ecc-cantiques
+  count: 22
+- form: kaka
+  source: bible-bwl23
+  count: 565
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_343#1.4
+  - ecc-cantiques:goun_344#3.4
+  - ecc-cantiques:goun_238#1.4
+  - ecc-cantiques:goun_187#1.4
+  - ecc-cantiques:goun_237#1.4
+  - ecc-cantiques:goun_283#2.2
+  - ecc-cantiques:goun_283#2.5
+  - ecc-cantiques:goun_305#3.3
+  - ecc-cantiques:goun_310#2.5
+  - ecc-cantiques:goun_312#3.3
+  confidence: 0.35
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: kaka
+    verses: 531
+    candidates_fr:
+    - jusqu (0.48, 367)
+    - ce (0.12, 260)
+    - ait (0.09, 28)
+    candidates_en:
+    - until (0.58, 251)
+    - till (0.40, 138)
+    - day (0.07, 77)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-dopodopo-001
+headword: dopodopo
+headword_ascii: dopodopo
+pos: déterminant
+senses:
+- id: 1
+  definition_fr: chaque, chacun
+  definition_en: each, every
+  domain: grammaire
+  examples:
+  - goun: Na omẹ dopodopo wẹ na hẹn agbàn ede ton.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GAL.6.5
+    fr: car chacun portera son propre fardeau.
+    en: For every man shall bear his own burden.
+    translation_status: proposed
+  - goun: … lọ ylọ nútegbè lẹ dopodopo, enẹ wẹ oyín he …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.2.19
+  - goun: … he wá Egipti; omẹ dopodopo po whédo etọn po …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.1.1
+  translations:
+    fr: chaque, chacun
+    en: each, every
+attested_forms:
+- form: dopodopo
+  source: bible-bwl23
+  count: 690
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.2.19
+  - bible-bwl23:GEN.6.19
+  - bible-bwl23:GEN.9.5
+  - bible-bwl23:GEN.9.10
+  - bible-bwl23:GEN.9.15
+  - bible-bwl23:GEN.9.16
+  - bible-bwl23:GEN.10.5
+  - bible-bwl23:GEN.17.10
+  - bible-bwl23:GEN.17.23
+  - bible-bwl23:GEN.32.16
+  confidence: 0.41
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: dopodopo
+    verses: 610
+    candidates_fr:
+    - chacun (0.60, 275)
+    - chaque (0.19, 76)
+    - selon (0.11, 69)
+    candidates_en:
+    - every (0.62, 518)
+    - one (0.21, 245)
+    - man (0.17, 262)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- bible

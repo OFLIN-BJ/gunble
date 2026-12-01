@@ -1,0 +1,78 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-oyonen-001
+headword: oyɔnɛn
+headword_ascii: oyonen
+pos: nom
+senses:
+- id: 1
+  definition_fr: connaissance
+  definition_en: knowledge
+  domain: culture
+  examples:
+  - goun: Na oyonẹn Whlẹngân ton ko jẹte
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_282#3.3
+  - goun: … wuntùntùn mẹ, podọ to oyọnẹn mẹ, podọ to hunkọhunkọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.31.3
+  - goun: … didọ, Bo sọ yón oyọnẹn Gigogán lọ tọn, He …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.24.16
+  translations:
+    fr: connaissance
+    en: knowledge
+attested_forms:
+- form: oyonẹn
+  source: ecc-cantiques
+  count: 1
+- form: oyọnẹn
+  source: bible-bwl23
+  count: 81
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_282#3.3
+  - bible-bwl23:EXO.31.3
+  - bible-bwl23:EXO.35.31
+  - bible-bwl23:NUM.24.16
+  - bible-bwl23:DEU.1.39
+  - bible-bwl23:RUT.2.10
+  - bible-bwl23:RUT.2.19
+  - bible-bwl23:1SA.2.3
+  - bible-bwl23:1SA.23.23
+  - bible-bwl23:1KI.9.27
+  confidence: 0.6
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: oyọnẹn
+    verses: 80
+    candidates_fr:
+    - connaissance (0.50, 38)
+    - science (0.15, 10)
+    - intelligence (0.12, 13)
+    candidates_en:
+    - knowledge (0.59, 73)
+    - wisdom (0.09, 13)
+    - acknowledging (0.07, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

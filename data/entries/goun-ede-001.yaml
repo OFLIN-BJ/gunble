@@ -1,0 +1,81 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-ede-001
+headword: ede
+headword_ascii: ede
+pos: pronom
+senses:
+- id: 1
+  definition_fr: soi-même (réfléchi)
+  definition_en: himself, oneself
+  domain: grammaire
+  examples:
+  - goun: Susu wẹ eyin to-Ede
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_185#3.2
+  - goun: Na omẹ dopodopo wẹ na hẹn agbàn ede ton.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GAL.6.5
+    fr: car chacun portera son propre fardeau.
+    en: For every man shall bear his own burden.
+    translation_status: proposed
+  - goun: … titi mẹ, to bosiọ ede tọn mẹ; bo sọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.5.3
+  translations:
+    fr: soi-même
+    en: himself, oneself
+attested_forms:
+- form: ede
+  source: ecc-cantiques
+  count: 1
+- form: ede
+  source: bible-bwl23
+  count: 607
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_185#3.2
+  - bible-bwl23:GEN.5.3
+  - bible-bwl23:GEN.8.9
+  - bible-bwl23:GEN.9.21
+  - bible-bwl23:GEN.13.11
+  - bible-bwl23:GEN.14.15
+  - bible-bwl23:GEN.18.2
+  - bible-bwl23:GEN.18.12
+  - bible-bwl23:GEN.19.1
+  - bible-bwl23:GEN.19.6
+  confidence: 0.68
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: ede
+    verses: 567
+    candidates_fr:
+    - même (0.13, 100)
+    - se (0.12, 218)
+    - lui (0.10, 193)
+    candidates_en:
+    - himself (0.64, 341)
+    - own (0.12, 66)
+    - herself (0.11, 33)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

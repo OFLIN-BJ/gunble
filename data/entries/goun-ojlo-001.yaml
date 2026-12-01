@@ -1,0 +1,78 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-ojlo-001
+headword: ojlo
+headword_ascii: ojlo
+pos: nom
+senses:
+- id: 1
+  definition_fr: désir, volonté
+  definition_en: desire, will
+  domain: culture
+  examples:
+  - goun: N'na wà ojlo Oto ton
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_277#2.1
+  - goun: Ojlo agbasa ton sọ su
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_8#3.7
+  - goun: Wà ojlo Towe t'egbe,
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_176#1.6
+  translations:
+    fr: désir, volonté
+    en: desire, will
+attested_forms:
+- form: ojlo
+  source: ecc-cantiques
+  count: 6
+- form: ojlo
+  source: bible-bwl23
+  count: 199
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_277#2.1
+  - ecc-cantiques:goun_8#3.7
+  - ecc-cantiques:goun_176#1.6
+  - ecc-cantiques:goun_113#1.2
+  - ecc-cantiques:goun_113#1.4
+  - ecc-cantiques:goun_277#2.2
+  - bible-bwl23:GEN.2.16
+  - bible-bwl23:GEN.4.7
+  - bible-bwl23:GEN.49.6
+  - bible-bwl23:NUM.29.39
+  confidence: 0.58
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: ojlo
+    verses: 192
+    candidates_fr:
+    - volonté (0.47, 65)
+    - désir (0.12, 13)
+    - désirs (0.10, 10)
+    candidates_en:
+    - desire (0.30, 45)
+    - willingly (0.14, 15)
+    - pleasure (0.09, 11)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

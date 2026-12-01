@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-aslo-001
+headword: aslɔ
+headword_ascii: aslo
+pos: nom
+senses:
+- id: 1
+  definition_fr: nuée, nuage
+  definition_en: cloud
+  domain: meteo
+  examples:
+  - goun: … yí aidowhẹ̀do ṣie do aslọ mẹ, é nasọ yín …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.9.13
+  - goun: … to okle to dòtin aslọ tọn de mẹ, nado …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.13.21
+  - goun: … OKLUNỌ lọ nukọn, na aslọ nuyónwán lọ tọn nido …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.16.13
+  translations:
+    fr: nuée, nuage
+    en: cloud
+attested_forms:
+- form: aslọ
+  source: bible-bwl23
+  count: 153
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.9.13
+  - bible-bwl23:GEN.9.14
+  - bible-bwl23:GEN.9.16
+  - bible-bwl23:EXO.13.21
+  - bible-bwl23:EXO.13.22
+  - bible-bwl23:EXO.14.19
+  - bible-bwl23:EXO.14.20
+  - bible-bwl23:EXO.14.24
+  - bible-bwl23:EXO.16.10
+  - bible-bwl23:EXO.19.9
+  confidence: 0.71
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: aslọ
+    verses: 140
+    candidates_fr:
+    - nuée (0.69, 70)
+    - nuées (0.28, 21)
+    - nuages (0.20, 15)
+    candidates_en:
+    - cloud (0.75, 88)
+    - clouds (0.44, 42)
+    - thick (0.19, 17)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- bible

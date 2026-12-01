@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-gbeta-001
+headword: gbeta
+headword_ascii: gbeta
+pos: nom
+senses:
+- id: 1
+  definition_fr: village
+  definition_en: village
+  domain: habitat
+  examples:
+  - goun: … lẹ, tòdaho lẹ po gbeta etọn lẹ po.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOS.13.23
+  - goun: … nọnọ̀ Hẹsíboni mẹ po gbeta etọn lẹ po, podọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JDG.11.26
+  - goun: … lẹ dali sọn ahọvi gbeta tọn lẹ mẹ. Whenẹnu …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1KI.20.14
+  translations:
+    fr: village
+    en: village
+attested_forms:
+- form: gbeta
+  source: bible-bwl23
+  count: 74
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:JOS.13.23
+  - bible-bwl23:JOS.13.28
+  - bible-bwl23:JOS.15.32
+  - bible-bwl23:JOS.15.36
+  - bible-bwl23:JOS.15.41
+  - bible-bwl23:JOS.15.44
+  - bible-bwl23:JOS.15.45
+  - bible-bwl23:JOS.15.46
+  - bible-bwl23:JOS.15.47
+  - bible-bwl23:JOS.15.51
+  confidence: 0.74
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: gbeta
+    verses: 71
+    candidates_fr:
+    - villages (0.73, 47)
+    - village (0.21, 9)
+    - villes (0.15, 38)
+    candidates_en:
+    - villages (0.68, 47)
+    - village (0.22, 9)
+    - cities (0.15, 34)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- bible

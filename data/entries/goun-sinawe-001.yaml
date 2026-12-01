@@ -1,0 +1,81 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-sinawe-001
+headword: ṣinawe
+headword_ascii: sinawe
+pos: numéral
+senses:
+- id: 1
+  definition_fr: sept
+  definition_en: seven
+  domain: nombres
+  examples:
+  - goun: Ton son 'lon sinawe mẹ wa
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_95#1.2
+  - goun: Sunwhlẹvu sinawe wẹ ton to oji aga
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_420#1.3
+  - goun: P'aigba sinawe lẹpo
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_46#2.2
+  translations:
+    fr: sept
+    en: seven
+attested_forms:
+- form: sinawe
+  source: ecc-cantiques
+  count: 6
+- form: ṣinawe
+  source: ecc-cantiques
+  count: 1
+- form: ṣinawe
+  source: bible-bwl23
+  count: 383
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_95#1.2
+  - ecc-cantiques:goun_420#1.3
+  - ecc-cantiques:goun_46#2.2
+  - ecc-cantiques:goun_95#1.4
+  - ecc-cantiques:goun_169#1.1
+  - ecc-cantiques:goun_169#1.3
+  - ecc-cantiques:goun_420#1.7
+  - bible-bwl23:GEN.4.15
+  - bible-bwl23:GEN.4.24
+  - bible-bwl23:GEN.7.4
+  confidence: 0.82
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: ṣinawe
+    verses: 320
+    candidates_fr:
+    - sept (0.87, 302)
+    - jours (0.21, 90)
+    - pendant (0.17, 64)
+    candidates_en:
+    - seven (0.88, 313)
+    - days (0.17, 93)
+    - times (0.14, 33)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

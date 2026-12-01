@@ -1,0 +1,78 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-atin-001
+headword: atin
+headword_ascii: atin
+pos: nom
+senses:
+- id: 1
+  definition_fr: arbre, bois
+  definition_en: tree, wood
+  domain: plantes
+  examples:
+  - goun: T'opa Kluno ton mẹ atin
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_320#3.1
+  - goun: Di-ama fiflẹ son atin ji
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_367#1.2
+  - goun: T'atin vlẹko ton ji
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_107#5.2
+  translations:
+    fr: arbre, bois
+    en: tree, wood
+attested_forms:
+- form: atin
+  source: ecc-cantiques
+  count: 7
+- form: atin
+  source: bible-bwl23
+  count: 414
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_320#3.1
+  - ecc-cantiques:goun_367#1.2
+  - ecc-cantiques:goun_107#5.2
+  - ecc-cantiques:goun_256#4.2
+  - ecc-cantiques:goun_271#1.5
+  - ecc-cantiques:goun_374#1.5
+  - ecc-cantiques:goun_421#1.8
+  - bible-bwl23:GEN.1.11
+  - bible-bwl23:GEN.1.12
+  - bible-bwl23:GEN.1.29
+  confidence: 0.55
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: atin
+    verses: 347
+    candidates_fr:
+    - bois (0.42, 111)
+    - arbres (0.38, 78)
+    - arbre (0.31, 61)
+    candidates_en:
+    - tree (0.50, 130)
+    - trees (0.42, 101)
+    - wood (0.34, 81)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

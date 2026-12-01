@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-ojomion-001
+headword: ojɔmiɔn
+headword_ascii: ojomion
+pos: nom
+senses:
+- id: 1
+  definition_fr: grâce
+  definition_en: grace
+  domain: religion
+  examples:
+  - goun: Ojọmiọn ni tin to mì omẹ popo de. Niṣẹ.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:HEB.13.25
+    fr: Que la grâce soit avec vous tous! Amen!
+    en: Grace be with you all. Amen.
+    translation_status: proposed
+  - goun: … eyín yen ko mọ ojọmiọn to nukun towe mẹ, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.33.13
+  - goun: … Eyín míwlẹ ko mọ ojọmiọn to nukun towe mẹ, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.32.5
+  translations:
+    fr: grâce
+    en: grace
+attested_forms:
+- form: ojọmiọn
+  source: bible-bwl23
+  count: 128
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:EXO.33.13
+  - bible-bwl23:EXO.33.17
+  - bible-bwl23:EXO.34.9
+  - bible-bwl23:NUM.32.5
+  - bible-bwl23:JDG.6.17
+  - bible-bwl23:EST.2.17
+  - bible-bwl23:PSA.45.2
+  - bible-bwl23:PSA.84.11
+  - bible-bwl23:PRO.3.34
+  - bible-bwl23:ECC.10.12
+  confidence: 0.68
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: ojọmiọn
+    verses: 122
+    candidates_fr:
+    - grâce (0.63, 114)
+    - données (0.15, 12)
+    - christ (0.15, 45)
+    candidates_en:
+    - grace (0.85, 119)
+    - amen (0.15, 15)
+    - christ (0.15, 49)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- bible

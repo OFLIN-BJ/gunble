@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-oyinsu-001
+headword: oyìnsú
+headword_ascii: oyinsu
+pos: nom
+senses:
+- id: 1
+  definition_fr: taureau
+  definition_en: bull
+  domain: animaux
+  examples:
+  - goun: … po, oyìnsi kande po oyìnsú ao po, ketẹkẹtẹ asi …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.32.15
+  - goun: '… tọn lọ mẹ: yí oyìnsú winyanwinyan dopo po agbò …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.29.1
+  - goun: E bo na hù oyìnsú lọ to OKLUNỌ lọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.1.5
+  translations:
+    fr: taureau
+    en: bull
+attested_forms:
+- form: oyìnsú
+  source: bible-bwl23
+  count: 132
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.32.15
+  - bible-bwl23:EXO.29.1
+  - bible-bwl23:EXO.29.3
+  - bible-bwl23:EXO.29.10
+  - bible-bwl23:EXO.29.11
+  - bible-bwl23:EXO.29.12
+  - bible-bwl23:EXO.29.14
+  - bible-bwl23:EXO.29.36
+  - bible-bwl23:LEV.1.5
+  - bible-bwl23:LEV.4.3
+  confidence: 0.7
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: oyìnsú
+    verses: 121
+    candidates_fr:
+    - taureau (0.67, 57)
+    - taureaux (0.33, 21)
+    - bélier (0.32, 27)
+    candidates_en:
+    - bullock (0.65, 70)
+    - bullocks (0.48, 39)
+    - lambs (0.35, 35)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- bible

@@ -1,0 +1,78 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-agbo-001
+headword: agbò
+headword_ascii: agbo
+pos: nom
+senses:
+- id: 1
+  definition_fr: bélier
+  definition_en: ram
+  domain: animaux
+  examples:
+  - goun: B'agbo ma na pé mi
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_311#3.2
+  - goun: Ganso-agbo ma to yé na pé
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_364#2.6
+  - goun: … go, to godo etọn agbò de yè wlé gbọn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.22.13
+  translations:
+    fr: bélier
+    en: ram
+attested_forms:
+- form: agbo
+  source: ecc-cantiques
+  count: 5
+- form: agbò
+  source: bible-bwl23
+  count: 135
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_311#3.2
+  - ecc-cantiques:goun_364#2.6
+  - ecc-cantiques:goun_364#2.8
+  - ecc-cantiques:goun_364#2.10
+  - ecc-cantiques:goun_364#3.4
+  - bible-bwl23:GEN.22.13
+  - bible-bwl23:GEN.32.14
+  - bible-bwl23:EXO.25.5
+  - bible-bwl23:EXO.29.1
+  - bible-bwl23:EXO.29.3
+  confidence: 0.71
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: agbò
+    verses: 126
+    candidates_fr:
+    - bélier (0.69, 60)
+    - béliers (0.54, 42)
+    - agneaux (0.41, 35)
+    candidates_en:
+    - ram (0.67, 71)
+    - rams (0.55, 55)
+    - lambs (0.50, 51)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

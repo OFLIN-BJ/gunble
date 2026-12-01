@@ -1,0 +1,84 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-awe-001
+headword: awe
+headword_ascii: awe
+pos: numéral
+senses:
+- id: 1
+  definition_fr: deux
+  definition_en: two
+  domain: nombres
+  examples:
+  - goun: Ma tin-ayiha-awé, halleluyah
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_20#3.11
+  - goun: Ma yin ayiha-awe mẹ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_165#2.4
+  - goun: 'E sọ dọmọ, Dawe de tindo ovisunnu awe:'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LUK.15.11
+    fr: 'Il dit encore: Un homme avait deux fils.'
+    en: '¶ And he said, A certain man had two sons:'
+    translation_status: proposed
+  translations:
+    fr: deux
+    en: two
+attested_forms:
+- form: awe
+  source: ecc-cantiques
+  count: 1
+- form: awé
+  source: ecc-cantiques
+  count: 1
+- form: awe
+  source: bible-bwl23
+  count: 759
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_20#3.11
+  - ecc-cantiques:goun_165#2.4
+  - bible-bwl23:GEN.1.16
+  - bible-bwl23:GEN.3.7
+  - bible-bwl23:GEN.4.19
+  - bible-bwl23:GEN.6.19
+  - bible-bwl23:GEN.6.20
+  - bible-bwl23:GEN.7.2
+  - bible-bwl23:GEN.7.9
+  - bible-bwl23:GEN.7.15
+  confidence: 0.77
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: awe
+    verses: 641
+    candidates_fr:
+    - deux (0.79, 541)
+    - autre (0.12, 74)
+    - agneaux (0.07, 25)
+    candidates_en:
+    - two (0.79, 525)
+    - both (0.13, 65)
+    - other (0.12, 66)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

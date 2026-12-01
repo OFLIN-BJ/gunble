@@ -1,0 +1,81 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-site-001
+headword: site
+headword_ascii: site
+pos: verbe
+senses:
+- id: 1
+  definition_fr: se tenir debout
+  definition_en: to stand
+  domain: grammaire
+  examples:
+  - goun: Whẹn yẹn site Aholu naso do
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_362#1.3
+  - goun: Hiẹ site tata zon de ma wà
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_246#3.1
+  - goun: Whẹn'yẹn site T'ada Eton mẹ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_304#2.3
+  translations:
+    fr: se tenir debout
+    en: to stand
+attested_forms:
+- form: site
+  source: ecc-cantiques
+  count: 5
+- form: sité
+  source: ecc-cantiques
+  count: 2
+- form: site
+  source: bible-bwl23
+  count: 274
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_362#1.3
+  - ecc-cantiques:goun_246#3.1
+  - ecc-cantiques:goun_304#2.3
+  - ecc-cantiques:goun_369#1.4
+  - ecc-cantiques:goun_401#1.1
+  - ecc-cantiques:goun_369#1.3
+  - bible-bwl23:GEN.28.13
+  - bible-bwl23:GEN.41.3
+  - bible-bwl23:GEN.41.17
+  - bible-bwl23:GEN.41.46
+  confidence: 0.36
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: site
+    verses: 266
+    candidates_fr:
+    - debout (0.10, 16)
+    - tenait (0.10, 16)
+    - tenaient (0.09, 13)
+    candidates_en:
+    - stood (0.53, 157)
+    - stand (0.27, 71)
+    - standing (0.09, 14)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

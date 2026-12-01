@@ -1,0 +1,78 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-oylan-001
+headword: oylan
+headword_ascii: oylan
+pos: nom
+senses:
+- id: 1
+  definition_fr: mal, malheur
+  definition_en: evil
+  domain: religion
+  examples:
+  - goun: Pẹvi de t'oylan lẹ mẹ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_26#1.5
+  - goun: Son oylan t'we lẹpo mẹ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_202#2.5
+  - goun: Yin a tlẹ si oylan mẹ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_367#2.3
+  translations:
+    fr: mal, malheur
+    en: evil
+attested_forms:
+- form: oylan
+  source: ecc-cantiques
+  count: 3
+- form: oylan
+  source: bible-bwl23
+  count: 489
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_26#1.5
+  - ecc-cantiques:goun_202#2.5
+  - ecc-cantiques:goun_367#2.3
+  - bible-bwl23:GEN.2.9
+  - bible-bwl23:GEN.2.17
+  - bible-bwl23:GEN.3.5
+  - bible-bwl23:GEN.3.22
+  - bible-bwl23:GEN.6.5
+  - bible-bwl23:GEN.8.21
+  - bible-bwl23:GEN.19.19
+  confidence: 0.63
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: oylan
+    verses: 469
+    candidates_fr:
+    - mal (0.55, 213)
+    - malheur (0.20, 61)
+    - yeux (0.12, 63)
+    candidates_en:
+    - evil (0.71, 363)
+    - sight (0.16, 61)
+    - good (0.12, 66)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

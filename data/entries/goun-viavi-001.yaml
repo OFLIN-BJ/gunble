@@ -1,0 +1,79 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-viavi-001
+headword: viavi
+headword_ascii: viavi
+pos: nom
+senses:
+- id: 1
+  definition_fr: pleurs ; pleurer
+  definition_en: weeping; to weep
+  domain: culture
+  examples:
+  - goun: Jesu viavi.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JHN.11.35
+    fr: Jésus pleura.
+    en: Jesus wept.
+    translation_status: proposed
+  - goun: Pita sọ tónjẹgbonu yì, bo viavi vivẹ.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LUK.22.62
+    fr: Et étant sorti, il pleura amèrement.
+    en: And Peter went out, and wept bitterly.
+    translation_status: proposed
+  - goun: … ogbe etọn yìaga, bo viavi.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.21.16
+  translations:
+    fr: pleurs
+    en: weeping
+attested_forms:
+- form: viavi
+  source: bible-bwl23
+  count: 103
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.21.16
+  - bible-bwl23:GEN.23.2
+  - bible-bwl23:GEN.27.38
+  - bible-bwl23:GEN.29.11
+  - bible-bwl23:GEN.33.4
+  - bible-bwl23:GEN.37.35
+  - bible-bwl23:GEN.42.24
+  - bible-bwl23:GEN.43.30
+  - bible-bwl23:GEN.45.2
+  - bible-bwl23:GEN.45.14
+  confidence: 0.49
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: viavi
+    verses: 96
+    candidates_fr:
+    - pleura (0.32, 19)
+    - larmes (0.22, 15)
+    - pleurèrent (0.19, 10)
+    candidates_en:
+    - wept (0.66, 54)
+    - weep (0.48, 34)
+    - mourn (0.13, 9)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- bible

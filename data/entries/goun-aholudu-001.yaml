@@ -1,0 +1,78 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-aholudu-001
+headword: ahɔludu
+headword_ascii: aholudu
+pos: nom
+senses:
+- id: 1
+  definition_fr: royaume, règne
+  definition_en: kingdom
+  domain: culture
+  examples:
+  - goun: Nado t'aholudù tẹgbẹ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_298#7.4
+  - goun: Aholudù 'lon ton mẹ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_412#5.2
+  - goun: Din aholudù Okluno ton
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_422#1.1
+  translations:
+    fr: royaume, règne
+    en: kingdom
+attested_forms:
+- form: aholudù
+  source: ecc-cantiques
+  count: 3
+- form: ahọludu
+  source: bible-bwl23
+  count: 462
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_298#7.4
+  - ecc-cantiques:goun_412#5.2
+  - ecc-cantiques:goun_422#1.1
+  - bible-bwl23:GEN.10.10
+  - bible-bwl23:GEN.20.9
+  - bible-bwl23:EXO.15.18
+  - bible-bwl23:EXO.19.6
+  - bible-bwl23:NUM.24.7
+  - bible-bwl23:NUM.32.33
+  - bible-bwl23:DEU.3.4
+  confidence: 0.7
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: ahọludu
+    verses: 426
+    candidates_fr:
+    - royaume (0.67, 209)
+    - règne (0.24, 61)
+    - royaumes (0.20, 45)
+    candidates_en:
+    - kingdom (0.78, 286)
+    - reign (0.26, 74)
+    - kingdoms (0.20, 48)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

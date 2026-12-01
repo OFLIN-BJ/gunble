@@ -1,0 +1,81 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-ode-001
+headword: odɛ́
+headword_ascii: ode
+pos: nom
+senses:
+- id: 1
+  definition_fr: langue (organe)
+  definition_en: tongue
+  domain: corps_humain
+  examples:
+  - goun: Odè wẹ yin' hòn lẹblanu ton
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_166#4.1
+  - goun: Odẹ tẹ wẹ sogan do dagb 'Eton
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_17#3.1
+  - goun: Mi bla gbaja odè ton do go
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_354#7.2
+  translations:
+    fr: langue
+    en: tongue
+attested_forms:
+- form: odè
+  source: ecc-cantiques
+  count: 11
+- form: odẹ
+  source: ecc-cantiques
+  count: 1
+- form: odẹ́
+  source: bible-bwl23
+  count: 79
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_166#4.1
+  - ecc-cantiques:goun_17#3.1
+  - ecc-cantiques:goun_354#7.2
+  - ecc-cantiques:goun_166#1.3
+  - ecc-cantiques:goun_166#2.3
+  - ecc-cantiques:goun_166#3.3
+  - ecc-cantiques:goun_166#4.2
+  - ecc-cantiques:goun_166#4.3
+  - ecc-cantiques:goun_189#1.1
+  - ecc-cantiques:goun_213#1.1
+  confidence: 0.57
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: odẹ́
+    verses: 78
+    candidates_fr:
+    - langue (0.45, 45)
+    - prière (0.14, 11)
+    - supplications (0.11, 6)
+    candidates_en:
+    - tongue (0.53, 54)
+    - prayer (0.22, 20)
+    - supplication (0.09, 5)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

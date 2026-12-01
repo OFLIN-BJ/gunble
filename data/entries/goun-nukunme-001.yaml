@@ -1,0 +1,78 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-nukunme-001
+headword: nukunmɛ
+headword_ascii: nukunme
+pos: nom
+senses:
+- id: 1
+  definition_fr: visage, face ; devant
+  definition_en: face; before
+  domain: corps_humain
+  examples:
+  - goun: Na mo Whlẹnto nukunmẹ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_375#5.1
+  - goun: … sọn aigba, bo húsìn nukunmẹ aigba tọn lẹpo.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.2.6
+  - goun: … Moṣe họ̀nyì sọn Falo nukunmẹ, bo nò aigba Midiani …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.2.15
+  translations:
+    fr: visage, face
+    en: face
+attested_forms:
+- form: nukunmẹ
+  source: ecc-cantiques
+  count: 1
+- form: nukunmẹ
+  source: bible-bwl23
+  count: 401
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_375#5.1
+  - bible-bwl23:GEN.2.6
+  - bible-bwl23:GEN.4.5
+  - bible-bwl23:GEN.4.6
+  - bible-bwl23:GEN.9.23
+  - bible-bwl23:GEN.11.4
+  - bible-bwl23:GEN.11.8
+  - bible-bwl23:GEN.18.22
+  - bible-bwl23:GEN.19.1
+  - bible-bwl23:GEN.19.8
+  confidence: 0.53
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: nukunmẹ
+    verses: 371
+    candidates_fr:
+    - visage (0.38, 90)
+    - face (0.37, 120)
+    - terre (0.10, 72)
+    candidates_en:
+    - face (0.60, 226)
+    - faces (0.26, 57)
+    - countenance (0.13, 27)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

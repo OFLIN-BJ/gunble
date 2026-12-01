@@ -1,0 +1,79 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-titi-001
+headword: titi
+headword_ascii: titi
+pos: adjectif
+senses:
+- id: 1
+  definition_fr: propre (à soi)
+  definition_en: own
+  domain: grammaire
+  examples:
+  - goun: Mowẹ nuplọntọ lẹ lọ yì owhé yetọn titi gbè.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JHN.20.10
+    fr: Et les disciples s’en retournèrent chez eux.
+    en: Then the disciples went away again unto their own home.
+    translation_status: proposed
+  - goun: Núdọdomẹ yẹn Paulu tọn sọn alọ ṣie titi mẹ.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CO.16.21
+    fr: Je vous salue, moi Paul, de ma propre main.
+    en: The salutation of me Paul with mine own hand.
+    translation_status: proposed
+  - goun: … gbẹtọ to boṣio etọn titi mẹ, to bosiọ Jiwheyẹwhe …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.1.27
+  translations:
+    fr: propre
+    en: own
+attested_forms:
+- form: titi
+  source: bible-bwl23
+  count: 286
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.1.27
+  - bible-bwl23:GEN.5.3
+  - bible-bwl23:GEN.22.16
+  - bible-bwl23:GEN.30.40
+  - bible-bwl23:GEN.47.24
+  - bible-bwl23:GEN.49.6
+  - bible-bwl23:EXO.21.36
+  - bible-bwl23:EXO.22.5
+  - bible-bwl23:LEV.7.30
+  - bible-bwl23:LEV.14.15
+  confidence: 0.42
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: titi
+    verses: 269
+    candidates_fr:
+    - propre (0.20, 34)
+    - chacun (0.08, 24)
+    - propres (0.07, 10)
+    candidates_en:
+    - own (0.58, 237)
+    - mine (0.07, 29)
+    - thine (0.06, 32)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- bible

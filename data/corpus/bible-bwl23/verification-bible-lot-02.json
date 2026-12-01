@@ -1,0 +1,5287 @@
+{
+ "lot": "bible-lot-02.yaml",
+ "corpus": "bible-bwl23",
+ "generated_at": "2026-12-01",
+ "entries": [
+  {
+   "index": 0,
+   "hw": "visunnu",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "visunnu",
+     "verses": 2183,
+     "candidates_fr": [
+      "fils (0.79, 2024)",
+      "d (0.20, 897)",
+      "de (0.17, 1681)"
+     ],
+     "candidates_en": [
+      "son (0.68, 1343)",
+      "sons (0.55, 857)",
+      "of (0.18, 1803)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "hw": "aigba",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "aigba",
+     "verses": 2467,
+     "candidates_fr": [
+      "pays (0.69, 1321)",
+      "terre (0.49, 813)",
+      "dans (0.21, 802)"
+     ],
+     "candidates_en": [
+      "land (0.73, 1437)",
+      "earth (0.43, 719)",
+      "of (0.18, 1839)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "hw": "gbɛtɔ",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "gbẹtọ",
+     "verses": 2228,
+     "candidates_fr": [
+      "peuple (0.47, 838)",
+      "homme (0.30, 544)",
+      "hommes (0.25, 398)"
+     ],
+     "candidates_en": [
+      "people (0.51, 1059)",
+      "man (0.33, 761)",
+      "men (0.29, 532)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "hw": "wutu",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "wutu",
+     "verses": 1419,
+     "candidates_fr": [
+      "parce (0.44, 439)",
+      "cause (0.32, 300)",
+      "car (0.16, 332)"
+     ],
+     "candidates_en": [
+      "because (0.72, 918)",
+      "for (0.16, 676)",
+      "sake (0.16, 122)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "hw": "ohó",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "ohó",
+     "verses": 1358,
+     "candidates_fr": [
+      "parole (0.51, 513)",
+      "paroles (0.44, 391)",
+      "ces (0.18, 213)"
+     ],
+     "candidates_en": [
+      "word (0.60, 611)",
+      "words (0.51, 477)",
+      "saying (0.16, 217)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "hw": "enɛwutu",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "enẹwutu",
+     "verses": 1268,
+     "candidates_fr": [
+      "pourquoi (0.34, 323)",
+      "donc (0.26, 234)",
+      "c (0.23, 374)"
+     ],
+     "candidates_en": [
+      "therefore (0.78, 965)",
+      "wherefore (0.22, 175)",
+      "now (0.14, 179)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "hw": "ayiha",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "ayiha",
+     "verses": 1188,
+     "candidates_fr": [
+      "cœur (0.71, 630)",
+      "âme (0.23, 152)",
+      "mon (0.14, 191)"
+     ],
+     "candidates_en": [
+      "heart (0.74, 718)",
+      "soul (0.28, 229)",
+      "hearts (0.16, 104)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "hw": "dinvie",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "dinvie",
+     "verses": 1179,
+     "candidates_fr": [
+      "maintenant (0.49, 389)",
+      "donc (0.11, 97)",
+      "que (0.10, 409)"
+     ],
+     "candidates_en": [
+      "now (0.77, 962)",
+      "therefore (0.15, 185)",
+      "king (0.10, 151)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "hw": "oyín",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "oyín",
+     "verses": 1059,
+     "candidates_fr": [
+      "nom (0.75, 616)",
+      "noms (0.15, 80)",
+      "mon (0.13, 173)"
+     ],
+     "candidates_en": [
+      "name (0.86, 821)",
+      "called (0.20, 165)",
+      "names (0.14, 82)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "hw": "dayi",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "dayi",
+     "verses": 1055,
+     "candidates_fr": [
+      "voici (0.63, 739)",
+      "je (0.13, 362)",
+      "j (0.12, 154)"
+     ],
+     "candidates_en": [
+      "behold (0.84, 976)",
+      "i (0.13, 473)",
+      "saith (0.13, 146)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "hw": "ṣɛnṣɛn",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "ṣẹnṣẹn",
+     "verses": 964,
+     "candidates_fr": [
+      "milieu (0.35, 288)",
+      "parmi (0.34, 253)",
+      "entre (0.26, 209)"
+     ],
+     "candidates_en": [
+      "among (0.61, 554)",
+      "between (0.33, 195)",
+      "midst (0.17, 113)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "hw": "tòdaho",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "tòdaho",
+     "verses": 780,
+     "candidates_fr": [
+      "ville (0.59, 432)",
+      "villes (0.55, 322)",
+      "juda (0.12, 90)"
+     ],
+     "candidates_en": [
+      "city (0.61, 472)",
+      "cities (0.55, 323)",
+      "judah (0.12, 94)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "hw": "yɛwhenɔ",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "yẹwhenọ",
+     "verses": 782,
+     "candidates_fr": [
+      "sacrificateur (0.64, 368)",
+      "sacrificateurs (0.58, 321)",
+      "lévites (0.19, 93)"
+     ],
+     "candidates_en": [
+      "priest (0.71, 441)",
+      "priests (0.60, 343)",
+      "levites (0.19, 94)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "hw": "kɛdɛdi",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "kẹdẹdi",
+     "verses": 768,
+     "candidates_fr": [
+      "selon (0.50, 347)",
+      "familles (0.17, 78)",
+      "leurs (0.14, 146)"
+     ],
+     "candidates_en": [
+      "according (0.75, 554)",
+      "after (0.20, 187)",
+      "families (0.18, 84)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "hw": "nugbo",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "nugbo",
+     "verses": 732,
+     "candidates_fr": [
+      "vérité (0.47, 200)",
+      "dis (0.16, 91)",
+      "fidélité (0.13, 47)"
+     ],
+     "candidates_en": [
+      "truth (0.44, 210)",
+      "yea (0.27, 140)",
+      "verily (0.23, 95)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "hw": "otɛn",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "otẹn",
+     "verses": 741,
+     "candidates_fr": [
+      "place (0.39, 187)",
+      "lieu (0.38, 223)",
+      "lieux (0.18, 78)"
+     ],
+     "candidates_en": [
+      "place (0.58, 406)",
+      "places (0.23, 106)",
+      "stead (0.20, 84)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "hw": "awe",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "awe",
+     "verses": 641,
+     "candidates_fr": [
+      "deux (0.79, 541)",
+      "autre (0.12, 74)",
+      "agneaux (0.07, 25)"
+     ],
+     "candidates_en": [
+      "two (0.79, 525)",
+      "both (0.13, 65)",
+      "other (0.12, 66)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "hw": "aliho",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "aliho",
+     "verses": 645,
+     "candidates_fr": [
+      "chemin (0.45, 192)",
+      "voie (0.32, 128)",
+      "voies (0.30, 111)"
+     ],
+     "candidates_en": [
+      "way (0.72, 453)",
+      "ways (0.38, 160)",
+      "walk (0.10, 43)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "hw": "dopodopo",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "dopodopo",
+     "verses": 610,
+     "candidates_fr": [
+      "chacun (0.60, 275)",
+      "chaque (0.19, 76)",
+      "selon (0.11, 69)"
+     ],
+     "candidates_en": [
+      "every (0.62, 518)",
+      "one (0.21, 245)",
+      "man (0.17, 262)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "hw": "jɔ",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "jọ",
+     "verses": 674,
+     "candidates_fr": [
+      "lorsque (0.16, 84)",
+      "eut (0.10, 49)",
+      "fut (0.09, 71)"
+     ],
+     "candidates_en": [
+      "pass (0.76, 558)",
+      "came (0.35, 446)",
+      "it (0.21, 573)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "hw": "avɔ́nunina",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "avọ́nunina",
+     "verses": 399,
+     "candidates_fr": [
+      "offrande (0.46, 123)",
+      "sacrifice (0.46, 126)",
+      "holocauste (0.32, 78)"
+     ],
+     "candidates_en": [
+      "offering (0.77, 348)",
+      "burnt (0.36, 131)",
+      "offer (0.31, 94)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "hw": "ojlɛ",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "ojlẹ",
+     "verses": 603,
+     "candidates_fr": [
+      "temps (0.41, 232)",
+      "heure (0.20, 66)",
+      "là (0.08, 69)"
+     ],
+     "candidates_en": [
+      "time (0.60, 347)",
+      "hour (0.17, 58)",
+      "at (0.15, 153)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "hw": "akɔta",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "akọta",
+     "verses": 580,
+     "candidates_fr": [
+      "nations (0.69, 338)",
+      "nation (0.33, 111)",
+      "peuples (0.32, 121)"
+     ],
+     "candidates_en": [
+      "nations (0.67, 303)",
+      "nation (0.35, 123)",
+      "heathen (0.21, 77)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 23,
+   "hw": "mɛmɛsunnu",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "mẹmẹsunnu",
+     "verses": 579,
+     "candidates_fr": [
+      "frères (0.86, 471)",
+      "frère (0.20, 88)",
+      "ses (0.10, 143)"
+     ],
+     "candidates_en": [
+      "brethren (0.87, 489)",
+      "brother (0.20, 93)",
+      "sons (0.09, 66)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 24,
+   "hw": "ede",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "ede",
+     "verses": 567,
+     "candidates_fr": [
+      "même (0.13, 100)",
+      "se (0.12, 218)",
+      "lui (0.10, 193)"
+     ],
+     "candidates_en": [
+      "himself (0.64, 341)",
+      "own (0.12, 66)",
+      "herself (0.11, 33)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 25,
+   "hw": "osé",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "osé",
+     "verses": 535,
+     "candidates_fr": [
+      "montagne (0.46, 198)",
+      "montagnes (0.30, 101)",
+      "rocher (0.17, 49)"
+     ],
+     "candidates_en": [
+      "mount (0.36, 140)",
+      "mountains (0.29, 102)",
+      "rock (0.23, 74)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 26,
+   "hw": "asi",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "asi",
+     "verses": 526,
+     "candidates_fr": [
+      "femme (0.57, 343)",
+      "femmes (0.27, 107)",
+      "fille (0.17, 70)"
+     ],
+     "candidates_en": [
+      "wife (0.80, 357)",
+      "wives (0.32, 104)",
+      "daughter (0.16, 63)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 27,
+   "hw": "kaka",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "kaka",
+     "verses": 531,
+     "candidates_fr": [
+      "jusqu (0.48, 367)",
+      "ce (0.12, 260)",
+      "ait (0.09, 28)"
+     ],
+     "candidates_en": [
+      "until (0.58, 251)",
+      "till (0.40, 138)",
+      "day (0.07, 77)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 28,
+   "hw": "hú",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "hú",
+     "verses": 490,
+     "candidates_fr": [
+      "plus (0.26, 215)",
+      "mieux (0.20, 51)",
+      "vaut (0.15, 38)"
+     ],
+     "candidates_en": [
+      "than (0.72, 328)",
+      "better (0.29, 87)",
+      "more (0.25, 142)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 29,
+   "hw": "taidi",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "taidi",
+     "verses": 451,
+     "candidates_fr": [
+      "comme (0.22, 297)",
+      "semblable (0.15, 39)",
+      "sont (0.07, 71)"
+     ],
+     "candidates_en": [
+      "like (0.52, 268)",
+      "as (0.14, 232)",
+      "a (0.07, 226)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 30,
+   "hw": "viyɔnnu",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "viyọnnu",
+     "verses": 456,
+     "candidates_fr": [
+      "fille (0.63, 237)",
+      "filles (0.57, 194)",
+      "femme (0.15, 85)"
+     ],
+     "candidates_en": [
+      "daughter (0.67, 250)",
+      "daughters (0.58, 196)",
+      "wife (0.17, 69)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 31,
+   "hw": "oylan",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "oylan",
+     "verses": 469,
+     "candidates_fr": [
+      "mal (0.55, 213)",
+      "malheur (0.20, 61)",
+      "yeux (0.12, 63)"
+     ],
+     "candidates_en": [
+      "evil (0.71, 363)",
+      "sight (0.16, 61)",
+      "good (0.12, 66)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 32,
+   "hw": "awhànpa",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "awhànpa",
+     "verses": 446,
+     "candidates_fr": [
+      "armées (0.73, 250)",
+      "armée (0.40, 129)",
+      "parle (0.17, 84)"
+     ],
+     "candidates_en": [
+      "hosts (0.75, 271)",
+      "host (0.44, 137)",
+      "saith (0.17, 138)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 33,
+   "hw": "miyɔn",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "miyọn",
+     "verses": 439,
+     "candidates_fr": [
+      "feu (0.86, 361)",
+      "consumé (0.17, 37)",
+      "odeur (0.11, 24)"
+     ],
+     "candidates_en": [
+      "fire (0.89, 420)",
+      "burn (0.21, 61)",
+      "burnt (0.15, 58)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 34,
+   "hw": "fie",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "fie",
+     "verses": 421,
+     "candidates_fr": [
+      "où (0.43, 290)",
+      "lieu (0.15, 64)",
+      "vas (0.07, 14)"
+     ],
+     "candidates_en": [
+      "where (0.64, 253)",
+      "whither (0.26, 69)",
+      "whence (0.20, 48)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 35,
+   "hw": "din",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "din",
+     "verses": 428,
+     "candidates_fr": [
+      "cherche (0.17, 38)",
+      "chercher (0.16, 39)",
+      "cherchez (0.12, 25)"
+     ],
+     "candidates_en": [
+      "seek (0.58, 193)",
+      "sought (0.32, 88)",
+      "find (0.14, 41)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 36,
+   "hw": "ahɔludu",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "ahọludu",
+     "verses": 426,
+     "candidates_fr": [
+      "royaume (0.67, 209)",
+      "règne (0.24, 61)",
+      "royaumes (0.20, 45)"
+     ],
+     "candidates_en": [
+      "kingdom (0.78, 286)",
+      "reign (0.26, 74)",
+      "kingdoms (0.20, 48)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 37,
+   "hw": "ota",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "ota",
+     "verses": 423,
+     "candidates_fr": [
+      "tête (0.72, 265)",
+      "têtes (0.17, 37)",
+      "sur (0.10, 183)"
+     ],
+     "candidates_en": [
+      "head (0.78, 294)",
+      "heads (0.23, 61)",
+      "upon (0.12, 160)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 38,
+   "hw": "yɛwhegán",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "yẹwhegán",
+     "verses": 419,
+     "candidates_fr": [
+      "prophètes (0.64, 203)",
+      "prophète (0.64, 198)",
+      "jérémie (0.13, 34)"
+     ],
+     "candidates_en": [
+      "prophet (0.65, 209)",
+      "prophets (0.64, 207)",
+      "jeremiah (0.12, 32)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 39,
+   "hw": "fɔtɔ́n",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "fọtọ́n",
+     "verses": 354,
+     "candidates_fr": [
+      "mille (0.85, 312)",
+      "cents (0.26, 70)",
+      "cent (0.24, 81)"
+     ],
+     "candidates_en": [
+      "thousand (0.85, 317)",
+      "hundred (0.34, 145)",
+      "twenty (0.19, 59)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 40,
+   "hw": "ohi",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "ohi",
+     "verses": 401,
+     "candidates_fr": [
+      "épée (0.91, 314)",
+      "famine (0.17, 38)",
+      "glaive (0.15, 31)"
+     ],
+     "candidates_en": [
+      "sword (0.94, 366)",
+      "famine (0.16, 39)",
+      "slain (0.16, 45)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 41,
+   "hw": "sika",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "sika",
+     "verses": 383,
+     "candidates_fr": [
+      "or (0.79, 363)",
+      "argent (0.42, 154)",
+      "pur (0.20, 52)"
+     ],
+     "candidates_en": [
+      "gold (0.94, 344)",
+      "silver (0.48, 158)",
+      "pure (0.17, 41)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 42,
+   "hw": "agbà",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "agbà",
+     "verses": 374,
+     "candidates_fr": [
+      "autel (0.89, 305)",
+      "autels (0.22, 45)",
+      "holocaustes (0.18, 43)"
+     ],
+     "candidates_en": [
+      "altar (0.91, 315)",
+      "altars (0.23, 48)",
+      "burnt (0.21, 74)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 43,
+   "hw": "whɛndo",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "whẹndo",
+     "verses": 393,
+     "candidates_fr": [
+      "tribu (0.47, 141)",
+      "tribus (0.31, 77)",
+      "génération (0.27, 60)"
+     ],
+     "candidates_en": [
+      "tribe (0.48, 143)",
+      "generations (0.39, 99)",
+      "generation (0.31, 75)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 44,
+   "hw": "atin",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "atin",
+     "verses": 347,
+     "candidates_fr": [
+      "bois (0.42, 111)",
+      "arbres (0.38, 78)",
+      "arbre (0.31, 61)"
+     ],
+     "candidates_en": [
+      "tree (0.50, 130)",
+      "trees (0.42, 101)",
+      "wood (0.34, 81)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 45,
+   "hw": "jijɔho",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "jijọho",
+     "verses": 379,
+     "candidates_fr": [
+      "paix (0.69, 204)",
+      "grâces (0.30, 78)",
+      "actions (0.28, 78)"
+     ],
+     "candidates_en": [
+      "peace (0.81, 315)",
+      "offerings (0.26, 77)",
+      "sacrifice (0.13, 39)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 46,
+   "hw": "gblɔn",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "gblọn",
+     "verses": 404,
+     "candidates_fr": [
+      "répondit (0.40, 200)",
+      "parole (0.16, 90)",
+      "répondirent (0.12, 30)"
+     ],
+     "candidates_en": [
+      "answered (0.72, 322)",
+      "answer (0.15, 39)",
+      "said (0.14, 288)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 47,
+   "hw": "nukunmɛ",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "nukunmẹ",
+     "verses": 371,
+     "candidates_fr": [
+      "visage (0.38, 90)",
+      "face (0.37, 120)",
+      "terre (0.10, 72)"
+     ],
+     "candidates_en": [
+      "face (0.60, 226)",
+      "faces (0.26, 57)",
+      "countenance (0.13, 27)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 48,
+   "hw": "ohù",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "ohù",
+     "verses": 349,
+     "candidates_fr": [
+      "mer (0.89, 288)",
+      "eaux (0.15, 44)",
+      "rouge (0.14, 26)"
+     ],
+     "candidates_en": [
+      "sea (0.90, 313)",
+      "waters (0.15, 44)",
+      "red (0.14, 27)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 49,
+   "hw": "etɛwutu",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "etẹwutu",
+     "verses": 362,
+     "candidates_fr": [
+      "pourquoi (0.57, 300)",
+      "as (0.09, 52)",
+      "t (0.09, 67)"
+     ],
+     "candidates_en": [
+      "why (0.76, 234)",
+      "wherefore (0.32, 114)",
+      "hast (0.09, 56)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 50,
+   "hw": "degbèna",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "degbèna",
+     "verses": 372,
+     "candidates_fr": [
+      "ordonné (0.41, 108)",
+      "ordre (0.21, 63)",
+      "moïse (0.18, 99)"
+     ],
+     "candidates_en": [
+      "commanded (0.68, 269)",
+      "command (0.28, 66)",
+      "moses (0.19, 107)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 51,
+   "hw": "whɛ̀dida",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "whẹ̀dida",
+     "verses": 374,
+     "candidates_fr": [
+      "justice (0.33, 114)",
+      "lois (0.25, 59)",
+      "ordonnances (0.25, 58)"
+     ],
+     "candidates_en": [
+      "judgment (0.71, 234)",
+      "judgments (0.47, 118)",
+      "statutes (0.23, 57)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 52,
+   "hw": "ṣinawe",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "ṣinawe",
+     "verses": 320,
+     "candidates_fr": [
+      "sept (0.87, 302)",
+      "jours (0.21, 90)",
+      "pendant (0.17, 64)"
+     ],
+     "candidates_en": [
+      "seven (0.88, 313)",
+      "days (0.17, 93)",
+      "times (0.14, 33)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 53,
+   "hw": "mɛdepope",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "mẹdepope",
+     "verses": 357,
+     "candidates_fr": [
+      "quiconque (0.39, 96)",
+      "quelqu (0.15, 42)",
+      "personne (0.14, 47)"
+     ],
+     "candidates_en": [
+      "whosoever (0.50, 130)",
+      "whoso (0.18, 36)",
+      "any (0.16, 93)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 54,
+   "hw": "yéde",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "yéde",
+     "verses": 349,
+     "candidates_fr": [
+      "se (0.11, 188)",
+      "eux (0.09, 66)",
+      "mêmes (0.09, 23)"
+     ],
+     "candidates_en": [
+      "themselves (0.74, 273)",
+      "gathered (0.15, 44)",
+      "together (0.13, 54)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 55,
+   "hw": "dódó",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "dódó",
+     "verses": 327,
+     "candidates_fr": [
+      "justice (0.70, 226)",
+      "droiture (0.19, 34)",
+      "juste (0.10, 24)"
+     ],
+     "candidates_en": [
+      "righteousness (0.86, 266)",
+      "judgment (0.16, 48)",
+      "judge (0.08, 20)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 56,
+   "hw": "mɛho",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "mẹho",
+     "verses": 331,
+     "candidates_fr": [
+      "anciens (0.55, 143)",
+      "ans (0.30, 97)",
+      "âge (0.23, 46)"
+     ],
+     "candidates_en": [
+      "elders (0.61, 153)",
+      "old (0.38, 126)",
+      "years (0.26, 101)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 57,
+   "hw": "afɔ",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "afọ",
+     "verses": 322,
+     "candidates_fr": [
+      "pieds (0.74, 196)",
+      "pied (0.31, 63)",
+      "plante (0.09, 15)"
+     ],
+     "candidates_en": [
+      "feet (0.78, 220)",
+      "foot (0.36, 74)",
+      "under (0.10, 32)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 58,
+   "hw": "akla",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "akla",
+     "verses": 298,
+     "candidates_fr": [
+      "pain (0.62, 163)",
+      "pains (0.47, 95)",
+      "levain (0.25, 44)"
+     ],
+     "candidates_en": [
+      "bread (0.78, 245)",
+      "unleavened (0.24, 42)",
+      "eat (0.21, 94)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 59,
+   "hw": "atɔ̀n",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "atọ̀n",
+     "verses": 294,
+     "candidates_fr": [
+      "trois (0.77, 268)",
+      "jours (0.10, 44)",
+      "cinq (0.10, 26)"
+     ],
+     "candidates_en": [
+      "three (0.78, 278)",
+      "days (0.10, 55)",
+      "months (0.10, 17)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 60,
+   "hw": "glɔ",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "glọ",
+     "verses": 299,
+     "candidates_fr": [
+      "sous (0.52, 178)",
+      "dessous (0.19, 30)",
+      "soleil (0.10, 22)"
+     ],
+     "candidates_en": [
+      "under (0.83, 270)",
+      "sun (0.12, 28)",
+      "shadow (0.10, 19)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 61,
+   "hw": "nɔvisunnu",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "nọvisunnu",
+     "verses": 283,
+     "candidates_fr": [
+      "frère (0.76, 226)",
+      "frères (0.11, 43)",
+      "jacques (0.09, 14)"
+     ],
+     "candidates_en": [
+      "brother (0.78, 245)",
+      "brethren (0.10, 41)",
+      "james (0.09, 14)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 62,
+   "hw": "osén",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "osén",
+     "verses": 275,
+     "candidates_fr": [
+      "loi (0.57, 195)",
+      "commandement (0.11, 18)",
+      "ordonnances (0.08, 15)"
+     ],
+     "candidates_en": [
+      "law (0.57, 207)",
+      "commandment (0.19, 41)",
+      "commandments (0.09, 20)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 63,
+   "hw": "tintan",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "tintan",
+     "verses": 303,
+     "candidates_fr": [
+      "premier (0.44, 120)",
+      "première (0.26, 46)",
+      "an (0.25, 42)"
+     ],
+     "candidates_en": [
+      "first (0.76, 266)",
+      "year (0.24, 76)",
+      "month (0.19, 46)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 64,
+   "hw": "onɔ",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "onọ",
+     "verses": 294,
+     "candidates_fr": [
+      "mère (0.93, 258)",
+      "appelait (0.16, 27)",
+      "père (0.15, 92)"
+     ],
+     "candidates_en": [
+      "mother (0.95, 277)",
+      "father (0.15, 94)",
+      "reigned (0.12, 28)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 65,
+   "hw": "nuyɔnɛn",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "nuyọnẹn",
+     "verses": 301,
+     "candidates_fr": [
+      "sagesse (0.70, 177)",
+      "intelligence (0.34, 73)",
+      "science (0.21, 37)"
+     ],
+     "candidates_en": [
+      "wisdom (0.74, 194)",
+      "knowledge (0.31, 72)",
+      "understanding (0.30, 68)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 66,
+   "hw": "wlan",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "wlan",
+     "verses": 307,
+     "candidates_fr": [
+      "écrit (0.58, 147)",
+      "livre (0.38, 105)",
+      "chroniques (0.20, 34)"
+     ],
+     "candidates_en": [
+      "written (0.73, 207)",
+      "book (0.44, 105)",
+      "acts (0.26, 47)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 67,
+   "hw": "yiwanna",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "yiwanna",
+     "verses": 274,
+     "candidates_fr": [
+      "aime (0.47, 86)",
+      "aimé (0.20, 33)",
+      "aiment (0.18, 26)"
+     ],
+     "candidates_en": [
+      "love (0.49, 137)",
+      "loved (0.41, 74)",
+      "loveth (0.30, 49)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 68,
+   "hw": "ahɔvi",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "ahọvi",
+     "verses": 289,
+     "candidates_fr": [
+      "chefs (0.42, 138)",
+      "princes (0.29, 56)",
+      "prince (0.25, 45)"
+     ],
+     "candidates_en": [
+      "princes (0.72, 196)",
+      "prince (0.33, 63)",
+      "kings (0.08, 25)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 69,
+   "hw": "fataka",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "fataka",
+     "verses": 272,
+     "candidates_fr": [
+      "argent (0.82, 258)",
+      "or (0.39, 157)",
+      "sicles (0.26, 44)"
+     ],
+     "candidates_en": [
+      "silver (0.97, 264)",
+      "gold (0.50, 156)",
+      "shekels (0.21, 35)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 70,
+   "hw": "whédo",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "whédo",
+     "verses": 230,
+     "candidates_fr": [
+      "familles (0.67, 132)",
+      "famille (0.42, 78)",
+      "selon (0.18, 81)"
+     ],
+     "candidates_en": [
+      "families (0.70, 137)",
+      "family (0.49, 74)",
+      "tribe (0.18, 38)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 71,
+   "hw": "kakadoi",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "kakadoi",
+     "verses": 292,
+     "candidates_fr": [
+      "toujours (0.46, 120)",
+      "dure (0.25, 38)",
+      "éternellement (0.22, 32)"
+     ],
+     "candidates_en": [
+      "ever (0.77, 274)",
+      "endureth (0.24, 42)",
+      "mercy (0.14, 39)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 72,
+   "hw": "mimɛ̀",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "mimẹ̀",
+     "verses": 261,
+     "candidates_fr": [
+      "holocauste (0.62, 115)",
+      "holocaustes (0.58, 99)",
+      "sacrifices (0.29, 57)"
+     ],
+     "candidates_en": [
+      "burnt (0.82, 240)",
+      "offering (0.44, 167)",
+      "offerings (0.42, 98)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 73,
+   "hw": "titi",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "titi",
+     "verses": 269,
+     "candidates_fr": [
+      "propre (0.20, 34)",
+      "chacun (0.08, 24)",
+      "propres (0.07, 10)"
+     ],
+     "candidates_en": [
+      "own (0.58, 237)",
+      "mine (0.07, 29)",
+      "thine (0.06, 32)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 74,
+   "hw": "dawhá",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "dawhá",
+     "verses": 273,
+     "candidates_fr": [
+      "cria (0.21, 28)",
+      "crièrent (0.17, 23)",
+      "crie (0.16, 23)"
+     ],
+     "candidates_en": [
+      "cried (0.65, 152)",
+      "cry (0.34, 74)",
+      "loud (0.14, 24)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 75,
+   "hw": "zannu",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "zannu",
+     "verses": 251,
+     "candidates_fr": [
+      "pierres (0.53, 106)",
+      "pierre (0.34, 92)",
+      "bois (0.16, 36)"
+     ],
+     "candidates_en": [
+      "stones (0.60, 123)",
+      "stone (0.58, 125)",
+      "precious (0.13, 21)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 76,
+   "hw": "yɛwhe",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "yẹwhe",
+     "verses": 244,
+     "candidates_fr": [
+      "dieux (0.80, 173)",
+      "autres (0.19, 66)",
+      "servir (0.13, 20)"
+     ],
+     "candidates_en": [
+      "gods (0.82, 187)",
+      "other (0.21, 72)",
+      "serve (0.18, 39)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 77,
+   "hw": "zùngbo",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "zùngbo",
+     "verses": 264,
+     "candidates_fr": [
+      "désert (0.79, 221)",
+      "sinaï (0.10, 14)",
+      "chemin (0.09, 21)"
+     ],
+     "candidates_en": [
+      "wilderness (0.85, 237)",
+      "desert (0.18, 27)",
+      "sinai (0.08, 12)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 78,
+   "hw": "dódónɔ",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "dódónọ",
+     "verses": 258,
+     "candidates_fr": [
+      "juste (0.61, 132)",
+      "justes (0.39, 65)",
+      "méchant (0.18, 33)"
+     ],
+     "candidates_en": [
+      "righteous (0.83, 200)",
+      "wicked (0.27, 78)",
+      "just (0.24, 42)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 79,
+   "hw": "site",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "site",
+     "verses": 266,
+     "candidates_fr": [
+      "debout (0.10, 16)",
+      "tenait (0.10, 16)",
+      "tenaient (0.09, 13)"
+     ],
+     "candidates_en": [
+      "stood (0.53, 157)",
+      "stand (0.27, 71)",
+      "standing (0.09, 14)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 80,
+   "hw": "sán",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "sán",
+     "verses": 262,
+     "candidates_fr": [
+      "exterminerai (0.12, 15)",
+      "coupèrent (0.09, 11)",
+      "exterminer (0.08, 10)"
+     ],
+     "candidates_en": [
+      "cut (0.78, 222)",
+      "off (0.43, 160)",
+      "down (0.09, 56)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 81,
+   "hw": "lédo",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "lédo",
+     "verses": 259,
+     "candidates_fr": [
+      "autour (0.39, 77)",
+      "environs (0.10, 13)",
+      "entourent (0.09, 12)"
+     ],
+     "candidates_en": [
+      "round (0.57, 158)",
+      "about (0.46, 194)",
+      "throughout (0.11, 23)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 82,
+   "hw": "mɛylankan",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "mẹylankan",
+     "verses": 259,
+     "candidates_fr": [
+      "méchants (0.58, 113)",
+      "méchant (0.42, 74)",
+      "juste (0.22, 46)"
+     ],
+     "candidates_en": [
+      "wicked (0.79, 230)",
+      "righteous (0.27, 65)",
+      "ungodly (0.11, 15)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 83,
+   "hw": "alindɔn",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "alindọn",
+     "verses": 234,
+     "candidates_fr": [
+      "âme (0.44, 108)",
+      "âmes (0.14, 17)",
+      "retranché (0.09, 11)"
+     ],
+     "candidates_en": [
+      "soul (0.52, 172)",
+      "souls (0.20, 31)",
+      "liveth (0.07, 12)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 84,
+   "hw": "kɛ̀ntɔ",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "kẹ̀ntọ",
+     "verses": 247,
+     "candidates_fr": [
+      "ennemis (0.61, 128)",
+      "ennemi (0.36, 55)",
+      "adversaires (0.08, 9)"
+     ],
+     "candidates_en": [
+      "enemies (0.66, 168)",
+      "enemy (0.40, 71)",
+      "mine (0.13, 55)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 85,
+   "hw": "okún",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "okún",
+     "verses": 233,
+     "candidates_fr": [
+      "postérité (0.58, 104)",
+      "race (0.24, 34)",
+      "semence (0.22, 29)"
+     ],
+     "candidates_en": [
+      "seed (0.90, 218)",
+      "abraham (0.11, 26)",
+      "isaac (0.06, 11)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 86,
+   "hw": "jai",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "jai",
+     "verses": 244,
+     "candidates_fr": [
+      "tomberont (0.28, 39)",
+      "tombe (0.19, 28)",
+      "épée (0.18, 49)"
+     ],
+     "candidates_en": [
+      "fall (0.52, 125)",
+      "fallen (0.25, 40)",
+      "fell (0.21, 50)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 87,
+   "hw": "egbé",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "egbé",
+     "verses": 239,
+     "candidates_fr": [
+      "aujourd (0.70, 167)",
+      "hui (0.70, 167)",
+      "prescris (0.13, 17)"
+     ],
+     "candidates_en": [
+      "day (0.27, 237)",
+      "this (0.14, 199)",
+      "command (0.12, 21)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 88,
+   "hw": "owé",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "owé",
+     "verses": 246,
+     "candidates_fr": [
+      "livre (0.53, 129)",
+      "écrit (0.29, 65)",
+      "chroniques (0.24, 32)"
+     ],
+     "candidates_en": [
+      "book (0.66, 137)",
+      "written (0.35, 90)",
+      "chronicles (0.24, 34)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 89,
+   "hw": "awàgbà",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "awàgbà",
+     "verses": 94,
+     "candidates_fr": [
+      "coudées (0.78, 88)",
+      "largeur (0.43, 37)",
+      "longueur (0.32, 27)"
+     ],
+     "candidates_en": [
+      "cubits (0.79, 88)",
+      "breadth (0.39, 34)",
+      "length (0.30, 25)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 90,
+   "hw": "gblagbla",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "gblagbla",
+     "verses": 237,
+     "candidates_fr": [
+      "milieu (0.40, 188)",
+      "au (0.09, 155)",
+      "feu (0.07, 24)"
+     ],
+     "candidates_en": [
+      "midst (0.63, 185)",
+      "among (0.08, 42)",
+      "fire (0.07, 27)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 91,
+   "hw": "ogú",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "ogú",
+     "verses": 210,
+     "candidates_fr": [
+      "héritage (0.80, 160)",
+      "possession (0.18, 28)",
+      "tribu (0.16, 34)"
+     ],
+     "candidates_en": [
+      "inheritance (0.86, 178)",
+      "tribe (0.16, 33)",
+      "heritage (0.16, 19)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 92,
+   "hw": "homɛgble",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "homẹgble",
+     "verses": 231,
+     "candidates_fr": [
+      "colère (0.53, 139)",
+      "fureur (0.25, 39)",
+      "enflamma (0.08, 10)"
+     ],
+     "candidates_en": [
+      "wrath (0.66, 139)",
+      "anger (0.21, 48)",
+      "indignation (0.19, 25)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 93,
+   "hw": "lɛ́gɔ̀",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "lẹ́gọ̀",
+     "verses": 226,
+     "candidates_fr": [
+      "retourna (0.12, 16)",
+      "retournèrent (0.11, 14)",
+      "captifs (0.11, 17)"
+     ],
+     "candidates_en": [
+      "return (0.52, 120)",
+      "returned (0.34, 69)",
+      "captivity (0.09, 16)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 94,
+   "hw": "tlɛ",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "tlẹ",
+     "verses": 221,
+     "candidates_fr": [
+      "quoique (0.09, 11)",
+      "quand (0.07, 37)",
+      "quoiqu (0.06, 7)"
+     ],
+     "candidates_en": [
+      "though (0.59, 127)",
+      "yet (0.14, 59)",
+      "yea (0.06, 16)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 95,
+   "hw": "asú",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "asú",
+     "verses": 215,
+     "candidates_fr": [
+      "mari (0.49, 70)",
+      "an (0.26, 32)",
+      "sacrifice (0.18, 35)"
+     ],
+     "candidates_en": [
+      "husband (0.60, 97)",
+      "lambs (0.19, 28)",
+      "goats (0.19, 29)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 96,
+   "hw": "matin",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "matin",
+     "verses": 207,
+     "candidates_fr": [
+      "sans (0.28, 109)",
+      "défaut (0.14, 17)",
+      "agneaux (0.06, 8)"
+     ],
+     "candidates_en": [
+      "without (0.58, 172)",
+      "blemish (0.17, 22)",
+      "lambs (0.12, 17)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 97,
+   "hw": "osiɔ",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "osiọ",
+     "verses": 213,
+     "candidates_fr": [
+      "morts (0.45, 107)",
+      "ressuscité (0.20, 27)",
+      "corps (0.17, 41)"
+     ],
+     "candidates_en": [
+      "dead (0.59, 160)",
+      "raised (0.18, 26)",
+      "body (0.16, 29)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 98,
+   "hw": "ovɛ̃n",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "ovẹ̃n",
+     "verses": 210,
+     "candidates_fr": [
+      "vin (0.74, 135)",
+      "moût (0.21, 24)",
+      "huile (0.16, 31)"
+     ],
+     "candidates_en": [
+      "wine (0.78, 162)",
+      "drink (0.23, 61)",
+      "vine (0.20, 27)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 99,
+   "hw": "nugbonugbo",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "nugbonugbo",
+     "verses": 218,
+     "candidates_fr": [
+      "certainement (0.11, 13)",
+      "vivra (0.08, 10)",
+      "mourras (0.08, 9)"
+     ],
+     "candidates_en": [
+      "surely (0.54, 134)",
+      "indeed (0.15, 21)",
+      "certainly (0.10, 13)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 100,
+   "hw": "nuplɔntɔ",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "nuplọntọ",
+     "verses": 216,
+     "candidates_fr": [
+      "disciples (0.83, 183)",
+      "disciple (0.17, 20)",
+      "jésus (0.12, 79)"
+     ],
+     "candidates_en": [
+      "disciples (0.87, 195)",
+      "disciple (0.17, 21)",
+      "jesus (0.11, 61)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 101,
+   "hw": "agbasalan",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "agbasalan",
+     "verses": 196,
+     "candidates_fr": [
+      "chair (0.65, 149)",
+      "os (0.10, 13)",
+      "corps (0.08, 18)"
+     ],
+     "candidates_en": [
+      "flesh (0.66, 187)",
+      "skin (0.07, 9)",
+      "bones (0.06, 9)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 102,
+   "hw": "flin",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "flin",
+     "verses": 218,
+     "candidates_fr": [
+      "souviens (0.37, 44)",
+      "souvenez (0.16, 17)",
+      "souvint (0.15, 15)"
+     ],
+     "candidates_en": [
+      "remember (0.75, 132)",
+      "remembered (0.35, 48)",
+      "remembrance (0.08, 11)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 103,
+   "hw": "agbasa",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "agbasa",
+     "verses": 197,
+     "candidates_fr": [
+      "corps (0.55, 125)",
+      "membres (0.14, 15)",
+      "chair (0.10, 23)"
+     ],
+     "candidates_en": [
+      "body (0.70, 123)",
+      "members (0.13, 14)",
+      "flesh (0.12, 35)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 104,
+   "hw": "gbèdide",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "gbèdide",
+     "verses": 215,
+     "candidates_fr": [
+      "commandements (0.63, 119)",
+      "ordre (0.25, 55)",
+      "lois (0.23, 38)"
+     ],
+     "candidates_en": [
+      "commandments (0.62, 119)",
+      "commandment (0.46, 87)",
+      "statutes (0.26, 44)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 105,
+   "hw": "afɔnnu",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "afọnnu",
+     "verses": 193,
+     "candidates_fr": [
+      "matin (0.77, 147)",
+      "soir (0.21, 31)",
+      "aurore (0.13, 13)"
+     ],
+     "candidates_en": [
+      "morning (0.85, 172)",
+      "early (0.22, 31)",
+      "evening (0.21, 26)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 106,
+   "hw": "zinzɔnlin",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "zinzọnlin",
+     "verses": 204,
+     "candidates_fr": [
+      "voies (0.18, 29)",
+      "lois (0.17, 26)",
+      "marcher (0.16, 20)"
+     ],
+     "candidates_en": [
+      "walk (0.58, 119)",
+      "walked (0.39, 63)",
+      "statutes (0.17, 29)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 107,
+   "hw": "ao",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "ao",
+     "verses": 187,
+     "candidates_fr": [
+      "dix (0.67, 169)",
+      "sicles (0.14, 18)",
+      "mille (0.13, 38)"
+     ],
+     "candidates_en": [
+      "ten (0.88, 178)",
+      "shekels (0.13, 17)",
+      "thousands (0.13, 15)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 108,
+   "hw": "sinsɛ́n",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "sinsẹ́n",
+     "verses": 194,
+     "candidates_fr": [
+      "fruit (0.47, 74)",
+      "fruits (0.30, 41)",
+      "vigne (0.15, 22)"
+     ],
+     "candidates_en": [
+      "fruit (0.57, 108)",
+      "fruits (0.24, 28)",
+      "tree (0.17, 30)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 109,
+   "hw": "lɛblanu",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "lẹblanu",
+     "verses": 197,
+     "candidates_fr": [
+      "miséricorde (0.47, 78)",
+      "compassion (0.19, 21)",
+      "propitiatoire (0.18, 19)"
+     ],
+     "candidates_en": [
+      "mercy (0.55, 125)",
+      "mercies (0.28, 34)",
+      "compassion (0.16, 19)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 110,
+   "hw": "kanlin",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "kanlin",
+     "verses": 178,
+     "candidates_fr": [
+      "bête (0.37, 42)",
+      "animaux (0.28, 38)",
+      "bêtes (0.22, 30)"
+     ],
+     "candidates_en": [
+      "beast (0.55, 92)",
+      "beasts (0.34, 54)",
+      "cattle (0.21, 33)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 111,
+   "hw": "nikã",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "nikã",
+     "verses": 188,
+     "candidates_fr": [
+      "peur (0.46, 78)",
+      "garde (0.08, 16)",
+      "afin (0.07, 42)"
+     ],
+     "candidates_en": [
+      "lest (0.82, 170)",
+      "should (0.10, 42)",
+      "heed (0.08, 11)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 112,
+   "hw": "opòdo",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "opòdo",
+     "verses": 195,
+     "candidates_fr": [
+      "fin (0.33, 55)",
+      "bout (0.19, 22)",
+      "extrémités (0.14, 17)"
+     ],
+     "candidates_en": [
+      "end (0.62, 151)",
+      "ends (0.12, 15)",
+      "years (0.06, 18)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 113,
+   "hw": "nawɛ",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "nawẹ",
+     "verses": 177,
+     "candidates_fr": [
+      "comment (0.47, 92)",
+      "jusques (0.13, 13)",
+      "eh (0.11, 11)"
+     ],
+     "candidates_en": [
+      "how (0.50, 165)",
+      "long (0.14, 27)",
+      "can (0.09, 17)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 114,
+   "hw": "ɛnɛ",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "ẹnẹ",
+     "verses": 169,
+     "candidates_fr": [
+      "quatre (0.65, 161)",
+      "coins (0.13, 13)",
+      "coudées (0.11, 17)"
+     ],
+     "candidates_en": [
+      "four (0.72, 162)",
+      "corners (0.17, 18)",
+      "cubits (0.11, 17)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 115,
+   "hw": "adi",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "adi",
+     "verses": 195,
+     "candidates_fr": [
+      "colère (0.48, 119)",
+      "fureur (0.22, 30)",
+      "enflamma (0.20, 21)"
+     ],
+     "candidates_en": [
+      "anger (0.77, 162)",
+      "kindled (0.28, 37)",
+      "provoke (0.19, 22)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 116,
+   "hw": "lɛngbɔ",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "lẹngbọ",
+     "verses": 186,
+     "candidates_fr": [
+      "brebis (0.68, 131)",
+      "bœufs (0.26, 40)",
+      "troupeau (0.18, 24)"
+     ],
+     "candidates_en": [
+      "sheep (0.87, 159)",
+      "oxen (0.26, 36)",
+      "flock (0.16, 23)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 117,
+   "hw": "ojlo",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "ojlo",
+     "verses": 192,
+     "candidates_fr": [
+      "volonté (0.47, 65)",
+      "désir (0.12, 13)",
+      "désirs (0.10, 10)"
+     ],
+     "candidates_en": [
+      "desire (0.30, 45)",
+      "willingly (0.14, 15)",
+      "pleasure (0.09, 11)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 118,
+   "hw": "adó",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "adó",
+     "verses": 172,
+     "candidates_fr": [
+      "muraille (0.49, 61)",
+      "mur (0.36, 38)",
+      "murs (0.28, 31)"
+     ],
+     "candidates_en": [
+      "wall (0.74, 123)",
+      "walls (0.27, 32)",
+      "cubits (0.09, 14)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 119,
+   "hw": "pipòtɔ",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "pipòtọ",
+     "verses": 187,
+     "candidates_fr": [
+      "reste (0.57, 121)",
+      "chroniques (0.27, 29)",
+      "actions (0.21, 40)"
+     ],
+     "candidates_en": [
+      "remnant (0.46, 64)",
+      "rest (0.39, 88)",
+      "acts (0.33, 41)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 120,
+   "hw": "alki",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "alki",
+     "verses": 164,
+     "candidates_fr": [
+      "arche (0.90, 164)",
+      "alliance (0.19, 42)",
+      "portaient (0.13, 13)"
+     ],
+     "candidates_en": [
+      "ark (0.90, 164)",
+      "covenant (0.19, 42)",
+      "testimony (0.13, 15)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 121,
+   "hw": "amì",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "amì",
+     "verses": 176,
+     "candidates_fr": [
+      "huile (0.92, 158)",
+      "farine (0.37, 41)",
+      "fleur (0.33, 37)"
+     ],
+     "candidates_en": [
+      "oil (0.91, 164)",
+      "flour (0.38, 44)",
+      "mingled (0.31, 35)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 122,
+   "hw": "gbɛwanna",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "gbẹwanna",
+     "verses": 179,
+     "candidates_fr": [
+      "hais (0.22, 19)",
+      "haïssent (0.21, 19)",
+      "hait (0.21, 19)"
+     ],
+     "candidates_en": [
+      "hate (0.55, 72)",
+      "hated (0.37, 43)",
+      "hateth (0.24, 25)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 123,
+   "hw": "ofìn",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "ofìn",
+     "verses": 166,
+     "candidates_fr": [
+      "trône (0.91, 138)",
+      "assis (0.28, 43)",
+      "trônes (0.12, 10)"
+     ],
+     "candidates_en": [
+      "throne (0.94, 153)",
+      "sit (0.20, 28)",
+      "sat (0.13, 22)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 124,
+   "hw": "wàylando",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "wàylando",
+     "verses": 174,
+     "candidates_fr": [
+      "péché (0.39, 90)",
+      "pécher (0.22, 21)",
+      "commis (0.22, 25)"
+     ],
+     "candidates_en": [
+      "sinned (0.64, 92)",
+      "sin (0.29, 80)",
+      "jeroboam (0.14, 19)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 125,
+   "hw": "kosi",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "kosi",
+     "verses": 173,
+     "candidates_fr": [
+      "païens (0.58, 65)",
+      "nations (0.26, 78)",
+      "peuples (0.09, 17)"
+     ],
+     "candidates_en": [
+      "gentiles (0.73, 107)",
+      "heathen (0.37, 59)",
+      "jews (0.07, 15)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 126,
+   "hw": "mawé",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "mawé",
+     "verses": 149,
+     "candidates_fr": [
+      "impur (0.57, 74)",
+      "touchera (0.22, 19)",
+      "impurs (0.20, 18)"
+     ],
+     "candidates_en": [
+      "unclean (0.70, 107)",
+      "uncleanness (0.27, 25)",
+      "toucheth (0.19, 18)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 127,
+   "hw": "dùahɔlu",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "dùahọlu",
+     "verses": 152,
+     "candidates_fr": [
+      "régna (0.84, 117)",
+      "devint (0.28, 34)",
+      "coucha (0.27, 26)"
+     ],
+     "candidates_en": [
+      "reigned (0.81, 123)",
+      "stead (0.45, 54)",
+      "reign (0.43, 66)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 128,
+   "hw": "mìde",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "mìde",
+     "verses": 168,
+     "candidates_fr": [
+      "mêmes (0.20, 34)",
+      "veillez (0.12, 11)",
+      "prenez (0.10, 13)"
+     ],
+     "candidates_en": [
+      "yourselves (0.55, 96)",
+      "ourselves (0.24, 25)",
+      "heed (0.15, 18)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 129,
+   "hw": "mimá",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "mimá",
+     "verses": 161,
+     "candidates_fr": [
+      "portion (0.27, 27)",
+      "part (0.27, 53)",
+      "sort (0.15, 20)"
+     ],
+     "candidates_en": [
+      "portion (0.54, 68)",
+      "lot (0.22, 29)",
+      "portions (0.16, 14)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 130,
+   "hw": "pete",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "pete",
+     "verses": 169,
+     "candidates_fr": [
+      "entier (0.12, 12)",
+      "toute (0.11, 55)",
+      "assemblée (0.11, 21)"
+     ],
+     "candidates_en": [
+      "whole (0.57, 116)",
+      "wholly (0.12, 12)",
+      "congregation (0.07, 18)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 131,
+   "hw": "opli",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "opli",
+     "verses": 165,
+     "candidates_fr": [
+      "assignation (0.89, 132)",
+      "tente (0.62, 132)",
+      "entrée (0.28, 45)"
+     ],
+     "candidates_en": [
+      "tabernacle (0.57, 131)",
+      "congregation (0.55, 136)",
+      "door (0.27, 45)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 132,
+   "hw": "owanyi",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "owanyi",
+     "verses": 153,
+     "candidates_fr": [
+      "amour (0.57, 74)",
+      "charité (0.50, 49)",
+      "foi (0.13, 24)"
+     ],
+     "candidates_en": [
+      "love (0.53, 116)",
+      "charity (0.26, 23)",
+      "faith (0.13, 25)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 133,
+   "hw": "hlɔnhlɔnnɔ",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "hlọnhlọnnọ",
+     "verses": 161,
+     "candidates_fr": [
+      "vaillants (0.38, 43)",
+      "héros (0.22, 21)",
+      "vaillant (0.13, 11)"
+     ],
+     "candidates_en": [
+      "mighty (0.60, 131)",
+      "valour (0.24, 24)",
+      "valiant (0.12, 11)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 134,
+   "hw": "kɛkɛ",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "kẹkẹ",
+     "verses": 145,
+     "candidates_fr": [
+      "chars (0.70, 82)",
+      "char (0.43, 39)",
+      "chevaux (0.35, 43)"
+     ],
+     "candidates_en": [
+      "chariots (0.73, 91)",
+      "chariot (0.45, 45)",
+      "horses (0.34, 42)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 135,
+   "hw": "oylanwà",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "oylanwà",
+     "verses": 155,
+     "candidates_fr": [
+      "iniquité (0.51, 81)",
+      "iniquités (0.35, 38)",
+      "mourra (0.12, 12)"
+     ],
+     "candidates_en": [
+      "iniquity (0.58, 121)",
+      "iniquities (0.25, 26)",
+      "sins (0.11, 18)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 136,
+   "hw": "wiawe",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "wiawe",
+     "verses": 150,
+     "candidates_fr": [
+      "douze (0.91, 140)",
+      "tribus (0.12, 15)",
+      "judas (0.08, 7)"
+     ],
+     "candidates_en": [
+      "twelve (0.93, 147)",
+      "tribes (0.12, 15)",
+      "brethren (0.08, 27)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 137,
+   "hw": "awhàngán",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "awhàngán",
+     "verses": 141,
+     "candidates_fr": [
+      "chef (0.29, 59)",
+      "centaines (0.25, 20)",
+      "chefs (0.25, 64)"
+     ],
+     "candidates_en": [
+      "captains (0.54, 66)",
+      "captain (0.45, 62)",
+      "hundreds (0.25, 21)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 138,
+   "hw": "tòmɛnu",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "tòmẹnu",
+     "verses": 144,
+     "candidates_fr": [
+      "habitants (0.63, 131)",
+      "jérusalem (0.10, 42)",
+      "juda (0.07, 32)"
+     ],
+     "candidates_en": [
+      "inhabitants (0.78, 128)",
+      "inhabitant (0.15, 13)",
+      "drive (0.13, 13)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 139,
+   "hw": "tɛmpli",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "tẹmpli",
+     "verses": 147,
+     "candidates_fr": [
+      "temple (0.83, 127)",
+      "enseignait (0.06, 5)",
+      "entra (0.06, 7)"
+     ],
+     "candidates_en": [
+      "temple (0.86, 140)",
+      "inner (0.07, 6)",
+      "doors (0.07, 7)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 140,
+   "hw": "osla",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "osla",
+     "verses": 143,
+     "candidates_fr": [
+      "camp (0.87, 132)",
+      "hors (0.17, 21)",
+      "bannière (0.13, 11)"
+     ],
+     "candidates_en": [
+      "camp (0.85, 114)",
+      "host (0.14, 22)",
+      "standard (0.11, 9)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 141,
+   "hw": "nuyɔnɛntɔ",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "nuyọnẹntọ",
+     "verses": 146,
+     "candidates_fr": [
+      "sages (0.58, 66)",
+      "sage (0.45, 53)",
+      "insensé (0.16, 18)"
+     ],
+     "candidates_en": [
+      "wise (0.73, 139)",
+      "foolish (0.15, 15)",
+      "fools (0.14, 13)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 142,
+   "hw": "aslɔ",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "aslọ",
+     "verses": 140,
+     "candidates_fr": [
+      "nuée (0.69, 70)",
+      "nuées (0.28, 21)",
+      "nuages (0.20, 15)"
+     ],
+     "candidates_en": [
+      "cloud (0.75, 88)",
+      "clouds (0.44, 42)",
+      "thick (0.19, 17)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 143,
+   "hw": "danji",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "danji",
+     "verses": 144,
+     "candidates_fr": [
+      "champs (0.56, 92)",
+      "bêtes (0.19, 22)",
+      "campagne (0.15, 12)"
+     ],
+     "candidates_en": [
+      "field (0.61, 125)",
+      "beasts (0.19, 27)",
+      "fields (0.15, 15)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 144,
+   "hw": "nawe",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "nawe",
+     "verses": 145,
+     "candidates_fr": [
+      "femme (0.29, 121)",
+      "mari (0.08, 10)",
+      "cette (0.07, 34)"
+     ],
+     "candidates_en": [
+      "woman (0.51, 124)",
+      "she (0.08, 35)",
+      "her (0.07, 50)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 145,
+   "hw": "tuntóai",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "tuntóai",
+     "verses": 147,
+     "candidates_fr": [
+      "écouté (0.22, 21)",
+      "écoute (0.19, 26)",
+      "écouta (0.15, 12)"
+     ],
+     "candidates_en": [
+      "hearken (0.51, 75)",
+      "hearkened (0.44, 50)",
+      "voice (0.12, 37)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 146,
+   "hw": "kɛdɛ",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "kẹdẹ",
+     "verses": 148,
+     "candidates_fr": [
+      "seulement (0.40, 59)",
+      "seul (0.13, 25)",
+      "non (0.11, 25)"
+     ],
+     "candidates_en": [
+      "only (0.55, 110)",
+      "alone (0.11, 14)",
+      "dew (0.04, 4)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 147,
+   "hw": "atɔ̀ntɔ",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "atọ̀ntọ",
+     "verses": 138,
+     "candidates_fr": [
+      "troisième (0.76, 101)",
+      "quatrième (0.17, 17)",
+      "cinquième (0.15, 14)"
+     ],
+     "candidates_en": [
+      "third (0.80, 118)",
+      "fourth (0.16, 17)",
+      "fifth (0.14, 14)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 148,
+   "hw": "sà",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "sà",
+     "verses": 142,
+     "candidates_fr": [
+      "vendu (0.26, 20)",
+      "vendre (0.14, 10)",
+      "vend (0.12, 9)"
+     ],
+     "candidates_en": [
+      "sold (0.50, 54)",
+      "sell (0.35, 31)",
+      "selleth (0.09, 7)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 149,
+   "hw": "wamɔnɔ",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "wamọnọ",
+     "verses": 142,
+     "candidates_fr": [
+      "pauvre (0.57, 61)",
+      "pauvres (0.42, 39)",
+      "malheureux (0.23, 24)"
+     ],
+     "candidates_en": [
+      "poor (0.80, 136)",
+      "needy (0.25, 22)",
+      "rich (0.18, 20)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 150,
+   "hw": "akuɛ",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "akuẹ",
+     "verses": 132,
+     "candidates_fr": [
+      "argent (0.39, 99)",
+      "prix (0.23, 24)",
+      "sac (0.11, 10)"
+     ],
+     "candidates_en": [
+      "money (0.82, 104)",
+      "price (0.17, 14)",
+      "sacks (0.13, 9)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 151,
+   "hw": "hɔ̀nyì",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "họ̀nyì",
+     "verses": 135,
+     "candidates_fr": [
+      "fuite (0.32, 29)",
+      "enfuit (0.23, 18)",
+      "enfuirent (0.18, 14)"
+     ],
+     "candidates_en": [
+      "fled (0.59, 81)",
+      "flee (0.39, 46)",
+      "slayer (0.10, 8)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 152,
+   "hw": "osùnú",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "osùnú",
+     "verses": 138,
+     "candidates_fr": [
+      "abominations (0.63, 65)",
+      "abomination (0.44, 39)",
+      "horreur (0.14, 12)"
+     ],
+     "candidates_en": [
+      "abominations (0.62, 64)",
+      "abomination (0.61, 63)",
+      "committed (0.12, 13)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 153,
+   "hw": "ogohò",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "ogohò",
+     "verses": 135,
+     "candidates_fr": [
+      "assignation (0.58, 78)",
+      "tente (0.57, 114)",
+      "entrée (0.23, 34)"
+     ],
+     "candidates_en": [
+      "tabernacle (0.44, 96)",
+      "congregation (0.34, 80)",
+      "tent (0.30, 34)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 154,
+   "hw": "agùndaho",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "agùndaho",
+     "verses": 133,
+     "candidates_fr": [
+      "foule (0.57, 89)",
+      "multitude (0.19, 25)",
+      "disciples (0.12, 21)"
+     ],
+     "candidates_en": [
+      "multitude (0.33, 60)",
+      "multitudes (0.22, 17)",
+      "disciples (0.13, 24)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 155,
+   "hw": "whèzɛtɛn",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "whèzẹtẹn",
+     "verses": 127,
+     "candidates_fr": [
+      "orient (0.72, 101)",
+      "occident (0.28, 29)",
+      "limite (0.19, 17)"
+     ],
+     "candidates_en": [
+      "east (0.75, 103)",
+      "eastward (0.31, 26)",
+      "west (0.30, 29)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 156,
+   "hw": "agbàn",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "agbàn",
+     "verses": 133,
+     "candidates_fr": [
+      "biens (0.22, 24)",
+      "fardeau (0.18, 12)",
+      "charge (0.14, 12)"
+     ],
+     "candidates_en": [
+      "burden (0.50, 48)",
+      "goods (0.26, 22)",
+      "substance (0.25, 22)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 157,
+   "hw": "agbò",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "agbò",
+     "verses": 126,
+     "candidates_fr": [
+      "bélier (0.69, 60)",
+      "béliers (0.54, 42)",
+      "agneaux (0.41, 35)"
+     ],
+     "candidates_en": [
+      "ram (0.67, 71)",
+      "rams (0.55, 55)",
+      "lambs (0.50, 51)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 158,
+   "hw": "dagbewanyi",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "dagbewanyi",
+     "verses": 134,
+     "candidates_fr": [
+      "dure (0.47, 36)",
+      "bonté (0.43, 40)",
+      "miséricorde (0.37, 45)"
+     ],
+     "candidates_en": [
+      "mercy (0.44, 86)",
+      "endureth (0.36, 35)",
+      "lovingkindness (0.30, 24)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 159,
+   "hw": "fiwiwe",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "fiwiwe",
+     "verses": 129,
+     "candidates_fr": [
+      "sanctuaire (0.63, 90)",
+      "sicle (0.24, 18)",
+      "bassin (0.19, 13)"
+     ],
+     "candidates_en": [
+      "sanctuary (0.75, 97)",
+      "shekel (0.22, 18)",
+      "bowl (0.18, 13)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 160,
+   "hw": "lala",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "lala",
+     "verses": 130,
+     "candidates_fr": [
+      "non (0.25, 56)",
+      "sinon (0.10, 8)",
+      "nullement (0.06, 4)"
+     ],
+     "candidates_en": [
+      "nay (0.53, 48)",
+      "no (0.06, 44)",
+      "whether (0.05, 7)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 161,
+   "hw": "jinulili",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "jinulili",
+     "verses": 118,
+     "candidates_fr": [
+      "offrande (0.54, 74)",
+      "pétrie (0.46, 28)",
+      "farine (0.42, 32)"
+     ],
+     "candidates_en": [
+      "meat (0.56, 108)",
+      "flour (0.42, 36)",
+      "mingled (0.38, 32)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 162,
+   "hw": "oyìnsú",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "oyìnsú",
+     "verses": 121,
+     "candidates_fr": [
+      "taureau (0.67, 57)",
+      "taureaux (0.33, 21)",
+      "bélier (0.32, 27)"
+     ],
+     "candidates_en": [
+      "bullock (0.65, 70)",
+      "bullocks (0.48, 39)",
+      "lambs (0.35, 35)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 163,
+   "hw": "sú",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "sú",
+     "verses": 127,
+     "candidates_fr": [
+      "enfermera (0.14, 9)",
+      "fermé (0.10, 7)",
+      "ferma (0.09, 6)"
+     ],
+     "candidates_en": [
+      "shut (0.51, 58)",
+      "doors (0.12, 12)",
+      "consumed (0.11, 12)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 164,
+   "hw": "yɔ́yɔ́",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "yọ́yọ́",
+     "verses": 120,
+     "candidates_fr": [
+      "nouveau (0.24, 30)",
+      "nouvelle (0.22, 25)",
+      "nouvelles (0.16, 12)"
+     ],
+     "candidates_en": [
+      "new (0.80, 100)",
+      "moons (0.12, 8)",
+      "moon (0.12, 10)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 165,
+   "hw": "kɛtɛkɛtɛ",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "kẹtẹkẹtẹ",
+     "verses": 118,
+     "candidates_fr": [
+      "ânes (0.53, 44)",
+      "âne (0.53, 45)",
+      "ânesse (0.23, 15)"
+     ],
+     "candidates_en": [
+      "ass (0.66, 65)",
+      "asses (0.58, 50)",
+      "ox (0.24, 20)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 166,
+   "hw": "ohòn",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "ohòn",
+     "verses": 119,
+     "candidates_fr": [
+      "entrée (0.36, 52)",
+      "assignation (0.22, 28)",
+      "porte (0.18, 42)"
+     ],
+     "candidates_en": [
+      "door (0.59, 86)",
+      "doors (0.30, 28)",
+      "tabernacle (0.17, 35)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 167,
+   "hw": "ojɔmiɔn",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "ojọmiọn",
+     "verses": 122,
+     "candidates_fr": [
+      "grâce (0.63, 114)",
+      "données (0.15, 12)",
+      "christ (0.15, 45)"
+     ],
+     "candidates_en": [
+      "grace (0.85, 119)",
+      "amen (0.15, 15)",
+      "christ (0.15, 49)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 168,
+   "hw": "osɔha",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "osọha",
+     "verses": 121,
+     "candidates_fr": [
+      "comptant (0.31, 21)",
+      "nombre (0.29, 50)",
+      "âge (0.22, 20)"
+     ],
+     "candidates_en": [
+      "number (0.68, 97)",
+      "upward (0.22, 20)",
+      "names (0.16, 17)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 169,
+   "hw": "whèjai",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "whèjai",
+     "verses": 119,
+     "candidates_fr": [
+      "soir (0.83, 97)",
+      "lavera (0.29, 21)",
+      "impur (0.24, 27)"
+     ],
+     "candidates_en": [
+      "evening (0.51, 45)",
+      "morning (0.23, 38)",
+      "unclean (0.22, 31)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 170,
+   "hw": "winyan",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "winyan",
+     "verses": 117,
+     "candidates_fr": [
+      "honte (0.42, 40)",
+      "confus (0.30, 21)",
+      "ignominie (0.15, 9)"
+     ],
+     "candidates_en": [
+      "ashamed (0.51, 58)",
+      "shame (0.47, 51)",
+      "confounded (0.17, 14)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 171,
+   "hw": "tafo",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "tafo",
+     "verses": 107,
+     "candidates_fr": [
+      "table (0.62, 63)",
+      "tables (0.55, 39)",
+      "proposition (0.15, 9)"
+     ],
+     "candidates_en": [
+      "table (0.77, 68)",
+      "tables (0.54, 40)",
+      "shewbread (0.16, 10)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 172,
+   "hw": "odá",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "odá",
+     "verses": 105,
+     "candidates_fr": [
+      "moitié (0.55, 44)",
+      "demi (0.43, 32)",
+      "manassé (0.24, 28)"
+     ],
+     "candidates_en": [
+      "half (0.81, 89)",
+      "manasseh (0.24, 29)",
+      "tribe (0.20, 31)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 173,
+   "hw": "jɛhɔn",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "jẹhọn",
+     "verses": 114,
+     "candidates_fr": [
+      "vent (0.60, 62)",
+      "vents (0.26, 17)",
+      "tempête (0.17, 11)"
+     ],
+     "candidates_en": [
+      "wind (0.70, 80)",
+      "winds (0.22, 15)",
+      "storm (0.13, 8)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 174,
+   "hw": "nulunɔ",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "nulunọ",
+     "verses": 121,
+     "candidates_fr": [
+      "insensé (0.60, 60)",
+      "insensés (0.36, 29)",
+      "sage (0.21, 22)"
+     ],
+     "candidates_en": [
+      "fool (0.61, 58)",
+      "fools (0.38, 31)",
+      "foolish (0.23, 20)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 175,
+   "hw": "adusi",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "adusi",
+     "verses": 104,
+     "candidates_fr": [
+      "droite (0.61, 83)",
+      "gauche (0.54, 46)",
+      "droit (0.16, 23)"
+     ],
+     "candidates_en": [
+      "right (0.48, 104)",
+      "left (0.23, 50)",
+      "tip (0.12, 7)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 176,
+   "hw": "dindɔn",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "dindọn",
+     "verses": 114,
+     "candidates_fr": [
+      "malheur (0.44, 67)",
+      "ruine (0.18, 17)",
+      "hypocrites (0.11, 7)"
+     ],
+     "candidates_en": [
+      "woe (0.64, 68)",
+      "destruction (0.24, 25)",
+      "hypocrites (0.12, 8)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 177,
+   "hw": "nugbonɔ",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "nugbonọ",
+     "verses": 117,
+     "candidates_fr": [
+      "fidèle (0.53, 46)",
+      "droits (0.17, 12)",
+      "juste (0.15, 23)"
+     ],
+     "candidates_en": [
+      "faithful (0.58, 56)",
+      "just (0.27, 27)",
+      "true (0.22, 21)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 178,
+   "hw": "ohú",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "ohú",
+     "verses": 104,
+     "candidates_fr": [
+      "os (0.80, 63)",
+      "ossements (0.25, 13)",
+      "chair (0.09, 16)"
+     ],
+     "candidates_en": [
+      "bones (0.83, 78)",
+      "bone (0.28, 17)",
+      "skin (0.09, 8)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 179,
+   "hw": "adɔkun",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "adọkun",
+     "verses": 113,
+     "candidates_fr": [
+      "richesses (0.48, 40)",
+      "richesse (0.43, 30)",
+      "biens (0.16, 16)"
+     ],
+     "candidates_en": [
+      "riches (0.80, 83)",
+      "wealth (0.21, 15)",
+      "honour (0.12, 15)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 180,
+   "hw": "kɔmɛnu",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "kọmẹnu",
+     "verses": 110,
+     "candidates_fr": [
+      "prochain (0.63, 64)",
+      "voisins (0.15, 9)",
+      "aimeras (0.10, 6)"
+     ],
+     "candidates_en": [
+      "neighbour (0.79, 92)",
+      "neighbours (0.24, 16)",
+      "reproach (0.06, 6)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 181,
+   "hw": "mɛdagun",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "mẹdagun",
+     "verses": 113,
+     "candidates_fr": [
+      "messagers (0.65, 58)",
+      "messager (0.26, 17)",
+      "envoya (0.22, 37)"
+     ],
+     "candidates_en": [
+      "messengers (0.72, 65)",
+      "messenger (0.32, 23)",
+      "sent (0.16, 60)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 182,
+   "hw": "ṣidopo",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "ṣidopo",
+     "verses": 102,
+     "candidates_fr": [
+      "six (0.66, 95)",
+      "septième (0.12, 13)",
+      "chandelier (0.08, 6)"
+     ],
+     "candidates_en": [
+      "six (0.66, 96)",
+      "seventh (0.12, 13)",
+      "months (0.11, 9)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 183,
+   "hw": "nuflo",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "nuflo",
+     "verses": 58,
+     "candidates_fr": [
+      "lèvres (0.70, 51)",
+      "insensé (0.13, 9)",
+      "bouche (0.07, 13)"
+     ],
+     "candidates_en": [
+      "lips (0.62, 55)",
+      "fool (0.11, 7)",
+      "tongue (0.08, 7)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 184,
+   "hw": "jona",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "jona",
+     "verses": 101,
+     "candidates_fr": [
+      "pardonne (0.47, 31)",
+      "jonas (0.36, 20)",
+      "exauce (0.16, 9)"
+     ],
+     "candidates_en": [
+      "forgive (0.50, 37)",
+      "jonah (0.29, 17)",
+      "pardon (0.24, 14)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 185,
+   "hw": "alɛ̀nù",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "alẹ̀nù",
+     "verses": 105,
+     "candidates_fr": [
+      "alliance (0.49, 93)",
+      "traita (0.12, 7)",
+      "arche (0.12, 18)"
+     ],
+     "candidates_en": [
+      "covenant (0.53, 100)",
+      "ark (0.12, 18)",
+      "oath (0.09, 7)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 186,
+   "hw": "azò",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "azò",
+     "verses": 97,
+     "candidates_fr": [
+      "cornes (0.63, 44)",
+      "fumée (0.30, 17)",
+      "corne (0.18, 10)"
+     ],
+     "candidates_en": [
+      "horns (0.64, 50)",
+      "horn (0.46, 30)",
+      "smoke (0.23, 16)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 187,
+   "hw": "kinnikinni",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "kinnikinni",
+     "verses": 94,
+     "candidates_fr": [
+      "lion (0.74, 57)",
+      "lions (0.38, 22)",
+      "lionceau (0.15, 7)"
+     ],
+     "candidates_en": [
+      "lion (0.77, 68)",
+      "lions (0.43, 29)",
+      "roaring (0.18, 10)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 188,
+   "hw": "dibu",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "dibu",
+     "verses": 110,
+     "candidates_fr": [
+      "crains (0.46, 43)",
+      "craignez (0.20, 15)",
+      "crainte (0.14, 18)"
+     ],
+     "candidates_en": [
+      "fear (0.28, 69)",
+      "afraid (0.17, 25)",
+      "feared (0.13, 12)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 189,
+   "hw": "nuzinzán",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "nuzinzán",
+     "verses": 93,
+     "candidates_fr": [
+      "ustensiles (0.46, 39)",
+      "instruments (0.18, 10)",
+      "airain (0.13, 14)"
+     ],
+     "candidates_en": [
+      "vessels (0.51, 52)",
+      "instruments (0.34, 22)",
+      "silver (0.13, 23)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 190,
+   "hw": "abò",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "abò",
+     "verses": 95,
+     "candidates_fr": [
+      "chambres (0.54, 38)",
+      "chambre (0.44, 32)",
+      "latérales (0.15, 7)"
+     ],
+     "candidates_en": [
+      "chambers (0.57, 42)",
+      "chamber (0.48, 32)",
+      "upper (0.14, 8)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 191,
+   "hw": "agbàdo",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "agbàdo",
+     "verses": 96,
+     "candidates_fr": [
+      "vallée (0.69, 77)",
+      "vallées (0.19, 11)",
+      "hinnom (0.13, 7)"
+     ],
+     "candidates_en": [
+      "valley (0.60, 67)",
+      "valleys (0.21, 13)",
+      "hinnom (0.13, 7)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 192,
+   "hw": "ojó",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "ojó",
+     "verses": 83,
+     "candidates_fr": [
+      "graisse (0.72, 49)",
+      "rognons (0.23, 10)",
+      "foie (0.23, 10)"
+     ],
+     "candidates_en": [
+      "fat (0.62, 58)",
+      "kidneys (0.23, 11)",
+      "caul (0.21, 10)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 193,
+   "hw": "nɔviyɔnnu",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "nọviyọnnu",
+     "verses": 97,
+     "candidates_fr": [
+      "sœur (0.84, 86)",
+      "sœurs (0.19, 11)",
+      "tamar (0.14, 8)"
+     ],
+     "candidates_en": [
+      "sister (0.85, 87)",
+      "sisters (0.19, 11)",
+      "tamar (0.13, 8)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 194,
+   "hw": "viavi",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "viavi",
+     "verses": 96,
+     "candidates_fr": [
+      "pleura (0.32, 19)",
+      "larmes (0.22, 15)",
+      "pleurèrent (0.19, 10)"
+     ],
+     "candidates_en": [
+      "wept (0.66, 54)",
+      "weep (0.48, 34)",
+      "mourn (0.13, 9)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 195,
+   "hw": "fli",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "fli",
+     "verses": 84,
+     "candidates_fr": [
+      "racheter (0.30, 14)",
+      "racheté (0.30, 14)",
+      "rachète (0.19, 8)"
+     ],
+     "candidates_en": [
+      "redeem (0.60, 37)",
+      "redeemed (0.55, 40)",
+      "firstling (0.09, 4)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 196,
+   "hw": "gbékanlin",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "gbékanlin",
+     "verses": 95,
+     "candidates_fr": [
+      "bêtes (0.59, 55)",
+      "oiseaux (0.28, 26)",
+      "animaux (0.21, 20)"
+     ],
+     "candidates_en": [
+      "beasts (0.45, 53)",
+      "beast (0.33, 42)",
+      "fowls (0.23, 17)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 197,
+   "hw": "sinsɛ̀n",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "sinsẹ̀n",
+     "verses": 95,
+     "candidates_fr": [
+      "service (0.28, 38)",
+      "fonctions (0.15, 11)",
+      "classes (0.09, 5)"
+     ],
+     "candidates_en": [
+      "service (0.51, 54)",
+      "courses (0.13, 7)",
+      "fruit (0.08, 11)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 198,
+   "hw": "tukla",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "tukla",
+     "verses": 98,
+     "candidates_fr": [
+      "détresse (0.32, 27)",
+      "angoisse (0.18, 11)",
+      "angoisses (0.13, 6)"
+     ],
+     "candidates_en": [
+      "trouble (0.60, 62)",
+      "troubles (0.15, 8)",
+      "tribulation (0.10, 6)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 199,
+   "hw": "hòavùn",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "hòavùn",
+     "verses": 98,
+     "candidates_fr": [
+      "combattre (0.16, 13)",
+      "attaqua (0.14, 7)",
+      "guerre (0.12, 18)"
+     ],
+     "candidates_en": [
+      "fight (0.52, 52)",
+      "fought (0.45, 36)",
+      "jephthah (0.11, 7)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 200,
+   "hw": "kande",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "kande",
+     "verses": 86,
+     "candidates_fr": [
+      "quarante (0.70, 81)",
+      "nuits (0.21, 11)",
+      "ans (0.16, 34)"
+     ],
+     "candidates_en": [
+      "forty (0.71, 81)",
+      "nights (0.22, 11)",
+      "years (0.16, 42)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 201,
+   "hw": "yísɔhana",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "yísọhana",
+     "verses": 87,
+     "candidates_fr": [
+      "dénombrement (0.82, 81)",
+      "cents (0.27, 37)",
+      "composé (0.24, 12)"
+     ],
+     "candidates_en": [
+      "numbered (0.75, 75)",
+      "thousand (0.22, 52)",
+      "families (0.20, 25)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 202,
+   "hw": "númimɔ",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "númimọ",
+     "verses": 57,
+     "candidates_fr": [
+      "vision (0.55, 30)",
+      "visions (0.46, 23)",
+      "daniel (0.13, 8)"
+     ],
+     "candidates_en": [
+      "vision (0.62, 40)",
+      "visions (0.40, 16)",
+      "daniel (0.12, 8)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 203,
+   "hw": "dɔdɔdai",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "dọdọdai",
+     "verses": 88,
+     "candidates_fr": [
+      "prophétise (0.47, 28)",
+      "prophétisé (0.21, 10)",
+      "prophétisent (0.18, 9)"
+     ],
+     "candidates_en": [
+      "prophesy (0.64, 53)",
+      "prophesied (0.49, 33)",
+      "prophets (0.11, 17)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 204,
+   "hw": "lɛngbɔvu",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "lẹngbọvu",
+     "verses": 93,
+     "candidates_fr": [
+      "agneau (0.54, 47)",
+      "agneaux (0.42, 31)",
+      "béliers (0.28, 19)"
+     ],
+     "candidates_en": [
+      "lamb (0.58, 56)",
+      "lambs (0.46, 40)",
+      "rams (0.30, 25)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 205,
+   "hw": "tódido",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "tódido",
+     "verses": 93,
+     "candidates_fr": [
+      "espérance (0.67, 61)",
+      "espère (0.14, 8)",
+      "espoir (0.10, 5)"
+     ],
+     "candidates_en": [
+      "hope (0.74, 79)",
+      "expectation (0.13, 7)",
+      "confidence (0.08, 5)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 206,
+   "hw": "mɛyiwanna",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "mẹyiwanna",
+     "verses": 87,
+     "candidates_fr": [
+      "aimés (0.43, 27)",
+      "aimé (0.38, 28)",
+      "bien (0.19, 56)"
+     ],
+     "candidates_en": [
+      "beloved (0.74, 70)",
+      "dearly (0.15, 7)",
+      "fair (0.09, 6)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 207,
+   "hw": "ovlɛ",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "ovlẹ",
+     "verses": 93,
+     "candidates_fr": [
+      "opprobre (0.59, 41)",
+      "outrages (0.17, 8)",
+      "mépris (0.14, 7)"
+     ],
+     "candidates_en": [
+      "reproach (0.73, 65)",
+      "contempt (0.12, 6)",
+      "shame (0.08, 8)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 208,
+   "hw": "deviyɔnnu",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "deviyọnnu",
+     "verses": 89,
+     "candidates_fr": [
+      "servante (0.67, 56)",
+      "servantes (0.40, 25)",
+      "léa (0.12, 7)"
+     ],
+     "candidates_en": [
+      "handmaid (0.52, 33)",
+      "maidservant (0.27, 14)",
+      "manservant (0.24, 12)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 209,
+   "hw": "gohɔ̀túntún",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "gohọ̀túntún",
+     "verses": 88,
+     "candidates_fr": [
+      "tabernacle (0.78, 78)",
+      "planches (0.31, 19)",
+      "rideau (0.15, 8)"
+     ],
+     "candidates_en": [
+      "tabernacle (0.44, 84)",
+      "boards (0.30, 19)",
+      "tent (0.16, 14)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 210,
+   "hw": "jlɛ",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "jlẹ",
+     "verses": 89,
+     "candidates_fr": [
+      "mesura (0.52, 32)",
+      "largeur (0.18, 15)",
+      "coudées (0.17, 19)"
+     ],
+     "candidates_en": [
+      "measured (0.51, 34)",
+      "weighed (0.26, 14)",
+      "cubits (0.16, 17)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 211,
+   "hw": "kandeao",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "kandeao",
+     "verses": 79,
+     "candidates_fr": [
+      "cinquante (0.68, 76)",
+      "coudées (0.20, 21)",
+      "fonction (0.17, 8)"
+     ],
+     "candidates_en": [
+      "fifty (0.67, 73)",
+      "cubits (0.20, 21)",
+      "length (0.15, 11)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 212,
+   "hw": "nukundagbe",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "nukundagbe",
+     "verses": 94,
+     "candidates_fr": [
+      "grâce (0.28, 46)",
+      "trouvé (0.17, 17)",
+      "faveur (0.17, 13)"
+     ],
+     "candidates_en": [
+      "favour (0.69, 56)",
+      "sight (0.15, 31)",
+      "grace (0.15, 19)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 213,
+   "hw": "adɔkunnu",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "adọkunnu",
+     "verses": 87,
+     "candidates_fr": [
+      "trésors (0.64, 47)",
+      "trésor (0.20, 12)",
+      "richesses (0.13, 10)"
+     ],
+     "candidates_en": [
+      "treasures (0.61, 42)",
+      "treasure (0.29, 17)",
+      "dedicated (0.12, 6)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 214,
+   "hw": "damlɔn",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "damlọn",
+     "verses": 92,
+     "candidates_fr": [
+      "coucha (0.49, 33)",
+      "régna (0.24, 27)",
+      "enterré (0.24, 14)"
+     ],
+     "candidates_en": [
+      "slept (0.67, 47)",
+      "sleep (0.38, 31)",
+      "stead (0.33, 30)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 215,
+   "hw": "kunnudetɔ",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "kunnudetọ",
+     "verses": 83,
+     "candidates_fr": [
+      "témoins (0.62, 39)",
+      "témoin (0.53, 34)",
+      "faux (0.19, 12)"
+     ],
+     "candidates_en": [
+      "witnesses (0.62, 40)",
+      "witness (0.38, 38)",
+      "false (0.20, 14)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 216,
+   "hw": "ayú",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "ayú",
+     "verses": 79,
+     "candidates_fr": [
+      "peau (0.80, 59)",
+      "examinera (0.30, 15)",
+      "poil (0.27, 14)"
+     ],
+     "candidates_en": [
+      "skin (0.79, 57)",
+      "skins (0.29, 14)",
+      "plague (0.25, 20)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 217,
+   "hw": "yɛyi",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "yẹyi",
+     "verses": 84,
+     "candidates_fr": [
+      "honneur (0.21, 18)",
+      "gloire (0.15, 33)",
+      "majesté (0.13, 7)"
+     ],
+     "candidates_en": [
+      "honour (0.50, 55)",
+      "majesty (0.14, 8)",
+      "excellency (0.13, 7)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 218,
+   "hw": "ogbàn",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "ogbàn",
+     "verses": 81,
+     "candidates_fr": [
+      "trente (0.58, 71)",
+      "fonction (0.15, 7)",
+      "exercer (0.14, 7)"
+     ],
+     "candidates_en": [
+      "thirty (0.59, 70)",
+      "upward (0.12, 8)",
+      "fifty (0.09, 10)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 219,
+   "hw": "tlɛn",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "tlẹn",
+     "verses": 85,
+     "candidates_fr": [
+      "déchira (0.49, 27)",
+      "vêtements (0.21, 31)",
+      "déchiré (0.21, 10)"
+     ],
+     "candidates_en": [
+      "rent (0.62, 46)",
+      "clothes (0.31, 28)",
+      "rend (0.25, 13)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 220,
+   "hw": "ogá",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "ogá",
+     "verses": 82,
+     "candidates_fr": [
+      "arc (0.49, 28)",
+      "flèches (0.46, 19)",
+      "flèche (0.25, 9)"
+     ],
+     "candidates_en": [
+      "arrows (0.58, 35)",
+      "bow (0.34, 30)",
+      "arrow (0.29, 14)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 221,
+   "hw": "ovɛ̀se",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "ovẹ̀se",
+     "verses": 75,
+     "candidates_fr": [
+      "expiation (0.63, 57)",
+      "expiatoire (0.23, 11)",
+      "fera (0.20, 31)"
+     ],
+     "candidates_en": [
+      "atonement (0.92, 67)",
+      "forgiven (0.21, 12)",
+      "sin (0.13, 30)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 222,
+   "hw": "aganu",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "aganu",
+     "verses": 84,
+     "candidates_fr": [
+      "loin (0.28, 40)",
+      "éloignés (0.14, 7)",
+      "lointaine (0.14, 6)"
+     ],
+     "candidates_en": [
+      "afar (0.67, 45)",
+      "far (0.25, 31)",
+      "off (0.21, 59)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 223,
+   "hw": "agéwaji",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "agéwaji",
+     "verses": 78,
+     "candidates_fr": [
+      "septentrion (0.84, 62)",
+      "midi (0.14, 15)",
+      "septentrionale (0.13, 6)"
+     ],
+     "candidates_en": [
+      "north (0.73, 74)",
+      "south (0.19, 19)",
+      "west (0.13, 9)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 224,
+   "hw": "doalɔ",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "doalọ",
+     "verses": 81,
+     "candidates_fr": [
+      "touchera (0.48, 25)",
+      "impur (0.23, 22)",
+      "lavera (0.17, 9)"
+     ],
+     "candidates_en": [
+      "toucheth (0.44, 26)",
+      "touch (0.39, 25)",
+      "unclean (0.22, 26)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 225,
+   "hw": "odòtin",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "odòtin",
+     "verses": 71,
+     "candidates_fr": [
+      "colonnes (0.57, 40)",
+      "bases (0.47, 28)",
+      "crochets (0.29, 12)"
+     ],
+     "candidates_en": [
+      "pillars (0.59, 43)",
+      "sockets (0.46, 25)",
+      "hooks (0.27, 12)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 226,
+   "hw": "owán",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "owán",
+     "verses": 75,
+     "candidates_fr": [
+      "odeur (0.64, 34)",
+      "agréable (0.36, 25)",
+      "consumé (0.29, 15)"
+     ],
+     "candidates_en": [
+      "savour (0.58, 37)",
+      "sweet (0.43, 38)",
+      "worm (0.23, 10)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 227,
+   "hw": "vúnvún",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "vúnvún",
+     "verses": 81,
+     "candidates_fr": [
+      "disperserai (0.30, 14)",
+      "dispersés (0.24, 12)",
+      "dispersé (0.24, 11)"
+     ],
+     "candidates_en": [
+      "scattered (0.53, 40)",
+      "scatter (0.50, 30)",
+      "countries (0.16, 11)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 228,
+   "hw": "hónamɛ",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "hónamẹ",
+     "verses": 73,
+     "candidates_fr": [
+      "conseil (0.40, 24)",
+      "achitophel (0.16, 7)",
+      "consulta (0.14, 6)"
+     ],
+     "candidates_en": [
+      "counsel (0.57, 60)",
+      "ahithophel (0.16, 7)",
+      "advice (0.10, 4)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 229,
+   "hw": "oyɔnɛn",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "oyọnẹn",
+     "verses": 80,
+     "candidates_fr": [
+      "connaissance (0.50, 38)",
+      "science (0.15, 10)",
+      "intelligence (0.12, 13)"
+     ],
+     "candidates_en": [
+      "knowledge (0.59, 73)",
+      "wisdom (0.09, 13)",
+      "acknowledging (0.07, 3)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 230,
+   "hw": "ṣekɛli",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "ṣekẹli",
+     "verses": 49,
+     "candidates_fr": [
+      "sicles (0.67, 45)",
+      "sicle (0.59, 24)",
+      "bassin (0.39, 13)"
+     ],
+     "candidates_en": [
+      "shekels (0.72, 44)",
+      "shekel (0.60, 25)",
+      "bowl (0.39, 13)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 231,
+   "hw": "odlɔ",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "odlọ",
+     "verses": 72,
+     "candidates_fr": [
+      "songe (0.76, 49)",
+      "songes (0.36, 16)",
+      "explication (0.33, 18)"
+     ],
+     "candidates_en": [
+      "dream (0.83, 55)",
+      "dreams (0.39, 18)",
+      "interpretation (0.32, 18)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 232,
+   "hw": "hùwaji",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "hùwaji",
+     "verses": 68,
+     "candidates_fr": [
+      "midi (0.52, 51)",
+      "nord (0.22, 12)",
+      "extrémité (0.12, 7)"
+     ],
+     "candidates_en": [
+      "south (0.63, 61)",
+      "southward (0.29, 13)",
+      "north (0.21, 20)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 233,
+   "hw": "kɔfo",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "kọfo",
+     "verses": 69,
+     "candidates_fr": [
+      "coupe (0.59, 47)",
+      "calices (0.27, 10)",
+      "pommes (0.16, 6)"
+     ],
+     "candidates_en": [
+      "cup (0.83, 53)",
+      "bowls (0.25, 11)",
+      "flowers (0.14, 6)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 234,
+   "hw": "odɛ́",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "odẹ́",
+     "verses": 78,
+     "candidates_fr": [
+      "langue (0.45, 45)",
+      "prière (0.14, 11)",
+      "supplications (0.11, 6)"
+     ],
+     "candidates_en": [
+      "tongue (0.53, 54)",
+      "prayer (0.22, 20)",
+      "supplication (0.09, 5)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 235,
+   "hw": "satin",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "satin",
+     "verses": 73,
+     "candidates_fr": [
+      "croix (0.55, 28)",
+      "crucifié (0.53, 27)",
+      "pilate (0.14, 9)"
+     ],
+     "candidates_en": [
+      "crucified (0.62, 34)",
+      "cross (0.55, 28)",
+      "crucify (0.28, 12)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 236,
+   "hw": "kedali",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "kedali",
+     "verses": 71,
+     "candidates_fr": [
+      "cèdre (0.71, 40)",
+      "cèdres (0.42, 19)",
+      "liban (0.26, 17)"
+     ],
+     "candidates_en": [
+      "cedar (0.74, 44)",
+      "cedars (0.38, 18)",
+      "lebanon (0.27, 18)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 237,
+   "hw": "otògán",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "otògán",
+     "verses": 71,
+     "candidates_fr": [
+      "gouverneur (0.41, 25)",
+      "gouverneurs (0.38, 18)",
+      "satrapes (0.17, 7)"
+     ],
+     "candidates_en": [
+      "governor (0.51, 33)",
+      "governors (0.30, 14)",
+      "rulers (0.14, 10)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 238,
+   "hw": "gbeta",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "gbeta",
+     "verses": 71,
+     "candidates_fr": [
+      "villages (0.73, 47)",
+      "village (0.21, 9)",
+      "villes (0.15, 38)"
+     ],
+     "candidates_en": [
+      "villages (0.68, 47)",
+      "village (0.22, 9)",
+      "cities (0.15, 34)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 239,
+   "hw": "ogànvɛ̃",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "ogànvẹ̃",
+     "verses": 68,
+     "candidates_fr": [
+      "airain (0.62, 63)",
+      "fer (0.23, 17)",
+      "bases (0.21, 12)"
+     ],
+     "candidates_en": [
+      "brass (0.65, 59)",
+      "iron (0.24, 19)",
+      "brasen (0.21, 10)"
+     ]
+    }
+   ]
+  }
+ ]
+}

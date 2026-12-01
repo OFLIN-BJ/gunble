@@ -1,0 +1,84 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-yeyi-001
+headword: yɛyi
+headword_ascii: yeyi
+pos: nom
+senses:
+- id: 1
+  definition_fr: honneur
+  definition_en: honour
+  domain: culture
+  examples:
+  - goun: Dinvie yẹyi gigo pipa po hlan
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_210#17.1
+  - goun: Nado lunton yẹyi T'we mẹ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_392#4.3
+  - goun: Pẹ po yeyi Po je hẹ-E
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_10#1.2
+  translations:
+    fr: honneur
+    en: honour
+attested_forms:
+- form: yẹyi
+  source: ecc-cantiques
+  count: 15
+- form: yeyi
+  source: ecc-cantiques
+  count: 7
+- form: yèyi
+  source: ecc-cantiques
+  count: 1
+- form: yẹyi
+  source: bible-bwl23
+  count: 91
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_210#17.1
+  - ecc-cantiques:goun_392#4.3
+  - ecc-cantiques:goun_10#1.2
+  - ecc-cantiques:goun_10#2.8
+  - ecc-cantiques:goun_10#3.8
+  - ecc-cantiques:goun_17#2.3
+  - ecc-cantiques:goun_36#1.4
+  - ecc-cantiques:goun_36#1.6
+  - ecc-cantiques:goun_164#1.6
+  - ecc-cantiques:goun_164#1.7
+  confidence: 0.43
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: yẹyi
+    verses: 84
+    candidates_fr:
+    - honneur (0.21, 18)
+    - gloire (0.15, 33)
+    - majesté (0.13, 7)
+    candidates_en:
+    - honour (0.50, 55)
+    - majesty (0.14, 8)
+    - excellency (0.13, 7)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

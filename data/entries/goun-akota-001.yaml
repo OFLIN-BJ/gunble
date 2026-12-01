@@ -1,0 +1,78 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-akota-001
+headword: akɔta
+headword_ascii: akota
+pos: nom
+senses:
+- id: 1
+  definition_fr: nation, peuple
+  definition_en: nation
+  domain: culture
+  examples:
+  - goun: Jla yin na 'Kluno mi akota lẹ po
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_210#1.1
+  - goun: Bo gbo na akota
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_380#2.5
+  - goun: … ohẹnnu yetọn lẹ, to akọta yetọn lẹ mẹ.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.10.5
+  translations:
+    fr: nation, peuple
+    en: nation
+attested_forms:
+- form: akota
+  source: ecc-cantiques
+  count: 2
+- form: akọta
+  source: bible-bwl23
+  count: 636
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_210#1.1
+  - ecc-cantiques:goun_380#2.5
+  - bible-bwl23:GEN.10.5
+  - bible-bwl23:GEN.10.20
+  - bible-bwl23:GEN.10.31
+  - bible-bwl23:GEN.10.32
+  - bible-bwl23:GEN.12.2
+  - bible-bwl23:GEN.15.14
+  - bible-bwl23:GEN.17.4
+  - bible-bwl23:GEN.17.5
+  confidence: 0.71
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: akọta
+    verses: 580
+    candidates_fr:
+    - nations (0.69, 338)
+    - nation (0.33, 111)
+    - peuples (0.32, 121)
+    candidates_en:
+    - nations (0.67, 303)
+    - nation (0.35, 123)
+    - heathen (0.21, 77)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible

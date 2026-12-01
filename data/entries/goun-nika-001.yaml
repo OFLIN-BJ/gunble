@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-nika-001
+headword: nikã
+headword_ascii: nika
+pos: conjonction
+senses:
+- id: 1
+  definition_fr: de peur que
+  definition_en: lest
+  domain: grammaire
+  examples:
+  - goun: Gigò ajiji é nikã mo mì to amlọndọ
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:MRK.13.36
+    fr: craignez qu’il ne vous trouve endormis, à son arrivée soudaine.
+    en: Lest coming suddenly he find you sleeping.
+    translation_status: proposed
+  - goun: … doalọ e go, mì nikã kú.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.3.3
+  - goun: … zán hẹ yé; yé nikã jigbà, é nasọ wá …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.1.10
+  translations:
+    fr: de peur que
+    en: lest
+attested_forms:
+- form: nikã
+  source: bible-bwl23
+  count: 206
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.3.3
+  - bible-bwl23:GEN.4.15
+  - bible-bwl23:GEN.11.4
+  - bible-bwl23:GEN.19.15
+  - bible-bwl23:GEN.19.17
+  - bible-bwl23:GEN.19.19
+  - bible-bwl23:GEN.26.7
+  - bible-bwl23:GEN.26.9
+  - bible-bwl23:GEN.32.11
+  - bible-bwl23:GEN.38.9
+  confidence: 0.58
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: nikã
+    verses: 188
+    candidates_fr:
+    - peur (0.46, 78)
+    - garde (0.08, 16)
+    - afin (0.07, 42)
+    candidates_en:
+    - lest (0.82, 170)
+    - should (0.10, 42)
+    - heed (0.08, 11)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- bible

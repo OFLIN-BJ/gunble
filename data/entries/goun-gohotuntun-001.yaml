@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-gohotuntun-001
+headword: gohɔ̀túntún
+headword_ascii: gohotuntun
+pos: nom
+senses:
+- id: 1
+  definition_fr: tabernacle
+  definition_en: tabernacle
+  domain: religion
+  examples:
+  - goun: … ndohia we lẹpo, ojlẹmọ gohọ̀túntún lọ tọn, po ojlẹmọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.25.9
+  - goun: … sisá lọ, bo sámìsisána gohọ̀túntún lọ po ehe tin …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.8.10
+  - goun: … Levinu lẹ lọ do gohọ̀túntún okunnuhó lọ tọn lọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.1.50
+  translations:
+    fr: tabernacle
+    en: tabernacle
+attested_forms:
+- form: gohọ̀túntún
+  source: bible-bwl23
+  count: 94
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:EXO.25.9
+  - bible-bwl23:EXO.26.6
+  - bible-bwl23:EXO.26.7
+  - bible-bwl23:EXO.26.15
+  - bible-bwl23:EXO.26.17
+  - bible-bwl23:EXO.26.18
+  - bible-bwl23:EXO.26.20
+  - bible-bwl23:EXO.26.22
+  - bible-bwl23:EXO.26.23
+  - bible-bwl23:EXO.26.26
+  confidence: 0.77
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: gohọ̀túntún
+    verses: 88
+    candidates_fr:
+    - tabernacle (0.78, 78)
+    - planches (0.31, 19)
+    - rideau (0.15, 8)
+    candidates_en:
+    - tabernacle (0.44, 84)
+    - boards (0.30, 19)
+    - tent (0.16, 14)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- bible

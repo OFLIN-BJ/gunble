@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-tomenu-001
+headword: tòmɛnu
+headword_ascii: tomenu
+pos: nom
+senses:
+- id: 1
+  definition_fr: habitant
+  definition_en: inhabitant
+  domain: habitat
+  examples:
+  - goun: … Danfafa lẹpo po, po tòmẹnu otò lọ tọn lẹpo …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.19.25
+  - goun: '… yé go: Yè hẹn tòmẹnu Kenani tọn lepo yọ …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.15.15
+  - goun: … lọ bo sọ slú tòmẹnu etọn lẹ lọ jẹgbonu.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.18.25
+  translations:
+    fr: habitant
+    en: inhabitant
+attested_forms:
+- form: tòmẹnu
+  source: bible-bwl23
+  count: 159
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.19.25
+  - bible-bwl23:GEN.50.11
+  - bible-bwl23:EXO.15.15
+  - bible-bwl23:EXO.23.31
+  - bible-bwl23:EXO.34.12
+  - bible-bwl23:EXO.34.15
+  - bible-bwl23:LEV.18.25
+  - bible-bwl23:NUM.13.32
+  - bible-bwl23:NUM.32.17
+  - bible-bwl23:NUM.33.52
+  confidence: 0.68
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: tòmẹnu
+    verses: 144
+    candidates_fr:
+    - habitants (0.63, 131)
+    - jérusalem (0.10, 42)
+    - juda (0.07, 32)
+    candidates_en:
+    - inhabitants (0.78, 128)
+    - inhabitant (0.15, 13)
+    - drive (0.13, 13)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- bible

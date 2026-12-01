@@ -1,0 +1,79 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-gblon-001
+headword: gblɔn
+headword_ascii: gblon
+pos: verbe
+senses:
+- id: 1
+  definition_fr: répondre
+  definition_en: to answer
+  domain: communication
+  examples:
+  - goun: 'Job sọ gblọn bo dọmọ:'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOB.3.2
+    fr: 'Il prit la parole et dit:'
+    en: And Job spake, and said,
+    translation_status: proposed
+  - goun: Yé ma sọ sọgan gblọn do onu helẹ go.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LUK.14.6
+    fr: Et ils ne purent rien répondre à cela.
+    en: And they could not answer him again to these things.
+    translation_status: proposed
+  - goun: Ablaham sọ gblọn bo dọmọ, Dayi e …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.18.27
+  translations:
+    fr: répondre
+    en: to answer
+attested_forms:
+- form: gblọn
+  source: bible-bwl23
+  count: 407
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.18.27
+  - bible-bwl23:GEN.24.50
+  - bible-bwl23:GEN.27.37
+  - bible-bwl23:GEN.27.39
+  - bible-bwl23:GEN.31.14
+  - bible-bwl23:GEN.31.31
+  - bible-bwl23:GEN.31.36
+  - bible-bwl23:GEN.31.43
+  - bible-bwl23:GEN.40.18
+  - bible-bwl23:GEN.45.3
+  confidence: 0.54
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: gblọn
+    verses: 404
+    candidates_fr:
+    - répondit (0.40, 200)
+    - parole (0.16, 90)
+    - répondirent (0.12, 30)
+    candidates_en:
+    - answered (0.72, 322)
+    - answer (0.15, 39)
+    - said (0.14, 288)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- bible

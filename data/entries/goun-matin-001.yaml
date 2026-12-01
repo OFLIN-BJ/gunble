@@ -1,0 +1,84 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-matin-001
+headword: matin
+headword_ascii: matin
+pos: locution
+senses:
+- id: 1
+  definition_fr: sans (litt. « il n'y a pas »)
+  definition_en: without
+  domain: grammaire
+  examples:
+  - goun: Obu lẹblan 'matin klisti mẹ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_330#2.2
+  - goun: 'matin wùntùntùn, alẹgbatọ, matin owanyi jọwamọ, madolẹblanunọ:'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:ROM.1.31
+    fr: de loyauté, d’affection naturelle, de miséricorde.
+    en: 'Without understanding, covenantbreakers, without natural affection, implacable, unmerciful:'
+    translation_status: proposed
+  - goun: Awetọ sọ sọn ẹn, ewọ ku matin ovi.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LUK.20.30
+    fr: Le second et le troisième épousèrent la veuve;
+    en: And the second took her to wife, and he died childless.
+    translation_status: proposed
+  translations:
+    fr: sans
+    en: without
+attested_forms:
+- form: matin
+  source: ecc-cantiques
+  count: 1
+- form: matin
+  source: bible-bwl23
+  count: 236
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_330#2.2
+  - bible-bwl23:GEN.41.44
+  - bible-bwl23:GEN.41.49
+  - bible-bwl23:EXO.12.5
+  - bible-bwl23:EXO.21.11
+  - bible-bwl23:EXO.29.1
+  - bible-bwl23:LEV.6.16
+  - bible-bwl23:LEV.10.12
+  - bible-bwl23:LEV.26.43
+  - bible-bwl23:NUM.15.24
+  confidence: 0.38
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: matin
+    verses: 207
+    candidates_fr:
+    - sans (0.28, 109)
+    - défaut (0.14, 17)
+    - agneaux (0.06, 8)
+    candidates_en:
+    - without (0.58, 172)
+    - blemish (0.17, 22)
+    - lambs (0.12, 17)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-02
+- cantique
+- bible
