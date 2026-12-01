@@ -1,0 +1,361 @@
+liste	fr	en	statut	versets_fr	versets_en	candidats (score)	remarque
+swadesh	je	i	déjà couvert	6105	7448	yẹn (0.88) | ṣie (0.45) | mi (0.42)	
+swadesh	tu	thou	déjà couvert	4648	5353	hiẹ (0.81) | we (0.55) | towe (0.54)	
+swadesh	il	he	déjà couvert	10477	10354	é (0.50) | sọ (0.49) | to (0.46)	
+swadesh	nous	we	déjà couvert	1801	2011	mí (0.80) | mítọn (0.29) | mìwlẹ (0.28)	
+swadesh	vous	ye	déjà couvert	3711	3935	mì (0.79) | mìwlẹ (0.37) | mìtọn (0.30)	
+swadesh	ils	they	déjà couvert	4566	8752	yé (0.77) | lẹ (0.39) | sọ (0.36)	
+swadesh	ceci	this	incertain	52	2539	ehe (0.22) | he (0.15) | dọ (0.11)	
+swadesh	cela	that	déjà couvert	607	9866	he (0.32) | to (0.26) | na (0.26)	forme he déjà présente : goun-he-002, goun-he-002, goun-he-002
+swadesh	ici	here	trouvé	212	151	ofi (0.41) | file (0.09) | ofì (0.09)	
+swadesh	là	there	déjà couvert	1061	2073	finẹ (0.43) | tin (0.21) | de (0.14)	
+swadesh	qui	who	déjà couvert	7223	862	he (0.32) | mẹnu (0.27) | mẹhe (0.26)	
+swadesh	quoi	what	à collecter	158	882	etẹ (0.17) | núhe (0.14) | etẹ́ (0.12)	alignement trop faible (meilleur : etẹ 0.17)
+swadesh	où	where	déjà couvert	968	368	fie (0.54) | te (0.30) | ofi (0.13)	
+swadesh	quand	when	déjà couvert	1298	2661	whenuena (0.66) | wá (0.19) | é (0.18)	
+swadesh	comment	how	déjà couvert	220	489	nawẹ (0.48) | le (0.09) | dẹn (0.08)	
+swadesh	ne pas	not	déjà couvert	2373	5572	ma (0.60) | gba (0.46) | blo (0.29)	forme ma déjà présente : goun-ma-001, goun-ma-001
+swadesh	tout	all	déjà couvert	4489	4639	lẹpo (0.76) | he (0.28) | to (0.28)	
+swadesh	beaucoup	many	déjà couvert	226	782	susu (0.48) | mẹsusu (0.09) | tindo (0.05)	
+swadesh	quelques	some	incertain	139	199	mẹdelẹ (0.34) | delẹ (0.26) | vude (0.12)	
+swadesh	peu	few	trouvé	140	62	vude (0.37) | pẹvide (0.21) | pẹde (0.09)	
+swadesh	autre	other	trouvé	1079	436	devo (0.38) | awetọ (0.31) | yẹwhe (0.16)	
+swadesh	un	one	déjà couvert	6855	1692	dopo (0.37) | de (0.33) | na (0.24)	
+swadesh	deux	two	déjà couvert	772	698	awe (0.79) | dopo (0.14) | fọtọ́n (0.13)	
+swadesh	trois	three	déjà couvert	417	424	atọ̀n (0.77) | fọtọ́n (0.14) | fọdekanweko (0.13)	
+swadesh	quatre	four	déjà couvert	324	279	ẹnẹ (0.69) | fọtọ́n (0.15) | fowe (0.12)	
+swadesh	cinq	five	déjà couvert	255	268	atón (0.40) | atọ́n (0.34) | koatọ́n (0.20)	
+swadesh	grand	great	déjà couvert	897	912	daho (0.59) | susu (0.14) | kiklo (0.09)	
+swadesh	long	long	incertain	52	200	dẹn (0.21) | awàgbà (0.11) | dindẹn (0.10)	
+swadesh	large	wide	déjà couvert	24	46	gbigblo (0.42) | tedidi (0.23) | awàgbà (0.16)	
+swadesh	épais	thick	déjà couvert	13	39	titli (0.39) | adadanu (0.18) | agayì (0.14)	forme titli déjà présente : goun-titli-001
+swadesh	lourd	heavy	à collecter	12	39	oglepọ̀nu (0.32) | oglepònu (0.32) | fuahú (0.31)	candidat écarté à la relecture (oglepɔ̀nu)
+swadesh	petit	small	incertain	224	315	pẹvi (0.34) | vude (0.16) | flinflin (0.11)	
+swadesh	court	short	incertain	18	12	ogli (0.31) | whète (0.23) | gli (0.17)	
+swadesh	étroit	narrow	à collecter	12	18	bibó (0.33) | jinján (0.19) | gbahu (0.14)	candidat écarté à la relecture (bibó)
+swadesh	mince	thin	à collecter	4	19	kàngble (0.19) | tófo (0.17) | sisósisó (0.13)	alignement trop faible (meilleur : kàngble 0.19)
+swadesh	femme	woman	déjà couvert	952	507	yọnnu (0.54) | asi (0.32) | nawe (0.31)	
+swadesh	homme (mâle)	male	déjà couvert	74	77	asú (0.22) | sunnusi (0.14) | gbowhẹna (0.12)	
+swadesh	homme (être humain)	man	déjà couvert	2612	3780	gbẹtọ (0.40) | omẹ (0.35) | dawe (0.22)	
+swadesh	enfant	child	déjà couvert	1205	1695	ovi (0.70) | islaeli (0.34) | lẹ (0.15)	
+swadesh	épouse	wife	déjà couvert	959	477	asi (0.74) | yọnnu (0.26) | viyọnnu (0.18)	
+swadesh	mari	husband	déjà couvert	115	125	asú (0.61) | asi (0.11) | yọnnu (0.10)	
+swadesh	mère	mother	déjà couvert	283	298	onọ (0.94) | dùahọlu (0.12) | viyọnnu (0.11)	
+swadesh	père	father	déjà couvert	1340	1466	otọ́ (0.79) | otọ (0.15) | ṣie (0.13)	
+swadesh	animal	beast	déjà couvert	291	294	kanlin (0.56) | gbékanlin (0.47) | danji (0.14)	
+swadesh	poisson	fish	déjà couvert	50	57	whevi (0.62) | owhèvi (0.35) | whèvi (0.30)	
+swadesh	oiseau	bird	trouvé	125	132	ohè (0.39) | ohẹ̀ (0.38) | ohẹ́ (0.33)	
+swadesh	chien	dog	déjà couvert	35	40	avún (0.89) | avun (0.15) | jẹzebẹli (0.10)	
+swadesh	pou	louse	à collecter	1	4	nújijlẹ (0.09) | nújlẹtọ (0.05) | ojó (0.05)	alignement trop faible (meilleur : nújijlẹ 0.09)
+swadesh	serpent	serpent	déjà couvert	45	49	odàn (0.79) | hẹnadú (0.19) | amapoe (0.09)	
+swadesh	ver	worm	à collecter	842	20	owán (0.15) | lunwan (0.09) | yì (0.07)	alignement trop faible (meilleur : owán 0.15)
+swadesh	arbre	tree	déjà couvert	141	287	atin (0.62) | sinsẹ́n (0.17) | ovotin (0.13)	
+swadesh	forêt	forest	déjà couvert	51	172	zùnkan (0.38) | atin (0.22) | nake (0.15)	
+swadesh	bâton	staff	trouvé	40	123	opò (0.47) | opo (0.11) | aglọpo (0.09)	
+swadesh	fruit	fruit	déjà couvert	205	221	sinsẹ́n (0.61) | osinsẹ́n (0.24) | atin (0.16)	
+swadesh	graine	seed	déjà couvert	55	255	okún (0.59) | okun (0.16) | wú (0.07)	forme okún déjà présente : goun-okun-001, goun-okun-001, goun-okun-001
+swadesh	feuille	leaf	déjà couvert	14	24	amà (0.63) | ovotin (0.28) | alúnlún (0.15)	
+swadesh	racine	root	déjà couvert	45	62	adò (0.44) | adọ̀ (0.27) | adọ́ (0.12)	forme adò déjà présente : goun-ado-001, goun-ado-001
+swadesh	écorce	bark	à collecter	0	1	nuhótọ (0.50) | aimlọn (0.33) | amlọndọ (0.13)	absent de la Bible de 1923
+swadesh	fleur	flower	trouvé	82	34	ovòvo (0.39) | vòvó (0.28) | sédido (0.23)	
+swadesh	herbe	grass	déjà couvert	70	84	omá (0.44) | ogbé (0.34) | omú (0.16)	
+swadesh	corde	cord	trouvé	31	38	okàn (0.42) | okan (0.19) | yìnyòn (0.11)	
+swadesh	peau	skin	déjà couvert	86	84	ayú (0.87) | azọ̀ndèmẹ (0.33) | ofún (0.21)	
+swadesh	viande	flesh	déjà couvert	313	642	agbasalan (0.53) | olàn (0.32) | jinulili (0.14)	forme agbasalan déjà présente : goun-agbasalan-001
+swadesh	sang	blood	déjà couvert	351	375	ohùn (0.97) | kòn (0.10) | agbà (0.10)	
+swadesh	os	bone	déjà couvert	65	100	ohú (0.86) | agbasalan (0.10) | olidò (0.08)	
+swadesh	graisse	fat	déjà couvert	70	107	ojó (0.70) | otlán (0.23) | alín (0.22)	
+swadesh	œuf	egg	trouvé	7	7	azìn (0.84) | asọkle (0.20) | fle (0.20)	
+swadesh	corne	horn	déjà couvert	73	90	azò (0.73) | azo (0.14) | ozòn (0.12)	
+swadesh	queue	tail	incertain	12	12	osí (0.33) | osi (0.17) | hòmẹnu (0.17)	
+swadesh	plume	feather	à collecter	6	7	gblẹlẹ (0.21) | whèzetẹn (0.21) | whẹ̀kan (0.21)	candidat écarté à la relecture (gblɛlɛ)
+swadesh	cheveu	hair	déjà couvert	43	74	odà (0.52) | oda (0.27) | ofún (0.24)	
+swadesh	tête	head	déjà couvert	382	436	ota (0.80) | odà (0.11) | ojẹgbakun (0.09)	
+swadesh	oreille	ear	déjà couvert	194	256	otó (0.36) | otọ́ (0.17) | sè (0.12)	forme otó déjà présente : goun-oto-001
+swadesh	œil	eye	déjà couvert	689	568	nukun (0.75) | mọ (0.10) | daga (0.09)	
+swadesh	nez	nose	trouvé	25	29	awọntinslo (0.49) | awọntin (0.44) | awọ̀ntin (0.20)	
+swadesh	bouche	mouth	déjà couvert	309	411	onù (0.82) | odẹ́ (0.09) | ohó (0.08)	forme onù déjà présente : goun-nu-001
+swadesh	dent	tooth	déjà couvert	44	51	adú (0.79) | adukúnkún (0.23) | avi (0.19)	
+swadesh	langue	tongue	déjà couvert	160	160	odẹ́ (0.44) | odé (0.24) | odó (0.15)	
+swadesh	ongle	nail	à collecter	6	16	húngàn (0.36) | ofẹ́n (0.24) | hùnkọdevo (0.16)	candidat écarté à la relecture (húngàn)
+swadesh	pied	foot	déjà couvert	342	326	afọ (0.85) | zín (0.09) | glọ (0.08)	
+swadesh	jambe	leg	déjà couvert	18	20	asá (0.41) | homẹnú (0.18) | hòmẹnú (0.17)	forme asá déjà présente : goun-asa-001, goun-asa-001
+swadesh	genou	knee	trouvé	10	36	kligonu (0.46) | kànwhébiọ (0.15) | oklo (0.15)	
+swadesh	main	hand	déjà couvert	1271	1703	alọ (0.85) | jó (0.17) | do (0.15)	
+swadesh	aile	wing	incertain	66	68	awà (0.34) | kẹlubimi (0.29) | akùn (0.19)	
+swadesh	ventre	belly	à collecter	44	48	ohòto (0.28) | hoto (0.25) | adọ̀ (0.17)	candidat écarté à la relecture (ohòto)
+swadesh	entrailles	bowels	à collecter	79	53	hòmẹnu (0.17) | alín (0.15) | otlán (0.13)	alignement trop faible (meilleur : hòmẹnu 0.17)
+swadesh	cou	neck	trouvé	63	75	okò (0.39) | okọ̀ (0.35) | okọ́ (0.16)	
+swadesh	dos	back	à collecter	33	159	nẹgbé (0.28) | godo (0.09) | gọ̀ (0.09)	candidat écarté à la relecture (nɛgbé)
+swadesh	sein	breast	incertain	105	44	anọ́ (0.30) | akón (0.17) | akọ́n (0.14)	
+swadesh	cœur	heart	déjà couvert	765	870	ayiha (0.77) | towe (0.10) | ṣie (0.09)	
+swadesh	foie	liver	trouvé	12	14	otlán (0.92) | alín (0.82) | adajamẹ (0.53)	
+swadesh	boire	drink	déjà couvert	217	382	nù (0.72) | nùnù (0.25) | ovẹ̃n (0.21)	
+swadesh	manger	eat	déjà couvert	380	707	dù (0.66) | nù (0.21) | akla (0.18)	
+swadesh	mordre	bite	trouvé	6	12	hẹnadú (0.36) | odàn (0.19) | dowiwe (0.18)	
+swadesh	sucer	suck	déjà couvert	4	20	adí (0.26) | okẹ́nnọ (0.19) | olòpa (0.19)	forme adí déjà présente : goun-adi-001
+swadesh	cracher	spit	trouvé	2	12	túntán (0.50) | tántún (0.33) | akotokún (0.27)	
+swadesh	vomir	vomit	trouvé	0	8	oslu (0.67) | slu (0.55) | tasinyẹn (0.18)	
+swadesh	souffler	blow	déjà couvert	67	59	kún (0.31) | gbọfufu (0.21) | opẹ́n (0.15)	forme kún déjà présente : goun-kun-001, goun-kun-001, goun-kun-001
+swadesh	respirer	breathe	déjà couvert	8	45	gbọfufu (0.43) | awọntinslo (0.14) | onùflo (0.09)	forme gbọfufu déjà présente : goun-gbofufu-001, goun-gbofufu-001
+swadesh	rire	laugh	incertain	16	29	kònu (0.28) | nukiko (0.20) | kò (0.18)	
+swadesh	voir	see	déjà couvert	775	1366	mọ (0.42) | whenuena (0.14) | pọ́n (0.13)	
+swadesh	entendre	hear	déjà couvert	504	1170	sè (0.64) | ogbè (0.16) | ohó (0.15)	
+swadesh	savoir	know	déjà couvert	382	1161	yọnẹn (0.37) | yón (0.26) | yọ́n (0.17)	
+swadesh	penser	think	incertain	121	192	linlẹn (0.34) | lẹn (0.21) | ayiha (0.06)	
+swadesh	sentir	smell	déjà couvert	55	18	owán (0.38) | vivi (0.18) | sèwán (0.18)	forme owán déjà présente : goun-owan-001
+swadesh	craindre	fear	déjà couvert	297	455	dibu (0.33) | dibusi (0.28) | osi (0.25)	
+swadesh	dormir	sleep	déjà couvert	15	125	damlọn (0.44) | amlọn (0.40) | amlọngọ (0.13)	
+swadesh	vivre	live	à collecter	328	506	ogbẹ̀ (0.15) | ogbènọ (0.12) | togbẹ̀ (0.12)	alignement trop faible (meilleur : ogbẹ̀ 0.15)
+swadesh	mourir	die	déjà couvert	889	826	kú (0.62) | okú (0.22) | osiọ (0.21)	
+swadesh	tuer	kill	déjà couvert	204	521	hù (0.49) | i (0.12) | ohi (0.11)	forme hù déjà présente : goun-hu-001, goun-hu-001, goun-hu-001
+swadesh	se battre	fight	déjà couvert	79	162	hòavùn (0.46) | hoavùn (0.27) | hẹ (0.14)	forme hòavùn déjà présente : goun-hoavun-001
+swadesh	chasser (gibier)	hunt	à collecter	32	14	gbéyàntọ (0.23) | wènyanna (0.18) | beẹlzebuli (0.11)	candidat écarté à la relecture (gbéyàntɔ)
+swadesh	frapper	smite	trouvé	215	334	hò (0.36) | ohi (0.12) | linu (0.11)	
+swadesh	couper	cut	déjà couvert	56	314	sán (0.48) | sẹ́ (0.14) | sẹ̀ (0.13)	
+swadesh	fendre	cleave	à collecter	12	44	josua (0.09) | lehi (0.08) | yìnsi (0.08)	alignement trop faible (meilleur : josua 0.09)
+swadesh	poignarder	stab	à collecter	4	57	luntón (0.12) | sọnú (0.12) | hoto (0.09)	alignement trop faible (meilleur : luntón 0.12)
+swadesh	gratter	scrape	à collecter	1	4	whlẹ (0.27) | titlẹ (0.12) | atọhò (0.08)	candidat écarté à la relecture (whlɛ)
+swadesh	creuser	dig	déjà couvert	10	47	kùn (0.36) | haya (0.19) | odòtó (0.18)	forme kùn déjà présente : goun-kun-001, goun-kun-001, goun-kun-001
+swadesh	nager	swim	trouvé	3	6	linsìn (0.67) | mekanwekowhangán (0.18) | fó (0.17)	
+swadesh	voler (oiseau)	fly	incertain	17	30	zinzlọn (0.35) | zlọn (0.33) | awànọ (0.25)	
+swadesh	marcher	walk	déjà couvert	286	354	zinzọnlin (0.47) | zọnlinzin (0.34) | aliho (0.14)	
+swadesh	venir	come	déjà couvert	1073	3841	wá (0.51) | whenuena (0.18) | e (0.18)	
+swadesh	s'étendre	lie	à collecter	145	381	mlọnai (0.27) | damlọn (0.20) | mlọn (0.11)	candidat écarté à la relecture (mlɔnai)
+swadesh	s'asseoir	sit	trouvé	211	284	sinai (0.61) | ofìn (0.26) | sín (0.20)	
+swadesh	se tenir debout	stand	déjà couvert	118	588	site (0.35) | ṣite (0.25) | nọte (0.21)	
+swadesh	tourner	turn	déjà couvert	93	540	lẹ́ (0.24) | lé (0.20) | diọ (0.09)	forme lẹ́ déjà présente : goun-le-001, goun-le-001
+swadesh	tomber	fall	déjà couvert	192	542	jai (0.38) | flẹ́ (0.19) | ohi (0.10)	
+swadesh	donner	give	déjà couvert	1189	1786	na (0.15) | hlan (0.15) | yí (0.14)	
+swadesh	tenir	hold	déjà couvert	147	231	nabọẹ (0.09) | gligli (0.06) | go (0.04)	
+swadesh	serrer	squeeze	à collecter	4	14	gbi (0.14) | sùhu (0.14) | gọ̀jó (0.09)	alignement trop faible (meilleur : gbi 0.14)
+swadesh	frotter	rub	à collecter	0	0		absent de la Bible de 1923
+swadesh	laver	wash	déjà couvert	67	120	whèjai (0.21) | kakajẹ (0.20) | klọ (0.20)	forme whèjai déjà présente : goun-whejai-001, goun-whejai-001, goun-whejai-001
+swadesh	essuyer	wipe	à collecter	4	11	súnsún (0.23) | duku (0.21) | blagbaja (0.18)	candidat écarté à la relecture (súnsún)
+swadesh	tirer	pull	à collecter	31	98	dòn (0.16) | dọ̀n (0.12) | sún (0.08)	alignement trop faible (meilleur : dòn 0.16)
+swadesh	pousser	push	à collecter	22	58	sisẹ (0.11) | dabobo (0.08) | wú (0.07)	alignement trop faible (meilleur : sisẹ 0.11)
+swadesh	jeter	throw	à collecter	112	481	dlan (0.26) | dlẹn (0.18) | zé (0.10)	candidat écarté à la relecture (dlan)
+swadesh	lier	bind	trouvé	54	143	bla (0.39) | sín (0.17) | sìn (0.13)	
+swadesh	coudre	sew	à collecter	1	4	abọẹninọ (0.17) | wènyanna (0.14) | agbasayú (0.12)	alignement trop faible (meilleur : abọẹninọ 0.17)
+swadesh	compter	count	déjà couvert	130	288	yísọhana (0.61) | osọha (0.31) | enẹlẹ (0.27)	
+swadesh	dire	say	trouvé	4533	5408	dọmọ (0.63) | dọ (0.60) | hlan (0.46)	
+swadesh	chanter	sing	déjà couvert	33	116	jihàn (0.56) | pipa (0.19) | ohàn (0.17)	
+swadesh	jouer	play	à collecter	10	34	daihún (0.23) | ananọ (0.11) | gbòn (0.10)	candidat écarté à la relecture (daihún)
+swadesh	flotter	float	à collecter	0	0		absent de la Bible de 1923
+swadesh	couler	flow	déjà couvert	34	24	owín (0.35) | oyìnnọ́ (0.28) | sisà (0.26)	forme owín déjà présente : goun-owin-001
+swadesh	geler	freeze	à collecter	3	6	ago (0.24) | loboto (0.22) | ṣinyọnai (0.19)	candidat écarté à la relecture (ago)
+swadesh	gonfler	swell	à collecter	10	5	ohòto (0.29) | asapada (0.25) | yọ̀n (0.16)	candidat écarté à la relecture (ohòto)
+swadesh	soleil	sun	déjà couvert	152	151	owhè (0.26) | osùn (0.15) | sunwhlẹvu (0.15)	
+swadesh	lune	moon	déjà couvert	53	62	osùn (0.32) | sunwhlẹvu (0.26) | yọ́yọ́ (0.18)	
+swadesh	étoile	star	déjà couvert	56	63	sunwhlẹvu (0.93) | dozinvlu (0.14) | dadatòntọ (0.10)	
+swadesh	eau	water	déjà couvert	552	611	osìn (0.92) | nù (0.19) | ohù (0.10)	
+swadesh	pluie	rain	déjà couvert	83	87	jikun (0.65) | ojikun (0.49) | jajikun (0.13)	
+swadesh	rivière	river	déjà couvert	250	217	otọ̀ (0.38) | otò (0.19) | gododọ̃n (0.14)	forme otọ̀ déjà présente : goun-oto-001
+swadesh	lac	lake	incertain	29	35	tándo (0.32) | otándò (0.26) | otándo (0.25)	
+swadesh	mer	sea	déjà couvert	346	375	ohù (0.92) | vẹ̃ (0.12) | tó (0.11)	
+swadesh	sel	salt	trouvé	21	35	ojẹ (0.41) | ojẹ̀ (0.30) | ojè (0.20)	
+swadesh	pierre	stone	déjà couvert	458	320	zannu (0.69) | pita (0.24) | ozannu (0.14)	
+swadesh	sable	sand	incertain	25	27	otòkẹn (0.27) | otọ̀kẹ́n (0.27) | hùtó (0.17)	
+swadesh	poussière	dust	trouvé	92	102	kọgudu (0.42) | kọ́gudu (0.34) | kógudu (0.33)	
+swadesh	terre (sol)	earth	déjà couvert	1092	1077	aigba (0.50) | olọn (0.23) | aihọn (0.22)	
+swadesh	nuage	cloud	déjà couvert	131	141	aslọ (0.90) | titli (0.16) | ṣinyọn (0.10)	
+swadesh	brouillard	mist	trouvé	10	11	avìvì (0.36) | húsìn (0.15) | kẹnjikun (0.14)	
+swadesh	ciel	heaven	déjà couvert	660	673	olọn (0.93) | aigba (0.13) | aga (0.11)	
+swadesh	vent	wind	déjà couvert	128	133	jẹhọn (0.72) | ojẹhọn (0.35) | whèzẹtẹn (0.09)	
+swadesh	neige	snow	à collecter	21	24	kẹnsu (0.21) | ago (0.15) | mlinmlin (0.13)	candidat écarté à la relecture (kɛnsu)
+swadesh	glace	ice	à collecter	3	3	ago (0.14) | agó (0.12) | avivọ (0.10)	alignement trop faible (meilleur : ago 0.14)
+swadesh	fumée	smoke	déjà couvert	30	40	azọ̀ (0.55) | azò (0.26) | azọ̀flizọ (0.13)	
+swadesh	feu	fire	déjà couvert	438	506	miyọn (0.87) | fiọ (0.16) | avọ́nunina (0.15)	
+swadesh	cendre	ashes	déjà couvert	38	42	afín (0.82) | afin (0.26) | odẹ́vọ̀ (0.09)	
+swadesh	brûler	burn	déjà couvert	96	534	mimẹ̀ (0.36) | mẹ́ (0.26) | miyọn (0.22)	
+swadesh	route	way	déjà couvert	332	788	aliho (0.66) | ali (0.13) | zinzọnlin (0.08)	
+swadesh	montagne	mountain	déjà couvert	521	528	osé (0.58) | osó (0.37) | okọta (0.29)	
+swadesh	rouge	red	déjà couvert	37	52	vẹ̃ (0.66) | bia (0.18) | ohù (0.14)	
+swadesh	vert	green	déjà couvert	19	41	mú (0.49) | omú (0.40) | amà (0.14)	
+swadesh	jaune	yellow	à collecter	0	4	ozá (0.46) | gbigbadapé (0.29) | bibia (0.26)	candidat écarté à la relecture (ozá)
+swadesh	blanc	white	déjà couvert	66	66	wéwé (0.71) | azọ̀ndèmẹ (0.15) | ayú (0.14)	
+swadesh	noir	black	incertain	15	18	oyù (0.29) | diyù (0.25) | ozá (0.16)	
+swadesh	nuit	night	déjà couvert	317	310	ozán (0.84) | okle (0.46) | ozánmẹ (0.17)	
+swadesh	jour	day	déjà couvert	1696	2245	azán (0.79) | gbè (0.38) | to (0.18)	
+swadesh	an	year	déjà couvert	697	729	owhè (0.85) | mẹho (0.19) | dùahọlu (0.17)	
+swadesh	chaud	hot	trouvé	30	60	yózo (0.40) | oyózo (0.18) | yozo (0.16)	
+swadesh	froid	cold	déjà couvert	15	17	avivọ (0.56) | miọn (0.16) | mimiọn (0.12)	
+swadesh	plein	full	déjà couvert	146	249	gọ́ (0.25) | gó (0.23) | ṣekẹli (0.14)	forme gọ́ déjà présente : goun-go-001
+swadesh	nouveau	new	déjà couvert	311	129	yọ́yọ́ (0.56) | hóhó (0.11) | vó (0.08)	
+swadesh	vieux	old	incertain	58	341	hóhó (0.24) | mẹho (0.21) | yọnhonọ (0.15)	
+swadesh	bon	good	déjà couvert	904	652	dagbe (0.59) | wà (0.11) | oylan (0.10)	
+swadesh	mauvais	bad	déjà couvert	224	581	oylan (0.39) | ylankan (0.29) | mẹylankan (0.20)	
+swadesh	pourri	rotten	à collecter	4	10	yinyọ̀n (0.32) | mìyọnlọ (0.22) | zìnkán (0.20)	candidat écarté à la relecture (yinyɔ̀n)
+swadesh	sale	dirty	à collecter	39	16	dihonọ (0.18) | adọwhénnọ (0.16) | dihónọ (0.10)	alignement trop faible (meilleur : dihonọ 0.18)
+swadesh	droit (rectiligne)	straight	à collecter	191	28	jijlọ (0.18) | titegbe (0.15) | gbingbán (0.11)	alignement trop faible (meilleur : jijlọ 0.18)
+swadesh	rond	round	déjà couvert	6	296	lédo (0.29) | lẹ́do (0.20) | pé (0.18)	forme lédo déjà présente : goun-ledo-001
+swadesh	tranchant	sharp	déjà couvert	31	22	dida (0.34) | ohi (0.09) | nùawenọ (0.08)	
+swadesh	émoussé	dull	à collecter	2	4	pònu (0.33) | tli (0.22) | gan (0.16)	candidat écarté à la relecture (pònu)
+swadesh	lisse	smooth	à collecter	3	6	ovẹ̀vẹ̀ (0.17) | mapamapa (0.11) | owàn (0.10)	alignement trop faible (meilleur : ovẹ̀vẹ̀ 0.17)
+swadesh	mouillé	wet	à collecter	0	6	dodonu (0.22) | yinyàn (0.20) | ahún (0.19)	candidat écarté à la relecture (dodonu)
+swadesh	sec	dry	déjà couvert	60	66	húhú (0.46) | kló (0.15) | ohló (0.09)	
+swadesh	juste (correct)	right	déjà couvert	197	413	dódónọ (0.37) | adusi (0.20) | adusilọ (0.18)	
+swadesh	près	near	incertain	360	200	sẹpọ́ (0.28) | sẹpọ (0.08) | dali (0.07)	
+swadesh	loin	far	déjà couvert	208	220	aganu (0.39) | dẹn (0.19) | boboe (0.15)	forme aganu déjà présente : goun-aganu-001
+swadesh	droite (côté)	right hand	déjà couvert	181	169	adusilọ (0.61) | adusi (0.56) | amiyọn (0.30)	
+swadesh	gauche	left	déjà couvert	71	335	amiyọn (0.43) | adusi (0.39) | amiọn (0.18)	
+swadesh	à	at	déjà couvert	9715	10582	to (0.47) | tọn (0.45) | na (0.45)	
+swadesh	dans	in	déjà couvert	5359	9493	mẹ (0.57) | to (0.52) | tọn (0.38)	
+swadesh	avec	with	déjà couvert	2782	4831	po (0.33) | yí (0.28) | do (0.26)	
+swadesh	et	and	déjà couvert	19301	23778	sọ (0.68) | tọn (0.66) | to (0.63)	
+swadesh	si	if	trouvé	1329	1418	eyín (0.79) | yín (0.14) | whenẹnu (0.14)	
+swadesh	parce que	because	déjà couvert	3182	7873	na (0.48) | ma (0.29) | wẹ (0.29)	forme na déjà présente : goun-na-001, goun-na-001
+swadesh	nom	name	déjà couvert	745	937	oyín (0.85) | ylọ (0.23) | ṣie (0.10)	
+vie-courante	poule	hen	à collecter	3	3	nẹmu (0.20) | tobija (0.17) | tọwe (0.16)	alignement trop faible (meilleur : nẹmu 0.20)
+vie-courante	coq	cock	trouvé	12	11	dose (0.98) | koklo (0.94) | món (0.29)	
+vie-courante	poussin	chickens	à collecter	1	1	dlọn (0.12) | nẹmu (0.11) | dohlan (0.02)	absent de la Bible de 1923
+vie-courante	pintade	guinea fowl	à collecter	0	0		absent de la Bible de 1923
+vie-courante	canard	duck	à collecter	0	0		absent de la Bible de 1923
+vie-courante	chèvre	goat	déjà couvert	31	126	gbọgbọẹ (0.51) | alunkùn (0.18) | gbọgbọe (0.17)	
+vie-courante	porc	swine	déjà couvert	17	19	ohàn (0.27) | apó (0.25) | ohan (0.20)	forme ohàn déjà présente : goun-han-001
+vie-courante	bœuf	ox	déjà couvert	207	169	lẹngbọ (0.30) | oyin (0.22) | kẹtẹkẹtẹ (0.21)	forme lẹngbọ déjà présente : goun-lengbo-001, goun-lengbo-001
+vie-courante	chat	cat	à collecter	2	0	ajankusu (0.22) | hùmẹ (0.12) | pẹvi (0.02)	absent de la Bible de 1923
+vie-courante	rat	mouse	trouvé	9	6	ajaka (0.90) | agówuwu (0.42) | josua (0.19)	
+vie-courante	lézard	lizard	à collecter	2	1	agànma (0.25) | hẹnnú (0.20) | ajaka (0.11)	absent de la Bible de 1923
+vie-courante	crocodile	crocodile	à collecter	3	0	leviatani (0.33) | agọ̀ (0.18) | wlu (0.09)	candidat écarté à la relecture (leviatani)
+vie-courante	singe	ape	à collecter	2	2	ahlinhán (0.67) | aziza (0.67) | ajlankudú (0.40)	absent de la Bible de 1923
+vie-courante	éléphant	elephant	trouvé	10	13	ajlankúdu (0.47) | ajlankudú (0.42) | ahlinhán (0.26)	
+vie-courante	léopard	leopard	trouvé	5	8	opọ̀ (0.52) | unklẹn (0.22) | agbasayú (0.19)	
+vie-courante	loup	wolf	trouvé	12	12	ohla (0.47) | opọ̀ (0.13) | tlẹndù (0.13)	
+vie-courante	renard	fox	trouvé	9	9	wọtupọẹ (0.80) | gbògbó (0.15) | vẹ̃n (0.14)	
+vie-courante	ours	bear	à collecter	10	210	beali (0.26) | ogbépọẹ (0.23) | lìlì (0.12)	candidat écarté à la relecture (beali)
+vie-courante	cerf	hart	trouvé	19	21	agbanlin (0.62) | owhín (0.52) | agbànlin (0.46)	
+vie-courante	gazelle	roe	trouvé	16	17	owhín (0.60) | agbanlin (0.55) | agbànlin (0.40)	
+vie-courante	lièvre	hare	à collecter	2	2	azui (0.33) | odùkó (0.33) | odùkọ (0.33)	absent de la Bible de 1923
+vie-courante	abeille	bee	à collecter	4	4	jlẹgbè (0.22) | lẹhla (0.19) | owín (0.14)	candidat écarté à la relecture (jlɛgbè)
+vie-courante	fourmi	ant	à collecter	2	2	yọnnuin (0.09) | adidọnọ (0.07) | owàlọ (0.02)	absent de la Bible de 1923
+vie-courante	mouche	fly	à collecter	5	31	zlọn (0.20) | zinzlọn (0.15) | supọ (0.14)	alignement trop faible (meilleur : zlọn 0.20)
+vie-courante	moustique	mosquito	à collecter	0	0		absent de la Bible de 1923
+vie-courante	sauterelle	locust	trouvé	33	32	owẹ́n (0.41) | owẹ̀n (0.31) | agbònọpatin (0.24)	
+vie-courante	araignée	spider	à collecter	2	3	fle (0.37) | lọ̀n (0.24) | amapoe (0.21)	candidat écarté à la relecture (fle)
+vie-courante	escargot	snail	à collecter	0	2	agànma (0.40) | vijiji (0.29) | yọ́ (0.06)	absent de la Bible de 1923
+vie-courante	grenouille	frog	trouvé	4	14	obese (0.44) | agànma (0.17) | abo (0.13)	
+vie-courante	tortue	tortoise	à collecter	1	1	agànma (0.33) | ajaka (0.12) | ové (0.08)	absent de la Bible de 1923
+vie-courante	corbeau	raven	déjà couvert	10	11	ohón (0.44) | adọgbó (0.15) | diyù (0.15)	forme ohón déjà présente : goun-ohon-001, goun-ohon-001
+vie-courante	hibou	owl	à collecter	2	14	ajankusu (0.32) | hùmẹ (0.23) | zánmẹ (0.17)	candidat écarté à la relecture (ajankusu)
+vie-courante	chauve-souris	bat	trouvé	2	3	ahlinhán (0.62) | ajaka (0.10) | hùnkọ (0.09)	
+vie-courante	scorpion	scorpion	trouvé	11	11	aklekle (0.95) | oglepọ̀nu (0.36) | mẹhòba (0.29)	
+vie-courante	agouti	agouti	à collecter	0	0		absent de la Bible de 1923
+vie-courante	maïs	corn	incertain	33	92	gbadó (0.32) | ogbadó (0.24) | ogbado (0.15)	
+vie-courante	igname	yam	à collecter	0	0		absent de la Bible de 1923
+vie-courante	manioc	cassava	à collecter	0	0		absent de la Bible de 1923
+vie-courante	gari	gari	à collecter	0	0		absent de la Bible de 1923
+vie-courante	akassa	akassa	à collecter	0	0		absent de la Bible de 1923
+vie-courante	pâte (de maïs)	maize porridge	à collecter	0	0		absent de la Bible de 1923
+vie-courante	haricot	beans	à collecter	2	2	olinfìn (0.37) | oli (0.12) | ọ (0.10)	absent de la Bible de 1923
+vie-courante	arachide	groundnut	à collecter	0	0		absent de la Bible de 1923
+vie-courante	riz	rice	à collecter	0	0		absent de la Bible de 1923
+vie-courante	mil	millet	à collecter	1	1	oli (0.06) | mlọn (0.05) | núzinzán (0.02)	absent de la Bible de 1923
+vie-courante	lait	milk	déjà couvert	46	48	owín (0.43) | oyìnnọ́ (0.43) | sisà (0.21)	forme owín déjà présente : goun-owin-001
+vie-courante	beurre	butter	incertain	8	10	yìnnọ̀ (0.34) | awòntin (0.18) | oyìnnọ́ (0.18)	
+vie-courante	sucre	sugar	à collecter	0	0		absent de la Bible de 1923
+vie-courante	piment	pepper	à collecter	0	0		absent de la Bible de 1923
+vie-courante	oignon	onion	à collecter	1	1	whèvi (0.17) | opó (0.14) | amà (0.07)	absent de la Bible de 1923
+vie-courante	ail	garlic	à collecter	0	0		absent de la Bible de 1923
+vie-courante	concombre	cucumber	à collecter	2	2	gohọ (0.25) | oflò (0.22) | whèvi (0.16)	absent de la Bible de 1923
+vie-courante	melon	melon	à collecter	1	1	whèvi (0.17) | opó (0.14) | amà (0.07)	absent de la Bible de 1923
+vie-courante	raisin	grape	incertain	32	40	ovẹ̃nsinsẹ́n (0.28) | ohín (0.25) | vẹ̃nsinsẹ́n (0.17)	
+vie-courante	noix	nuts	trouvé	2	7	almọndi (0.58) | almondi (0.33) | mọse (0.26)	
+vie-courante	lentilles	lentiles	à collecter	4	4	oglegbàn (0.29) | olinfìn (0.27) | halalinu (0.25)	candidat écarté à la relecture (oglegbàn)
+vie-courante	vinaigre	vinegar	à collecter	9	11	huhù (0.15) | ago (0.14) | ofánpo (0.14)	alignement trop faible (meilleur : huhù 0.15)
+vie-courante	marmite	pot	trouvé	14	40	ozẹ́n (0.37) | funyinyẹn (0.14) | fẹli (0.12)	
+vie-courante	cuire	bake	trouvé	23	32	sọakusìn (0.41) | nutitẹ (0.17) | sọakúsìn (0.16)	
+vie-courante	rôtir	roast	à collecter	11	8	hì (0.15) | hòmẹnú (0.15) | sọakunsìn (0.15)	alignement trop faible (meilleur : hì 0.15)
+vie-courante	repas	feast	déjà couvert	68	149	hùnwhẹ (0.34) | hunwhẹ (0.11) | núdùdù (0.10)	
+vie-courante	faim	hunger	incertain	70	53	huvẹ (0.27) | nugbla (0.20) | huvé (0.18)	
+vie-courante	maison	house	déjà couvert	1775	1808	owhé (0.62) | ohọ̀ (0.35) | gbè (0.31)	
+vie-courante	fenêtre	window	déjà couvert	36	42	ovẹ́sẹ́ (0.50) | vẹsẹnu (0.25) | hòntònuhademẹ (0.17)	forme ovẹ́sẹ́ déjà présente : goun-ovese-001
+vie-courante	toit	roof	incertain	35	19	ohọ̀ta (0.31) | ohòta (0.31) | ohọta (0.16)	
+vie-courante	lit	bed	trouvé	157	98	adọzan (0.39) | adózan (0.28) | adọzàn (0.25)	
+vie-courante	clé	key	à collecter	8	8	mapote (0.24) | họme (0.18) | kútomẹ (0.17)	candidat écarté à la relecture (mapote)
+vie-courante	couteau	knife	déjà couvert	13	10	gbòwhẹna (0.24) | zònpọ (0.14) | adúsó (0.13)	forme gbòwhẹna déjà présente : goun-gbowhena-001, goun-gbowhena-001
+vie-courante	hache	axe	trouvé	13	18	asiọvi (0.85) | gànyù (0.16) | alín (0.13)	
+vie-courante	marteau	hammer	trouvé	10	9	húngàn (0.43) | asiọvi (0.24) | titlẹ (0.15)	
+vie-courante	aiguille	needle	trouvé	2	3	yẹnvi (1.00) | nuvo (0.29) | bọawú (0.28)	
+vie-courante	panier	basket	trouvé	34	35	oha (0.62) | òha (0.34) | dupò (0.25)	
+vie-courante	cruche	pitcher	déjà couvert	109	177	núzinzán (0.45) | nuzinzán (0.29) | ozẹ́n (0.19)	forme núzinzán déjà présente : goun-nuzinzan-001
+vie-courante	calebasse	calabash	à collecter	0	5	atinkan (0.89) | opada (0.25) | wuju (0.22)	candidat écarté à la relecture (atinkan)
+vie-courante	balai	besom	à collecter	1	1	nudido (0.50) | tándo (0.21) | zà (0.14)	absent de la Bible de 1923
+vie-courante	miroir	glass	trouvé	6	8	mẹpónnu (0.69) | mẹpọ́nnu (0.40) | numọ (0.20)	
+vie-courante	coffre	chest	trouvé	11	6	apòtinbau (0.55) | apotin (0.19) | henwá (0.18)	
+vie-courante	sac	bag	déjà couvert	79	20	apò (0.36) | apo (0.22) | odẹ́vọ̀ (0.22)	
+vie-courante	vêtement	garment	déjà couvert	335	264	avọ̀ (0.46) | awu (0.33) | tlẹn (0.18)	
+vie-courante	chapeau	bonnet	trouvé	4	7	zínvò (0.59) | sokoto (0.27) | odowu (0.24)	
+vie-courante	collier	chain	à collecter	54	47	ogàn (0.21) | afọgàn (0.18) | ogẹ̀dẹ (0.15)	candidat écarté à la relecture (ogàn)
+vie-courante	peigne	comb	à collecter	0	0		absent de la Bible de 1923
+vie-courante	savon	soap	à collecter	50	2	avọ̀yàntọ (0.20) | adí (0.12) | lawu (0.09)	candidat écarté à la relecture (avɔ̀yàntɔ)
+vie-courante	natte	mat	à collecter	0	0		absent de la Bible de 1923
+vie-courante	puits	well	incertain	39	258	odòtò (0.24) | odòtó (0.13) | kùn (0.11)	
+vie-courante	source	fountain	trouvé	84	75	asisa (0.44) | sisa (0.14) | asisanu (0.13)	
+vie-courante	voiture	car	à collecter	0	4	finyọn (0.29) | vlavo (0.11) | sén (0.10)	candidat écarté à la relecture (finyɔn)
+vie-courante	moto	motorbike	à collecter	0	0		absent de la Bible de 1923
+vie-courante	vélo	bicycle	à collecter	0	0		absent de la Bible de 1923
+vie-courante	téléphone	telephone	à collecter	0	0		absent de la Bible de 1923
+vie-courante	radio	radio	à collecter	0	0		absent de la Bible de 1923
+vie-courante	télévision	television	à collecter	0	0		absent de la Bible de 1923
+vie-courante	ordinateur	computer	à collecter	0	0		absent de la Bible de 1923
+vie-courante	école	school	à collecter	0	1	dovò (0.25) | danu (0.20) | tólivẹtọ (0.11)	absent de la Bible de 1923
+vie-courante	hôpital	hospital	à collecter	0	0		absent de la Bible de 1923
+vie-courante	médicament	medicine	incertain	11	6	obó (0.25) | azọ̀nhẹngbọ (0.18) | pòali (0.17)	
+vie-courante	stylo	pen	à collecter	0	7	kanwé (0.20) | makili (0.08) | owe (0.07)	candidat écarté à la relecture (kanwé)
+vie-courante	papier	paper	à collecter	1	2	tódo (0.11) | wlo (0.10) | wlanwe (0.03)	absent de la Bible de 1923
+vie-courante	argent (monnaie)	money	déjà couvert	0	123	akuẹ (0.82) | apò (0.17) | akue (0.09)	
+vie-courante	marché	market	déjà couvert	47	11	ahi (0.23) | wàjó (0.18) | nusìsà (0.17)	
+vie-courante	acheter	buy	à collecter	47	95	họ̀ (0.18) | hò (0.12) | akuẹ (0.11)	alignement trop faible (meilleur : họ̀ 0.18)
+vie-courante	prix	price	déjà couvert	78	32	akuẹ (0.21) | akuẹta (0.21) | ahidona (0.13)	forme akuẹ déjà présente : goun-akue-001, goun-akue-001
+vie-courante	payer	pay	à collecter	22	42	suahọ (0.14) | depà (0.11) | sesali (0.09)	alignement trop faible (meilleur : suahọ 0.14)
+vie-courante	dette	debt	incertain	19	13	ahọ́ (0.32) | akuẹnọ (0.27) | ahó (0.16)	
+vie-courante	marchand	merchant	incertain	25	38	ajọtọ (0.34) | ajótọ (0.22) | ajọ́tọ (0.21)	
+vie-courante	forgeron	smith	trouvé	5	7	ayátọ (0.52) | ayáwàtọ (0.18) | jẹkonia (0.18)	
+vie-courante	potier	potter	trouvé	16	19	zéndotọ (0.68) | zẹnmẹtọ (0.40) | okò (0.16)	
+vie-courante	charpentier	carpenter	trouvé	15	13	atinpatọ (0.75) | họ̀dótọ (0.45) | jẹkonia (0.22)	
+vie-courante	pêcheur (de poissons)	fisher	déjà couvert	9	9	whehùtọ (0.62) | whèhùtọ (0.35) | odọ̀ (0.22)	
+vie-courante	filet	net	trouvé	57	50	odọ̀ (0.38) | odò (0.18) | whevi (0.12)	
+vie-courante	cultivateur	husbandman	trouvé	33	26	glesi (0.60) | oglesi (0.47) | vẹ̃ngle (0.22)	
+vie-courante	semer	sow	à collecter	30	75	donú (0.17) | alitó (0.13) | gbọ̃n (0.12)	alignement trop faible (meilleur : donú 0.17)
+vie-courante	récolter	reap	à collecter	7	31	gbèn (0.33) | gbẹ̀n (0.28) | gbẹ́n (0.18)	candidat écarté à la relecture (gbèn)
+vie-courante	tisserand	weaver	trouvé	6	7	avọ̀lọntọ (0.63) | goliati (0.32) | gitinu (0.24)	
+vie-courante	médecin	physician	trouvé	12	11	bokọnọ (0.76) | dema (0.14) | luku (0.14)	
+vie-courante	esclave	bondman	à collecter	106	8	afànumẹ (0.17) | mẹmẹglọ (0.12) | tọh (0.10)	alignement trop faible (meilleur : afànumẹ 0.17)
+vie-courante	maître	master	trouvé	258	179	mẹmẹnu (0.45) | mẹplọntọ (0.27) | klunọ (0.19)	
+vie-courante	ouvrier	labourer	incertain	40	20	azọ́nwàtọ (0.34) | anawàtọ (0.17) | pakanọ (0.15)	
+vie-courante	oncle	uncle	trouvé	16	15	tavẹ (0.56) | hanamẹli (0.41) | otavẹ (0.41)	
+vie-courante	tante	aunt	à collecter	3	1	kantọ̀nfọtọ̀nnukunawe (0.17) | nọviyonnu (0.17) | amlami (0.08)	alignement trop faible (meilleur : kantọ̀nfọtọ̀nnukunawe 0.17)
+vie-courante	neveu	nephew	à collecter	0	4	mejitọ (0.29) | pòai (0.17) | babylọni (0.14)	candidat écarté à la relecture (mejitɔ)
+vie-courante	beau-père	father in law	trouvé	27	35	yónwhẹn (0.43) | jẹtlo (0.35) | yọnwhẹn (0.21)	
+vie-courante	belle-mère	mother in law	trouvé	17	14	asúnọ (0.83) | boazi (0.16) | bali (0.15)	
+vie-courante	veuve	widow	trouvé	81	78	asusiọsi (0.57) | asúsiọsi (0.41) | asúṣiọsi (0.26)	
+vie-courante	orphelin	fatherless	trouvé	42	43	tọ́ṣiọvi (0.41) | tọsiọvi (0.38) | asúsiọsi (0.31)	
+vie-courante	jumeaux	twins	trouvé	4	6	ahoho (0.51) | aweawe (0.31) | bẹ́dopọ (0.20)	
+vie-courante	ancêtres	fathers	déjà couvert	440	511	otọ́ (0.44) | damlọn (0.14) | otọ (0.11)	forme otọ́ déjà présente : goun-oto-001
+vie-courante	bleu	blue	déjà couvert	41	49	avọ̀vẹ̃sẹsẹ (0.54) | avọ̀ahóvẹ̃ (0.54) | alavọ̀ (0.47)	forme avọ̀vẹ̃sẹsẹ déjà présente : goun-avovesese-001, goun-avovesese-001
+vie-courante	pourpre	purple	déjà couvert	55	71	avọ̀vẹ̃sẹsẹ (0.47) | alavọ̀ (0.45) | avọ̀gefunwunmẹ (0.43)	
+vie-courante	bras	arm	trouvé	72	88	awà (0.39) | dindlẹn (0.24) | awa (0.10)	
+vie-courante	cuisse	thigh	trouvé	14	19	asapada (0.75) | ohòto (0.30) | alinkàn (0.16)	
+vie-courante	barbe	beard	trouvé	26	19	ogbì (0.45) | otán (0.32) | lùn (0.30)	
+vie-courante	front	forehead	à collecter	23	20	gbleawuna (0.10) | avosatọna (0.08) | diamọndi (0.08)	alignement trop faible (meilleur : gbleawuna 0.10)
+vie-courante	joue	cheek	trouvé	12	14	alaka (0.57) | aglan (0.19) | ki (0.13)	
+vie-courante	gorge	throat	à collecter	6	7	hẹnnú (0.21) | nùvò (0.21) | olido (0.17)	candidat écarté à la relecture (hɛnnú)
+vie-courante	sueur	sweat	à collecter	3	3	kọ̀gudu (0.37) | zínvò (0.33) | vivẹvivẹ (0.31)	candidat écarté à la relecture (kɔ̀gudu)
+vie-courante	salive	spittle	à collecter	5	3	alèdatọ (0.29) | túntán (0.29) | ogbì (0.18)	candidat écarté à la relecture (alèdatɔ)
+vie-courante	malade	sick	trouvé	77	87	awutunọ (0.37) | azòntọ (0.15) | awutuzònnọ (0.14)	
+vie-courante	maladie	disease	déjà couvert	42	40	awutujijẹ (0.32) | awutuzòn (0.22) | azọ̀n (0.15)	
+vie-courante	guérir	heal	trouvé	91	127	hẹnazọ̀ngbọna (0.42) | alán (0.12) | hẹnazòngbọ (0.11)	
+vie-courante	fièvre	fever	trouvé	11	9	ova (0.67) | devizónwà (0.19) | aimimlọn (0.13)	
+vie-courante	sourd	deaf	trouvé	12	15	tókunọ (0.64) | tókúnọ (0.44) | nukuntọ́nnọ (0.25)	
+vie-courante	boiteux	lame	trouvé	27	25	sékunọ (0.39) | nukuntọ́nnọ (0.30) | sẹ́kunọ (0.23)	
+vie-courante	midi	noon	déjà couvert	137	22	hùwaji (0.26) | huwaji (0.18) | whèdakọ̀ (0.18)	
+vie-courante	minuit	midnight	trouvé	2	13	ozánhomẹ (0.44) | zánhòmẹ (0.33) | awlẹn (0.26)	
+vie-courante	semaine	week	déjà couvert	26	25	osè (0.37) | osẹ̀ (0.27) | osẹ́ (0.24)	forme osè déjà présente : goun-ose-001
+vie-courante	hier	yesterday	déjà couvert	11	9	osọ (0.37) | fi (0.22) | azóngánpẹvi (0.14)	forme osọ déjà présente : goun-oso-001, goun-oso-001
+vie-courante	tonnerre	thunder	déjà couvert	27	25	osò (0.43) | wanyinyẹn (0.35) | abì (0.20)	forme osò déjà présente : goun-oso-001, goun-oso-001, goun-oso-002
+vie-courante	éclair	lightning	trouvé	22	27	abì (0.68) | abi (0.44) | whinwhàn (0.14)	
+vie-courante	chaleur	heat	trouvé	26	30	yózo (0.56) | yozo (0.23) | oyózo (0.23)	
+vie-courante	sécheresse	drought	trouvé	7	10	akúdido (0.49) | yózo (0.18) | akú (0.17)	
+vie-courante	colline	hill	trouvé	77	136	okọta (0.54) | osó (0.22) | osé (0.11)	
+vie-courante	boue	mire	à collecter	20	44	ogbòn (0.21) | okò (0.20) | aligboji (0.16)	candidat écarté à la relecture (ogbòn)

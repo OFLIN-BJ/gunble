@@ -1,0 +1,106 @@
+liste	domaine	fr	en	categorie	raison
+swadesh	grammaire	quoi	what	pronom	alignement trop faible (meilleur : etẹ 0.17)
+swadesh	grammaire	lourd	heavy	adjectif	candidat écarté à la relecture (oglepɔ̀nu)
+swadesh	grammaire	étroit	narrow	adjectif	candidat écarté à la relecture (bibó)
+swadesh	grammaire	mince	thin	adjectif	alignement trop faible (meilleur : kàngble 0.19)
+swadesh	animaux	pou	louse	nom	alignement trop faible (meilleur : nújijlẹ 0.09)
+swadesh	animaux	ver	worm	nom	alignement trop faible (meilleur : owán 0.15)
+swadesh	plantes	écorce	bark	nom	absent de la Bible de 1923
+swadesh	animaux	plume	feather	nom	candidat écarté à la relecture (gblɛlɛ)
+swadesh	corps_humain	ongle	nail	nom	candidat écarté à la relecture (húngàn)
+swadesh	corps_humain	ventre	belly	nom	candidat écarté à la relecture (ohòto)
+swadesh	corps_humain	entrailles	bowels	nom	alignement trop faible (meilleur : hòmẹnu 0.17)
+swadesh	corps_humain	dos	back	nom	candidat écarté à la relecture (nɛgbé)
+swadesh	vie_quotidienne	vivre	live	verbe	alignement trop faible (meilleur : ogbẹ̀ 0.15)
+swadesh	culture	chasser (gibier)	hunt	verbe	candidat écarté à la relecture (gbéyàntɔ)
+swadesh	artisanat	fendre	cleave	verbe	alignement trop faible (meilleur : josua 0.09)
+swadesh	culture	poignarder	stab	verbe	alignement trop faible (meilleur : luntón 0.12)
+swadesh	artisanat	gratter	scrape	verbe	candidat écarté à la relecture (whlɛ)
+swadesh	vie_quotidienne	s'étendre	lie	verbe	candidat écarté à la relecture (mlɔnai)
+swadesh	vie_quotidienne	serrer	squeeze	verbe	alignement trop faible (meilleur : gbi 0.14)
+swadesh	vie_quotidienne	frotter	rub	verbe	absent de la Bible de 1923
+swadesh	vie_quotidienne	essuyer	wipe	verbe	candidat écarté à la relecture (súnsún)
+swadesh	vie_quotidienne	tirer	pull	verbe	alignement trop faible (meilleur : dòn 0.16)
+swadesh	vie_quotidienne	pousser	push	verbe	alignement trop faible (meilleur : sisẹ 0.11)
+swadesh	vie_quotidienne	jeter	throw	verbe	candidat écarté à la relecture (dlan)
+swadesh	artisanat	coudre	sew	verbe	alignement trop faible (meilleur : abọẹninọ 0.17)
+swadesh	musique	jouer	play	verbe	candidat écarté à la relecture (daihún)
+swadesh	eau	flotter	float	verbe	absent de la Bible de 1923
+swadesh	meteo	geler	freeze	verbe	candidat écarté à la relecture (ago)
+swadesh	sante	gonfler	swell	verbe	candidat écarté à la relecture (ohòto)
+swadesh	meteo	neige	snow	nom	candidat écarté à la relecture (kɛnsu)
+swadesh	meteo	glace	ice	nom	alignement trop faible (meilleur : ago 0.14)
+swadesh	culture	jaune	yellow	adjectif	candidat écarté à la relecture (ozá)
+swadesh	grammaire	pourri	rotten	adjectif	candidat écarté à la relecture (yinyɔ̀n)
+swadesh	grammaire	sale	dirty	adjectif	alignement trop faible (meilleur : dihonọ 0.18)
+swadesh	grammaire	droit (rectiligne)	straight	adjectif	alignement trop faible (meilleur : jijlọ 0.18)
+swadesh	grammaire	émoussé	dull	adjectif	candidat écarté à la relecture (pònu)
+swadesh	grammaire	lisse	smooth	adjectif	alignement trop faible (meilleur : ovẹ̀vẹ̀ 0.17)
+swadesh	grammaire	mouillé	wet	adjectif	candidat écarté à la relecture (dodonu)
+vie-courante	animaux	poule	hen	nom	alignement trop faible (meilleur : nẹmu 0.20)
+vie-courante	animaux	poussin	chickens	nom	absent de la Bible de 1923
+vie-courante	animaux	pintade	guinea fowl	nom	absent de la Bible de 1923
+vie-courante	animaux	canard	duck	nom	absent de la Bible de 1923
+vie-courante	animaux	chat	cat	nom	absent de la Bible de 1923
+vie-courante	animaux	lézard	lizard	nom	absent de la Bible de 1923
+vie-courante	animaux	crocodile	crocodile	nom	candidat écarté à la relecture (leviatani)
+vie-courante	animaux	singe	ape	nom	absent de la Bible de 1923
+vie-courante	animaux	ours	bear	nom	candidat écarté à la relecture (beali)
+vie-courante	animaux	lièvre	hare	nom	absent de la Bible de 1923
+vie-courante	animaux	abeille	bee	nom	candidat écarté à la relecture (jlɛgbè)
+vie-courante	animaux	fourmi	ant	nom	absent de la Bible de 1923
+vie-courante	animaux	mouche	fly	nom	alignement trop faible (meilleur : zlọn 0.20)
+vie-courante	animaux	moustique	mosquito	nom	absent de la Bible de 1923
+vie-courante	animaux	araignée	spider	nom	candidat écarté à la relecture (fle)
+vie-courante	animaux	escargot	snail	nom	absent de la Bible de 1923
+vie-courante	animaux	tortue	tortoise	nom	absent de la Bible de 1923
+vie-courante	animaux	hibou	owl	nom	candidat écarté à la relecture (ajankusu)
+vie-courante	animaux	agouti	agouti	nom	absent de la Bible de 1923
+vie-courante	alimentation	igname	yam	nom	absent de la Bible de 1923
+vie-courante	alimentation	manioc	cassava	nom	absent de la Bible de 1923
+vie-courante	alimentation	gari	gari	nom	absent de la Bible de 1923
+vie-courante	alimentation	akassa	akassa	nom	absent de la Bible de 1923
+vie-courante	cuisine	pâte (de maïs)	maize porridge	nom	absent de la Bible de 1923
+vie-courante	alimentation	haricot	beans	nom	absent de la Bible de 1923
+vie-courante	alimentation	arachide	groundnut	nom	absent de la Bible de 1923
+vie-courante	alimentation	riz	rice	nom	absent de la Bible de 1923
+vie-courante	alimentation	mil	millet	nom	absent de la Bible de 1923
+vie-courante	alimentation	sucre	sugar	nom	absent de la Bible de 1923
+vie-courante	ingredients	piment	pepper	nom	absent de la Bible de 1923
+vie-courante	ingredients	oignon	onion	nom	absent de la Bible de 1923
+vie-courante	ingredients	ail	garlic	nom	absent de la Bible de 1923
+vie-courante	alimentation	concombre	cucumber	nom	absent de la Bible de 1923
+vie-courante	alimentation	melon	melon	nom	absent de la Bible de 1923
+vie-courante	alimentation	lentilles	lentiles	nom	candidat écarté à la relecture (oglegbàn)
+vie-courante	alimentation	vinaigre	vinegar	nom	alignement trop faible (meilleur : huhù 0.15)
+vie-courante	cuisine	rôtir	roast	verbe	alignement trop faible (meilleur : hì 0.15)
+vie-courante	habitat	clé	key	nom	candidat écarté à la relecture (mapote)
+vie-courante	habitat	calebasse	calabash	nom	candidat écarté à la relecture (atinkan)
+vie-courante	habitat	balai	besom	nom	absent de la Bible de 1923
+vie-courante	vetements	collier	chain	nom	candidat écarté à la relecture (ogàn)
+vie-courante	habitat	peigne	comb	nom	absent de la Bible de 1923
+vie-courante	habitat	savon	soap	nom	candidat écarté à la relecture (avɔ̀yàntɔ)
+vie-courante	habitat	natte	mat	nom	absent de la Bible de 1923
+vie-courante	vie_quotidienne	voiture	car	nom	candidat écarté à la relecture (finyɔn)
+vie-courante	vie_quotidienne	moto	motorbike	nom	absent de la Bible de 1923
+vie-courante	vie_quotidienne	vélo	bicycle	nom	absent de la Bible de 1923
+vie-courante	communication	téléphone	telephone	nom	absent de la Bible de 1923
+vie-courante	communication	radio	radio	nom	absent de la Bible de 1923
+vie-courante	communication	télévision	television	nom	absent de la Bible de 1923
+vie-courante	communication	ordinateur	computer	nom	absent de la Bible de 1923
+vie-courante	culture	école	school	nom	absent de la Bible de 1923
+vie-courante	sante	hôpital	hospital	nom	absent de la Bible de 1923
+vie-courante	communication	stylo	pen	nom	candidat écarté à la relecture (kanwé)
+vie-courante	communication	papier	paper	nom	absent de la Bible de 1923
+vie-courante	commerce	acheter	buy	verbe	alignement trop faible (meilleur : họ̀ 0.18)
+vie-courante	commerce	payer	pay	verbe	alignement trop faible (meilleur : suahọ 0.14)
+vie-courante	sol_agriculture	semer	sow	verbe	alignement trop faible (meilleur : donú 0.17)
+vie-courante	sol_agriculture	récolter	reap	verbe	candidat écarté à la relecture (gbèn)
+vie-courante	culture	esclave	bondman	nom	alignement trop faible (meilleur : afànumẹ 0.17)
+vie-courante	famille	tante	aunt	nom	alignement trop faible (meilleur : kantọ̀nfọtọ̀nnukunawe 0.17)
+vie-courante	famille	neveu	nephew	nom	candidat écarté à la relecture (mejitɔ)
+vie-courante	corps_humain	front	forehead	nom	alignement trop faible (meilleur : gbleawuna 0.10)
+vie-courante	corps_humain	gorge	throat	nom	candidat écarté à la relecture (hɛnnú)
+vie-courante	corps_humain	sueur	sweat	nom	candidat écarté à la relecture (kɔ̀gudu)
+vie-courante	corps_humain	salive	spittle	nom	candidat écarté à la relecture (alèdatɔ)
+vie-courante	nature	boue	mire	nom	candidat écarté à la relecture (ogbòn)

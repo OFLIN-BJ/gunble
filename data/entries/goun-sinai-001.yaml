@@ -1,0 +1,77 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/vie-courante-lot-04.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-sinai-001
+headword: sinai
+headword_ascii: sinai
+pos: verbe
+senses:
+- id: 1
+  definition_fr: s'asseoir ; assis
+  definition_en: sit
+  domain: vie_quotidienne
+  examples:
+  - goun: 'Ye sọ sinai, bo to hihó ẹ to finẹ:'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:MAT.27.36
+    fr: Puis ils s’assirent, et le gardèrent.
+    en: And sitting down they watched him there;
+    translation_status: proposed
+  - goun: … tọn ji; yé sọ sinai to finẹ.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.11.2
+  - goun: '… tọn ji: é sọ sinai to odotò de ji'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.2.15
+  translations:
+    fr: s'asseoir
+    en: sit
+attested_forms:
+- form: sinai
+  source: bible-bwl23
+  count: 372
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.11.2
+  - bible-bwl23:GEN.11.31
+  - bible-bwl23:GEN.13.12
+  - bible-bwl23:GEN.13.18
+  - bible-bwl23:GEN.14.12
+  - bible-bwl23:GEN.18.1
+  - bible-bwl23:GEN.19.1
+  - bible-bwl23:GEN.20.1
+  - bible-bwl23:GEN.20.15
+  - bible-bwl23:GEN.21.16
+  confidence: 0.67
+  open_questions:
+  - 'Trouvé par GunbleFinder (liste « Liste de Swadesh (207 mots de base) ») : score 0.61 (français 0.6, anglais 0.63).'
+  - 'Écarté par erreur aux lots 2 et 3 (pris pour le mont Sinaï) : c''est bien « s''asseoir ».'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: sinai
+    verses: 355
+    candidates_fr:
+    - assis (0.48, 117)
+    - sinaï (0.19, 36)
+    - assit (0.18, 34)
+    candidates_en:
+    - sat (0.50, 134)
+    - sit (0.30, 69)
+    - sinai (0.18, 36)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- vie-courante-lot-04
+- bible

@@ -1,0 +1,67 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/vie-courante-lot-04.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-almondi-001
+headword: almɔndi
+headword_ascii: almondi
+pos: nom
+senses:
+- id: 1
+  definition_fr: amande
+  definition_en: almond
+  domain: alimentation
+  examples:
+  - goun: '… sinsẹ́n bibia lẹ, po almọndi lẹ po:'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.43.11
+  - goun: … gbàsẹ́, bo sọ, zé almọndi bibia lẹ hẹn.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.17.8
+  - goun: … to aliho, bọ atin almọndi tọn na kọ́amà, bọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:ECC.12.5
+  translations:
+    fr: amande
+    en: almond
+attested_forms:
+- form: almọndi
+  source: bible-bwl23
+  count: 4
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.43.11
+  - bible-bwl23:NUM.17.8
+  - bible-bwl23:ECC.12.5
+  - bible-bwl23:JER.1.11
+  confidence: 0.65
+  open_questions:
+  - 'Trouvé par GunbleFinder (liste « Vie courante au Bénin ») : score 0.58 (français 0.8, anglais 0.36).'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: almọndi
+    verses: 4
+    candidates_fr:
+    - amandes (0.80, 2)
+    - du (0.00, 2)
+    - pour (0.00, 2)
+    candidates_en:
+    - almond (0.67, 2)
+    - almonds (0.40, 2)
+    - rod (0.05, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- vie-courante-lot-04
+- bible

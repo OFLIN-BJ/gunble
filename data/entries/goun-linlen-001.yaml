@@ -1,0 +1,77 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/vie-courante-lot-04.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-linlen-001
+headword: linlɛn
+headword_ascii: linlen
+pos: nom
+senses:
+- id: 1
+  definition_fr: pensée ; penser
+  definition_en: think
+  domain: culture
+  examples:
+  - goun: OKLUNỌ yọ́n linlẹn gbẹtọ tọn, Dọ ovọ́ wẹ yé.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:PSA.94.11
+    fr: L’Éternel connaît les pensées de l’homme, Il sait qu’elles sont vaines.
+    en: The LORD knoweth the thoughts of man, that they are vanity.
+    translation_status: proposed
+  - goun: E sọ diọ linlẹn na OKLUNỌ dọ é …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.6.6
+  - goun: … mi ji? hiẹ to linlẹn nado hù mi, dile …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.2.14
+  translations:
+    fr: pensée
+    en: think
+attested_forms:
+- form: linlẹn
+  source: bible-bwl23
+  count: 188
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.6.6
+  - bible-bwl23:GEN.6.7
+  - bible-bwl23:GEN.27.42
+  - bible-bwl23:GEN.49.6
+  - bible-bwl23:EXO.2.14
+  - bible-bwl23:EXO.21.14
+  - bible-bwl23:EXO.38.21
+  - bible-bwl23:LEV.25.31
+  - bible-bwl23:NUM.18.27
+  - bible-bwl23:NUM.18.30
+  confidence: 0.5
+  open_questions:
+  - 'Trouvé par GunbleFinder (liste « Liste de Swadesh (207 mots de base) ») : score 0.34 (français 0.32, anglais 0.37).'
+  - 'Alignement faible : à vérifier en priorité par un locuteur.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: linlẹn
+    verses: 179
+    candidates_fr:
+    - pensées (0.32, 39)
+    - desseins (0.11, 11)
+    - projets (0.10, 9)
+    candidates_en:
+    - thoughts (0.39, 45)
+    - counsel (0.15, 24)
+    - thought (0.13, 17)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- vie-courante-lot-04
+- bible

@@ -1,0 +1,66 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/vie-courante-lot-04.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-yenvi-001
+headword: yɛnvi
+headword_ascii: yenvi
+pos: nom
+senses:
+- id: 1
+  definition_fr: aiguille
+  definition_en: needle
+  domain: artisanat
+  examples:
+  - goun: … de nado gbọn nuvo yẹnvi tọn mẹyì, hú na …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:MAT.19.24
+  - goun: … de nado gbọn nuvo yẹnvi tọn mẹ lùntón, hú …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:MRK.10.25
+  - goun: … de nado biọ nuvo yẹnvi tọn mẹ, hú na …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LUK.18.25
+  translations:
+    fr: aiguille
+    en: needle
+attested_forms:
+- form: yẹnvi
+  source: bible-bwl23
+  count: 3
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:MAT.19.24
+  - bible-bwl23:MRK.10.25
+  - bible-bwl23:LUK.18.25
+  confidence: 0.85
+  open_questions:
+  - 'Trouvé par GunbleFinder (liste « Vie courante au Bénin ») : score 1.00 (français 1.0, anglais 1.0).'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: yẹnvi
+    verses: 3
+    candidates_fr:
+    - aiguille (1.00, 2)
+    - trou (0.67, 2)
+    - facile (0.40, 2)
+    candidates_en:
+    - needle (1.00, 3)
+    - easier (0.55, 3)
+    - camel (0.40, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- vie-courante-lot-04
+- bible

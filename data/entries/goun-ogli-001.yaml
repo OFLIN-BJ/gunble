@@ -1,0 +1,69 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/vie-courante-lot-04.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-ogli-001
+headword: ogli
+headword_ascii: ogli
+pos: adjectif
+senses:
+- id: 1
+  definition_fr: court
+  definition_en: short
+  domain: grammaire
+  examples:
+  - goun: … OKLUNỌ lọ tọn lẹzùn ogli wẹ? dinvie wẹ hiẹ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.11.23
+  - goun: Dọ ogli wẹ adanṣàn mẹylankan tọn, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOB.20.5
+  - goun: … sán azán nẹlẹ do ogli.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:MAT.24.22
+  translations:
+    fr: court
+    en: short
+attested_forms:
+- form: ogli
+  source: bible-bwl23
+  count: 6
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:NUM.11.23
+  - bible-bwl23:JOB.20.5
+  - bible-bwl23:MAT.24.22
+  - bible-bwl23:MRK.13.20
+  - bible-bwl23:1CO.7.29
+  confidence: 0.45
+  open_questions:
+  - 'Trouvé par GunbleFinder (liste « Liste de Swadesh (207 mots de base) ») : score 0.31 (français 0.26, anglais 0.35).'
+  - 'Alignement faible : à vérifier en priorité par un locuteur.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: ogli
+    verses: 5
+    candidates_fr:
+    - abrégés (0.57, 2)
+    - court (0.21, 2)
+    - élus (0.13, 2)
+    candidates_en:
+    - short (0.35, 3)
+    - shortened (0.33, 2)
+    - elect (0.16, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- vie-courante-lot-04
+- bible

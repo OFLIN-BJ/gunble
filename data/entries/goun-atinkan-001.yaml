@@ -1,0 +1,62 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/vie-courante-lot-04.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-atinkan-001
+headword: atinkan
+headword_ascii: atinkan
+pos: nom
+senses:
+- id: 1
+  definition_fr: 'plante grimpante, liane (litt. « corde d''arbre » ?) : le « ricin » de Jonas (KJV : gourd)'
+  definition_en: climbing plant, gourd
+  domain: plantes
+  examples:
+  - goun: … Jiwheyẹwhe bo sọ wleawuna atinkan de, bo sọ hẹn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JON.4.6
+  translations:
+    fr: plante grimpante, liane
+    en: climbing plant, gourd
+attested_forms:
+- form: atinkan
+  source: bible-bwl23
+  count: 5
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:JON.4.6
+  - bible-bwl23:JON.4.7
+  - bible-bwl23:JON.4.9
+  - bible-bwl23:JON.4.10
+  confidence: 0.55
+  open_questions:
+  - 'Trouvé par GunbleFinder (liste « Vie courante au Bénin ») : score 0.89 (français None, anglais 0.89).'
+  - 'Bible : s''aligne à 1.00 sur « ricin » (Jonas 4). atin (arbre) + kàn (corde) ?'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: atinkan
+    verses: 4
+    candidates_fr:
+    - ricin (1.00, 4)
+    - croître (0.24, 2)
+    - jonas (0.16, 2)
+    candidates_en:
+    - gourd (1.00, 4)
+    - jonah (0.19, 2)
+    - prepared (0.04, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- vie-courante-lot-04
+- bible

@@ -1,0 +1,74 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/vie-courante-lot-04.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-zinzlon-001
+headword: zinzlɔn
+headword_ascii: zinzlon
+pos: verbe
+senses:
+- id: 1
+  definition_fr: voler (oiseau)
+  definition_en: fly
+  domain: animaux
+  examples:
+  - goun: … lẹ ni nọ to zinzlọn to aigba ta dogodo …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.1.20
+  - goun: … depope tọn he to zinzlọn to olọn lọ mẹ,
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:DEU.4.17
+  - goun: '… de ji, bo to zinzlọn: Nugbo, yè mọ ẹn …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2SA.22.11
+  translations:
+    fr: voler
+    en: fly
+attested_forms:
+- form: zinzlọn
+  source: bible-bwl23
+  count: 16
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.1.20
+  - bible-bwl23:DEU.4.17
+  - bible-bwl23:2SA.22.11
+  - bible-bwl23:PSA.91.5
+  - bible-bwl23:PSA.148.10
+  - bible-bwl23:PRO.23.5
+  - bible-bwl23:PRO.26.2
+  - bible-bwl23:ISA.6.2
+  - bible-bwl23:ISA.14.29
+  - bible-bwl23:ISA.30.6
+  confidence: 0.5
+  open_questions:
+  - 'Trouvé par GunbleFinder (liste « Liste de Swadesh (207 mots de base) ») : score 0.35 (français 0.3, anglais 0.39).'
+  - 'Alignement faible : à vérifier en priorité par un locuteur.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: zinzlọn
+    verses: 16
+    candidates_fr:
+    - volait (0.29, 3)
+    - volant (0.22, 2)
+    - vole (0.21, 3)
+    candidates_en:
+    - flying (0.52, 7)
+    - fly (0.36, 7)
+    - flieth (0.19, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- vie-courante-lot-04
+- bible

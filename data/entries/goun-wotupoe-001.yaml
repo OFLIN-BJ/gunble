@@ -1,0 +1,69 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/vie-courante-lot-04.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-wotupoe-001
+headword: wɔtupɔɛ
+headword_ascii: wotupoe
+pos: nom
+senses:
+- id: 1
+  definition_fr: renard (ou chacal ?)
+  definition_en: fox
+  domain: animaux
+  examples:
+  - goun: … he yé dó, eyín wọtupọẹ de hẹji yì, é …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NEH.4.3
+  - goun: … wọtupoẹ lẹ na mí, wọtupọẹ pẹvipẹvi he to vẹ̃n …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:SNG.2.15
+  - goun: … lẹ ko tin taidi wọtupọẹ lẹ to otẹn gbògbó …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EZK.13.4
+  translations:
+    fr: renard
+    en: fox
+attested_forms:
+- form: wọtupọẹ
+  source: bible-bwl23
+  count: 6
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:NEH.4.3
+  - bible-bwl23:SNG.2.15
+  - bible-bwl23:EZK.13.4
+  - bible-bwl23:MAT.8.20
+  - bible-bwl23:LUK.9.58
+  - bible-bwl23:LUK.13.32
+  confidence: 0.78
+  open_questions:
+  - 'Trouvé par GunbleFinder (liste « Vie courante au Bénin ») : score 0.80 (français 0.8, anglais 0.8).'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: wọtupọẹ
+    verses: 6
+    candidates_fr:
+    - renards (0.62, 4)
+    - renard (0.50, 2)
+    - nids (0.44, 2)
+    candidates_en:
+    - foxes (0.62, 4)
+    - fox (0.50, 2)
+    - nests (0.40, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- vie-courante-lot-04
+- bible

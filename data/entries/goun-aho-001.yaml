@@ -1,0 +1,67 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/vie-courante-lot-04.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-aho-001
+headword: ahɔ́
+headword_ascii: aho
+pos: nom
+senses:
+- id: 1
+  definition_fr: dette
+  definition_en: debt
+  domain: commerce
+  examples:
+  - goun: … omẹ he tin to ahọ́ mẹ lẹpó, po omẹ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1SA.22.2
+  - goun: … amì lọ, bo sú ahọ́ towe, hiẹ po visunnu …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2KI.4.7
+  - goun: … yé he nọte na ahọ́ lẹ mẹ.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:PRO.22.26
+  translations:
+    fr: dette
+    en: debt
+attested_forms:
+- form: ahọ́
+  source: bible-bwl23
+  count: 3
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:1SA.22.2
+  - bible-bwl23:2KI.4.7
+  - bible-bwl23:PRO.22.26
+  confidence: 0.5
+  open_questions:
+  - 'Trouvé par GunbleFinder (liste « Vie courante au Bénin ») : score 0.32 (français 0.27, anglais 0.38).'
+  - 'Alignement faible : à vérifier en priorité par un locuteur.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: ahọ́
+    verses: 3
+    candidates_fr:
+    - ceux (0.00, 2)
+    - qui (0.00, 3)
+    - des (0.00, 2)
+    candidates_en:
+    - debt (0.40, 2)
+    - one (0.00, 2)
+    - thou (0.00, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- vie-courante-lot-04
+- bible

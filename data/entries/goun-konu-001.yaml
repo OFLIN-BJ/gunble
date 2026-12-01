@@ -1,0 +1,70 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/vie-courante-lot-04.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-konu-001
+headword: kònu
+headword_ascii: konu
+pos: verbe
+senses:
+- id: 1
+  definition_fr: rire
+  definition_en: laugh
+  domain: culture
+  examples:
+  - goun: … wẹ Ablaham ṣinyọnnukunmẹai, bo kònu, bo sọ dọ to …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.17.17
+  - goun: Yẹn nọ kònu do yé whenuena yé …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOB.29.24
+  - goun: … nido yí tugbigbo do kònu ṣie, nado hẹn nudabla …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EPH.6.19
+  translations:
+    fr: rire
+    en: laugh
+attested_forms:
+- form: kònu
+  source: bible-bwl23
+  count: 6
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.17.17
+  - bible-bwl23:GEN.18.12
+  - bible-bwl23:GEN.18.15
+  - bible-bwl23:GEN.21.6
+  - bible-bwl23:JOB.29.24
+  - bible-bwl23:EPH.6.19
+  confidence: 0.47
+  open_questions:
+  - 'Trouvé par GunbleFinder (liste « Liste de Swadesh (207 mots de base) ») : score 0.28 (français 0.27, anglais 0.29).'
+  - 'Alignement faible : à vérifier en priorité par un locuteur.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: kònu
+    verses: 6
+    candidates_fr:
+    - rit (0.31, 2)
+    - sara (0.14, 3)
+    - disant (0.01, 2)
+    candidates_en:
+    - laughed (0.42, 4)
+    - sarah (0.21, 4)
+    - laugh (0.17, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- vie-courante-lot-04
+- bible

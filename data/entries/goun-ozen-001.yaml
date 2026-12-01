@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/vie-courante-lot-04.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-ozen-001
+headword: ozɛ́n
+headword_ascii: ozen
+pos: nom
+senses:
+- id: 1
+  definition_fr: marmite, pot, jarre
+  definition_en: pot
+  domain: cuisine
+  examples:
+  - goun: … hlan Aalọn dọ, Yi ozẹ́n de, bo yí omeli-gigó …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.16.33
+  - goun: '… ohùn lọ jẹgbonu do ozẹ́n agbà lọ tọn kòn:'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.9.9
+  - goun: … nọ sọakúsìn in to ozẹ́n lẹ mẹ, bo basi …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.11.8
+  translations:
+    fr: marmite, pot, jarre
+    en: pot
+attested_forms:
+- form: ozẹ́n
+  source: bible-bwl23
+  count: 42
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:EXO.16.33
+  - bible-bwl23:EXO.27.3
+  - bible-bwl23:EXO.38.3
+  - bible-bwl23:LEV.9.9
+  - bible-bwl23:NUM.11.8
+  - bible-bwl23:JDG.6.19
+  - bible-bwl23:RUT.2.9
+  - bible-bwl23:2SA.17.28
+  - bible-bwl23:1KI.7.45
+  - bible-bwl23:2KI.4.2
+  confidence: 0.52
+  open_questions:
+  - 'Trouvé par GunbleFinder (liste « Vie courante au Bénin ») : score 0.37 (français 0.2, anglais 0.54).'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: ozẹ́n
+    verses: 38
+    candidates_fr:
+    - cendriers (0.32, 7)
+    - pelles (0.27, 6)
+    - pot (0.26, 6)
+    candidates_en:
+    - pot (0.38, 11)
+    - pots (0.34, 9)
+    - shovels (0.26, 6)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- vie-courante-lot-04
+- bible

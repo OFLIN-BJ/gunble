@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/vie-courante-lot-04.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-tando-001
+headword: tándo
+headword_ascii: tando
+pos: nom
+senses:
+- id: 1
+  definition_fr: étang, lac
+  definition_en: lake
+  domain: eau
+  examples:
+  - goun: … lẹ ji, podọ do tándo lẹ ji, bo hẹn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.8.5
+  - goun: '… na ajinján, podọ na tándo osìn tọn: yẹn na …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:ISA.14.23
+  - goun: … ni juyì awà awetọ tándo tọn ji. Yé sọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LUK.8.22
+  translations:
+    fr: étang, lac
+    en: lake
+attested_forms:
+- form: tándo
+  source: bible-bwl23
+  count: 9
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:EXO.8.5
+  - bible-bwl23:ISA.14.23
+  - bible-bwl23:ISA.19.10
+  - bible-bwl23:ISA.22.9
+  - bible-bwl23:ISA.22.11
+  - bible-bwl23:ISA.41.18
+  - bible-bwl23:LUK.8.22
+  - bible-bwl23:LUK.8.23
+  - bible-bwl23:LUK.8.33
+  confidence: 0.45
+  open_questions:
+  - 'Trouvé par GunbleFinder (liste « Liste de Swadesh (207 mots de base) ») : score 0.32 (français 0.32, anglais 0.32).'
+  - 'Alignement faible : à vérifier en priorité par un locuteur.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: tándo
+    verses: 9
+    candidates_fr:
+    - lac (0.46, 3)
+    - étang (0.21, 3)
+    - regardez (0.13, 2)
+    candidates_en:
+    - ponds (0.33, 2)
+    - lake (0.32, 3)
+    - pool (0.21, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- vie-courante-lot-04
+- bible

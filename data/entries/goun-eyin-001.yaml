@@ -1,0 +1,82 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/vie-courante-lot-04.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-eyin-001
+headword: eyín
+headword_ascii: eyin
+pos: conjonction
+senses:
+- id: 1
+  definition_fr: si (condition)
+  definition_en: if
+  domain: grammaire
+  examples:
+  - goun: Eyín dòdonu gble, Etẹ dódónọ lẹ na wà?
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:PSA.11.3
+    fr: Quand les fondements sont renversés, Le juste, que ferait-il?
+    en: If the foundations be destroyed, what can the righteous do?
+    translation_status: proposed
+  - goun: Eyín mẹde tindo otọ́ nado sè, ni sè.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:MRK.4.23
+    fr: Si quelqu’un a des oreilles pour entendre, qu’il entende.
+    en: If any man have ears to hear, let him hear.
+    translation_status: proposed
+  - goun: Ehe wẹ mìwlẹ na wà eyín Jiwheyẹwhe dike.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:HEB.6.3
+    fr: C’est ce que nous ferons, si Dieu le permet.
+    en: And this will we do, if God permit.
+    translation_status: proposed
+  translations:
+    fr: si
+    en: if
+attested_forms:
+- form: eyín
+  source: bible-bwl23
+  count: 1804
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.4.7
+  - bible-bwl23:GEN.4.24
+  - bible-bwl23:GEN.8.8
+  - bible-bwl23:GEN.13.9
+  - bible-bwl23:GEN.13.16
+  - bible-bwl23:GEN.15.5
+  - bible-bwl23:GEN.17.4
+  - bible-bwl23:GEN.18.3
+  - bible-bwl23:GEN.18.21
+  - bible-bwl23:GEN.18.26
+  confidence: 0.77
+  open_questions:
+  - 'Trouvé par GunbleFinder (liste « Liste de Swadesh (207 mots de base) ») : score 0.79 (français 0.7, anglais 0.87).'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: eyín
+    verses: 1583
+    candidates_fr:
+    - si (0.70, 983)
+    - ou (0.17, 166)
+    - pas (0.15, 383)
+    candidates_en:
+    - if (0.87, 1312)
+    - or (0.21, 257)
+    - be (0.20, 703)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- vie-courante-lot-04
+- bible

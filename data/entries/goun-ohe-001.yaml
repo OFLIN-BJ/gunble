@@ -1,0 +1,79 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/vie-courante-lot-04.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-ohe-001
+headword: ohè
+headword_ascii: ohe
+pos: nom
+senses:
+- id: 1
+  definition_fr: oiseau
+  definition_en: bird
+  domain: animaux
+  examples:
+  - goun: … sisawẹ̃n, bo sọ gbọ ohẹ́ lẹ ni nọ to …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.1.20
+  - goun: … depope, eyín e yín ohẹ́ tọn kavi gbékanlin tọn, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.7.26
+  - goun: … sọ na agbasalan towe ohẹ̀ aga tọn lẹ, podọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1SA.17.44
+  translations:
+    fr: oiseau
+    en: bird
+attested_forms:
+- form: ohè
+  source: bible-bwl23
+  count: 34
+- form: ohẹ̀
+  source: bible-bwl23
+  count: 32
+- form: ohẹ́
+  source: bible-bwl23
+  count: 32
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.6.7
+  - bible-bwl23:GEN.6.20
+  - bible-bwl23:GEN.7.3
+  - bible-bwl23:GEN.7.14
+  - bible-bwl23:GEN.9.2
+  - bible-bwl23:GEN.15.10
+  - bible-bwl23:LEV.17.13
+  - bible-bwl23:1KI.4.23
+  - bible-bwl23:1KI.14.11
+  - bible-bwl23:ECC.9.12
+  confidence: 0.53
+  open_questions:
+  - 'Trouvé par GunbleFinder (liste « Liste de Swadesh (207 mots de base) ») : score 0.39 (français 0.39, anglais 0.39).'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: ohè
+    verses: 33
+    candidates_fr:
+    - oiseaux (0.43, 27)
+    - reptiles (0.18, 5)
+    - bêtes (0.15, 10)
+    candidates_en:
+    - fowls (0.39, 17)
+    - air (0.25, 9)
+    - birds (0.24, 7)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- vie-courante-lot-04
+- bible

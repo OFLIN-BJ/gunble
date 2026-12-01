@@ -1,0 +1,74 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/vie-courante-lot-04.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-ano-001
+headword: anɔ́
+headword_ascii: ano
+pos: nom
+senses:
+- id: 1
+  definition_fr: sein
+  definition_en: breast
+  domain: corps_humain
+  examples:
+  - goun: … to afọnnu nado na anọ́ ovi ṣie, dayi e …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1KI.3.21
+  - goun: … mì? Kavi etẹwutu wẹ anọ́ lẹ, na yẹn ni …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOB.3.12
+  - goun: Anọ́ towe awẹlẹ taidi ówhín …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:SNG.4.5
+  translations:
+    fr: sein
+    en: breast
+attested_forms:
+- form: anọ́
+  source: bible-bwl23
+  count: 17
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:1KI.3.21
+  - bible-bwl23:JOB.3.12
+  - bible-bwl23:SNG.4.5
+  - bible-bwl23:SNG.7.7
+  - bible-bwl23:SNG.7.8
+  - bible-bwl23:SNG.8.1
+  - bible-bwl23:SNG.8.8
+  - bible-bwl23:SNG.8.10
+  - bible-bwl23:ISA.32.12
+  - bible-bwl23:ISA.60.16
+  confidence: 0.5
+  open_questions:
+  - 'Trouvé par GunbleFinder (liste « Liste de Swadesh (207 mots de base) ») : score 0.30 (français 0.17, anglais 0.43).'
+  - 'Alignement faible : à vérifier en priorité par un locuteur.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: anọ́
+    verses: 16
+    candidates_fr:
+    - mamelles (0.55, 6)
+    - allaiter (0.25, 2)
+    - virginal (0.25, 2)
+    candidates_en:
+    - breasts (0.56, 12)
+    - teats (0.32, 3)
+    - suck (0.29, 5)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- vie-courante-lot-04
+- bible

@@ -1,0 +1,74 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/vie-courante-lot-04.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-ofi-001
+headword: ofi
+headword_ascii: ofi
+pos: adverbe
+senses:
+- id: 1
+  definition_fr: ici
+  definition_en: here
+  domain: espace
+  examples:
+  - goun: … aigba lọ ji yì ofi Sẹkẹmu tọn, yì ozun …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.12.6
+  - goun: … dọmọ, Yẹn tin to ofi.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.3.4
+  - goun: … kavi nuzínzín de, kavi ofi sisẹ de, bọ é …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.13.2
+  translations:
+    fr: ici
+    en: here
+attested_forms:
+- form: ofi
+  source: bible-bwl23
+  count: 458
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.12.6
+  - bible-bwl23:GEN.13.3
+  - bible-bwl23:GEN.13.4
+  - bible-bwl23:GEN.13.10
+  - bible-bwl23:GEN.15.16
+  - bible-bwl23:GEN.16.13
+  - bible-bwl23:GEN.19.2
+  - bible-bwl23:GEN.19.12
+  - bible-bwl23:GEN.19.13
+  - bible-bwl23:GEN.19.15
+  confidence: 0.54
+  open_questions:
+  - 'Trouvé par GunbleFinder (liste « Liste de Swadesh (207 mots de base) ») : score 0.41 (français 0.38, anglais 0.43).'
+  - 'ofi : o- + fí (lieu), comme fie (où) ?'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: ofi
+    verses: 433
+    candidates_fr:
+    - ici (0.38, 120)
+    - lieu (0.20, 89)
+    - où (0.11, 73)
+    candidates_en:
+    - here (0.43, 126)
+    - place (0.21, 113)
+    - where (0.15, 59)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- vie-courante-lot-04
+- bible

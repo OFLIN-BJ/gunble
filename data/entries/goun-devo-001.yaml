@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/vie-courante-lot-04.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-devo-001
+headword: devo
+headword_ascii: devo
+pos: déterminant
+senses:
+- id: 1
+  definition_fr: autre
+  definition_en: other
+  domain: grammaire
+  examples:
+  - goun: kaka ahọlu devo do dù, he ma yón Josẹfu.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:ACT.7.18
+    fr: jusqu’à ce que parut un autre roi, qui n’avait pas connu Joseph.
+    en: Till another king arose, which knew not Joseph.
+    translation_status: proposed
+  - goun: … Jiwheyẹwhe ko dè okún devo na mi do oten …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.4.25
+  - goun: … ji, awetọ to awà devo ji; alọ etọn lẹ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.17.12
+  translations:
+    fr: autre
+    en: other
+attested_forms:
+- form: devo
+  source: bible-bwl23
+  count: 330
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.4.25
+  - bible-bwl23:GEN.8.10
+  - bible-bwl23:GEN.8.12
+  - bible-bwl23:GEN.24.21
+  - bible-bwl23:GEN.25.1
+  - bible-bwl23:GEN.26.21
+  - bible-bwl23:GEN.26.22
+  - bible-bwl23:GEN.28.17
+  - bible-bwl23:GEN.29.19
+  - bible-bwl23:GEN.29.27
+  confidence: 0.53
+  open_questions:
+  - 'Trouvé par GunbleFinder (liste « Liste de Swadesh (207 mots de base) ») : score 0.38 (français 0.37, anglais 0.4).'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: devo
+    verses: 315
+    candidates_fr:
+    - autre (0.31, 147)
+    - autres (0.31, 120)
+    - dieux (0.19, 49)
+    candidates_en:
+    - other (0.40, 149)
+    - another (0.32, 116)
+    - gods (0.19, 50)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- vie-courante-lot-04
+- bible

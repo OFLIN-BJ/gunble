@@ -1,0 +1,69 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/vie-courante-lot-04.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-ohla-001
+headword: ohla
+headword_ascii: ohla
+pos: nom
+senses:
+- id: 1
+  definition_fr: loup (ou hyène ?)
+  definition_en: wolf
+  domain: animaux
+  examples:
+  - goun: Ohla he nọ dọ̀ntlẹn de …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.49.27
+  - goun: … gbidi mí to fie ohla lẹ te, Bo sọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:PSA.44.19
+  - goun: … lẹ tọn mẹ, ṣigba ohla nuwletọ lẹ wẹ yé …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:MAT.7.15
+  translations:
+    fr: loup
+    en: wolf
+attested_forms:
+- form: ohla
+  source: bible-bwl23
+  count: 6
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.49.27
+  - bible-bwl23:PSA.44.19
+  - bible-bwl23:PSA.63.10
+  - bible-bwl23:MAT.7.15
+  - bible-bwl23:MAT.10.16
+  - bible-bwl23:ACT.20.29
+  confidence: 0.5
+  open_questions:
+  - 'Trouvé par GunbleFinder (liste « Vie courante au Bénin ») : score 0.47 (français 0.5, anglais 0.44).'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: ohla
+    verses: 6
+    candidates_fr:
+    - loups (0.55, 3)
+    - brebis (0.02, 2)
+    - vous (0.00, 3)
+    candidates_en:
+    - wolves (0.46, 3)
+    - sheep (0.02, 2)
+    - you (0.00, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- vie-courante-lot-04
+- bible

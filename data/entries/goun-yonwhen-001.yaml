@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/vie-courante-lot-04.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-yonwhen-001
+headword: yónwhɛn
+headword_ascii: yonwhen
+pos: nom
+senses:
+- id: 1
+  definition_fr: beau-père
+  definition_en: father in law
+  domain: famille
+  examples:
+  - goun: … to ofi dogó ehelẹ? Yónwhẹn towe sunnu, po visunnu …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.19.12
+  - goun: MOṢE koto kanlinpa Jẹtlo yónwhẹn etọn yẹwhenọ Midiani tọn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.3.1
+  - goun: '… ma na hùn omẹ́ yónwhẹn yọnnusi towe lọ tọn: …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.18.15
+  translations:
+    fr: beau-père
+    en: father in law
+attested_forms:
+- form: yónwhẹn
+  source: bible-bwl23
+  count: 14
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.19.12
+  - bible-bwl23:GEN.19.14
+  - bible-bwl23:EXO.3.1
+  - bible-bwl23:EXO.18.1
+  - bible-bwl23:EXO.18.6
+  - bible-bwl23:EXO.18.8
+  - bible-bwl23:EXO.18.12
+  - bible-bwl23:EXO.18.14
+  - bible-bwl23:EXO.18.15
+  - bible-bwl23:EXO.18.24
+  confidence: 0.56
+  open_questions:
+  - 'Trouvé par GunbleFinder (liste « Vie courante au Bénin ») : score 0.43 (français 0.45, anglais 0.42).'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: yónwhẹn
+    verses: 13
+    candidates_fr:
+    - jéthro (0.43, 5)
+    - gendres (0.27, 2)
+    - beau (0.26, 9)
+    candidates_en:
+    - jethro (0.36, 4)
+    - midian (0.08, 2)
+    - law (0.06, 13)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- vie-courante-lot-04
+- bible

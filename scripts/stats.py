@@ -30,6 +30,7 @@ PHRASES = ROOT / "data" / "phrases"
 DOMAINS = ROOT / "data" / "domains" / "domains.yaml"
 HYMNS = ROOT / "data" / "corpus" / "ecc-cantiques" / "formes.tsv"
 BIBLE = ROOT / "data" / "corpus" / "bible-bwl23" / "formes.tsv"
+LIST_COVERAGE = ROOT / "data" / "listes" / "couverture.json"
 
 STATUS_LABEL = {"proposed": "proposée (à vérifier)", "draft": "brouillon humain", "review": "relue par un locuteur",
                 "validated": "validée", "deprecated": "retirée"}
@@ -144,6 +145,7 @@ def main():
     reviewers = Counter(r for e in entries for r in (e.get("metadata") or {}).get("reviewers") or [])
     contributors = Counter((e.get("metadata") or {}).get("contributor", "?") for e in entries)
 
+    lists = json.loads(LIST_COVERAGE.read_text(encoding="utf-8")) if LIST_COVERAGE.exists() else {}
     cov_h = corpus_coverage(HYMNS, att_h)
     cov_b = corpus_coverage(BIBLE, att_b)
 
@@ -161,6 +163,7 @@ def main():
         "relecteurs": dict(reviewers), "contributeurs": dict(contributors),
         "couverture_cantiques": cov_h, "couverture_bible": cov_b,
         "domaines_vides": [d for d in domains if dom.get(d, 0) == 0],
+        "listes_de_reference": lists,
     }
     (ROOT / "data" / "stats.json").write_text(json.dumps(stats, ensure_ascii=False, indent=2), encoding="utf-8")
 
@@ -180,6 +183,19 @@ def main():
         ["Couverture des cantiques", f"{cov_h['pct_tokens']} % des mots" if cov_h else "—"],
         ["Couverture de la Bible 1923", f"{cov_b['pct_tokens']} % des mots" if cov_b else "—"],
     ], ["Indicateur", "Valeur"]))
+
+    if lists:
+        L.append("\n## Listes de référence\n")
+        L.append("Pour chaque mot des listes `data/listes/` (GunbleFinder) : déjà dans le dictionnaire, proposé "
+                 "à partir de la Bible, ou à collecter auprès des locuteurs.\n")
+        rows = []
+        for name, c in lists.items():
+            tot = c.get("total", 0)
+            have = c.get("déjà couvert", 0) + c.get("trouvé", 0) + c.get("incertain", 0)
+            rows.append([c.get("titre", name), tot, c.get("déjà couvert", 0), c.get("trouvé", 0) + c.get("incertain", 0),
+                         c.get("à collecter", 0), pct(have, tot)])
+        L.append(table(rows, ["Liste", "Mots", "Déjà couverts", "Proposés", "À collecter", "Avec une entrée"]))
+        L.append("\n➡️ Les mots à collecter sont dans [data/listes/A_COLLECTER.md](data/listes/A_COLLECTER.md).\n")
 
     L.append("\n## Statut de validation\n")
     L.append(table([[STATUS_LABEL.get(k, k), v, pct(v, n)] for k, v in status.most_common()],

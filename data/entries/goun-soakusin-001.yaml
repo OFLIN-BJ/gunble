@@ -1,0 +1,71 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/vie-courante-lot-04.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-soakusin-001
+headword: sɔakusìn
+headword_ascii: soakusin
+pos: verbe
+senses:
+- id: 1
+  definition_fr: faire cuire, bouillir
+  definition_en: bake
+  domain: cuisine
+  examples:
+  - goun: … mẹ. Hiẹ ma na sọakusìn gbọgbọẹvu de to anọsìn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.23.19
+  - goun: … etọn lẹ dọmọ, Mì sọakusìn olàn lọ to ohòn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.8.31
+  - goun: … wiwe lẹ wẹ yé sọakusìn to ozẹ́n lẹ mẹ, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2CH.35.13
+  translations:
+    fr: faire cuire, bouillir
+    en: bake
+attested_forms:
+- form: sọakusìn
+  source: bible-bwl23
+  count: 8
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:EXO.23.19
+  - bible-bwl23:EXO.29.31
+  - bible-bwl23:EXO.34.26
+  - bible-bwl23:LEV.8.31
+  - bible-bwl23:2CH.35.13
+  - bible-bwl23:LAM.4.10
+  - bible-bwl23:EZK.46.20
+  - bible-bwl23:EZK.46.24
+  confidence: 0.5
+  open_questions:
+  - 'Trouvé par GunbleFinder (liste « Vie courante au Bénin ») : score 0.41 (français 0.52, anglais 0.3).'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: sọakusìn
+    verses: 8
+    candidates_fr:
+    - cuire (0.55, 8)
+    - apporteras (0.29, 2)
+    - consécration (0.20, 2)
+    candidates_en:
+    - seethe (0.38, 3)
+    - boil (0.26, 3)
+    - firstfruits (0.11, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- vie-courante-lot-04
+- bible

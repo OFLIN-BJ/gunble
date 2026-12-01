@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/vie-courante-lot-04.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-henazongbona-001
+headword: hɛnazɔ̀ngbɔna
+headword_ascii: henazongbona
+pos: verbe
+senses:
+- id: 1
+  definition_fr: guérir (litt. « prendre la maladie » ?)
+  definition_en: heal
+  domain: sante
+  examples:
+  - goun: E hẹnazọ̀ngbọna ayihagbadonọ lẹ, Bo sọ bla alan yetọn.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:PSA.147.3
+    fr: Il guérit ceux qui ont le cœur brisé, Et il panse leurs blessures.
+    en: He healeth the broken in heart, and bindeth up their wounds.
+    translation_status: proposed
+  - goun: '… hlan Jiwheyẹwhe: Jiwheyẹwhe sọ hẹnazọ̀ngbọna Abimẹlẹki, po asi etọn …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.20.17
+  - goun: … na yẹn OKLUNỌ he hẹnazọ̀ngbọna we wẹ.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.15.26
+  translations:
+    fr: guérir
+    en: heal
+attested_forms:
+- form: hẹnazọ̀ngbọna
+  source: bible-bwl23
+  count: 54
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.20.17
+  - bible-bwl23:EXO.15.26
+  - bible-bwl23:2KI.2.21
+  - bible-bwl23:2KI.2.22
+  - bible-bwl23:2KI.9.15
+  - bible-bwl23:2KI.20.5
+  - bible-bwl23:2KI.20.8
+  - bible-bwl23:PSA.6.2
+  - bible-bwl23:PSA.147.3
+  - bible-bwl23:ISA.6.10
+  confidence: 0.55
+  open_questions:
+  - 'Trouvé par GunbleFinder (liste « Vie courante au Bénin ») : score 0.42 (français 0.34, anglais 0.5).'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: hẹnazọ̀ngbọna
+    verses: 54
+    candidates_fr:
+    - guérit (0.29, 11)
+    - guéri (0.23, 9)
+    - malades (0.20, 8)
+    candidates_en:
+    - healed (0.44, 29)
+    - heal (0.32, 15)
+    - diseases (0.12, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- vie-courante-lot-04
+- bible

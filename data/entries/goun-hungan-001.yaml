@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/vie-courante-lot-04.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-hungan-001
+headword: húngàn
+headword_ascii: hungan
+pos: nom
+senses:
+- id: 1
+  definition_fr: marteau
+  definition_en: nail; hammer
+  domain: corps_humain
+  examples:
+  - goun: … asi Hebeli tọn yí húngàn gohò tọn de, bo …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JDG.4.21
+  - goun: … to gégé mẹ na húngàn lẹ na ohọ̀n họ́ngbo …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.22.3
+  - goun: Ojlẹ húngàn lẹ tọn yín ṣẹkle …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2CH.3.9
+  translations:
+    fr: marteau
+    en: nail
+attested_forms:
+- form: húngàn
+  source: bible-bwl23
+  count: 10
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:JDG.4.21
+  - bible-bwl23:JDG.4.22
+  - bible-bwl23:JDG.5.26
+  - bible-bwl23:1CH.22.3
+  - bible-bwl23:2CH.3.9
+  - bible-bwl23:ISA.22.23
+  - bible-bwl23:ISA.22.25
+  - bible-bwl23:ISA.41.7
+  - bible-bwl23:JER.10.4
+  confidence: 0.5
+  open_questions:
+  - 'Trouvé par GunbleFinder (liste « Liste de Swadesh (207 mots de base) ») : score 0.36 (français 0.0, anglais 0.72).'
+  - 'Trouvé par GunbleFinder (liste « Vie courante au Bénin ») : score 0.43 (français 0.42, anglais 0.44).'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: húngàn
+    verses: 9
+    candidates_fr:
+    - clous (0.57, 4)
+    - tempe (0.50, 3)
+    - pieu (0.40, 3)
+    candidates_en:
+    - nail (0.62, 5)
+    - nails (0.44, 4)
+    - hammer (0.40, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- vie-courante-lot-04
+- bible

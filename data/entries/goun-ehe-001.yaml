@@ -1,0 +1,83 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/vie-courante-lot-04.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-ehe-001
+headword: ehe
+headword_ascii: ehe
+pos: pronom
+senses:
+- id: 1
+  definition_fr: ceci, celui-ci
+  definition_en: this
+  domain: grammaire
+  examples:
+  - goun: Ehe lẹpo wá ahọlu Nẹbukadnẹzali ji.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:DAN.4.28
+    fr: Toutes ces choses se sont accomplies sur le roi Nebucadnetsar.
+    en: ¶ All this came upon the king Nebuchadnezzar.
+    translation_status: proposed
+  - goun: Ehe wẹ osén daho tintan lọ.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:MAT.22.38
+    fr: C’est le premier et le plus grand commandement.
+    en: This is the first and great commandment.
+    translation_status: proposed
+  - goun: Ehe wẹ mìwlẹ na wà eyín Jiwheyẹwhe dike.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:HEB.6.3
+    fr: C’est ce que nous ferons, si Dieu le permet.
+    en: And this will we do, if God permit.
+    translation_status: proposed
+  translations:
+    fr: ceci, celui-ci
+    en: this
+attested_forms:
+- form: ehe
+  source: bible-bwl23
+  count: 2238
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.1.11
+  - bible-bwl23:GEN.1.12
+  - bible-bwl23:GEN.1.21
+  - bible-bwl23:GEN.1.29
+  - bible-bwl23:GEN.1.30
+  - bible-bwl23:GEN.2.14
+  - bible-bwl23:GEN.3.11
+  - bible-bwl23:GEN.3.14
+  - bible-bwl23:GEN.3.17
+  - bible-bwl23:GEN.4.13
+  confidence: 0.45
+  open_questions:
+  - 'Trouvé par GunbleFinder (liste « Liste de Swadesh (207 mots de base) ») : score 0.22 (français 0.04, anglais 0.4).'
+  - 'Alignement faible : à vérifier en priorité par un locuteur.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: ehe
+    verses: 2082
+    candidates_fr:
+    - ce (0.22, 652)
+    - que (0.19, 804)
+    - est (0.18, 702)
+    candidates_en:
+    - this (0.40, 923)
+    - which (0.25, 741)
+    - is (0.20, 768)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- vie-courante-lot-04
+- bible

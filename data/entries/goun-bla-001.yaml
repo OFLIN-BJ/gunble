@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/vie-courante-lot-04.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-bla-001
+headword: bla
+headword_ascii: bla
+pos: verbe
+senses:
+- id: 1
+  definition_fr: lier, attacher
+  definition_en: bind
+  domain: vie_quotidienne
+  examples:
+  - goun: E hẹnazọ̀ngbọna ayihagbadonọ lẹ, Bo sọ bla alan yetọn.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:PSA.147.3
+    fr: Il guérit ceux qui ont le cœur brisé, Et il panse leurs blessures.
+    en: He healeth the broken in heart, and bindeth up their wounds.
+    translation_status: proposed
+  - goun: … mimé lọ tọn, bo bla ẹ do visunnu etọn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.22.6
+  - goun: … na gbẹtọ he? yé bla yín mẹwleawu nado yìnzannu …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.17.4
+  translations:
+    fr: lier, attacher
+    en: bind
+attested_forms:
+- form: bla
+  source: bible-bwl23
+  count: 133
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.22.6
+  - bible-bwl23:GEN.22.9
+  - bible-bwl23:GEN.27.30
+  - bible-bwl23:GEN.37.7
+  - bible-bwl23:GEN.42.24
+  - bible-bwl23:EXO.17.4
+  - bible-bwl23:LEV.8.7
+  - bible-bwl23:NUM.30.3
+  - bible-bwl23:NUM.30.4
+  - bible-bwl23:NUM.30.5
+  confidence: 0.53
+  open_questions:
+  - 'Trouvé par GunbleFinder (liste « Liste de Swadesh (207 mots de base) ») : score 0.39 (français 0.28, anglais 0.49).'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: bla
+    verses: 126
+    candidates_fr:
+    - lier (0.19, 12)
+    - lié (0.11, 7)
+    - reins (0.11, 9)
+    candidates_en:
+    - bound (0.35, 40)
+    - bind (0.34, 30)
+    - gird (0.16, 12)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- vie-courante-lot-04
+- bible

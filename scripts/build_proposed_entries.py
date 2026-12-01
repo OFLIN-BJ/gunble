@@ -485,6 +485,19 @@ def main():
         written += 1
 
     # --- Bilan --------------------------------------------------------------------------
+    # --- Nettoyage : fichiers de CE lot qui n'en font plus partie (proposition écartée, renommée…) ------
+    # Seuls les fichiers encore en `proposed` / `review` sont retirés ; jamais une entrée retouchée à la main.
+    expr_ids = {f"ph-{'bible' if from_bible else 'ecc'}-expr-{ascii_of(it['hw'])}" for it in lot.get("expressions", [])}
+    removed = []
+    for folder, keep in ((ENTRIES_DIR, assigned), (PHRASES_DIR, expr_ids)):
+        for p in folder.glob("*.yaml"):
+            m = existing_meta(p)
+            if lot_name in (m.get("tags") or []) and m.get("status") in GENERATOR_STATUSES and p.stem not in keep:
+                p.unlink()
+                removed.append(p.stem)
+    if removed:
+        print(f"[INFO] {len(removed)} fichier(s) retiré(s), ils ne font plus partie du lot : {' '.join(removed)}")
+
     print(f"[OK] {written} fichier(s) écrit(s), {skipped} ignoré(s) (déjà présents ; --update pour régénérer)")
     for w in warnings:
         print(f"  [ATTENTION] {w}")

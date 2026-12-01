@@ -1,0 +1,70 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/vie-courante-lot-04.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-ayato-001
+headword: ayátɔ
+headword_ascii: ayato
+pos: nom
+senses:
+- id: 1
+  definition_fr: forgeron
+  definition_en: smith
+  domain: artisanat
+  examples:
+  - goun: OKLUNỌ sọ do ayátọ ẹnẹ hia mi,
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:ZEC.1.20
+    fr: L’Éternel me fit voir quatre forgerons.
+    en: And the LORD shewed me four carpenters.
+    translation_status: proposed
+  - goun: Dinvie yè ma mọ ayátọ de to aigba Islaeli …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1SA.13.19
+  - goun: … anazònwàtọ lẹ po, po ayátọ lẹ po, tónyì sọn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JER.29.2
+  translations:
+    fr: forgeron
+    en: smith
+attested_forms:
+- form: ayátọ
+  source: bible-bwl23
+  count: 4
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:1SA.13.19
+  - bible-bwl23:JER.29.2
+  - bible-bwl23:ZEC.1.20
+  - bible-bwl23:2TI.4.14
+  confidence: 0.61
+  open_questions:
+  - 'Trouvé par GunbleFinder (liste « Vie courante au Bénin ») : score 0.52 (français 0.67, anglais 0.36).'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: ayátọ
+    verses: 4
+    candidates_fr:
+    - forgeron (0.57, 2)
+    - le (0.00, 3)
+    - les (0.00, 2)
+    candidates_en:
+    - carpenters (0.31, 2)
+    - me (0.00, 2)
+    - lord (0.00, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- vie-courante-lot-04
+- bible

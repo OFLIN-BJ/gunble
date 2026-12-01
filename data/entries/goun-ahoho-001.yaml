@@ -1,0 +1,64 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/vie-courante-lot-04.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-ahoho-001
+headword: ahoho
+headword_ascii: ahoho
+pos: nom
+senses:
+- id: 1
+  definition_fr: jumeaux
+  definition_en: twins
+  domain: famille
+  examples:
+  - goun: … pé, dayi e go, ahoho de wẹ tin to …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.25.24
+  - goun: … ohia etọn yín Nọvisunnu ahoho awe lọ.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:ACT.28.11
+  translations:
+    fr: jumeaux
+    en: twins
+attested_forms:
+- form: ahoho
+  source: bible-bwl23
+  count: 3
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.25.24
+  - bible-bwl23:GEN.38.27
+  - bible-bwl23:ACT.28.11
+  confidence: 0.6
+  open_questions:
+  - 'Trouvé par GunbleFinder (liste « Vie courante au Bénin ») : score 0.51 (français 0.57, anglais 0.44).'
+  - Rapprocher de hoho (jumeaux) en fon.
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: ahoho
+    verses: 3
+    candidates_fr:
+    - jumeaux (0.57, 2)
+    - accoucher (0.40, 2)
+    - ventre (0.09, 2)
+    candidates_en:
+    - twins (0.44, 2)
+    - womb (0.06, 2)
+    - her (0.00, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- vie-courante-lot-04
+- bible

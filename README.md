@@ -59,6 +59,17 @@ python scripts/align_bible.py --lot data/proposals/bible-lot-02.yaml  # preuves 
 python scripts/build_proposed_entries.py data/proposals/bible-lot-02.yaml
 ```
 
+Pour un lot construit à partir de listes de mots français (`data/listes/*.yaml`) :
+
+```bash
+python scripts/find_gun.py --lot vie-courante-lot-04                 # brouillon + relecture (vie-courante-lot-04-relecture.yaml)
+python scripts/align_bible.py --lot data/proposals/vie-courante-lot-04.yaml
+python scripts/build_proposed_entries.py data/proposals/vie-courante-lot-04.yaml
+```
+
+Les mots sans équivalent fiable vont dans [data/listes/A_COLLECTER.md](data/listes/A_COLLECTER.md) : ce sont les questions
+à poser en priorité aux locuteurs.
+
 Les exemples bibliques sont de **courts extraits** : un verset de 9 mots au plus (avec la Louis Segond et la King James,
 du domaine public), ou une fenêtre de quelques mots autour du mot, toujours avec sa référence.
 
@@ -109,6 +120,7 @@ Projet initié et mené par **Jules TODJINOU** — julestodjinou1@gmail.com
 | **GunbleAligner** | `scripts/align_bible.py` | Aligne la Bible gun avec le français et l'anglais, et vérifie les propositions |
 | **GunbleHarvester** | `scripts/harvest_bible.py` | Récolte dans la Bible alignée les mots absents du dictionnaire et prépare un brouillon de lot |
 | **GunbleGenerator** | `scripts/build_proposed_entries.py` | Génère les entrées `proposed` à partir des lots d'hypothèses et des preuves |
+| **GunbleFinder** | `scripts/find_gun.py` | Part de listes de mots français (Swadesh, vie courante) et cherche l'équivalent gun ; produit la liste des mots à collecter |
 | **GunbleStats** | `scripts/stats.py` | Fait le point : volume, statuts, domaines, preuves, couverture des corpus ([STATS.md](STATS.md)) |
 
 Chaque entrée proposée indique l'outil qui l'a produite (`provenance.generator`) et l'assistant

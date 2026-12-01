@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/vie-courante-lot-04.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-asisa-001
+headword: asisa
+headword_ascii: asisa
+pos: nom
+senses:
+- id: 1
+  definition_fr: source
+  definition_en: fountain
+  domain: eau
+  examples:
+  - goun: … otọ́ le ji, do asisa lẹ ji, podọ do …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.8.5
+  - goun: … nasọ yín kiklọwé sọn asisa ohùn etọn tọn mẹ. …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.12.7
+  - goun: … hùwaji tọn ji, na asisa osìn tọn mi ga, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JDG.1.15
+  translations:
+    fr: source
+    en: fountain
+attested_forms:
+- form: asisa
+  source: bible-bwl23
+  count: 58
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:EXO.8.5
+  - bible-bwl23:EXO.15.27
+  - bible-bwl23:LEV.12.7
+  - bible-bwl23:LEV.20.18
+  - bible-bwl23:JDG.1.15
+  - bible-bwl23:2SA.17.20
+  - bible-bwl23:2KI.2.21
+  - bible-bwl23:2CH.32.3
+  - bible-bwl23:2CH.32.4
+  - bible-bwl23:NEH.2.14
+  confidence: 0.56
+  open_questions:
+  - 'Trouvé par GunbleFinder (liste « Vie courante au Bénin ») : score 0.44 (français 0.44, anglais 0.44).'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: asisa
+    verses: 57
+    candidates_fr:
+    - sources (0.34, 14)
+    - source (0.31, 15)
+    - torrents (0.16, 6)
+    candidates_en:
+    - fountain (0.41, 18)
+    - streams (0.23, 8)
+    - fountains (0.22, 8)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- vie-courante-lot-04
+- bible

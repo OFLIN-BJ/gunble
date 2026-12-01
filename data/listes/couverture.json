@@ -1,0 +1,18 @@
+{
+  "swadesh": {
+    "titre": "Liste de Swadesh (207 mots de base)",
+    "total": 207,
+    "déjà couvert": 128,
+    "incertain": 16,
+    "trouvé": 25,
+    "à collecter": 38
+  },
+  "vie-courante": {
+    "titre": "Vie courante au Bénin",
+    "total": 153,
+    "à collecter": 67,
+    "trouvé": 52,
+    "déjà couvert": 24,
+    "incertain": 10
+  }
+}

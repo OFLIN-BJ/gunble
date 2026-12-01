@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/vie-courante-lot-04.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-tokuno-001
+headword: tókunɔ
+headword_ascii: tokuno
+pos: nom
+senses:
+- id: 1
+  definition_fr: sourd (personne)
+  definition_en: deaf
+  domain: sante
+  examples:
+  - goun: Hiẹ ma na hodẹ̀do tókunọ lọ, kavi yí agbalinu …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.19.14
+  - goun: Ṣigba yẹn, di tókunọ, yẹn ma sè; Podọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:PSA.38.13
+  - goun: … tọn na hùn, otó tókunọ lẹ tọn na sọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:ISA.35.5
+  translations:
+    fr: sourd
+    en: deaf
+etymology:
+  notes: tó (oreille) + ku (mort ?) + nɔ (celui qui).
+attested_forms:
+- form: tókunọ
+  source: bible-bwl23
+  count: 8
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:LEV.19.14
+  - bible-bwl23:PSA.38.13
+  - bible-bwl23:PSA.58.4
+  - bible-bwl23:ISA.35.5
+  - bible-bwl23:MRK.7.32
+  - bible-bwl23:MRK.7.37
+  - bible-bwl23:MRK.9.25
+  - bible-bwl23:LUK.7.22
+  confidence: 0.69
+  open_questions:
+  - 'Trouvé par GunbleFinder (liste « Vie courante au Bénin ») : score 0.64 (français 0.59, anglais 0.7).'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: tókunọ
+    verses: 8
+    candidates_fr:
+    - sourds (0.50, 3)
+    - sourd (0.40, 2)
+    - aveugles (0.10, 2)
+    candidates_en:
+    - deaf (0.70, 8)
+    - dumb (0.17, 3)
+    - blind (0.07, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- vie-courante-lot-04
+- bible

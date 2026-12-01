@@ -1,0 +1,162 @@
+# Relecture du brouillon vie-courante-lot-04 (appliquée par GunbleFinder)
+# =====================================================================
+# Auteur : Jules TODJINOU — relecture assistée (Claude Opus, assistant pilote).
+# Clé = mot français de la liste (ou mot gun). Valeur : {hw, pos, fr, en, d, c, q, bible} ou "drop".
+#   hw : choisir une autre forme gun que le premier candidat de GunbleFinder.
+
+relecture:
+  # --- Swadesh : corrections ------------------------------------------------------------------
+  "ceci": {fr: "ceci, celui-ci", c: 0.45}
+  "ici": {fr: "ici", q: ["ofi : o- + fí (lieu), comme fie (où) ?"]}
+  "quelques": {fr: "quelques-uns, certains (personnes)", c: 0.5}
+  "peu": {fr: "peu, un peu"}
+  "autre": {fr: "autre"}
+  "long": {fr: "long ; loin", c: 0.45}
+  "petit": {fr: "petit"}
+  "court": {fr: "court", c: 0.45}
+  "oiseau": {fr: "oiseau", bible: ["ohè", "ohẹ̀", "ohẹ́"]}
+  "corde": {fr: "corde"}
+  "œuf": {fr: "œuf"}
+  "queue": {fr: "queue", c: 0.45}
+  "nez": {hw: "awɔntin", fr: "nez", bible: ["awọntin", "awọ̀ntin"],
+          q: ["awọntinslo (0.49) = narines ?"]}
+  "genou": {fr: "genou"}
+  "aile": {fr: "aile ; bras", en: "wing; arm", d: corps_humain}
+  "cou": {fr: "cou"}
+  "sein": {fr: "sein", c: 0.5}
+  "foie": {fr: "foie", c: 0.5,
+           q: ["alín (0.82) s'aligne aussi : l'un des deux est le foie, l'autre la membrane qui le couvre (Lévitique)."]}
+  "mordre": {fr: "mordre (litt. « tenir avec les dents » ?)", q: ["hẹn (tenir) + adú (dent) ?"]}
+  "cracher": {fr: "cracher ; crachat"}
+  "vomir": {pos: nom, fr: "vomissure ; vomir"}
+  "rire": {fr: "rire"}
+  "penser": {pos: nom, fr: "pensée ; penser", c: 0.5}
+  "frapper": {fr: "frapper"}
+  "nager": {fr: "nager"}
+  "voler (oiseau)": {fr: "voler (oiseau)", c: 0.5}
+  "s'asseoir": {fr: "s'asseoir ; assis",
+                q: ["Écarté par erreur aux lots 2 et 3 (pris pour le mont Sinaï) : c'est bien « s'asseoir »."]}
+  "lier": {fr: "lier, attacher"}
+  "dire": {hw: "dɔ", fr: "dire", bible: ["dọ"],
+           q: ["dọmọ (0.63) = « en disant, que » : introduit une parole rapportée."]}
+  "lac": {fr: "étang, lac", c: 0.45}
+  "sel": {fr: "sel"}
+  "sable": {fr: "sable", c: 0.45}
+  "poussière": {fr: "poussière"}
+  "brouillard": {fr: "brouillard, vapeur", c: 0.45}
+  "noir": {fr: "noir", c: 0.45, q: ["diyù (0.25) est un autre candidat."]}
+  "chaud": {pos: nom, fr: "chaleur ; chaud", en: "heat; hot", d: meteo}
+  "vieux": {fr: "vieux, ancien", c: 0.45}
+  "près": {pos: adverbe, fr: "près, proche", c: 0.5}
+  "si": {fr: "si (condition)"}
+  # --- Swadesh : écartés (alignement sur un autre mot du verset) -------------------------------
+  "lourd": "drop"
+  "étroit": "drop"
+  "plume": "drop"
+  "ventre": "drop"
+  "dos": "drop"
+  "chasser (gibier)": "drop"
+  "gratter": "drop"
+  "s'étendre": "drop"
+  "essuyer": "drop"
+  "jeter": "drop"
+  "jouer": "drop"
+  "geler": "drop"
+  "neige": "drop"
+  "jaune": "drop"
+  "pourri": "drop"
+  "émoussé": "drop"
+  "mouillé": "drop"
+
+  # --- vie courante : animaux -------------------------------------------------------------------
+  "coq": {hw: "koklo", fr: "poule, poulet ; coq", en: "fowl, chicken; cock", bible: ["koklo"],
+          q: ["dose (0.98) s'aligne aussi sur « coq » : koklo = la volaille, dose = le coq (qui chante) ?"]}
+  "rat": {fr: "rat, souris"}
+  "éléphant": {fr: "éléphant ; ivoire"}
+  "léopard": {fr: "léopard"}
+  "loup": {fr: "loup (ou hyène ?)", c: 0.5}
+  "renard": {fr: "renard (ou chacal ?)"}
+  "cerf": {fr: "cerf, antilope"}
+  "gazelle": {fr: "gazelle, chevreuil"}
+  "sauterelle": {fr: "sauterelle, criquet"}
+  "araignée": "drop"     # fle : seulement 2 versets, alignement non confirmé
+  "grenouille": {fr: "grenouille"}
+  "chauve-souris": {fr: "chauve-souris"}
+  "scorpion": {fr: "scorpion"}
+  # --- aliments, cuisine -------------------------------------------------------------------------
+  "maïs": {fr: "maïs ; grain", c: 0.6, q: ["En fon : gbàdé (maïs). La Bible rend ainsi le blé / le grain."]}
+  "beurre": {fr: "beurre, crème (ou lait ?)", c: 0.45}
+  "raisin": {fr: "raisin (litt. « fruit de la vigne »)", c: 0.5}
+  "noix": {fr: "amande", en: "almond"}
+  "marmite": {fr: "marmite, pot, jarre"}
+  "cuire": {fr: "faire cuire, bouillir", c: 0.5}
+  "faim": {pos: nom, fr: "faim", c: 0.5}
+  # --- maison, objets ------------------------------------------------------------------------------
+  "toit": {fr: "toit (litt. « tête de la maison » ?)", c: 0.5}
+  "lit": {fr: "lit, couche"}
+  "hache": {fr: "hache"}
+  "marteau": {fr: "marteau", c: 0.5}
+  "ongle": "collect"   # fusionné avec « marteau » (même candidat húngàn) : ongle reste à collecter (ofẹ́n, 0.24 ?)
+  "aiguille": {fr: "aiguille"}
+  "panier": {fr: "panier, corbeille"}
+  "atinkan": {fr: "plante grimpante, liane (litt. « corde d'arbre » ?) : le « ricin » de Jonas (KJV : gourd)", en: "climbing plant, gourd", d: plantes, c: 0.55,
+              q: ["Bible : s'aligne à 1.00 sur « ricin » (Jonas 4). atin (arbre) + kàn (corde) ?"]}
+  "calebasse": "collect"   # atinkan = la plante de Jonas, pas la calebasse
+  "miroir": {fr: "miroir (litt. « ce qui sert à se regarder » ?)"}
+  "coffre": {fr: "coffre, caisse"}
+  "chapeau": {fr: "bonnet, coiffure", c: 0.5}
+  "puits": {fr: "puits, fosse", c: 0.5}
+  "source": {fr: "source"}
+  "médicament": {fr: "remède ; charme (?)", c: 0.4,
+                 q: ["obó : rapprocher de bo (charme, amulette) ? À vérifier avec soin."]}
+  # --- marché, métiers ------------------------------------------------------------------------------
+  "dette": {fr: "dette", c: 0.5}
+  "marchand": {fr: "marchand, commerçant", c: 0.5}
+  "forgeron": {fr: "forgeron"}
+  "potier": {fr: "potier"}
+  "charpentier": {fr: "charpentier (litt. « celui qui travaille le bois »)"}
+  "filet": {fr: "filet (de pêche)"}
+  "cultivateur": {fr: "cultivateur, laboureur"}
+  "tisserand": {fr: "tisserand"}
+  "médecin": {fr: "médecin, guérisseur",
+              q: ["bokɔnɔ désigne aussi le devin du Fa : la Bible de 1923 l'emploie pour « médecin ». À documenter."]}
+  "maître": {fr: "maître", c: 0.45}
+  "ouvrier": {fr: "ouvrier, travailleur", c: 0.55}
+  # --- parenté -------------------------------------------------------------------------------------
+  "oncle": {fr: "oncle"}
+  "beau-père": {fr: "beau-père"}
+  "belle-mère": {fr: "belle-mère"}
+  "veuve": {fr: "veuve (litt. « mari mort »)", et: "asú (mari) + siọsi (mort ?)"}
+  "orphelin": {fr: "orphelin (de père)", et: "tɔ́ (père) + ṣiɔ (mort) + vi (enfant) ?"}
+  "jumeaux": {fr: "jumeaux", q: ["Rapprocher de hoho (jumeaux) en fon."]}
+  # --- corps, santé ----------------------------------------------------------------------------------
+  "cuisse": {fr: "cuisse"}
+  "barbe": {fr: "barbe"}
+  "joue": {fr: "joue, mâchoire"}
+  "malade": {pos: nom, fr: "malade (personne)"}
+  "guérir": {fr: "guérir (litt. « prendre la maladie » ?)"}
+  "fièvre": {fr: "fièvre"}
+  "sourd": {pos: nom, fr: "sourd (personne)", et: "tó (oreille) + ku (mort ?) + nɔ (celui qui)."}
+  "boiteux": {pos: nom, fr: "boiteux (personne)", c: 0.5}
+  # --- temps, météo, nature --------------------------------------------------------------------------
+  "minuit": {fr: "minuit (litt. « milieu de la nuit »)", et: "ozán (nuit) + homɛ (milieu)."}
+  "éclair": {fr: "éclair"}
+  "sécheresse": {fr: "sécheresse"}
+  "colline": {fr: "colline"}
+  # --- vie courante : écartés ------------------------------------------------------------------------
+  "crocodile": "drop"
+  "ours": "drop"
+  "abeille": "drop"
+  "hibou": "drop"
+  "lentilles": "drop"
+  "clé": "drop"
+  "collier": "drop"
+  "savon": "drop"
+  "voiture": "drop"
+  "stylo": "drop"
+  "récolter": "drop"
+  "neveu": "drop"
+  "gorge": "drop"
+  "sueur": "drop"
+  "salive": "drop"
+  "boue": "drop"

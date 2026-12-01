@@ -1,0 +1,70 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/vie-courante-lot-04.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-ogbi-001
+headword: ogbì
+headword_ascii: ogbi
+pos: nom
+senses:
+- id: 1
+  definition_fr: barbe
+  definition_en: beard
+  domain: corps_humain
+  examples:
+  - goun: … sọn ota etọn po ogbì etọn po, po nukundama …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.14.9
+  - goun: … yẹn wle e gbọn ogbì etọn dali, bo hò …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1SA.17.35
+  - goun: … lẹ bo lùn odá ogbì yetọn lẹ tọn sẹ́, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2SA.10.4
+  translations:
+    fr: barbe
+    en: beard
+attested_forms:
+- form: ogbì
+  source: bible-bwl23
+  count: 7
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:LEV.14.9
+  - bible-bwl23:1SA.17.35
+  - bible-bwl23:1SA.21.13
+  - bible-bwl23:2SA.10.4
+  - bible-bwl23:2SA.10.5
+  - bible-bwl23:2SA.20.9
+  - bible-bwl23:1CH.19.5
+  confidence: 0.57
+  open_questions:
+  - 'Trouvé par GunbleFinder (liste « Vie courante au Bénin ») : score 0.45 (français 0.36, anglais 0.54).'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: ogbì
+    verses: 7
+    candidates_fr:
+    - barbe (0.39, 6)
+    - repoussé (0.36, 2)
+    - restez (0.17, 2)
+    candidates_en:
+    - beards (0.55, 3)
+    - beard (0.36, 4)
+    - grown (0.14, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- vie-courante-lot-04
+- bible

@@ -1,0 +1,83 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/vie-courante-lot-04.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-do-002
+headword: dɔ
+headword_ascii: do
+pos: verbe
+senses:
+- id: 1
+  definition_fr: dire
+  definition_en: say
+  domain: communication
+  examples:
+  - goun: Jiwheyẹwhe sọ dọ hlan Noa, dọmọ,
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.8.15
+    fr: 'Alors Dieu parla à Noé, en disant:'
+    en: ¶ And God spake unto Noah, saying,
+    translation_status: proposed
+  - goun: JIWHEYẸWHE dọ ohó he lẹpo, dọmọ.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.20.1
+    fr: 'Alors Dieu prononça toutes ces paroles, en disant:'
+    en: And God spake all these words, saying,
+    translation_status: proposed
+  - goun: 'Ewọ sọ wlan owé dole dọ:'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:ACT.23.25
+    fr: 'Il écrivit une lettre ainsi conçue:'
+    en: 'And he wrote a letter after this manner:'
+    translation_status: proposed
+  translations:
+    fr: dire
+    en: say
+attested_forms:
+- form: dọ
+  source: bible-bwl23
+  count: 9501
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.1.4
+  - bible-bwl23:GEN.1.5
+  - bible-bwl23:GEN.1.8
+  - bible-bwl23:GEN.1.10
+  - bible-bwl23:GEN.1.12
+  - bible-bwl23:GEN.1.18
+  - bible-bwl23:GEN.1.21
+  - bible-bwl23:GEN.1.25
+  - bible-bwl23:GEN.1.28
+  - bible-bwl23:GEN.3.1
+  confidence: 0.68
+  open_questions:
+  - 'Trouvé par GunbleFinder (liste « Liste de Swadesh (207 mots de base) ») : score 0.63 (français 0.64, anglais 0.62).'
+  - 'dọmọ (0.63) = « en disant, que » : introduit une parole rapportée.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: a_verifier
+    form: dọ
+    verses: 6613
+    candidates_fr:
+    - dit (0.50, 2478)
+    - que (0.40, 2582)
+    - je (0.35, 1908)
+    candidates_en:
+    - said (0.48, 2447)
+    - unto (0.45, 3105)
+    - that (0.41, 3406)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- vie-courante-lot-04
+- bible

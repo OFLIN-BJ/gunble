@@ -1,0 +1,63 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/vie-courante-lot-04.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-obese-001
+headword: obese
+headword_ascii: obese
+pos: nom
+senses:
+- id: 1
+  definition_fr: grenouille
+  definition_en: frog
+  domain: animaux
+  examples:
+  - goun: … go, yẹn na yi obese lẹ do linu agbègbè …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.8.2
+  translations:
+    fr: grenouille
+    en: frog
+attested_forms:
+- form: obese
+  source: bible-bwl23
+  count: 11
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:EXO.8.2
+  - bible-bwl23:EXO.8.3
+  - bible-bwl23:EXO.8.4
+  - bible-bwl23:EXO.8.5
+  - bible-bwl23:EXO.8.6
+  - bible-bwl23:EXO.8.7
+  - bible-bwl23:EXO.8.8
+  - bible-bwl23:EXO.8.9
+  - bible-bwl23:EXO.8.11
+  - bible-bwl23:EXO.8.12
+  confidence: 0.56
+  open_questions:
+  - 'Trouvé par GunbleFinder (liste « Vie courante au Bénin ») : score 0.44 (français 0.0, anglais 0.88).'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: obese
+    verses: 11
+    candidates_en:
+    - frogs (0.88, 11)
+    - intreat (0.15, 2)
+    - remain (0.05, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- vie-courante-lot-04
+- bible

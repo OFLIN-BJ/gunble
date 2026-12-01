@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/vie-courante-lot-04.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-awutuno-001
+headword: awutunɔ
+headword_ascii: awutuno
+pos: nom
+senses:
+- id: 1
+  definition_fr: malade (personne)
+  definition_en: sick
+  domain: sante
+  examples:
+  - goun: podọ ewọ he yín awutunọ po fuflu etọn tọn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.15.33
+  - goun: … lọ, ewọ sọ yín awutunọ susu.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2SA.12.15
+  - goun: … visunnu Jeloboami tọn jai awutunọ.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1KI.14.1
+  translations:
+    fr: malade
+    en: sick
+attested_forms:
+- form: awutunọ
+  source: bible-bwl23
+  count: 23
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:LEV.15.33
+  - bible-bwl23:2SA.12.15
+  - bible-bwl23:1KI.14.1
+  - bible-bwl23:1KI.14.5
+  - bible-bwl23:2KI.1.2
+  - bible-bwl23:2KI.8.7
+  - bible-bwl23:2KI.8.29
+  - bible-bwl23:2KI.13.14
+  - bible-bwl23:2KI.20.1
+  - bible-bwl23:2KI.20.12
+  confidence: 0.52
+  open_questions:
+  - 'Trouvé par GunbleFinder (liste « Vie courante au Bénin ») : score 0.37 (français 0.36, anglais 0.38).'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: awutunọ
+    verses: 23
+    candidates_fr:
+    - malade (0.37, 13)
+    - malades (0.19, 5)
+    - battait (0.15, 2)
+    candidates_en:
+    - sick (0.38, 21)
+    - diseased (0.13, 2)
+    - wounds (0.11, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- vie-courante-lot-04
+- bible

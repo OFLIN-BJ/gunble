@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/vie-courante-lot-04.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-memenu-001
+headword: mɛmɛnu
+headword_ascii: memenu
+pos: nom
+senses:
+- id: 1
+  definition_fr: maître
+  definition_en: master
+  domain: culture
+  examples:
+  - goun: Eyín mẹmẹnu etọn na asi de …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.21.4
+  - goun: … devi he sí sọn mẹmẹnu etọn de jẹ de …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:DEU.23.15
+  - goun: … dèvi lọsọ dọ hlan mẹmẹnu etọn dọ, Wá, yẹn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JDG.19.11
+  translations:
+    fr: maître
+    en: master
+attested_forms:
+- form: mẹmẹnu
+  source: bible-bwl23
+  count: 80
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:EXO.21.4
+  - bible-bwl23:EXO.21.5
+  - bible-bwl23:EXO.21.6
+  - bible-bwl23:EXO.21.8
+  - bible-bwl23:EXO.21.32
+  - bible-bwl23:EXO.22.8
+  - bible-bwl23:DEU.23.15
+  - bible-bwl23:JDG.19.11
+  - bible-bwl23:JDG.19.12
+  - bible-bwl23:JDG.19.22
+  confidence: 0.45
+  open_questions:
+  - 'Trouvé par GunbleFinder (liste « Vie courante au Bénin ») : score 0.45 (français 0.37, anglais 0.52).'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: mẹmẹnu
+    verses: 70
+    candidates_fr:
+    - maître (0.35, 52)
+    - maîtres (0.20, 10)
+    - tsiba (0.10, 4)
+    candidates_en:
+    - master (0.49, 57)
+    - masters (0.22, 10)
+    - elisha (0.10, 6)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- vie-courante-lot-04
+- bible

@@ -1,0 +1,84 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/vie-courante-lot-04.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-asusiosi-001
+headword: asusiɔsi
+headword_ascii: asusiosi
+pos: nom
+senses:
+- id: 1
+  definition_fr: veuve (litt. « mari mort »)
+  definition_en: widow
+  domain: famille
+  examples:
+  - goun: Gbogbena asusiọsi he yin asusiọsi nugbonugbo lẹ.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1TI.5.3
+    fr: Honore les veuves qui sont véritablement veuves.
+    en: Honour widows that are widows indeed.
+    translation_status: proposed
+  - goun: Mìwlẹ ma na miannukunna asúsiọsi depope, kavi ovi tọ́ṣiọvi.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.22.22
+    fr: Tu n’affligeras point la veuve, ni l’orphelin.
+    en: ¶ Ye shall not afflict any widow, or fatherless child.
+    translation_status: proposed
+  - goun: E sọ dè avọ̀ asúsiọsi etọn tọn sọn ogo, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.38.14
+  translations:
+    fr: veuve
+    en: widow
+etymology:
+  notes: asú (mari) + siọsi (mort ?)
+attested_forms:
+- form: asusiọsi
+  source: bible-bwl23
+  count: 35
+- form: asúsiọsi
+  source: bible-bwl23
+  count: 22
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:DEU.26.12
+  - bible-bwl23:JOB.22.9
+  - bible-bwl23:JOB.24.21
+  - bible-bwl23:PRO.15.25
+  - bible-bwl23:ISA.1.17
+  - bible-bwl23:ISA.1.23
+  - bible-bwl23:JER.7.6
+  - bible-bwl23:JER.15.8
+  - bible-bwl23:JER.18.21
+  - bible-bwl23:JER.49.11
+  confidence: 0.64
+  open_questions:
+  - 'Trouvé par GunbleFinder (liste « Vie courante au Bénin ») : score 0.57 (français 0.57, anglais 0.58).'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: asusiọsi
+    verses: 32
+    candidates_fr:
+    - veuves (0.44, 12)
+    - veuve (0.44, 20)
+    - orphelin (0.16, 5)
+    candidates_en:
+    - widow (0.47, 20)
+    - widows (0.43, 12)
+    - fatherless (0.19, 7)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- vie-courante-lot-04
+- bible
