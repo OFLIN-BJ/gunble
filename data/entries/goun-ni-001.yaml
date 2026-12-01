@@ -1,0 +1,61 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Lot : data/proposals/ecc-lot-01.yaml  |  Générateur : claude-opus-5-5
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-ni-001
+headword: ni
+headword_ascii: ni
+pos: particule
+senses:
+- id: 1
+  definition_fr: 'que … (injonctif / souhait : « mi ni … » = que nous …)'
+  definition_en: let / may (injunctive)
+  domain: grammaire
+  examples:
+  - goun: Wa mi n'yi Okluno dé
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_3#1.3
+  - goun: Yẹn li ta ai n'En
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_5#2.30
+  - goun: Olon p'aihon po ni do
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_10#3.3
+  translations:
+    fr: que …
+    en: let / may
+attested_forms:
+- form: n'
+  source: ecc-cantiques
+  count: 240
+- form: ni
+  source: ecc-cantiques
+  count: 216
+provenance:
+  origin: ia_proposition
+  generator: claude-opus-5-5
+  corpus_refs:
+  - ecc-cantiques:goun_3#1.3
+  - ecc-cantiques:goun_5#2.30
+  - ecc-cantiques:goun_10#3.3
+  - ecc-cantiques:goun_3#1.4
+  - ecc-cantiques:goun_5#2.16
+  - ecc-cantiques:goun_5#2.18
+  - ecc-cantiques:goun_5#2.20
+  - ecc-cantiques:goun_5#2.33
+  - ecc-cantiques:goun_5#2.36
+  - ecc-cantiques:goun_7#2.1
+  confidence: 0.6
+  open_questions:
+  - '« n'' » devant verbe : élision de ni ou de nɛ ?'
+  - Tons et transcription phonétique à établir par des locuteurs.
+metadata:
+  contributor: Claude (IA) — ecc-lot-01
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- ecc-lot-01
+- cantique

@@ -32,13 +32,20 @@ except ImportError:
 # Chemins relatifs depuis la racine du projet
 ROOT = Path(__file__).parent.parent
 SCHEMA_PATH = ROOT / "schema" / "entry.schema.json"
+PHRASE_SCHEMA_PATH = ROOT / "schema" / "phrase.schema.json"
 ENTRIES_DIR = ROOT / "data" / "entries"
+PHRASES_DIR = ROOT / "data" / "phrases"
 
 
-def load_schema():
-    """Charge le JSON Schema de validation."""
-    with open(SCHEMA_PATH, encoding="utf-8") as f:
+def load_schema(path: Path = SCHEMA_PATH):
+    """Charge un JSON Schema de validation."""
+    with open(path, encoding="utf-8") as f:
         return json.load(f)
+
+
+def schema_for(filepath: Path, schemas: dict) -> dict:
+    """Choisit le schéma selon le dossier : data/phrases -> phrase, sinon entrée."""
+    return schemas["phrase"] if "phrases" in filepath.resolve().parts else schemas["entry"]
 
 
 def validate_entry(filepath: Path, schema: dict) -> tuple[bool, list]:
@@ -109,16 +116,16 @@ def _extra_validations(data: dict, filepath: Path) -> list[str]:
 
 
 def main():
-    schema = load_schema()
+    schemas = {"entry": load_schema(SCHEMA_PATH), "phrase": load_schema(PHRASE_SCHEMA_PATH)}
 
     # Déterminer les fichiers à valider
     if len(sys.argv) > 1:
         files = [Path(p) for p in sys.argv[1:]]
     else:
-        files = list(ENTRIES_DIR.glob("*.yaml"))
+        files = list(ENTRIES_DIR.glob("*.yaml")) + list(PHRASES_DIR.glob("*.yaml"))
 
     if not files:
-        print(f"⚠️  Aucun fichier trouvé dans {ENTRIES_DIR}")
+        print(f"[ATTENTION] Aucun fichier trouvé dans {ENTRIES_DIR} ni {PHRASES_DIR}")
         sys.exit(0)
 
     print(f"\n[INFO] Validation de {len(files)} entrée(s)...\n")
@@ -128,8 +135,8 @@ def main():
     error_count = 0
 
     for filepath in sorted(files):
-        success, errors = validate_entry(filepath, schema)
-        name = filepath.name
+        success, errors = validate_entry(filepath, schema_for(filepath, schemas))
+        name = f"{filepath.parent.name}/{filepath.name}"
 
         if success:
             print(f"  [OK] {name}")

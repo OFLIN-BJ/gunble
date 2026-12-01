@@ -1,0 +1,63 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Lot : data/proposals/ecc-lot-01.yaml  |  Générateur : claude-opus-5-5
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-dagbe-001
+headword: dagbe
+headword_ascii: dagbe
+pos: adjectif
+senses:
+- id: 1
+  definition_fr: bon, bien
+  definition_en: good
+  domain: grammaire
+  examples:
+  - goun: Mẹhé wa ma yi jlo dagbé
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_8#3.3
+  - goun: Dé ma sogan la dagbé ton
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_14#5.3
+  - goun: E ma wà dagbe na we?
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_52#2.1
+  translations:
+    fr: bon, bien
+    en: good
+attested_forms:
+- form: dagbe
+  source: ecc-cantiques
+  count: 63
+- form: dagbé
+  source: ecc-cantiques
+  count: 8
+- form: dàgbe
+  source: ecc-cantiques
+  count: 1
+provenance:
+  origin: ia_proposition
+  generator: claude-opus-5-5
+  corpus_refs:
+  - ecc-cantiques:goun_8#3.3
+  - ecc-cantiques:goun_14#5.3
+  - ecc-cantiques:goun_52#2.1
+  - ecc-cantiques:goun_21#2.2
+  - ecc-cantiques:goun_27#1.3
+  - ecc-cantiques:goun_27#2.3
+  - ecc-cantiques:goun_27#3.3
+  - ecc-cantiques:goun_27#4.3
+  - ecc-cantiques:goun_52#2.2
+  - ecc-cantiques:goun_104#1.1
+  confidence: 0.9
+  open_questions:
+  - Tons et transcription phonétique à établir par des locuteurs.
+metadata:
+  contributor: Claude (IA) — ecc-lot-01
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- ecc-lot-01
+- cantique

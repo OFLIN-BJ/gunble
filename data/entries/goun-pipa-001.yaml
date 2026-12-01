@@ -1,0 +1,59 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Lot : data/proposals/ecc-lot-01.yaml  |  Générateur : claude-opus-5-5
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-pipa-001
+headword: pipa
+headword_ascii: pipa
+pos: nom
+senses:
+- id: 1
+  definition_fr: louange
+  definition_en: praise
+  domain: religion
+  examples:
+  - goun: Na to 'hàn pipa ton ji,
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_55#2.1
+  - goun: Dinvie yẹyi gigo pipa po hlan
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_210#17.1
+  - goun: Hàn pipa ton lẹ ji te
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_303#3.9
+  translations:
+    fr: louange
+    en: praise
+etymology:
+  notes: Redoublement de pa (louer).
+attested_forms:
+- form: pipa
+  source: ecc-cantiques
+  count: 28
+provenance:
+  origin: ia_proposition
+  generator: claude-opus-5-5
+  corpus_refs:
+  - ecc-cantiques:goun_55#2.1
+  - ecc-cantiques:goun_210#17.1
+  - ecc-cantiques:goun_303#3.9
+  - ecc-cantiques:goun_14#3.2
+  - ecc-cantiques:goun_20#2.7
+  - ecc-cantiques:goun_36#1.6
+  - ecc-cantiques:goun_97#3.1
+  - ecc-cantiques:goun_193#6.3
+  - ecc-cantiques:goun_261#4.1
+  - ecc-cantiques:goun_261#4.2
+  confidence: 0.8
+  open_questions:
+  - Tons et transcription phonétique à établir par des locuteurs.
+metadata:
+  contributor: Claude (IA) — ecc-lot-01
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- ecc-lot-01
+- cantique

@@ -1,0 +1,232 @@
+# Lot de propositions n°1 — vocabulaire le plus fréquent des cantiques ECC (goun)
+# =============================================================================
+# CE FICHIER CONTIENT DES HYPOTHÈSES, PAS DES VÉRITÉS.
+# Auteur des propositions : Claude (IA), à partir du contexte des cantiques et de la
+# parenté avec le fon. Chaque proposition porte une confiance (c) et des questions (q)
+# à faire trancher par des locuteurs.
+#
+# Les entrées complètes sont générées par :
+#     python scripts/build_proposed_entries.py data/proposals/ecc-lot-01.yaml
+#
+# Clés :
+#   hw   mot vedette proposé (orthographe gunble ; tons non notés sauf certitude)
+#   pos  catégorie grammaticale (voir schema/entry.schema.json)
+#   fr/en  sens unique ; ou `senses:` [{fr, en, d, f, match}] si plusieurs sens
+#   sk   squelettes (sans diacritiques) dont toutes les formes du corpus sont rattachées
+#   f    formes exactes rattachées (quand le squelette mélangerait des mots différents)
+#   x    formes à exclure
+#   match  expression régulière (sur le vers) pour choisir les exemples d'un sens
+#   d    domaine ; reg registre ; c confiance (0-1) ; q questions ouvertes ; et étymologie
+#
+# Les expressions (plusieurs mots) sont dans `expressions:` en bas et deviennent des
+# fichiers data/phrases/.
+
+source: ecc-cantiques
+generator: claude-opus-5-5
+date: "2026-12-01"
+
+entries:
+
+  # ---------------------------------------------------------------- religion
+  - {hw: "Oklunɔ", pos: nom, fr: "Seigneur", en: "Lord", sk: [kluno, okluno], d: religion, reg: religieux, c: 0.9,
+     q: ["Forme pleine Oklunɔ et forme courte Klunɔ : même mot, emploi libre ?"]}
+  - {hw: "Jesu", pos: nom, fr: "Jésus", en: "Jesus", sk: [jesu], d: religion, c: 0.95}
+  - {hw: "Klisti", pos: nom, fr: "Christ", en: "Christ", sk: [klisti, klist], d: religion, c: 0.9,
+     q: ["Klist / Klisti : variante libre ou élision devant voyelle ?"]}
+  - {hw: "Jiwheyɛwhe", pos: nom, fr: "Dieu, l'Éternel (nom de Dieu dans la Bible goun)", en: "God, the LORD", sk: [jiyewhe, jiyehwe, jiwheyewhe], d: religion, reg: religieux, c: 0.7,
+     q: ["Orthographe de référence : Jiwheyɛwhe (Bible) ou Jiyɛwhe (cantiques) ?"]}
+  - {hw: "Mawu", pos: nom, fr: "Dieu", en: "God", sk: [mawu], d: religion, c: 0.9, et: "Commun au fon (Mawu)."}
+  - {hw: "Jehovah", pos: nom, fr: "Jéhovah", en: "Jehovah", sk: [jehovah], d: religion, c: 0.95, et: "Emprunt biblique."}
+  - {hw: "angɛli", pos: nom, fr: "ange", en: "angel", sk: [angeli], d: religion, c: 0.95, et: "Emprunt (anglais angel / yoruba angẹli)."}
+  - {hw: "halleluyah", pos: interjection, fr: "alléluia", en: "hallelujah", sk: [halleluyah, alleluyah, haleluyah, aleluya], d: religion, c: 0.95, et: "Emprunt biblique (hébreu)."}
+  - {hw: "hosiana", pos: interjection, fr: "hosanna", en: "hosanna", sk: [hosiana, hosanna], d: religion, c: 0.95, et: "Emprunt biblique."}
+  - {hw: "gbigbɔ", pos: nom, fr: "esprit", en: "spirit", sk: [gbigbo], d: religion, c: 0.85,
+     q: ["Lien avec gbɔ (souffle) ?"]}
+  - {hw: "agun", pos: nom, fr: "assemblée, église (communauté)", en: "congregation, church", sk: [agun], d: religion, c: 0.85,
+     q: ["Ton de agùn à confirmer."]}
+  - {hw: "gigo", pos: nom, fr: "gloire", en: "glory", sk: [gigo], d: religion, c: 0.9}
+  - {hw: "huhlɔn", pos: nom, fr: "puissance, force", en: "power, strength", sk: [huhlon], d: religion, c: 0.85}
+  - {hw: "wiwe", pos: adjectif, fr: "saint, pur", en: "holy, pure", sk: [wiwe], d: religion, c: 0.85,
+     q: ["wiwe / wiwé : la différence d'accent est-elle réelle ou seulement graphique ?"]}
+  - {hw: "mɛwiwe", pos: nom, fr: "saint (personne), les saints", en: "saint, the saints", sk: [mewiwe], d: religion, c: 0.7, et: "mɛ (personne) + wiwe (saint)."}
+  - {hw: "ylando", pos: nom, fr: "péché", en: "sin", sk: [ylando], d: religion, c: 0.85}
+  - {hw: "ylandonɔ", pos: nom, fr: "pécheur", en: "sinner", sk: [ylandono, ylanno], d: religion, c: 0.8, et: "ylando (péché) + -nɔ (celui qui possède / fait)."}
+  - {hw: "ylan", pos: adjectif, fr: "mauvais ; le mal", en: "bad; evil", sk: [ylan], d: religion, c: 0.7}
+  - {hw: "whlɛngantɔ", pos: nom, fr: "sauveur", en: "saviour", sk: [whlenganto], d: religion, c: 0.85, et: "whlɛn (sauver) + gan + -tɔ (agent)."}
+  - {hw: "whlɛn", pos: verbe, fr: "sauver, délivrer (souvent whlɛn … gan)", en: "to save, to deliver", sk: [whlen, whlengan], d: religion, c: 0.8}
+  - {hw: "dona", pos: nom, fr: "bénédiction ; bénir", en: "blessing; to bless", sk: [dona], d: religion, c: 0.7,
+     q: ["Nom, verbe, ou les deux ?"]}
+  - {hw: "donanɔ", pos: nom, fr: "celui qui bénit, le bienfaiteur (?)", en: "the blesser, benefactor (?)", sk: [donano], d: religion, c: 0.45,
+     q: ["Sens exact de « Donano wẹ Okluno » ?"]}
+  - {hw: "yise", pos: verbe, fr: "croire ; la foi", en: "to believe; faith", sk: [yise], d: religion, c: 0.85}
+  - {hw: "yisenɔ", pos: nom, fr: "croyant", en: "believer", sk: [yiseno], d: religion, c: 0.8, et: "yise (croire) + -nɔ."}
+  - {hw: "jɛgbakun", pos: nom, fr: "couronne", en: "crown", sk: [jegbakun], d: religion, c: 0.55,
+     q: ["« Jègbakun dagbé » = belle couronne ? Confirmer le sens."]}
+  - {hw: "madopodo", pos: adjectif, fr: "éternel, sans fin", en: "eternal, endless", sk: [madopodo, madopodono], d: religion, c: 0.75,
+     et: "Probablement ma (négation) + dó + podo : « qui n'a pas de fin »."}
+  - {hw: "pipa", pos: nom, fr: "louange", en: "praise", sk: [pipa], d: religion, c: 0.8, et: "Redoublement de pa (louer)."}
+
+  # ---------------------------------------------------------------- noms courants
+  - {hw: "Otɔ", pos: nom, fr: "père ; le Père (Dieu)", en: "father; the Father", f: [oto], match: "(?i)'to\\b|\\boto\\b", d: famille, c: 0.8,
+     q: ["Dans « na 'To », l'apostrophe remplace-t-elle bien le o- de Otɔ ?"]}
+  - {hw: "vi", pos: nom, fr: "enfant, fils", en: "child, son", sk: [vi, ovi], d: famille, c: 0.85,
+     q: ["ovi / vi : variante libre ?"]}
+  - {hw: "ahɔlu", pos: nom, fr: "roi", en: "king", sk: [aholu, holu, ahol], d: culture, c: 0.9}
+  - {hw: "aihɔn", pos: nom, fr: "monde, terre", en: "world, earth", sk: [aihon], d: nature, c: 0.85}
+  - {hw: "olɔn", pos: nom, fr: "ciel", en: "sky, heaven", sk: [lon, olon], d: nature, c: 0.85,
+     q: ["« lon » est-il toujours le ciel (olɔn) ? Vérifier les autres emplois."]}
+  - {hw: "hinhɔn", pos: nom, fr: "lumière", en: "light", sk: [hinhon], d: nature, c: 0.9}
+  - {hw: "owhe", pos: nom, fr: "soleil", en: "sun", f: [whé, owhé, owhè], match: "(?i)\\bo?wh[éè] po (sùn|osun)", d: nature, c: 0.6,
+     q: ["owhè (soleil) et owhé (maison) : bien distingués par le ton ?", "« Owhè susu » = beaucoup d'années ? (fon xwè = année) : ajouter un sens « année » ?"]}
+  - {hw: "owhe", pos: nom, fr: "maison", en: "house", f: [owhé, whé], match: "(?i)\\b(to|bio|do) '?o?whé", d: habitat, c: 0.55,
+     q: ["« to 'whé » = dans la maison ?"]}
+  - {hw: "osun", pos: nom, fr: "lune", en: "moon", f: [osun, sùn], d: nature, c: 0.75}
+  - {hw: "ohun", pos: nom, fr: "sang", en: "blood", f: [ohùn, hùn], d: corps_humain, c: 0.75,
+     q: ["« hùn » seul : sang (ohùn) ou tambour ?"]}
+  - {hw: "alɔ", pos: nom, fr: "main", en: "hand", f: [alo], d: corps_humain, c: 0.6,
+     q: ["Homographe de alò (bonjour, goun-alo-001) : vérifier dans chaque vers."]}
+  - {hw: "nukun", pos: nom, fr: "œil", en: "eye", sk: [nukun, nokun], d: corps_humain, c: 0.8}
+  - {hw: "nukɔn", pos: postposition, fr: "devant ; l'avenir", en: "in front of; the future", sk: [nukon], d: espace, c: 0.8}
+  - {hw: "ali", pos: nom, fr: "chemin, route", en: "path, road", sk: [ali], d: espace, c: 0.85}
+  - {hw: "azan", pos: nom, fr: "jour", en: "day", sk: [azan], d: temps, c: 0.8}
+  - {hw: "whenu", pos: nom, fr: "moment ; quand, lorsque", en: "time; when", sk: [whenu], d: temps, c: 0.8}
+  - {hw: "azɔn", pos: nom, fr: "travail, œuvre", en: "work", sk: [azon], d: economie, c: 0.7,
+     q: ["azɔ̀n (maladie) existe aussi : vérifier qu'aucun vers ne l'emploie."]}
+  - {hw: "nu", pos: nom, fr: "chose", en: "thing", sk: [nu], d: grammaire, c: 0.75}
+  - {hw: "gbɛ", pos: nom, fr: "vie", en: "life", f: [gbè, gbẹ], d: religion, c: 0.55,
+     q: ["gbè (vie) / ogbè (voix) / gbé : à démêler."]}
+  - {hw: "ogbe", pos: nom, fr: "voix", en: "voice", f: [ogbè], d: communication, c: 0.5}
+  - {hw: "hàn", pos: nom, fr: "chant, cantique", en: "song, hymn", sk: [han, ohan], d: musique, c: 0.8}
+  - {hw: "jihàn", pos: verbe, fr: "chanter", en: "to sing", sk: [jihan], d: musique, c: 0.8, et: "ji (chanter) + hàn (chant)."}
+  - {hw: "ayajɛ", pos: nom, fr: "joie", en: "joy", sk: [ayaje, yaje], d: culture, c: 0.9}
+  - {hw: "wanyi", pos: nom, fr: "amour ; aimer", en: "love; to love", sk: [wanyi], d: culture, c: 0.8}
+  - {hw: "awhàn", pos: nom, fr: "guerre, combat", en: "war, battle", sk: [awhan, whan], d: culture, c: 0.7}
+  - {hw: "kú", pos: verbe, fr: "mourir ; la mort", en: "to die; death", sk: [ku, oku], d: sante, c: 0.85}
+
+  # ---------------------------------------------------------------- verbes
+  - {hw: "wá", pos: verbe, fr: "venir", en: "to come", f: [wâ, wa], match: "(?i)\\bwâ\\b|\\bwa mi\\b|na wa\\b", d: grammaire, c: 0.7,
+     q: ["« wa » sans accent : venir (wá) ou faire (wà) ?"]}
+  - {hw: "wà", pos: verbe, fr: "faire, accomplir", en: "to do", f: [wà, wa], match: "(?i)\\bwà\\b|w'azon|wazon", d: grammaire, c: 0.65}
+  - {hw: "yì", pos: verbe, fr: "aller", en: "to go", f: [yi, yì], match: "(?i)n'yi|yì aga|\\byì\\b", d: grammaire, c: 0.6}
+  - {hw: "yí", pos: verbe, fr: "prendre, recevoir", en: "to take, to receive", f: [yi], match: "(?i)\\byi (opẹ|wanyi)|yi we sè", d: grammaire, c: 0.55,
+     q: ["yí … sè = obéir (« yi We sè ») ?"]}
+  - {hw: "mɔ", pos: verbe, fr: "voir ; trouver", en: "to see; to find", sk: [mo], d: grammaire, c: 0.75}
+  - {hw: "pɔn", pos: verbe, fr: "regarder", en: "to look at", sk: [pon], d: grammaire, c: 0.75}
+  - {hw: "sè", pos: verbe, fr: "entendre, écouter", en: "to hear, to listen", f: [sè], d: communication, c: 0.75}
+  - {hw: "sɛn", pos: verbe, fr: "servir, adorer", en: "to serve, to worship", sk: [sen], d: religion, c: 0.75}
+  - {hw: "pa", pos: verbe, fr: "louer, glorifier", en: "to praise", sk: [pa], d: religion, c: 0.7}
+  - {hw: "jaya", pos: verbe, fr: "se réjouir, exulter", en: "to rejoice", sk: [jaya], d: culture, c: 0.7}
+  - {hw: "dɛ", pos: verbe, fr: "prier", en: "to pray", f: [dè], match: "(?i)\\bdè bo|mi dè", d: religion, c: 0.6}
+  - {hw: "blo", pos: verbe, fr: "faire", en: "to do, to make", sk: [blo], d: grammaire, c: 0.8}
+  - {hw: "jlo", pos: verbe, fr: "vouloir, aimer", en: "to want, to like", sk: [jlo], d: grammaire, c: 0.85}
+  - {hw: "ylɔ", pos: verbe, fr: "appeler", en: "to call", sk: [ylo], d: communication, c: 0.75}
+  - {hw: "fɔn", pos: verbe, fr: "se lever ; ressusciter", en: "to rise; to rise again", sk: [fon], d: grammaire, c: 0.75}
+  - {hw: "zé", pos: verbe, fr: "prendre, lever, élever", en: "to take, to lift", sk: [ze], d: grammaire, c: 0.7}
+  - {hw: "hɛn", pos: verbe, fr: "tenir, garder, porter", en: "to hold, to keep", sk: [hen], d: grammaire, c: 0.6}
+  - {hw: "jo", pos: verbe, fr: "laisser, abandonner ; pardonner (jo … na)", en: "to leave; to forgive (jo … na)", sk: [jo], d: grammaire, c: 0.65}
+  - {hw: "biɔ", pos: verbe, fr: "entrer", en: "to enter", sk: [bio], d: grammaire, c: 0.75}
+  - {hw: "sɔgan", pos: verbe, fr: "pouvoir, être capable", en: "can, to be able", sk: [sogan], d: grammaire, c: 0.8}
+  - {hw: "yɔnɛn", pos: verbe, fr: "savoir, connaître", en: "to know", sk: [yonen], d: grammaire, c: 0.8}
+  - {hw: "dù", pos: verbe, fr: "manger", en: "to eat", sk: [du], d: alimentation, c: 0.7}
+  - {hw: "zɔn", pos: verbe, fr: "marcher", en: "to walk", sk: [zon], d: grammaire, c: 0.6}
+  - {hw: "vɔ", pos: verbe, fr: "finir, être terminé", en: "to end, to be finished", sk: [vo], d: grammaire, c: 0.7}
+  - {hw: "kɔn", pos: verbe, fr: "verser, répandre", en: "to pour", sk: [kon], d: grammaire, c: 0.7}
+  - {hw: "jɛte", pos: verbe, fr: "descendre", en: "to come down", sk: [jete], d: espace, c: 0.65}
+  - {hw: "tin", pos: verbe, fr: "exister, être présent, il y a", en: "to exist, there is", sk: [tin], d: grammaire, c: 0.75}
+  - {hw: "yin", pos: verbe, fr: "être (identité : X yin Y)", en: "to be (identity)", sk: [yin], d: grammaire, c: 0.65}
+  - {hw: "gɔ", pos: verbe, fr: "être plein, rempli (gɔ … nɛ : être rempli de)", en: "to be full", sk: [go], d: grammaire, c: 0.55}
+  - {hw: "nɔte", pos: verbe, fr: "se tenir, rester (debout)", en: "to stand, to remain", sk: [note], d: grammaire, c: 0.6}
+  - {hw: "gbɔ", pos: verbe, fr: "laisser, permettre ; allons (exhortatif : gbɔ mi …)", en: "to let; let us", f: [gbo], d: grammaire, c: 0.55}
+
+  # ---------------------------------------------------------------- qualificatifs, quantités
+  - {hw: "daho", pos: adjectif, fr: "grand", en: "big, great", sk: [daho], d: grammaire, c: 0.85}
+  - {hw: "dagbe", pos: adjectif, fr: "bon, bien", en: "good", sk: [dagbe], d: grammaire, c: 0.9}
+  - {hw: "vivi", pos: adjectif, fr: "doux, agréable", en: "sweet, pleasant", sk: [vivi], d: grammaire, c: 0.8}
+  - {hw: "susu", pos: adverbe, fr: "beaucoup, nombreux", en: "many, much", sk: [susu], d: nombres, c: 0.8}
+  - {hw: "yawu", pos: adverbe, fr: "vite, rapidement", en: "quickly", sk: [yawu], d: grammaire, c: 0.8}
+  - {hw: "dopo", pos: numéral, fr: "un, seul", en: "one, single", sk: [dopo], d: nombres, c: 0.9}
+  - {hw: "lɛpo", pos: déterminant, fr: "tous, tout", en: "all", sk: [lepo], d: grammaire, c: 0.9}
+  - {hw: "godo", pos: postposition, fr: "derrière ; après ; dernier, fin", en: "behind; after; last, end", sk: [godo], d: espace_temps, c: 0.75}
+  - {hw: "aga", pos: nom, fr: "le haut ; en haut", en: "the top; above", sk: [aga], d: espace, c: 0.75}
+  - {hw: "podo", pos: adverbe, fr: "encore ; toujours (kakajɛ podo : à jamais)", en: "still; forever", sk: [podo], d: temps, c: 0.55}
+
+  # ---------------------------------------------------------------- mots grammaticaux
+  - {hw: "lɛ", pos: particule, fr: "marque du pluriel", en: "plural marker", f: [lẹ, le], d: grammaire, c: 0.9}
+  - {hw: "lɔ", pos: déterminant, fr: "le, la (défini)", en: "the (definite)", sk: [lo], d: grammaire, c: 0.85}
+  - {hw: "tɔn", pos: postposition, fr: "de (possession) ; son, sa", en: "of (possession); his, her", sk: [ton], d: grammaire, c: 0.75}
+  - {hw: "po", pos: conjonction, fr: "et, avec (X po Y po)", en: "and, with", sk: [po], d: grammaire, c: 0.85}
+  - {hw: "bo", pos: conjonction, fr: "et (puis), alors", en: "and (then)", sk: [bo], d: grammaire, c: 0.75}
+  - {hw: "hɛ", pos: préposition, fr: "avec", en: "with", f: [hẹ], d: grammaire, c: 0.75}
+  - {hw: "he", pos: pronom, fr: "qui, que (relatif)", en: "who, which (relative)", f: [he, hè, hé], d: grammaire, c: 0.75}
+  - {hw: "mɛhe", pos: pronom, fr: "celui qui, ceux qui", en: "the one who, those who", sk: [mehe], d: grammaire, c: 0.75}
+  - {hw: "ma", pos: particule, fr: "ne … pas (négation)", en: "not (negation)", sk: [ma], d: grammaire, c: 0.8}
+  - {hw: "na", pos: particule, d: grammaire, c: 0.6, sk: [na],
+     senses: [
+       {fr: "marque du futur (« X na + verbe » : X va / X fera)", en: "future marker", match: "(?i)\\b(yẹn|yen|mi|mì|e|é|yé|a|kluno|klunọ|jesu) na \\w+"},
+       {fr: "à, pour (datif)", en: "to, for", match: "(?i)\\bna '?(o?kluno|o?klunọ|to|mi|we|e|jesu|oto)\\b"}]}
+  - {hw: "ni", pos: particule, fr: "que … (injonctif / souhait : « mi ni … » = que nous …)", en: "let / may (injunctive)", f: [ni, n'], d: grammaire, c: 0.6,
+     q: ["« n' » devant verbe : élision de ni ou de nɛ ?"]}
+  - {hw: "ko", pos: particule, fr: "déjà (marque de l'accompli)", en: "already (perfect marker)", sk: [ko], d: grammaire, c: 0.65}
+  - {hw: "nɔ", pos: particule, fr: "marque de l'habituel", en: "habitual marker", sk: ["no"], d: grammaire, c: 0.6,
+     q: ["Distinguer de nɔ̀ (mère)."]}
+  - {hw: "to", pos: verbe, d: grammaire, c: 0.6, f: [to],
+     senses: [
+       {fr: "être (à, dans) — locatif", en: "to be (located)", match: "(?i)\\bto .* (mẹ|ji|me)$"},
+       {fr: "marque du progressif (to … -wɛ / to + verbe)", en: "progressive marker", match: "(?i)\\bto (\\w+) "}]}
+  - {hw: "do", pos: préposition, d: grammaire, c: 0.55, sk: [do], f: [d'],
+     senses: [
+       {fr: "à, dans, vers (locatif)", en: "at, in, to", match: "(?i)\\bdo (aga|mi ji|lon)"},
+       {fr: "mettre, placer", en: "to put, to place", match: "(?i)\\bdo (mi|we) ji"}]}
+  - {hw: "mɛ", pos: postposition, d: grammaire, c: 0.75, f: [mẹ, me, m'],
+     senses: [
+       {fr: "dans, à l'intérieur de", en: "in, inside", match: "(?i)\\b\\w+ mẹ$|lon mẹ"},
+       {fr: "personne, quelqu'un (nom)", en: "person, someone", match: "(?i)\\bmẹ (wiwe|wiwé|lẹpo|dé|de)"}]}
+  - {hw: "wɛ", pos: particule, fr: "c'est … que (marque de focus)", en: "it is … that (focus marker)", f: [wẹ], d: grammaire, c: 0.8}
+  - {hw: "ji", pos: postposition, fr: "sur, au-dessus de", en: "on, above", sk: [ji], d: espace, c: 0.75}
+  - {hw: "hlan", pos: préposition, fr: "vers, à l'adresse de", en: "towards, to", sk: [hlan], d: espace, c: 0.75}
+  - {hw: "sɔn", pos: préposition, fr: "depuis, de (provenance)", en: "from", sk: [son], d: espace, c: 0.75}
+  - {hw: "gbɔn", pos: préposition, fr: "par, à travers, grâce à", en: "through, by", sk: [gbon], d: grammaire, c: 0.8}
+  - {hw: "di", pos: préposition, fr: "comme, tel que", en: "like, as", sk: [di], d: grammaire, c: 0.75}
+  - {hw: "nado", pos: conjonction, fr: "pour, afin de (que)", en: "in order to", sk: [nado], d: grammaire, c: 0.85}
+  - {hw: "sɔ", pos: adverbe, fr: "encore, de nouveau, aussi", en: "again, also", sk: [so], d: grammaire, c: 0.55}
+
+  # ---------------------------------------------------------------- pronoms
+  - {hw: "yɛn", pos: pronom, fr: "moi, je (forme forte)", en: "I, me (emphatic)", sk: [yen], d: grammaire, c: 0.85}
+  - {hw: "sie", pos: déterminant, fr: "mon, ma, mes", en: "my", sk: [sie], d: grammaire, c: 0.8}
+  - {hw: "a", pos: pronom, fr: "tu", en: "you (singular)", f: [a], d: grammaire, c: 0.55}
+  - {hw: "we", pos: pronom, fr: "te, toi (complément)", en: "you (singular, object)", f: [we, wé], d: grammaire, c: 0.65,
+     q: ["Distinguer we (toi) de wɛ (focus) et de wè (deux)."]}
+  - {hw: "hiɛ", pos: pronom, fr: "toi (forme forte)", en: "you (singular, emphatic)", sk: [hie], d: grammaire, c: 0.8}
+  - {hw: "towe", pos: déterminant, fr: "ton, ta, tes", en: "your (singular)", sk: [towe], d: grammaire, c: 0.8}
+  - {hw: "é", pos: pronom, fr: "il, elle ; le, la (3e pers. sg.)", en: "he, she, it; him, her", f: [e, é, en], d: grammaire, c: 0.7,
+     q: ["« n'En » = na E (à lui) ? Attention : certains vers en « E » sont en yoruba."]}
+  - {hw: "ewɔ", pos: pronom, fr: "lui, elle (forme forte)", en: "him, her (emphatic)", sk: [ewo], d: grammaire, c: 0.75}
+  - {hw: "etɔn", pos: déterminant, fr: "son, sa, ses", en: "his, her, its", sk: [eton], d: grammaire, c: 0.85}
+  - {hw: "mi", pos: pronom, d: grammaire, c: 0.7, f: [mi, mì],
+     senses: [
+       {fr: "nous", en: "we, us", f: [mi]},
+       {fr: "vous", en: "you (plural)", f: [mì]}],
+     q: ["Sans tons écrits, mí (nous) et mì (vous) se confondent dans les cantiques."]}
+  - {hw: "mitɔn", pos: déterminant, fr: "notre, nos ; votre, vos", en: "our; your (plural)", sk: [miton], d: grammaire, c: 0.75}
+  - {hw: "miwlɛ", pos: pronom, fr: "nous / vous (forme forte)", en: "we / you (plural, emphatic)", sk: [miwule, miwle], d: grammaire, c: 0.55}
+  - {hw: "yé", pos: pronom, fr: "ils, elles ; eux", en: "they, them", f: [yé], d: grammaire, c: 0.85}
+
+expressions:
+  - {goun: "li ta ai", hw: "li ta ayi", fr: "se prosterner (litt. « mettre la tête à terre »)", en: "to bow down", match: "(?i)li ?ta ?ai", c: 0.55,
+     seg: [[li, "poser, mettre ?"], [ta, "tête"], [ai, "terre (ayi)"]]}
+  - {goun: "gba awhàn", hw: "gba awhàn", fr: "vaincre, remporter le combat", en: "to win the battle", match: "(?i)gb'?a ?'?awh[aà]n|gba 'whàn", c: 0.55,
+     seg: [[gba, "gagner / détruire ?"], [awhàn, "guerre, combat"]]}
+  - {goun: "Gbigbo Wiwe", hw: "Gbigbɔ Wiwe", fr: "le Saint-Esprit", en: "the Holy Spirit", match: "(?i)gbigbo wiw[eé]", c: 0.9,
+     seg: [[Gbigbo, "esprit"], [Wiwe, "saint"]]}
+  - {goun: "Agùn Wiwe", hw: "Agun Wiwe", fr: "la Sainte Église", en: "the Holy Church", match: "(?i)ag[uù]n wiw[eé]", c: 0.85,
+     seg: [[Agùn, "assemblée, église"], [Wiwe, "saint"]]}
+  - {goun: "jo … na mi", hw: "jo … na", fr: "pardonner (litt. « laisser … pour nous »)", en: "to forgive", match: "(?i)\\bjo .*na mi", c: 0.6,
+     seg: [[jo, "laisser"], [na, "à, pour"], [mi, "nous"]]}
+  - {goun: "whlẹn … gan", hw: "whlɛn … gan", fr: "sauver, délivrer", en: "to save, to deliver", match: "(?i)whl[eẹ]n .*gan\\b", c: 0.65,
+     seg: [[whlẹn, "sauver"], [gan, "particule de délivrance ?"]]}
+  - {goun: "opẹ dido", hw: "opɛ dido", fr: "action de grâce, remerciement", en: "thanksgiving", match: "(?i)op[eẹ] dido", c: 0.6,
+     seg: [[opẹ, "remerciement"], [dido, "le fait de dire (dɔ)"]]}
+  - {goun: "kakajẹ podo", hw: "kakajɛ podo", fr: "à jamais, pour toujours", en: "forever", match: "(?i)kakaj[eẹ] podo|j[eẹ] podo", c: 0.55,
+     seg: [[kakajẹ, "jusqu'à"], [podo, "toujours / fin ?"]]}
+  - {goun: "Vi Mawu tọn", hw: "Vi Mawu tɔn", fr: "le Fils de Dieu", en: "the Son of God", match: "(?i)vi (mawu|jiy[eẹ]whe) t[oọ]n", c: 0.8,
+     seg: [[Vi, "fils"], [Mawu, "Dieu"], [tọn, "de (possession)"]]}

@@ -13,11 +13,46 @@
 Les données sont la source de vérité du projet. Elles sont stockées au format YAML pour être lisibles par les humains tout en étant structurées pour les machines.
 
 - `data/entries/` : Contient les mots du dictionnaire (1 fichier = 1 entrée).
+- `data/phrases/` : Expressions, phrases, vers et proverbes avec traduction et découpage mot à mot (`schema/phrase.schema.json`).
+- `data/proposals/` : Lots de propositions (hypothèses IA/contributeurs) qui servent à générer des entrées `proposed`.
+- `data/corpus/` : Corpus attestés extraits automatiquement (ex : cantiques ECC). Couche « preuve », ne pas éditer à la main.
 - `data/domains/` : Taxonomie des domaines lexicaux (ex: anatomie, cuisine).
 - `data/grammar/` : Documentation sur les règles grammaticales.
 - `data/phonology/` : Documentation sur les tons et l'alphabet.
 - `schema/` : Schéma de validation JSON Schema (`entry.schema.json`).
 - `scripts/` : Outils Python pour manipuler et valider les données.
+
+## 🔎 Propositions et validation citoyenne
+
+Le dictionnaire accepte des **propositions** (générées par IA, par script ou par un contributeur) qui ne sont pas encore vérifiées.
+Elles portent `status: proposed` et un bloc `provenance` obligatoire (origine, références corpus, confiance, questions ouvertes).
+Elles ne deviennent `validated` qu'après vérification par des locuteurs.
+
+| Statut | Signification |
+|---|---|
+| `proposed` | Proposition automatique ou IA, à vérifier |
+| `draft` | Brouillon rédigé par un humain |
+| `review` | En relecture |
+| `validated` | Vérifié par des locuteurs |
+| `deprecated` | Retiré |
+
+### Chaîne de production des propositions
+
+```bash
+# 1. Corpus attesté (preuves) : formes, fréquences, vers, concordance
+python scripts/extract_ecc_corpus.py --ecc ../ecc-cantiques
+
+# 2. Entrées proposées : hypothèses (data/proposals/*.yaml) + preuves du corpus
+python scripts/build_proposed_entries.py data/proposals/ecc-lot-01.yaml           # crée les nouvelles
+python scripts/build_proposed_entries.py data/proposals/ecc-lot-01.yaml --update  # régénère les `proposed`
+
+# 3. Validation
+python scripts/validate_entries.py
+```
+
+- `data/proposals/` : les hypothèses, en format compact (sens, catégorie, confiance, questions).
+- Les entrées générées ne touchent jamais une entrée humaine (statut autre que `proposed`).
+- **Vous corrigez une entrée proposée ? Passez son statut à `draft` ou `review`**, sinon `--update` l'écrasera.
 
 ## 🛠️ Contribuer
 

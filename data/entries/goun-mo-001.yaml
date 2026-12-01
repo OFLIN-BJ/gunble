@@ -1,0 +1,60 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Lot : data/proposals/ecc-lot-01.yaml  |  Générateur : claude-opus-5-5
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-mo-001
+headword: mɔ
+headword_ascii: mo
+pos: verbe
+senses:
+- id: 1
+  definition_fr: voir ; trouver
+  definition_en: to see; to find
+  domain: grammaire
+  examples:
+  - goun: Do sèn 'Hol' hé mo nupopo,
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_23#7.2
+  - goun: Yé ma do mo ma bẹpli
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_46#3.3
+  - goun: Mẹdepope he bio mi na mo
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_99#1.4
+  translations:
+    fr: voir
+    en: to see
+attested_forms:
+- form: mo
+  source: ecc-cantiques
+  count: 179
+- form: mọ
+  source: ecc-cantiques
+  count: 5
+provenance:
+  origin: ia_proposition
+  generator: claude-opus-5-5
+  corpus_refs:
+  - ecc-cantiques:goun_23#7.2
+  - ecc-cantiques:goun_46#3.3
+  - ecc-cantiques:goun_99#1.4
+  - ecc-cantiques:goun_8#2.3
+  - ecc-cantiques:goun_25#3.3
+  - ecc-cantiques:goun_26#1.8
+  - ecc-cantiques:goun_37#1.6
+  - ecc-cantiques:goun_38#9.1
+  - ecc-cantiques:goun_40#2.3
+  - ecc-cantiques:goun_49#1.5
+  confidence: 0.75
+  open_questions:
+  - Tons et transcription phonétique à établir par des locuteurs.
+metadata:
+  contributor: Claude (IA) — ecc-lot-01
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- ecc-lot-01
+- cantique

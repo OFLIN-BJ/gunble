@@ -1,0 +1,58 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Lot : data/proposals/ecc-lot-01.yaml  |  Générateur : claude-opus-5-5
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-osun-001
+headword: osun
+headword_ascii: osun
+pos: nom
+senses:
+- id: 1
+  definition_fr: lune
+  definition_en: moon
+  domain: nature
+  examples:
+  - goun: Owhé po osun po sunwhlẹvu-emi
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_174#1.1
+  - goun: Whé po sùn po tin hinhon mẹ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_16#1.2
+  - goun: Owhé po osun po ga
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_46#2.3
+  translations:
+    fr: lune
+    en: moon
+attested_forms:
+- form: osun
+  source: ecc-cantiques
+  count: 7
+- form: sùn
+  source: ecc-cantiques
+  count: 1
+provenance:
+  origin: ia_proposition
+  generator: claude-opus-5-5
+  corpus_refs:
+  - ecc-cantiques:goun_174#1.1
+  - ecc-cantiques:goun_16#1.2
+  - ecc-cantiques:goun_46#2.3
+  - ecc-cantiques:goun_36#1.1
+  - ecc-cantiques:goun_100#1.5
+  - ecc-cantiques:goun_166#2.2
+  - ecc-cantiques:goun_202#2.4
+  - ecc-cantiques:goun_361#3.2
+  confidence: 0.75
+  open_questions:
+  - Tons et transcription phonétique à établir par des locuteurs.
+metadata:
+  contributor: Claude (IA) — ecc-lot-01
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- ecc-lot-01
+- cantique

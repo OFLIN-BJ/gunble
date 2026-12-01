@@ -1,0 +1,57 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Lot : data/proposals/ecc-lot-01.yaml  |  Générateur : claude-opus-5-5
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-de-001
+headword: dɛ
+headword_ascii: de
+pos: verbe
+senses:
+- id: 1
+  definition_fr: prier
+  definition_en: to pray
+  domain: religion
+  examples:
+  - goun: Mi dè bo sèn-En
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_29#3.1
+  - goun: E ho' dè bo jikun ma so ja,
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_166#2.1
+  - goun: Mẹdide eton lẹpo ni dè bo sèn-En
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_210#1.2
+  translations:
+    fr: prier
+    en: to pray
+attested_forms:
+- form: dè
+  source: ecc-cantiques
+  count: 33
+provenance:
+  origin: ia_proposition
+  generator: claude-opus-5-5
+  corpus_refs:
+  - ecc-cantiques:goun_29#3.1
+  - ecc-cantiques:goun_166#2.1
+  - ecc-cantiques:goun_210#1.2
+  - ecc-cantiques:goun_12#3.3
+  - ecc-cantiques:goun_29#3.3
+  - ecc-cantiques:goun_29#3.4
+  - ecc-cantiques:goun_29#3.6
+  - ecc-cantiques:goun_29#3.10
+  - ecc-cantiques:goun_52#1.1
+  - ecc-cantiques:goun_59#3.2
+  confidence: 0.6
+  open_questions:
+  - Tons et transcription phonétique à établir par des locuteurs.
+metadata:
+  contributor: Claude (IA) — ecc-lot-01
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- ecc-lot-01
+- cantique

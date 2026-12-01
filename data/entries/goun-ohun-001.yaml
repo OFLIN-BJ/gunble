@@ -1,0 +1,61 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Lot : data/proposals/ecc-lot-01.yaml  |  Générateur : claude-opus-5-5
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-ohun-001
+headword: ohun
+headword_ascii: ohun
+pos: nom
+senses:
+- id: 1
+  definition_fr: sang
+  definition_en: blood
+  domain: corps_humain
+  examples:
+  - goun: Gbon huhlon 'hùn Jesu ton mẹ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_38#3.1
+  - goun: Na sisà ohùn T'we ton
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_46#6.4
+  - goun: Jalé lẹ mi wé t'ohùn
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_107#2.3
+  translations:
+    fr: sang
+    en: blood
+attested_forms:
+- form: hùn
+  source: ecc-cantiques
+  count: 68
+- form: ohùn
+  source: ecc-cantiques
+  count: 31
+provenance:
+  origin: ia_proposition
+  generator: claude-opus-5-5
+  corpus_refs:
+  - ecc-cantiques:goun_38#3.1
+  - ecc-cantiques:goun_46#6.4
+  - ecc-cantiques:goun_107#2.3
+  - ecc-cantiques:goun_20#2.4
+  - ecc-cantiques:goun_24#3.4
+  - ecc-cantiques:goun_24#3.6
+  - ecc-cantiques:goun_52#2.4
+  - ecc-cantiques:goun_92#1.1
+  - ecc-cantiques:goun_92#1.2
+  - ecc-cantiques:goun_92#1.3
+  confidence: 0.75
+  open_questions:
+  - '« hùn » seul : sang (ohùn) ou tambour ?'
+  - Tons et transcription phonétique à établir par des locuteurs.
+metadata:
+  contributor: Claude (IA) — ecc-lot-01
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- ecc-lot-01
+- cantique

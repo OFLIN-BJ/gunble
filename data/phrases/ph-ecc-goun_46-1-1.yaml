@@ -1,0 +1,67 @@
+# Phrase de démonstration — extraite du corpus ECC-Cantiques
+# Schema : /schema/phrase.schema.json
+# Tout ce qui n'est pas le champ `goun` est une PROPOSITION à faire vérifier.
+
+id: "ph-ecc-goun_46-1-1"
+type: "vers"
+
+goun: "Mi gbo mi n'dopẹ na 'To"
+goun_normalized: "Mi gbɔ mi nɛ dopɛ na Otɔ"
+
+segmentation:
+  - form: "mi"
+    lemma: "mi"
+    gloss_fr: "nous (ou vous, pluriel ?)"
+  - form: "gbo"
+    lemma: "gbɔ"
+    gloss_fr: "laisser / allons (exhortatif)"
+  - form: "mi"
+    lemma: "mi"
+    gloss_fr: "nous"
+  - form: "n'"
+    lemma: "nɛ"
+    gloss_fr: "marqueur d'injonctif (« que… »)"
+  - form: "dopẹ"
+    lemma: "dopɛ"
+    gloss_fr: "remercier, rendre grâce"
+  - form: "na"
+    lemma: "na"
+    gloss_fr: "à, pour"
+  - form: "'To"
+    lemma: "Otɔ"
+    gloss_fr: "Père (Dieu)"
+
+fr: "Rendons grâce au Père"
+fr_literal: "Nous, laissons-nous rendre grâce à (notre) Père"
+en: "Let us give thanks to the Father"
+
+source:
+  corpus: "ecc-cantiques"
+  ref: "goun_46#1.1"
+  file: "hymns/goun/0046.md"
+  parallel_refs:
+    - "francais_46bis#1.1"   # « Remercions l'Eternel »
+
+domain: "religion"
+register: "religieux"
+
+provenance:
+  origin: "ia_proposition"
+  generator: "claude-opus-5-5"
+  confidence: 0.5
+  open_questions:
+    - "« mi » initial : nous (mí) ou vous (mì) ? Le français parallèle suggère « nous »."
+    - "« gbo » = gbɔ (laisser, exhortatif) ? Tons à confirmer."
+    - "« n' » = élision de nɛ ou de ni ?"
+    - "« dopẹ » : emprunt au yoruba « dúpẹ́ » ?"
+    - "« 'To » = Otɔ (père) : la voyelle initiale élidée est-elle bien « o » ?"
+
+status: "proposed"
+tags:
+  - "cantique"
+  - "remerciement"
+
+metadata:
+  contributor: "Jules Mahounou"
+  created_at: "2026-12-01"
+  updated_at: "2026-12-01"

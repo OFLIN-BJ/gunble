@@ -1,0 +1,41 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Lot : data/proposals/ecc-lot-01.yaml  |  Générateur : claude-opus-5-5
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: ph-ecc-expr-vimawuton
+type: expression
+goun: Vi Mawu tọn
+goun_normalized: Vi Mawu tɔn
+segmentation:
+- form: Vi
+  gloss_fr: fils
+- form: Mawu
+  gloss_fr: Dieu
+- form: tọn
+  gloss_fr: de (possession)
+fr: le Fils de Dieu
+en: the Son of God
+examples:
+- goun: Do pé Vi Mawu ton
+  ref: ecc-cantiques:goun_12#1.2
+- goun: Jesu 'Vi Jiyẹwhe ton
+  ref: ecc-cantiques:goun_60#1.1
+source:
+  corpus: ecc-cantiques
+  ref: goun_12#1.2
+  file: hymns/goun/0012.md
+domain: religion
+provenance:
+  origin: ia_proposition
+  generator: claude-opus-5-5
+  confidence: 0.8
+  open_questions:
+  - Sens et découpage à confirmer par des locuteurs.
+status: proposed
+tags:
+- ecc-lot-01
+- expression
+metadata:
+  contributor: Claude (IA) — ecc-lot-01
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'

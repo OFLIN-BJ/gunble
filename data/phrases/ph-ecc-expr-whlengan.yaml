@@ -1,0 +1,41 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Lot : data/proposals/ecc-lot-01.yaml  |  Générateur : claude-opus-5-5
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: ph-ecc-expr-whlengan
+type: expression
+goun: whlẹn … gan
+goun_normalized: whlɛn … gan
+segmentation:
+- form: whlẹn
+  gloss_fr: sauver
+- form: gan
+  gloss_fr: particule de délivrance ?
+fr: sauver, délivrer
+en: to save, to deliver
+examples:
+- goun: Yẹn na so whlẹn mi gan
+  ref: ecc-cantiques:goun_14#7.4
+- goun: Ehé wè na whlẹn mi gan
+  ref: ecc-cantiques:goun_40#3.3
+- goun: E na so whlẹn we gan
+  ref: ecc-cantiques:goun_129#3.3
+source:
+  corpus: ecc-cantiques
+  ref: goun_14#7.4
+  file: hymns/goun/0014.md
+domain: religion
+provenance:
+  origin: ia_proposition
+  generator: claude-opus-5-5
+  confidence: 0.65
+  open_questions:
+  - Sens et découpage à confirmer par des locuteurs.
+status: proposed
+tags:
+- ecc-lot-01
+- expression
+metadata:
+  contributor: Claude (IA) — ecc-lot-01
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'

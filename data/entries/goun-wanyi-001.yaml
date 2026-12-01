@@ -1,0 +1,57 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Lot : data/proposals/ecc-lot-01.yaml  |  Générateur : claude-opus-5-5
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-wanyi-001
+headword: wanyi
+headword_ascii: wanyi
+pos: nom
+senses:
+- id: 1
+  definition_fr: amour ; aimer
+  definition_en: love; to love
+  domain: culture
+  examples:
+  - goun: Yi 'wâlo wiwé po wanyi po
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_23#7.1
+  - goun: Mi sèn Kluno to wanyi mẹ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_43#2.2
+  - goun: Agùn he ma tindo wanyi küsio
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_210#9.1
+  translations:
+    fr: amour
+    en: love
+attested_forms:
+- form: wanyi
+  source: ecc-cantiques
+  count: 61
+provenance:
+  origin: ia_proposition
+  generator: claude-opus-5-5
+  corpus_refs:
+  - ecc-cantiques:goun_23#7.1
+  - ecc-cantiques:goun_43#2.2
+  - ecc-cantiques:goun_210#9.1
+  - ecc-cantiques:goun_14#7.2
+  - ecc-cantiques:goun_24#2.3
+  - ecc-cantiques:goun_24#2.5
+  - ecc-cantiques:goun_26#1.7
+  - ecc-cantiques:goun_26#3.4
+  - ecc-cantiques:goun_36#2.6
+  - ecc-cantiques:goun_175#1.6
+  confidence: 0.8
+  open_questions:
+  - Tons et transcription phonétique à établir par des locuteurs.
+metadata:
+  contributor: Claude (IA) — ecc-lot-01
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- ecc-lot-01
+- cantique

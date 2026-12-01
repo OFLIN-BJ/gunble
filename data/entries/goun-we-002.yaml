@@ -1,0 +1,61 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Lot : data/proposals/ecc-lot-01.yaml  |  Générateur : claude-opus-5-5
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-we-002
+headword: we
+headword_ascii: we
+pos: pronom
+senses:
+- id: 1
+  definition_fr: te, toi (complément)
+  definition_en: you (singular, object)
+  domain: grammaire
+  examples:
+  - goun: To jalé jona, miwulẹ vè wé
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_17#1.4
+  - goun: Azon jawu T'we su po,
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_31#1.2
+  - goun: Yi whlẹngan T'we lẹdo mi
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_46#6.2
+  translations:
+    fr: te, toi
+    en: you
+attested_forms:
+- form: we
+  source: ecc-cantiques
+  count: 395
+- form: wé
+  source: ecc-cantiques
+  count: 62
+provenance:
+  origin: ia_proposition
+  generator: claude-opus-5-5
+  corpus_refs:
+  - ecc-cantiques:goun_17#1.4
+  - ecc-cantiques:goun_31#1.2
+  - ecc-cantiques:goun_46#6.2
+  - ecc-cantiques:goun_8#1.4
+  - ecc-cantiques:goun_8#2.1
+  - ecc-cantiques:goun_13#1.6
+  - ecc-cantiques:goun_13#1.10
+  - ecc-cantiques:goun_31#1.1
+  - ecc-cantiques:goun_46#5.2
+  - ecc-cantiques:goun_46#5.4
+  confidence: 0.65
+  open_questions:
+  - Distinguer we (toi) de wɛ (focus) et de wè (deux).
+  - Tons et transcription phonétique à établir par des locuteurs.
+metadata:
+  contributor: Claude (IA) — ecc-lot-01
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- ecc-lot-01
+- cantique

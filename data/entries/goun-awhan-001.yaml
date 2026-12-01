@@ -1,0 +1,66 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Lot : data/proposals/ecc-lot-01.yaml  |  Générateur : claude-opus-5-5
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-awhan-001
+headword: awhàn
+headword_ascii: awhan
+pos: nom
+senses:
+- id: 1
+  definition_fr: guerre, combat
+  definition_en: war, battle
+  domain: culture
+  examples:
+  - goun: E gb'awhàn kü ton, halleluyah
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_20#2.6
+  - goun: Gba 'whàn lẹgba ton na mi
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_46#7.4
+  - goun: Huhlon de mi nado gba 'whàn,
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_90#1.4
+  translations:
+    fr: guerre, combat
+    en: war, battle
+attested_forms:
+- form: whàn
+  source: ecc-cantiques
+  count: 29
+- form: awhàn
+  source: ecc-cantiques
+  count: 15
+- form: whan
+  source: ecc-cantiques
+  count: 5
+- form: awhan
+  source: ecc-cantiques
+  count: 4
+provenance:
+  origin: ia_proposition
+  generator: claude-opus-5-5
+  corpus_refs:
+  - ecc-cantiques:goun_20#2.6
+  - ecc-cantiques:goun_46#7.4
+  - ecc-cantiques:goun_90#1.4
+  - ecc-cantiques:goun_91#1.8
+  - ecc-cantiques:goun_95#3.5
+  - ecc-cantiques:goun_95#3.6
+  - ecc-cantiques:goun_96#2.3
+  - ecc-cantiques:goun_96#2.4
+  - ecc-cantiques:goun_152#6.1
+  - ecc-cantiques:goun_152#6.3
+  confidence: 0.7
+  open_questions:
+  - Tons et transcription phonétique à établir par des locuteurs.
+metadata:
+  contributor: Claude (IA) — ecc-lot-01
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- ecc-lot-01
+- cantique

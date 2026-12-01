@@ -1,0 +1,57 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Lot : data/proposals/ecc-lot-01.yaml  |  Générateur : claude-opus-5-5
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-ewo-001
+headword: ewɔ
+headword_ascii: ewo
+pos: pronom
+senses:
+- id: 1
+  definition_fr: lui, elle (forme forte)
+  definition_en: him, her (emphatic)
+  domain: grammaire
+  examples:
+  - goun: Ewo na so whlẹn mi gan
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_268#3.4
+  - goun: Ewo whlẹn mi to kü si
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_356#3.3
+  - goun: Ewo ma na jo mi do
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_384#3.1
+  translations:
+    fr: lui, elle
+    en: him, her
+attested_forms:
+- form: ewo
+  source: ecc-cantiques
+  count: 29
+provenance:
+  origin: ia_proposition
+  generator: claude-opus-5-5
+  corpus_refs:
+  - ecc-cantiques:goun_268#3.4
+  - ecc-cantiques:goun_356#3.3
+  - ecc-cantiques:goun_384#3.1
+  - ecc-cantiques:goun_10#1.6
+  - ecc-cantiques:goun_17#3.4
+  - ecc-cantiques:goun_23#7.3
+  - ecc-cantiques:goun_97#3.2
+  - ecc-cantiques:goun_161#2.3
+  - ecc-cantiques:goun_203#3.1
+  - ecc-cantiques:goun_210#2.1
+  confidence: 0.75
+  open_questions:
+  - Tons et transcription phonétique à établir par des locuteurs.
+metadata:
+  contributor: Claude (IA) — ecc-lot-01
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- ecc-lot-01
+- cantique

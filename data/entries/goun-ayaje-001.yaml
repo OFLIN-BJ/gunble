@@ -1,0 +1,69 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Lot : data/proposals/ecc-lot-01.yaml  |  Générateur : claude-opus-5-5
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-ayaje-001
+headword: ayajɛ
+headword_ascii: ayaje
+pos: nom
+senses:
+- id: 1
+  definition_fr: joie
+  definition_en: joy
+  domain: culture
+  examples:
+  - goun: Zé gbé ayajẹ ton d'aga
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_17#2.2
+  - goun: T'ayajẹ lon wiwé ton mẹ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_32#3.4
+  - goun: Angẹli lẹ yi ayajẹ daho de
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_35#1.1
+  translations:
+    fr: joie
+    en: joy
+attested_forms:
+- form: ayajẹ
+  source: ecc-cantiques
+  count: 73
+- form: yajẹ
+  source: ecc-cantiques
+  count: 38
+- form: ayajè
+  source: ecc-cantiques
+  count: 19
+- form: yajè
+  source: ecc-cantiques
+  count: 9
+- form: ayaje
+  source: ecc-cantiques
+  count: 6
+provenance:
+  origin: ia_proposition
+  generator: claude-opus-5-5
+  corpus_refs:
+  - ecc-cantiques:goun_17#2.2
+  - ecc-cantiques:goun_32#3.4
+  - ecc-cantiques:goun_35#1.1
+  - ecc-cantiques:goun_7#5.1
+  - ecc-cantiques:goun_18#1.3
+  - ecc-cantiques:goun_23#3.3
+  - ecc-cantiques:goun_32#1.2
+  - ecc-cantiques:goun_40#1.1
+  - ecc-cantiques:goun_40#1.2
+  - ecc-cantiques:goun_40#1.3
+  confidence: 0.9
+  open_questions:
+  - Tons et transcription phonétique à établir par des locuteurs.
+metadata:
+  contributor: Claude (IA) — ecc-lot-01
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- ecc-lot-01
+- cantique

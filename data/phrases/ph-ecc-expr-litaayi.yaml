@@ -1,0 +1,39 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Lot : data/proposals/ecc-lot-01.yaml  |  Générateur : claude-opus-5-5
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: ph-ecc-expr-litaayi
+type: expression
+goun: li ta ai
+goun_normalized: li ta ayi
+segmentation:
+- form: li
+  gloss_fr: poser, mettre ?
+- form: ta
+  gloss_fr: tête
+- form: ai
+  gloss_fr: terre (ayi)
+fr: se prosterner (litt. « mettre la tête à terre »)
+en: to bow down
+examples:
+- goun: Mi li ta ai na 'Klunọ
+  ref: ecc-cantiques:goun_5#2.28
+source:
+  corpus: ecc-cantiques
+  ref: goun_5#2.28
+  file: hymns/goun/0005.md
+domain: religion
+provenance:
+  origin: ia_proposition
+  generator: claude-opus-5-5
+  confidence: 0.55
+  open_questions:
+  - Sens et découpage à confirmer par des locuteurs.
+status: proposed
+tags:
+- ecc-lot-01
+- expression
+metadata:
+  contributor: Claude (IA) — ecc-lot-01
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'

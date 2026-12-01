@@ -1,0 +1,63 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Lot : data/proposals/ecc-lot-01.yaml  |  Générateur : claude-opus-5-5
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-nu-001
+headword: nu
+headword_ascii: nu
+pos: nom
+senses:
+- id: 1
+  definition_fr: chose
+  definition_en: thing
+  domain: grammaire
+  examples:
+  - goun: Wa yi-avo nu nina sie
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_48#1.7
+  - goun: Ylando he' nu ma sogan do
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_107#3.3
+  - goun: Halleluyah ni to'nù miton mẹ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_159#1.6
+  translations:
+    fr: chose
+    en: thing
+attested_forms:
+- form: nu
+  source: ecc-cantiques
+  count: 27
+- form: nù
+  source: ecc-cantiques
+  count: 7
+- form: nû
+  source: ecc-cantiques
+  count: 1
+provenance:
+  origin: ia_proposition
+  generator: claude-opus-5-5
+  corpus_refs:
+  - ecc-cantiques:goun_48#1.7
+  - ecc-cantiques:goun_107#3.3
+  - ecc-cantiques:goun_159#1.6
+  - ecc-cantiques:goun_22#2.3
+  - ecc-cantiques:goun_52#7.2
+  - ecc-cantiques:goun_123#2.1
+  - ecc-cantiques:goun_161#2.1
+  - ecc-cantiques:goun_161#2.2
+  - ecc-cantiques:goun_189#1.3
+  - ecc-cantiques:goun_213#5.1
+  confidence: 0.75
+  open_questions:
+  - Tons et transcription phonétique à établir par des locuteurs.
+metadata:
+  contributor: Claude (IA) — ecc-lot-01
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- ecc-lot-01
+- cantique

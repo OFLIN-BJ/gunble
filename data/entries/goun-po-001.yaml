@@ -1,0 +1,63 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Lot : data/proposals/ecc-lot-01.yaml  |  Générateur : claude-opus-5-5
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-po-001
+headword: po
+headword_ascii: po
+pos: conjonction
+senses:
+- id: 1
+  definition_fr: et, avec (X po Y po)
+  definition_en: and, with
+  domain: grammaire
+  examples:
+  - goun: Huhlon ṣie po hinhon ṣie po
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_4#1.3
+  - goun: Olon p'aihon po ni do
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_10#3.3
+  - goun: Po gbé lélé m'ton po
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_14#1.2
+  translations:
+    fr: et, avec
+    en: and, with
+attested_forms:
+- form: po
+  source: ecc-cantiques
+  count: 369
+- form: po'
+  source: ecc-cantiques
+  count: 3
+- form: pô
+  source: ecc-cantiques
+  count: 2
+provenance:
+  origin: ia_proposition
+  generator: claude-opus-5-5
+  corpus_refs:
+  - ecc-cantiques:goun_4#1.3
+  - ecc-cantiques:goun_10#3.3
+  - ecc-cantiques:goun_14#1.2
+  - ecc-cantiques:goun_10#1.2
+  - ecc-cantiques:goun_10#1.4
+  - ecc-cantiques:goun_10#1.8
+  - ecc-cantiques:goun_10#2.2
+  - ecc-cantiques:goun_10#2.4
+  - ecc-cantiques:goun_10#2.8
+  - ecc-cantiques:goun_10#3.2
+  confidence: 0.85
+  open_questions:
+  - Tons et transcription phonétique à établir par des locuteurs.
+metadata:
+  contributor: Claude (IA) — ecc-lot-01
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- ecc-lot-01
+- cantique

@@ -1,0 +1,63 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Lot : data/proposals/ecc-lot-01.yaml  |  Générateur : claude-opus-5-5
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-mehe-001
+headword: mɛhe
+headword_ascii: mehe
+pos: pronom
+senses:
+- id: 1
+  definition_fr: celui qui, ceux qui
+  definition_en: the one who, those who
+  domain: grammaire
+  examples:
+  - goun: Mẹhé wa ma yi jlo dagbé
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_8#3.3
+  - goun: Miw' mẹhe ta miyontin Towe lẹ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_153#3.2
+  - goun: Hiẹ mẹhe dé' gbé na yew'
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_167#2.1
+  translations:
+    fr: celui qui, ceux qui
+    en: the one who, those who
+attested_forms:
+- form: mẹhe
+  source: ecc-cantiques
+  count: 53
+- form: mehe
+  source: ecc-cantiques
+  count: 16
+- form: mẹhé
+  source: ecc-cantiques
+  count: 1
+provenance:
+  origin: ia_proposition
+  generator: claude-opus-5-5
+  corpus_refs:
+  - ecc-cantiques:goun_8#3.3
+  - ecc-cantiques:goun_153#3.2
+  - ecc-cantiques:goun_167#2.1
+  - ecc-cantiques:goun_26#2.1
+  - ecc-cantiques:goun_126#1.2
+  - ecc-cantiques:goun_157#4.2
+  - ecc-cantiques:goun_175#1.8
+  - ecc-cantiques:goun_177#2.1
+  - ecc-cantiques:goun_177#4.1
+  - ecc-cantiques:goun_209#1.4
+  confidence: 0.75
+  open_questions:
+  - Tons et transcription phonétique à établir par des locuteurs.
+metadata:
+  contributor: Claude (IA) — ecc-lot-01
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- ecc-lot-01
+- cantique

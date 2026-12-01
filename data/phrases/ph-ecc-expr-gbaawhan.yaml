@@ -1,0 +1,41 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Lot : data/proposals/ecc-lot-01.yaml  |  Générateur : claude-opus-5-5
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: ph-ecc-expr-gbaawhan
+type: expression
+goun: gba awhàn
+goun_normalized: gba awhàn
+segmentation:
+- form: gba
+  gloss_fr: gagner / détruire ?
+- form: awhàn
+  gloss_fr: guerre, combat
+fr: vaincre, remporter le combat
+en: to win the battle
+examples:
+- goun: Gba 'whàn lẹgba ton na mi
+  ref: ecc-cantiques:goun_46#7.4
+- goun: Huhlon de mi nado gba 'whàn,
+  ref: ecc-cantiques:goun_90#1.4
+- goun: Klisti naso gba 'whàn na we
+  ref: ecc-cantiques:goun_383#5.4
+source:
+  corpus: ecc-cantiques
+  ref: goun_46#7.4
+  file: hymns/goun/0046.md
+domain: religion
+provenance:
+  origin: ia_proposition
+  generator: claude-opus-5-5
+  confidence: 0.55
+  open_questions:
+  - Sens et découpage à confirmer par des locuteurs.
+status: proposed
+tags:
+- ecc-lot-01
+- expression
+metadata:
+  contributor: Claude (IA) — ecc-lot-01
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'

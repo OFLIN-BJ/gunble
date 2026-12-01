@@ -1,0 +1,78 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Lot : data/proposals/ecc-lot-01.yaml  |  Générateur : claude-opus-5-5
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-mi-001
+headword: mi
+headword_ascii: mi
+pos: pronom
+senses:
+- id: 1
+  definition_fr: nous
+  definition_en: we, us
+  domain: grammaire
+  examples:
+  - goun: Wa mi n'yi Okluno dé
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_3#1.3
+  - goun: Mi li ta ai na 'Klunọ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_5#2.28
+  - goun: Mi pa klunọ me wiwé lẹ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_8#1.1
+  translations:
+    fr: nous
+    en: we, us
+- id: 2
+  definition_fr: vous
+  definition_en: you (plural)
+  domain: grammaire
+  examples:
+  - goun: Mì go zon mi-yi zion
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_337#2.1
+  - goun: Mì wàzon mi-agùn wiwevi lẹ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_353#3.1
+  - goun: Mi wâ na mì n'pa Klunọ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_9#1.7
+  translations:
+    fr: vous
+    en: you
+attested_forms:
+- form: mi
+  source: ecc-cantiques
+  count: 1115
+- form: mì
+  source: ecc-cantiques
+  count: 16
+provenance:
+  origin: ia_proposition
+  generator: claude-opus-5-5
+  corpus_refs:
+  - ecc-cantiques:goun_3#1.3
+  - ecc-cantiques:goun_5#2.28
+  - ecc-cantiques:goun_8#1.1
+  - ecc-cantiques:goun_337#2.1
+  - ecc-cantiques:goun_353#3.1
+  - ecc-cantiques:goun_9#1.7
+  - ecc-cantiques:goun_2#1.3
+  - ecc-cantiques:goun_2#1.4
+  - ecc-cantiques:goun_3#1.4
+  - ecc-cantiques:goun_5#2.31
+  confidence: 0.7
+  open_questions:
+  - Sans tons écrits, mí (nous) et mì (vous) se confondent dans les cantiques.
+  - Tons et transcription phonétique à établir par des locuteurs.
+metadata:
+  contributor: Claude (IA) — ecc-lot-01
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- ecc-lot-01
+- cantique

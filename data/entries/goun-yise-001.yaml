@@ -1,0 +1,57 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Lot : data/proposals/ecc-lot-01.yaml  |  Générateur : claude-opus-5-5
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-yise-001
+headword: yise
+headword_ascii: yise
+pos: verbe
+senses:
+- id: 1
+  definition_fr: croire ; la foi
+  definition_en: to believe; faith
+  domain: religion
+  examples:
+  - goun: To yise mẹ yen bio we,
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_165#2.1
+  - goun: Yise do Jesu na dona we
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_190#4.1
+  - goun: Ehe wẹ yise m'ton do
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_205#2.1
+  translations:
+    fr: croire
+    en: to believe
+attested_forms:
+- form: yise
+  source: ecc-cantiques
+  count: 40
+provenance:
+  origin: ia_proposition
+  generator: claude-opus-5-5
+  corpus_refs:
+  - ecc-cantiques:goun_165#2.1
+  - ecc-cantiques:goun_190#4.1
+  - ecc-cantiques:goun_205#2.1
+  - ecc-cantiques:goun_165#2.3
+  - ecc-cantiques:goun_190#1.1
+  - ecc-cantiques:goun_190#2.1
+  - ecc-cantiques:goun_190#3.1
+  - ecc-cantiques:goun_190#5.1
+  - ecc-cantiques:goun_200#2.3
+  - ecc-cantiques:goun_205#3.1
+  confidence: 0.85
+  open_questions:
+  - Tons et transcription phonétique à établir par des locuteurs.
+metadata:
+  contributor: Claude (IA) — ecc-lot-01
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- ecc-lot-01
+- cantique

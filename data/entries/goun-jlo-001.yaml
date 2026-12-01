@@ -1,0 +1,60 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Lot : data/proposals/ecc-lot-01.yaml  |  Générateur : claude-opus-5-5
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-jlo-001
+headword: jlo
+headword_ascii: jlo
+pos: verbe
+senses:
+- id: 1
+  definition_fr: vouloir, aimer
+  definition_en: to want, to like
+  domain: grammaire
+  examples:
+  - goun: Mẹhé wa ma yi jlo dagbé
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_8#3.3
+  - goun: N'aihon jlo n '-aihon gbè
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_159#1.7
+  - goun: Jlo na m'ayajè yi' whé
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_165#1.3
+  translations:
+    fr: vouloir, aimer
+    en: to want, to like
+attested_forms:
+- form: jlo
+  source: ecc-cantiques
+  count: 57
+- form: jlo'
+  source: ecc-cantiques
+  count: 1
+provenance:
+  origin: ia_proposition
+  generator: claude-opus-5-5
+  corpus_refs:
+  - ecc-cantiques:goun_8#3.3
+  - ecc-cantiques:goun_159#1.7
+  - ecc-cantiques:goun_165#1.3
+  - ecc-cantiques:goun_13#1.4
+  - ecc-cantiques:goun_26#2.1
+  - ecc-cantiques:goun_30#1.3
+  - ecc-cantiques:goun_37#1.3
+  - ecc-cantiques:goun_61#1.3
+  - ecc-cantiques:goun_100#1.1
+  - ecc-cantiques:goun_124#3.2
+  confidence: 0.85
+  open_questions:
+  - Tons et transcription phonétique à établir par des locuteurs.
+metadata:
+  contributor: Claude (IA) — ecc-lot-01
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- ecc-lot-01
+- cantique

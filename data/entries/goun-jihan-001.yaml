@@ -1,0 +1,68 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Lot : data/proposals/ecc-lot-01.yaml  |  Générateur : claude-opus-5-5
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-jihan-001
+headword: jihàn
+headword_ascii: jihan
+pos: verbe
+senses:
+- id: 1
+  definition_fr: chanter
+  definition_en: to sing
+  domain: musique
+  examples:
+  - goun: Mi jihàn Okluno ton d'aga,
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_25#1.2
+  - goun: Mẹho lẹ mi fon bo jihân
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_38#5.1
+  - goun: Mi jihàn bo zégbè d'aga
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_50#1.1
+  translations:
+    fr: chanter
+    en: to sing
+etymology:
+  notes: ji (chanter) + hàn (chant).
+attested_forms:
+- form: jihàn
+  source: ecc-cantiques
+  count: 29
+- form: jihân
+  source: ecc-cantiques
+  count: 3
+- form: jihan
+  source: ecc-cantiques
+  count: 1
+- form: jìhàn
+  source: ecc-cantiques
+  count: 1
+provenance:
+  origin: ia_proposition
+  generator: claude-opus-5-5
+  corpus_refs:
+  - ecc-cantiques:goun_25#1.2
+  - ecc-cantiques:goun_38#5.1
+  - ecc-cantiques:goun_50#1.1
+  - ecc-cantiques:goun_12#1.1
+  - ecc-cantiques:goun_12#1.5
+  - ecc-cantiques:goun_24#2.1
+  - ecc-cantiques:goun_24#2.3
+  - ecc-cantiques:goun_25#1.4
+  - ecc-cantiques:goun_36#2.3
+  - ecc-cantiques:goun_52#3.3
+  confidence: 0.8
+  open_questions:
+  - Tons et transcription phonétique à établir par des locuteurs.
+metadata:
+  contributor: Claude (IA) — ecc-lot-01
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- ecc-lot-01
+- cantique

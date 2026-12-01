@@ -158,7 +158,9 @@
             "description": "Exemples d'utilisation en contexte",
             "items": {
               "type": "object",
-              "required": ["goun", "fr"],
+              "required": ["goun"],
+              "anyOf": [{ "required": ["fr"] }, { "required": ["ref"] }],
+              "description": "Un exemple doit avoir une traduction (fr) ou, à défaut, une référence corpus (ref) qui prouve l'usage",
               "properties": {
                 "goun": {
                   "type": "string",
@@ -175,6 +177,16 @@
                 "source": {
                   "type": "string",
                   "description": "Source de l'exemple (locuteur, texte, etc.)"
+                },
+                "ref": {
+                  "type": "string",
+                  "description": "Référence exacte dans un corpus (ex: ecc-cantiques:goun_46#1.1)",
+                  "pattern": "^[a-z0-9-]+:[A-Za-z0-9_]+#[0-9]+\\.[0-9]+$"
+                },
+                "translation_status": {
+                  "type": "string",
+                  "description": "Fiabilité de la traduction de l'exemple",
+                  "enum": ["proposed", "reviewed", "validated"]
                 }
               }
             }
@@ -319,10 +331,59 @@
       }
     },
 
+    "attested_forms": {
+      "type": "array",
+      "description": "Formes telles qu'écrites dans les sources (orthographe d'origine, élisions...), avant normalisation",
+      "items": {
+        "type": "object",
+        "required": ["form", "source"],
+        "properties": {
+          "form": { "type": "string", "description": "Forme exacte (ex: dopẹ, wiwé, 'To)" },
+          "source": { "type": "string", "description": "Corpus d'origine (ex: ecc-cantiques)" },
+          "count": { "type": "integer", "minimum": 1, "description": "Nombre d'occurrences dans ce corpus" }
+        },
+        "additionalProperties": false
+      }
+    },
+
+    "provenance": {
+      "type": "object",
+      "description": "D'où vient l'entrée et quelle confiance lui accorder. Obligatoire pour status=proposed.",
+      "required": ["origin"],
+      "properties": {
+        "origin": {
+          "type": "string",
+          "description": "Nature de la source principale",
+          "enum": ["terrain", "corpus", "publication", "contributeur", "ia_proposition"]
+        },
+        "generator": {
+          "type": "string",
+          "description": "Outil ou modèle ayant produit la proposition (ex: claude-opus-5-5, scripts/extract_ecc_corpus.py)"
+        },
+        "corpus_refs": {
+          "type": "array",
+          "description": "Références corpus qui appuient l'entrée",
+          "items": { "type": "string" }
+        },
+        "confidence": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1,
+          "description": "Confiance estimée par l'auteur de la proposition (0 = pure hypothèse, 1 = certain)"
+        },
+        "open_questions": {
+          "type": "array",
+          "description": "Points à faire vérifier par des locuteurs (ton, sens, découpage...)",
+          "items": { "type": "string" }
+        }
+      },
+      "additionalProperties": false
+    },
+
     "status": {
       "type": "string",
-      "description": "Statut de validation de l'entrée",
-      "enum": ["draft", "review", "validated", "deprecated"],
+      "description": "Statut de validation : proposed (proposition automatique/IA à vérifier), draft (brouillon humain), review, validated, deprecated",
+      "enum": ["proposed", "draft", "review", "validated", "deprecated"],
       "default": "draft"
     },
 
@@ -332,6 +393,9 @@
       "items": { "type": "string" }
     }
   },
+
+  "if": { "properties": { "status": { "const": "proposed" } }, "required": ["status"] },
+  "then": { "required": ["provenance"] },
 
   "additionalProperties": false
 }

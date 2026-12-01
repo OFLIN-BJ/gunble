@@ -1,0 +1,57 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Lot : data/proposals/ecc-lot-01.yaml  |  Générateur : claude-opus-5-5
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-lepo-001
+headword: lɛpo
+headword_ascii: lepo
+pos: déterminant
+senses:
+- id: 1
+  definition_fr: tous, tout
+  definition_en: all
+  domain: grammaire
+  examples:
+  - goun: Aihon lẹpo mi yi Jesu sé
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_44#2.1
+  - goun: Jo ylando sie lẹpo na mi
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_61#2.4
+  - goun: N'aihon lẹpo n'yonẹn do
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_156#1.3
+  translations:
+    fr: tous, tout
+    en: all
+attested_forms:
+- form: lẹpo
+  source: ecc-cantiques
+  count: 118
+provenance:
+  origin: ia_proposition
+  generator: claude-opus-5-5
+  corpus_refs:
+  - ecc-cantiques:goun_44#2.1
+  - ecc-cantiques:goun_61#2.4
+  - ecc-cantiques:goun_156#1.3
+  - ecc-cantiques:goun_10#3.1
+  - ecc-cantiques:goun_13#1.9
+  - ecc-cantiques:goun_13#1.10
+  - ecc-cantiques:goun_20#1.4
+  - ecc-cantiques:goun_31#1.4
+  - ecc-cantiques:goun_44#1.1
+  - ecc-cantiques:goun_44#1.2
+  confidence: 0.9
+  open_questions:
+  - Tons et transcription phonétique à établir par des locuteurs.
+metadata:
+  contributor: Claude (IA) — ecc-lot-01
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- ecc-lot-01
+- cantique

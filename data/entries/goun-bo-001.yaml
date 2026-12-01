@@ -1,0 +1,60 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Lot : data/proposals/ecc-lot-01.yaml  |  Générateur : claude-opus-5-5
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-bo-001
+headword: bo
+headword_ascii: bo
+pos: conjonction
+senses:
+- id: 1
+  definition_fr: et (puis), alors
+  definition_en: and (then)
+  domain: grammaire
+  examples:
+  - goun: Bo na basi m'tọn mi
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_24#1.6
+  - goun: Mẹho lẹ mi fon bo jihân
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_38#5.1
+  - goun: Bo wa s�n Ahol' lo,
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_45#3.2
+  translations:
+    fr: et
+    en: and
+attested_forms:
+- form: bo
+  source: ecc-cantiques
+  count: 272
+- form: bọ
+  source: ecc-cantiques
+  count: 1
+provenance:
+  origin: ia_proposition
+  generator: claude-opus-5-5
+  corpus_refs:
+  - ecc-cantiques:goun_24#1.6
+  - ecc-cantiques:goun_38#5.1
+  - ecc-cantiques:goun_45#3.2
+  - ecc-cantiques:goun_8#2.5
+  - ecc-cantiques:goun_8#2.8
+  - ecc-cantiques:goun_12#2.4
+  - ecc-cantiques:goun_12#3.4
+  - ecc-cantiques:goun_13#1.5
+  - ecc-cantiques:goun_13#1.6
+  - ecc-cantiques:goun_20#3.3
+  confidence: 0.75
+  open_questions:
+  - Tons et transcription phonétique à établir par des locuteurs.
+metadata:
+  contributor: Claude (IA) — ecc-lot-01
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- ecc-lot-01
+- cantique

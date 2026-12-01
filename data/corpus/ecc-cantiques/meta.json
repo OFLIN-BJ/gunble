@@ -1,0 +1,21 @@
+{
+  "source": "https://github.com/jules-mahounou/ecc-cantiques",
+  "source_commit": "e67b4f742ce4992b45da1a8e56341b65c0231468",
+  "language": "goun",
+  "generated_at": "2026-12-01",
+  "generator": "scripts/extract_ecc_corpus.py",
+  "counts": {
+    "hymns": 361,
+    "verses": 5549,
+    "tokens": 29052,
+    "forms": 2196,
+    "variant_groups": 391
+  },
+  "duplicates_skipped": [
+    {
+      "id": "goun_46bis",
+      "duplicate_of": "goun_46"
+    }
+  ],
+  "ref_format": "<hymn_id>#<bloc>.<ligne>  (bloc = strophe ou refrain, compté à partir de 1)"
+}

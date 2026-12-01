@@ -1,0 +1,37 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Lot : data/proposals/ecc-lot-01.yaml  |  Générateur : claude-opus-5-5
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: ph-ecc-expr-opedido
+type: expression
+goun: opẹ dido
+goun_normalized: opɛ dido
+segmentation:
+- form: opẹ
+  gloss_fr: remerciement
+- form: dido
+  gloss_fr: le fait de dire (dɔ)
+fr: action de grâce, remerciement
+en: thanksgiving
+examples:
+- goun: T'opẹ dido zangbé
+  ref: ecc-cantiques:goun_21#1.4
+source:
+  corpus: ecc-cantiques
+  ref: goun_21#1.4
+  file: hymns/goun/0021.md
+domain: religion
+provenance:
+  origin: ia_proposition
+  generator: claude-opus-5-5
+  confidence: 0.6
+  open_questions:
+  - Sens et découpage à confirmer par des locuteurs.
+status: proposed
+tags:
+- ecc-lot-01
+- expression
+metadata:
+  contributor: Claude (IA) — ecc-lot-01
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'

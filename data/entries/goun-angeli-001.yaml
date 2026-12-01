@@ -1,0 +1,62 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Lot : data/proposals/ecc-lot-01.yaml  |  Générateur : claude-opus-5-5
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-angeli-001
+headword: angɛli
+headword_ascii: angeli
+pos: nom
+senses:
+- id: 1
+  definition_fr: ange
+  definition_en: angel
+  domain: religion
+  examples:
+  - goun: Angẹli lẹ yi, Angẹli lẹ yi
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_1#1.3
+  - goun: Mimọ mimọ L'Oba-awọn-angeli
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_5#2.5
+  - goun: Angẹli lẹ yi ayajẹ daho de
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_35#1.1
+  translations:
+    fr: ange
+    en: angel
+etymology:
+  notes: Emprunt (anglais angel / yoruba angẹli).
+attested_forms:
+- form: angẹli
+  source: ecc-cantiques
+  count: 25
+- form: angeli
+  source: ecc-cantiques
+  count: 6
+provenance:
+  origin: ia_proposition
+  generator: claude-opus-5-5
+  corpus_refs:
+  - ecc-cantiques:goun_1#1.3
+  - ecc-cantiques:goun_5#2.5
+  - ecc-cantiques:goun_35#1.1
+  - ecc-cantiques:goun_1#1.2
+  - ecc-cantiques:goun_14#2.3
+  - ecc-cantiques:goun_16#1.6
+  - ecc-cantiques:goun_16#1.7
+  - ecc-cantiques:goun_17#1.1
+  - ecc-cantiques:goun_25#1.3
+  - ecc-cantiques:goun_36#2.4
+  confidence: 0.95
+  open_questions:
+  - Tons et transcription phonétique à établir par des locuteurs.
+metadata:
+  contributor: Claude (IA) — ecc-lot-01
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- ecc-lot-01
+- cantique

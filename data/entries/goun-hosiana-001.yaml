@@ -1,0 +1,59 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Lot : data/proposals/ecc-lot-01.yaml  |  Générateur : claude-opus-5-5
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-hosiana-001
+headword: hosiana
+headword_ascii: hosiana
+pos: interjection
+senses:
+- id: 1
+  definition_fr: hosanna
+  definition_en: hosanna
+  domain: religion
+  examples:
+  - goun: Hosiana t'oyin Klist ton mẹ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_93#8.2
+  - goun: Hosiana, na 'yin Jesu Klist ton
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_180#10.1
+  - goun: Sè hosiana 'gbè yopo lẹ ton
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_327#1.3
+  translations:
+    fr: hosanna
+    en: hosanna
+etymology:
+  notes: Emprunt biblique.
+attested_forms:
+- form: hosiana
+  source: ecc-cantiques
+  count: 60
+provenance:
+  origin: ia_proposition
+  generator: claude-opus-5-5
+  corpus_refs:
+  - ecc-cantiques:goun_93#8.2
+  - ecc-cantiques:goun_180#10.1
+  - ecc-cantiques:goun_327#1.3
+  - ecc-cantiques:goun_47#3.1
+  - ecc-cantiques:goun_47#3.2
+  - ecc-cantiques:goun_47#3.3
+  - ecc-cantiques:goun_56#2.4
+  - ecc-cantiques:goun_56#3.4
+  - ecc-cantiques:goun_56#4.4
+  - ecc-cantiques:goun_93#8.1
+  confidence: 0.95
+  open_questions:
+  - Tons et transcription phonétique à établir par des locuteurs.
+metadata:
+  contributor: Claude (IA) — ecc-lot-01
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- ecc-lot-01
+- cantique

@@ -1,0 +1,133 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://gunble.org/schema/phrase.schema.json",
+  "title": "Phrase, expression ou strophe GOUN (Gunble)",
+  "description": "Unité de texte plus grande qu'un mot : expression figée, vers, phrase, strophe ou proverbe, avec traduction et découpage en mots. C'est l'unité de base des micro-tâches de vérification citoyenne.",
+  "type": "object",
+  "required": ["id", "type", "goun", "status"],
+
+  "properties": {
+
+    "id": {
+      "type": "string",
+      "description": "Identifiant unique. Format: ph-{source}-{repère} (ex: ph-ecc-goun_46-1-1)",
+      "pattern": "^ph-[a-z0-9_-]+$"
+    },
+
+    "type": {
+      "type": "string",
+      "description": "Nature de l'unité",
+      "enum": ["expression", "phrase", "vers", "strophe", "proverbe", "dialogue"]
+    },
+
+    "goun": {
+      "type": "string",
+      "description": "Texte GOUN tel qu'attesté dans la source (orthographe d'origine conservée)"
+    },
+
+    "goun_normalized": {
+      "type": "string",
+      "description": "Proposition de texte en orthographe gunble (ɛ, ɔ, élisions résolues, tons si connus)"
+    },
+
+    "segmentation": {
+      "type": "array",
+      "description": "Découpage mot à mot, avec glose",
+      "items": {
+        "type": "object",
+        "required": ["form"],
+        "properties": {
+          "form": { "type": "string", "description": "Forme telle qu'elle apparaît (après séparation des élisions)" },
+          "lemma": { "type": "string", "description": "Forme de base / forme pleine (ex: n' -> nɛ, 'To -> Otɔ)" },
+          "entry": { "type": "string", "description": "ID de l'entrée du dictionnaire si elle existe" },
+          "gloss_fr": { "type": "string", "description": "Glose française courte" },
+          "gloss_en": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    },
+
+    "fr": { "type": "string", "description": "Traduction française" },
+    "fr_literal": { "type": "string", "description": "Traduction littérale, mot à mot" },
+    "en": { "type": "string", "description": "Traduction anglaise" },
+
+    "meaning_note": {
+      "type": "string",
+      "description": "Sens figuré, contexte culturel, usage (surtout pour expressions et proverbes)"
+    },
+
+    "examples": {
+      "type": "array",
+      "description": "Attestations de l'expression dans des phrases réelles",
+      "items": {
+        "type": "object",
+        "required": ["goun"],
+        "anyOf": [{ "required": ["fr"] }, { "required": ["ref"] }],
+        "properties": {
+          "goun": { "type": "string" },
+          "fr": { "type": "string" },
+          "en": { "type": "string" },
+          "ref": { "type": "string", "description": "ex: ecc-cantiques:goun_46#1.1" }
+        },
+        "additionalProperties": false
+      }
+    },
+
+    "source": {
+      "type": "object",
+      "required": ["corpus"],
+      "properties": {
+        "corpus": { "type": "string", "description": "ex: ecc-cantiques, terrain, contributeur" },
+        "ref": { "type": "string", "description": "Référence exacte (ex: goun_46#1.1)" },
+        "file": { "type": "string", "description": "Fichier source dans le corpus" },
+        "parallel_refs": {
+          "type": "array",
+          "description": "Références de la même unité dans d'autres langues (ex: francais_46bis#1.1)",
+          "items": { "type": "string" }
+        }
+      },
+      "additionalProperties": false
+    },
+
+    "domain": { "type": "string", "description": "Domaine (voir data/domains/domains.yaml)" },
+    "register": {
+      "type": "string",
+      "enum": ["neutre", "formel", "familier", "argot", "vulgaire", "archaïque", "religieux", "technique", "poétique"]
+    },
+
+    "provenance": {
+      "type": "object",
+      "required": ["origin"],
+      "properties": {
+        "origin": { "type": "string", "enum": ["terrain", "corpus", "publication", "contributeur", "ia_proposition"] },
+        "generator": { "type": "string" },
+        "confidence": { "type": "number", "minimum": 0, "maximum": 1 },
+        "open_questions": { "type": "array", "items": { "type": "string" } }
+      },
+      "additionalProperties": false
+    },
+
+    "status": {
+      "type": "string",
+      "enum": ["proposed", "draft", "review", "validated", "deprecated"]
+    },
+
+    "tags": { "type": "array", "items": { "type": "string" } },
+
+    "metadata": {
+      "type": "object",
+      "properties": {
+        "contributor": { "type": "string" },
+        "reviewers": { "type": "array", "items": { "type": "string" } },
+        "created_at": { "type": "string", "format": "date" },
+        "updated_at": { "type": "string", "format": "date" },
+        "notes": { "type": "string" }
+      }
+    }
+  },
+
+  "if": { "properties": { "status": { "const": "proposed" } }, "required": ["status"] },
+  "then": { "required": ["provenance"] },
+
+  "additionalProperties": false
+}
