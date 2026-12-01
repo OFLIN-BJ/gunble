@@ -99,8 +99,9 @@
       "type": "object",
       "required": ["origin"],
       "properties": {
-        "origin": { "type": "string", "enum": ["terrain", "corpus", "publication", "contributeur", "ia_proposition"] },
+        "origin": { "type": "string", "enum": ["terrain", "corpus", "publication", "contributeur", "generateur"] },
         "generator": { "type": "string" },
+        "assistant": { "type": "string", "description": "Assistant ayant aidé à rédiger la proposition (ex: Claude Opus, assistant pilote)" },
         "confidence": { "type": "number", "minimum": 0, "maximum": 1 },
         "open_questions": { "type": "array", "items": { "type": "string" } }
       },

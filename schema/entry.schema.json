@@ -354,11 +354,15 @@
         "origin": {
           "type": "string",
           "description": "Nature de la source principale",
-          "enum": ["terrain", "corpus", "publication", "contributeur", "ia_proposition"]
+          "enum": ["terrain", "corpus", "publication", "contributeur", "generateur"]
         },
         "generator": {
           "type": "string",
-          "description": "Outil ou modèle ayant produit la proposition (ex: claude-opus-5-5, scripts/extract_ecc_corpus.py)"
+          "description": "Outil Gunble ayant produit la proposition (ex: GunbleGenerator, GunbleAligner, GunbleTokenizer)"
+        },
+        "assistant": {
+          "type": "string",
+          "description": "Assistant ayant aidé à rédiger la proposition (ex: Claude Opus, assistant pilote)"
         },
         "corpus_refs": {
           "type": "array",
@@ -375,6 +379,28 @@
           "type": "array",
           "description": "Points à faire vérifier par des locuteurs (ton, sens, découpage...)",
           "items": { "type": "string" }
+        },
+        "evidence": {
+          "type": "array",
+          "description": "Preuves statistiques tirées d'un corpus aligné (ex: Bible gun / français / anglais), une par sens",
+          "items": {
+            "type": "object",
+            "required": ["corpus", "sense", "verdict"],
+            "properties": {
+              "corpus": { "type": "string", "description": "ex: bible-bwl23" },
+              "sense": { "type": "integer", "minimum": 1, "description": "Numéro du sens vérifié" },
+              "verdict": {
+                "type": "string",
+                "enum": ["confirme", "a_verifier", "absent_bible"],
+                "description": "confirme : un des 3 meilleurs candidats correspond au sens proposé"
+              },
+              "form": { "type": "string", "description": "Forme du corpus utilisée (avec tons)" },
+              "verses": { "type": "integer", "minimum": 0, "description": "Nombre de versets où la forme apparaît" },
+              "candidates_fr": { "type": "array", "items": { "type": "string" }, "description": "« mot (score Dice, nb versets communs) »" },
+              "candidates_en": { "type": "array", "items": { "type": "string" } }
+            },
+            "additionalProperties": false
+          }
         }
       },
       "additionalProperties": false

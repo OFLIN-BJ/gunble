@@ -1,5 +1,5 @@
 # PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
-# Lot : data/proposals/ecc-lot-01.yaml  |  Générateur : claude-opus-5-5
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/ecc-lot-01.yaml  |  Outil : GunbleGenerator
 # Si vous corrigez cette entrée, passez `status` à draft ou review.
 
 id: goun-ylando-001
@@ -29,8 +29,9 @@ attested_forms:
   source: ecc-cantiques
   count: 45
 provenance:
-  origin: ia_proposition
-  generator: claude-opus-5-5
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
   corpus_refs:
   - ecc-cantiques:goun_14#7.1
   - ecc-cantiques:goun_61#2.4
@@ -45,8 +46,22 @@ provenance:
   confidence: 0.85
   open_questions:
   - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: ylando
+    verses: 113
+    candidates_fr:
+    - expiation (0.65, 60)
+    - sacrifice (0.46, 53)
+    - péché (0.39, 30)
+    candidates_en:
+    - sin (0.86, 102)
+    - offering (0.38, 82)
+    - atonement (0.31, 27)
 metadata:
-  contributor: Claude (IA) — ecc-lot-01
+  contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/
   created_at: '2026-12-01'
   updated_at: '2026-12-01'

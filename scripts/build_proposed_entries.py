@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-build_proposed_entries.py — Gunble
+build_proposed_entries.py — GunbleGenerator (outil du projet Gunble)
 ==================================
 Transforme un lot de propositions (data/proposals/*.yaml) en entrées complètes
 `status: proposed`, en y rattachant les preuves du corpus :
@@ -106,14 +106,28 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("lot", type=Path, help="Fichier de propositions (data/proposals/....yaml)")
     ap.add_argument("--update", action="store_true", help="Réécrire les entrées encore en statut proposed")
+    ap.add_argument("--evidence", type=Path,
+                    help="Vérification issue de align_bible.py (défaut : data/corpus/bible-bwl23/verification-<lot>.json)")
     args = ap.parse_args()
 
     lot = yaml.safe_load(args.lot.read_text(encoding="utf-8"))
     lot_name = args.lot.stem
     generator = lot.get("generator", "inconnu")
+    author = lot.get("author", "inconnu")
+    assistant = lot.get("assistant")
     today = lot.get("date") or date.today().isoformat()
     verses, freq, concordance = load_corpus()
     lot_rel = args.lot.resolve().relative_to(ROOT).as_posix()
+
+    # Preuves bibliques (facultatives), produites par scripts/align_bible.py
+    ev_path = args.evidence or (ROOT / "data" / "corpus" / "bible-bwl23" /
+                                f"verification-{lot_name.replace('ecc-', '')}.json")
+    evidence = {}
+    if ev_path.exists():
+        ev = json.loads(ev_path.read_text(encoding="utf-8"))
+        evidence = {e["index"]: e for e in ev.get("entries", [])}
+        ev_corpus = ev.get("corpus", "bible")
+        print(f"[INFO] Preuves chargées : {ev_path.relative_to(ROOT).as_posix()} ({len(evidence)} entrées)")
 
     # IDs réservés : entrées humaines (non proposed)
     reserved = set()
@@ -122,7 +136,7 @@ def main():
             reserved.add(p.stem)
 
     header = (f"# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.\n"
-              f"# Lot : {lot_rel}  |  Générateur : {generator}\n"
+              f"# Auteur : {author}  |  Lot : {lot_rel}  |  Outil : {generator}\n"
               f"# Si vous corrigez cette entrée, passez `status` à draft ou review.\n\n")
 
     written = skipped = 0
@@ -130,7 +144,7 @@ def main():
     covered_forms = set()
     assigned = set()
 
-    for item in lot.get("entries", []):
+    for idx, item in enumerate(lot.get("entries", [])):
         hw = item["hw"]
         forms = set(item.get("f", []))
         for sk in item.get("sk", []):
@@ -147,7 +161,11 @@ def main():
         senses, all_refs = [], []
         for i, s in enumerate(raw_senses, 1):
             s_forms = set(s["f"]) & set(freq) if s.get("f") else forms
-            exs, n_cands = pick_examples(verses, s_forms, s.get("match"))
+            if i > 1 and not (s.get("match") or s.get("f")):
+                # sens secondaire sans critère propre : on ne recopie pas les exemples du sens 1
+                exs, n_cands = [], 0
+            else:
+                exs, n_cands = pick_examples(verses, s_forms, s.get("match"))
             if not exs:
                 warnings.append(f"{hw} sens {i} : aucun exemple trouvé")
             sense = {"id": i, "definition_fr": s["fr"]}
@@ -197,14 +215,32 @@ def main():
             for f in sorted(forms, key=lambda x: (-freq[x], x))
         ]
         entry["provenance"] = {
-            "origin": "ia_proposition",
+            "origin": "generateur",
             "generator": generator,
+            **({"assistant": assistant} if assistant else {}),
             "corpus_refs": [f"ecc-cantiques:{r}" for r in all_refs[:MAX_REFS]],
             "confidence": item.get("c", 0.5),
             "open_questions": questions,
         }
+        ev_item = evidence.get(idx)
+        if ev_item and ev_item.get("hw") == hw:
+            ev_list = []
+            for e in ev_item["senses"]:
+                if e["sense"] > len(senses):
+                    continue
+                rec = {"corpus": ev_corpus, "sense": e["sense"], "verdict": e["verdict"]}
+                if e.get("form"):
+                    rec.update({"form": e["form"], "verses": e["verses"]})
+                for k in ("candidates_fr", "candidates_en"):
+                    if e.get(k):
+                        rec[k] = e[k]
+                ev_list.append(rec)
+            if ev_list:
+                entry["provenance"]["evidence"] = ev_list
+        elif evidence:
+            warnings.append(f"{hw} : preuves désalignées (relancer align_bible.py après modification du lot)")
         entry["metadata"] = {
-            "contributor": f"Claude (IA) — {lot_name}",
+            "contributor": author,
             "source": "ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/",
             "created_at": today,
             "updated_at": today,
@@ -245,14 +281,15 @@ def main():
             phrase["source"]["file"] = exs[0]["file"]
         phrase["domain"] = item.get("d", "religion")
         phrase["provenance"] = {
-            "origin": "ia_proposition",
+            "origin": "generateur",
             "generator": generator,
+            **({"assistant": assistant} if assistant else {}),
             "confidence": item.get("c", 0.5),
             "open_questions": list(item.get("q", [])) + ["Sens et découpage à confirmer par des locuteurs."],
         }
         phrase["status"] = "proposed"
         phrase["tags"] = [lot_name, "expression"]
-        phrase["metadata"] = {"contributor": f"Claude (IA) — {lot_name}", "created_at": today, "updated_at": today}
+        phrase["metadata"] = {"contributor": author, "created_at": today, "updated_at": today}
 
         path = PHRASES_DIR / f"{pid}.yaml"
         if path.exists() and (not args.update or existing_status(path) != "proposed"):

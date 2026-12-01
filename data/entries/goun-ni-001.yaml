@@ -1,5 +1,5 @@
 # PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
-# Lot : data/proposals/ecc-lot-01.yaml  |  Générateur : claude-opus-5-5
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/ecc-lot-01.yaml  |  Outil : GunbleGenerator
 # Si vous corrigez cette entrée, passez `status` à draft ou review.
 
 id: goun-ni-001
@@ -32,8 +32,9 @@ attested_forms:
   source: ecc-cantiques
   count: 216
 provenance:
-  origin: ia_proposition
-  generator: claude-opus-5-5
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
   corpus_refs:
   - ecc-cantiques:goun_3#1.3
   - ecc-cantiques:goun_5#2.30
@@ -49,8 +50,22 @@ provenance:
   open_questions:
   - '« n'' » devant verbe : élision de ni ou de nɛ ?'
   - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: ni
+    verses: 271
+    candidates_fr:
+    - que (0.21, 115)
+    - qu (0.19, 78)
+    - aller (0.18, 27)
+    candidates_en:
+    - let (0.63, 143)
+    - go (0.30, 77)
+    - thee (0.22, 72)
 metadata:
-  contributor: Claude (IA) — ecc-lot-01
+  contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/
   created_at: '2026-12-01'
   updated_at: '2026-12-01'

@@ -1,0 +1,70 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/ecc-lot-01.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-nu-002
+headword: nù
+headword_ascii: nu
+pos: verbe
+senses:
+- id: 1
+  definition_fr: boire
+  definition_en: to drink
+  domain: alimentation
+  examples:
+  - goun: Halleluyah ni to'nù miton mẹ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_159#1.6
+  - goun: Mi na nù tosisà 'gbẹ ton
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_307#2.5
+  - goun: Halleluyah tin nù miton mẹ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_179#1.6
+  translations:
+    fr: boire
+    en: to drink
+attested_forms:
+- form: nù
+  source: ecc-cantiques
+  count: 7
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_159#1.6
+  - ecc-cantiques:goun_307#2.5
+  - ecc-cantiques:goun_179#1.6
+  - ecc-cantiques:goun_203#3.8
+  - ecc-cantiques:goun_237#3.2
+  - ecc-cantiques:goun_416#1.4
+  - ecc-cantiques:goun_424#5.3
+  confidence: 0.75
+  open_questions:
+  - 'Bible 1923 : nù = « boire » (0.59).'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: nù
+    verses: 52
+    candidates_fr:
+    - boire (0.59, 22)
+    - vin (0.26, 9)
+    - eau (0.20, 14)
+    candidates_en:
+    - drink (0.71, 38)
+    - wine (0.25, 9)
+    - water (0.23, 19)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- ecc-lot-01
+- cantique

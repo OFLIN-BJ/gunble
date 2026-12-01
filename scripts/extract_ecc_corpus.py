@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-extract_ecc_corpus.py — Gunble
+extract_ecc_corpus.py — GunbleTokenizer (outil du projet Gunble)
 ==============================
 Extrait un corpus GOUN attesté à partir du dépôt ECC-Cantiques
 (https://github.com/jules-mahounou/ecc-cantiques).
@@ -53,7 +53,9 @@ RE_INLINE_MARK = re.compile(r"\((bis|\d+\s*fois)\)", re.I)
 
 # --- Tokenisation -------------------------------------------------------------
 APOSTROPHES = "’‘`´ʼʹ"
-RE_SPLIT = re.compile(r"[^\w']+", re.UNICODE)  # tout sauf lettres/chiffres/apostrophe
+# Séparateurs : tout sauf lettres, chiffres, apostrophe et accents combinants (U+0300–U+036F).
+# Sans ces derniers, « hinhọ́n » (ọ + accent aigu combinant) serait coupé en « hinhọ » + « n ».
+RE_SPLIT = re.compile(r"[^\w'̀-ͯ]+", re.UNICODE)
 TONE_MARKS = {"̀", "́", "̂", "̃", "̄", "̌", "̆", "̈"}
 DOT_BELOW = "̣"
 
@@ -272,7 +274,7 @@ def main():
         "source_commit": git_head(args.ecc),
         "language": args.lang,
         "generated_at": date.today().isoformat(),
-        "generator": "scripts/extract_ecc_corpus.py",
+        "generator": "GunbleTokenizer (scripts/extract_ecc_corpus.py)",
         "counts": {
             "hymns": len(seen_bodies),
             "verses": len(all_verses),

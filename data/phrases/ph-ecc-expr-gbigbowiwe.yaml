@@ -1,5 +1,5 @@
 # PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
-# Lot : data/proposals/ecc-lot-01.yaml  |  Générateur : claude-opus-5-5
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/ecc-lot-01.yaml  |  Outil : GunbleGenerator
 # Si vous corrigez cette entrée, passez `status` à draft ou review.
 
 id: ph-ecc-expr-gbigbowiwe
@@ -26,8 +26,9 @@ source:
   file: hymns/goun/0023.md
 domain: religion
 provenance:
-  origin: ia_proposition
-  generator: claude-opus-5-5
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
   confidence: 0.9
   open_questions:
   - Sens et découpage à confirmer par des locuteurs.
@@ -36,6 +37,6 @@ tags:
 - ecc-lot-01
 - expression
 metadata:
-  contributor: Claude (IA) — ecc-lot-01
+  contributor: Jules TODJINOU
   created_at: '2026-12-01'
   updated_at: '2026-12-01'

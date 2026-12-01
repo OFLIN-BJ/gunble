@@ -35,6 +35,7 @@ SCHEMA_PATH = ROOT / "schema" / "entry.schema.json"
 PHRASE_SCHEMA_PATH = ROOT / "schema" / "phrase.schema.json"
 ENTRIES_DIR = ROOT / "data" / "entries"
 PHRASES_DIR = ROOT / "data" / "phrases"
+WARNINGS: list = []  # remarques non bloquantes, affichées dans le bilan
 
 
 def load_schema(path: Path = SCHEMA_PATH):
@@ -95,12 +96,15 @@ def _extra_validations(data: dict, filepath: Path) -> list[str]:
         errors.append(f"headword_ascii '{hw_ascii}' contient des caractères non autorisés")
 
     # Vérifier que chaque sens a au moins un exemple
+    # (pour une proposition, la preuve peut venir d'un corpus aligné : simple avertissement)
     for sense in data.get("senses", []):
         if not sense.get("examples"):
-            errors.append(
-                f"Le sens #{sense.get('id')} n'a pas d'exemples. "
-                "Au moins un exemple est fortement recommandé."
-            )
+            msg = (f"Le sens #{sense.get('id')} n'a pas d'exemples. "
+                   "Au moins un exemple est fortement recommandé.")
+            if data.get("status") == "proposed":
+                WARNINGS.append(f"{filepath.name} : {msg}")
+            else:
+                errors.append(msg)
 
     # Vérifier la cohérence de created_at / updated_at
     meta = data.get("metadata", {})
@@ -148,6 +152,8 @@ def main():
             error_count += 1
 
     print("-" * 60)
+    for w in WARNINGS:
+        print(f"  [AVERTISSEMENT] {w}")
     print(f"\n[BILAN] Résultats : {ok_count} valide(s), {error_count} erreur(s)\n")
 
     if error_count > 0:

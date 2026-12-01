@@ -1,0 +1,66 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/ecc-lot-01.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-ozan-001
+headword: ozán
+headword_ascii: ozan
+pos: nom
+senses:
+- id: 1
+  definition_fr: nuit
+  definition_en: night
+  domain: temps
+  examples:
+  - goun: Jiyçwhe m'ton t'ozan
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_127#1.4
+  - goun: To Oklé t'ozan
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_382#2.5
+  - goun: T'oklé, t'ozan, magbojè sie lẹ mẹ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_423#1.3
+  translations:
+    fr: nuit
+    en: night
+attested_forms:
+- form: ozan
+  source: ecc-cantiques
+  count: 3
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_127#1.4
+  - ecc-cantiques:goun_382#2.5
+  - ecc-cantiques:goun_423#1.3
+  confidence: 0.8
+  open_questions:
+  - 'Bible 1923 : ozán = « nuit » (0.77). Les cantiques écrivent « ozan » sans ton.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: ozán
+    verses: 46
+    candidates_fr:
+    - nuit (0.77, 37)
+    - nuits (0.17, 4)
+    - coucha (0.17, 4)
+    candidates_en:
+    - night (0.82, 38)
+    - nights (0.17, 4)
+    - morning (0.13, 7)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- ecc-lot-01
+- cantique

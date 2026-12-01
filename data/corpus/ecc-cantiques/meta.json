@@ -3,7 +3,7 @@
   "source_commit": "e67b4f742ce4992b45da1a8e56341b65c0231468",
   "language": "goun",
   "generated_at": "2026-12-01",
-  "generator": "scripts/extract_ecc_corpus.py",
+  "generator": "GunbleTokenizer (scripts/extract_ecc_corpus.py)",
   "counts": {
     "hymns": 361,
     "verses": 5549,

@@ -1,5 +1,5 @@
 # PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
-# Lot : data/proposals/ecc-lot-01.yaml  |  Générateur : claude-opus-5-5
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/ecc-lot-01.yaml  |  Outil : GunbleGenerator
 # Si vous corrigez cette entrée, passez `status` à draft ou review.
 
 id: goun-me-001
@@ -52,8 +52,9 @@ attested_forms:
   source: ecc-cantiques
   count: 13
 provenance:
-  origin: ia_proposition
-  generator: claude-opus-5-5
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
   corpus_refs:
   - ecc-cantiques:goun_7#5.2
   - ecc-cantiques:goun_14#7.1
@@ -68,8 +69,35 @@ provenance:
   confidence: 0.75
   open_questions:
   - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: mẹ
+    verses: 1681
+    candidates_fr:
+    - de (0.53, 1123)
+    - et (0.49, 1151)
+    - la (0.49, 789)
+    candidates_en:
+    - in (0.62, 920)
+    - of (0.57, 1251)
+    - the (0.57, 1500)
+  - corpus: bible-bwl23
+    sense: 2
+    verdict: a_verifier
+    form: mẹ
+    verses: 1681
+    candidates_fr:
+    - de (0.53, 1123)
+    - et (0.49, 1151)
+    - la (0.49, 789)
+    candidates_en:
+    - in (0.62, 920)
+    - of (0.57, 1251)
+    - the (0.57, 1500)
 metadata:
-  contributor: Claude (IA) — ecc-lot-01
+  contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/
   created_at: '2026-12-01'
   updated_at: '2026-12-01'

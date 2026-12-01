@@ -1,5 +1,5 @@
 # PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
-# Lot : data/proposals/ecc-lot-01.yaml  |  Générateur : claude-opus-5-5
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/ecc-lot-01.yaml  |  Outil : GunbleGenerator
 # Si vous corrigez cette entrée, passez `status` à draft ou review.
 
 id: goun-ohun-001
@@ -32,8 +32,9 @@ attested_forms:
   source: ecc-cantiques
   count: 31
 provenance:
-  origin: ia_proposition
-  generator: claude-opus-5-5
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
   corpus_refs:
   - ecc-cantiques:goun_38#3.1
   - ecc-cantiques:goun_46#6.4
@@ -49,8 +50,22 @@ provenance:
   open_questions:
   - '« hùn » seul : sang (ohùn) ou tambour ?'
   - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: ohùn
+    verses: 101
+    candidates_fr:
+    - sang (0.97, 91)
+    - pied (0.24, 15)
+    - autel (0.23, 29)
+    candidates_en:
+    - blood (0.97, 97)
+    - sprinkle (0.28, 18)
+    - altar (0.22, 28)
 metadata:
-  contributor: Claude (IA) — ecc-lot-01
+  contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/
   created_at: '2026-12-01'
   updated_at: '2026-12-01'

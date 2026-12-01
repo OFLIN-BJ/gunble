@@ -2,7 +2,7 @@
 
 id: "goun-aweto-001"
 headword: "Awetọ"
-headword_ascii: "awetọ"
+headword_ascii: "aweto"
 phonetic: "/a.wé.tọ/"
 tone_pattern: "M"
 syllables: "a.we.tọ"
@@ -15,7 +15,7 @@ senses:
     definition_en: "Two; second; unit."
     domain: "nombres"
     register: "neutre"
-    exemples:
+    examples:
       - goun: "Awetọ jẹ ẹnẹtọ"
         fr: "Du second au quatrième"
         en: "For the second to the fourth"
@@ -24,7 +24,7 @@ senses:
       en: "second; two"
 
 metadata:
-  contributor: "Jules Mahounou"
+  contributor: "Jules TODJINOU"
   source: "errain — Porto-Novo 2026"
   created_at: "2026-08-14"
   updated_at: "2026-08-14"

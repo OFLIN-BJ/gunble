@@ -1,9 +1,9 @@
 # PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
-# Lot : data/proposals/ecc-lot-01.yaml  |  Générateur : claude-opus-5-5
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/ecc-lot-01.yaml  |  Outil : GunbleGenerator
 # Si vous corrigez cette entrée, passez `status` à draft ou review.
 
 id: goun-osun-001
-headword: osun
+headword: osùn
 headword_ascii: osun
 pos: nom
 senses:
@@ -24,6 +24,13 @@ senses:
   translations:
     fr: lune
     en: moon
+- id: 2
+  definition_fr: mois
+  definition_en: month
+  domain: temps
+  translations:
+    fr: mois
+    en: month
 attested_forms:
 - form: osun
   source: ecc-cantiques
@@ -32,8 +39,9 @@ attested_forms:
   source: ecc-cantiques
   count: 1
 provenance:
-  origin: ia_proposition
-  generator: claude-opus-5-5
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
   corpus_refs:
   - ecc-cantiques:goun_174#1.1
   - ecc-cantiques:goun_16#1.2
@@ -43,11 +51,39 @@ provenance:
   - ecc-cantiques:goun_166#2.2
   - ecc-cantiques:goun_202#2.4
   - ecc-cantiques:goun_361#3.2
-  confidence: 0.75
+  confidence: 0.8
   open_questions:
+  - 'Bible 1923 : osùn = « mois » (score 0.95). Lune et mois partagent le même mot, comme soleil et année (owhè).'
   - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: a_verifier
+    form: osùn
+    verses: 50
+    candidates_fr:
+    - mois (0.95, 47)
+    - premier (0.22, 13)
+    - quatorzième (0.21, 6)
+    candidates_en:
+    - month (0.94, 46)
+    - fourteenth (0.21, 6)
+    - first (0.19, 13)
+  - corpus: bible-bwl23
+    sense: 2
+    verdict: confirme
+    form: osùn
+    verses: 50
+    candidates_fr:
+    - mois (0.95, 47)
+    - premier (0.22, 13)
+    - quatorzième (0.21, 6)
+    candidates_en:
+    - month (0.94, 46)
+    - fourteenth (0.21, 6)
+    - first (0.19, 13)
 metadata:
-  contributor: Claude (IA) — ecc-lot-01
+  contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/
   created_at: '2026-12-01'
   updated_at: '2026-12-01'

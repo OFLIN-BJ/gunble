@@ -1,9 +1,10 @@
 # Lot de propositions n°1 — vocabulaire le plus fréquent des cantiques ECC (goun)
 # =============================================================================
 # CE FICHIER CONTIENT DES HYPOTHÈSES, PAS DES VÉRITÉS.
-# Auteur des propositions : Claude (IA), à partir du contexte des cantiques et de la
-# parenté avec le fon. Chaque proposition porte une confiance (c) et des questions (q)
-# à faire trancher par des locuteurs.
+# Auteur : Jules TODJINOU (projet Gunble). Propositions rédigées avec l'assistance d'un
+# outil d'IA (voir `generator`), à partir du contexte des cantiques, de la parenté avec
+# le fon et de l'alignement biblique. Chaque proposition porte une confiance (c) et des
+# questions (q) à faire trancher par des locuteurs.
 #
 # Les entrées complètes sont générées par :
 #     python scripts/build_proposed_entries.py data/proposals/ecc-lot-01.yaml
@@ -22,14 +23,17 @@
 # fichiers data/phrases/.
 
 source: ecc-cantiques
-generator: claude-opus-5-5
+author: "Jules TODJINOU"
+generator: "GunbleGenerator"
+assistant: "Claude Opus 5.5 (assistant pilote)"
 date: "2026-12-01"
 
 entries:
 
   # ---------------------------------------------------------------- religion
-  - {hw: "Oklunɔ", pos: nom, fr: "Seigneur", en: "Lord", sk: [kluno, okluno], d: religion, reg: religieux, c: 0.9,
-     q: ["Forme pleine Oklunɔ et forme courte Klunɔ : même mot, emploi libre ?"]}
+  - {hw: "Oklunɔ", pos: nom, fr: "Seigneur ; l'Éternel (nom de Dieu)", en: "Lord, the LORD", sk: [kluno, okluno], d: religion, reg: religieux, c: 0.9,
+     q: ["Forme pleine Oklunɔ et forme courte Klunɔ : même mot, emploi libre ?",
+         "Bible 1923 : oklunọ rend « l'Éternel » (LSG) / « the LORD » (KJV), score 0.97."]}
   - {hw: "Jesu", pos: nom, fr: "Jésus", en: "Jesus", sk: [jesu], d: religion, c: 0.95}
   - {hw: "Klisti", pos: nom, fr: "Christ", en: "Christ", sk: [klisti, klist], d: religion, c: 0.9,
      q: ["Klist / Klisti : variante libre ou élision devant voyelle ?"]}
@@ -76,11 +80,19 @@ entries:
   - {hw: "olɔn", pos: nom, fr: "ciel", en: "sky, heaven", sk: [lon, olon], d: nature, c: 0.85,
      q: ["« lon » est-il toujours le ciel (olɔn) ? Vérifier les autres emplois."]}
   - {hw: "hinhɔn", pos: nom, fr: "lumière", en: "light", sk: [hinhon], d: nature, c: 0.9}
-  - {hw: "owhe", pos: nom, fr: "soleil", en: "sun", f: [whé, owhé, owhè], match: "(?i)\\bo?wh[éè] po (sùn|osun)", d: nature, c: 0.6,
-     q: ["owhè (soleil) et owhé (maison) : bien distingués par le ton ?", "« Owhè susu » = beaucoup d'années ? (fon xwè = année) : ajouter un sens « année » ?"]}
+  - {hw: "owhè", pos: nom, d: nature, c: 0.7, f: [whé, owhé, owhè],
+     senses: [
+       {fr: "soleil", en: "sun", match: "(?i)\\bo?wh[éè] po (sùn|osun)", bible: [owhè]},
+       {fr: "année, an", en: "year", match: "(?i)\\bo?wh[éè] susu", d: temps, bible: [owhè]}],
+     q: ["owhè (soleil, année) et owhé (maison) : bien distingués par le ton ?",
+         "Bible 1923 : owhè = « ans / années » (score 0.64) ; le sens « soleil » reste à confirmer dans la Bible."]}
   - {hw: "owhe", pos: nom, fr: "maison", en: "house", f: [owhé, whé], match: "(?i)\\b(to|bio|do) '?o?whé", d: habitat, c: 0.55,
      q: ["« to 'whé » = dans la maison ?"]}
-  - {hw: "osun", pos: nom, fr: "lune", en: "moon", f: [osun, sùn], d: nature, c: 0.75}
+  - {hw: "osùn", pos: nom, d: nature, c: 0.8, f: [osun, sùn],
+     senses: [
+       {fr: "lune", en: "moon", bible: [osùn]},
+       {fr: "mois", en: "month", d: temps, bible: [osùn]}],
+     q: ["Bible 1923 : osùn = « mois » (score 0.95). Lune et mois partagent le même mot, comme soleil et année (owhè)."]}
   - {hw: "ohun", pos: nom, fr: "sang", en: "blood", f: [ohùn, hùn], d: corps_humain, c: 0.75,
      q: ["« hùn » seul : sang (ohùn) ou tambour ?"]}
   - {hw: "alɔ", pos: nom, fr: "main", en: "hand", f: [alo], d: corps_humain, c: 0.6,
@@ -88,11 +100,23 @@ entries:
   - {hw: "nukun", pos: nom, fr: "œil", en: "eye", sk: [nukun, nokun], d: corps_humain, c: 0.8}
   - {hw: "nukɔn", pos: postposition, fr: "devant ; l'avenir", en: "in front of; the future", sk: [nukon], d: espace, c: 0.8}
   - {hw: "ali", pos: nom, fr: "chemin, route", en: "path, road", sk: [ali], d: espace, c: 0.85}
-  - {hw: "azan", pos: nom, fr: "jour", en: "day", sk: [azan], d: temps, c: 0.8}
+  - {hw: "azán", pos: nom, fr: "jour (unité de temps qu'on compte : azán dopo = premier jour)", en: "day", sk: [azan], d: temps, c: 0.85,
+     q: ["Distinct de ozán (nuit) et de okle (le jour, opposé à la nuit) ?"]}
+  - {hw: "ozán", pos: nom, fr: "nuit", en: "night", f: [ozan], d: temps, c: 0.8, bible: [ozán],
+     q: ["Bible 1923 : ozán = « nuit » (0.77). Les cantiques écrivent « ozan » sans ton."]}
+  - {hw: "okle", pos: nom, fr: "le jour, la clarté du jour (opposé à la nuit)", en: "day, daytime", f: [oklé], d: temps, c: 0.6, bible: [okle, oklé],
+     q: ["Gen 1:5 : la lumière est appelée « okle », les ténèbres « ozán ». « To oklé t'ozan » = de jour et de nuit ?"]}
+  - {hw: "zinvlu", pos: nom, fr: "ténèbres, obscurité", en: "darkness", sk: [zinvlu], d: nature, c: 0.85,
+     q: ["Bible 1923 : zinvlu = « ténèbres » (0.75)."]}
   - {hw: "whenu", pos: nom, fr: "moment ; quand, lorsque", en: "time; when", sk: [whenu], d: temps, c: 0.8}
   - {hw: "azɔn", pos: nom, fr: "travail, œuvre", en: "work", sk: [azon], d: economie, c: 0.7,
      q: ["azɔ̀n (maladie) existe aussi : vérifier qu'aucun vers ne l'emploie."]}
-  - {hw: "nu", pos: nom, fr: "chose", en: "thing", sk: [nu], d: grammaire, c: 0.75}
+  - {hw: "nǔ", pos: nom, fr: "chose", en: "thing", f: [nu], d: grammaire, c: 0.7, bible: [nú, nǔ, onú],
+     q: ["À distinguer de nù (boire) : les cantiques n'écrivent pas le ton."]}
+  - {hw: "nù", pos: verbe, fr: "boire", en: "to drink", f: [nù], d: alimentation, c: 0.75, bible: [nù],
+     q: ["Bible 1923 : nù = « boire » (0.59)."]}
+  - {hw: "osìn", pos: nom, fr: "eau", en: "water", f: [osin], d: eau, c: 0.8, bible: [osìn],
+     q: ["Bible 1923 : osìn = « eau » (0.69). « sin » seul dans les cantiques : eau, ou autre mot ?"]}
   - {hw: "gbɛ", pos: nom, fr: "vie", en: "life", f: [gbè, gbẹ], d: religion, c: 0.55,
      q: ["gbè (vie) / ogbè (voix) / gbé : à démêler."]}
   - {hw: "ogbe", pos: nom, fr: "voix", en: "voice", f: [ogbè], d: communication, c: 0.5}
@@ -204,9 +228,11 @@ entries:
   - {hw: "etɔn", pos: déterminant, fr: "son, sa, ses", en: "his, her, its", sk: [eton], d: grammaire, c: 0.85}
   - {hw: "mi", pos: pronom, d: grammaire, c: 0.7, f: [mi, mì],
      senses: [
-       {fr: "nous", en: "we, us", f: [mi]},
-       {fr: "vous", en: "you (plural)", f: [mì]}],
-     q: ["Sans tons écrits, mí (nous) et mì (vous) se confondent dans les cantiques."]}
+       {fr: "me, moi (complément, 1re pers. du singulier)", en: "me (object)", f: [mi], match: "(?i)na mi$|do mi ji", bible: [mi]},
+       {fr: "nous (mí)", en: "we, us", f: [mi], match: "(?i)^mi (na|ni|n')|mi gbo mi", bible: [mí]},
+       {fr: "vous (mì)", en: "you (plural)", f: [mì], bible: [mì]}],
+     q: ["Le ton distingue trois pronoms : mi (me), mí (nous), mì (vous). Bible 1923 : mi ≈ moi/me (0.45), mí = nous (0.83), mì = vous (0.76).",
+         "Dans les cantiques, sans tons, chaque « mi » est à attribuer au bon pronom."]}
   - {hw: "mitɔn", pos: déterminant, fr: "notre, nos ; votre, vos", en: "our; your (plural)", sk: [miton], d: grammaire, c: 0.75}
   - {hw: "miwlɛ", pos: pronom, fr: "nous / vous (forme forte)", en: "we / you (plural, emphatic)", sk: [miwule, miwle], d: grammaire, c: 0.55}
   - {hw: "yé", pos: pronom, fr: "ils, elles ; eux", en: "they, them", f: [yé], d: grammaire, c: 0.85}

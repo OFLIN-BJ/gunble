@@ -1,0 +1,35 @@
+{
+  "versions": {
+    "gun": "BWL23",
+    "fr": "LSG",
+    "en": "KJV"
+  },
+  "generated_at": "2026-12-01",
+  "generator": "GunbleAligner (scripts/align_bible.py)",
+  "method": "Dice sur la co-occurrence au niveau du verset",
+  "counts": {
+    "gun_verses": 4446,
+    "aligned_fr": 4309,
+    "aligned_en": 4415,
+    "gun_tokens": 127550,
+    "gun_forms": 6218,
+    "forms_aligned": 2759,
+    "hymn_forms_bridged": 1238
+  },
+  "excluded_chapters_fr": [
+    "EXO.7",
+    "EXO.8",
+    "GEN.32",
+    "LEV.5",
+    "LEV.6"
+  ],
+  "excluded_chapters_en": [
+    "GEN.32"
+  ],
+  "verification": {
+    "confirme": 101,
+    "absent_bible": 14,
+    "a_verifier": 29
+  },
+  "rights": "Données dérivées uniquement (aucun texte biblique). Texte source : © Bible Society of Benin and Bible Society of Nigeria, 1923."
+}

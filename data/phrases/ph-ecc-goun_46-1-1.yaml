@@ -46,8 +46,9 @@ domain: "religion"
 register: "religieux"
 
 provenance:
-  origin: "ia_proposition"
-  generator: "claude-opus-5-5"
+  origin: "generateur"
+  generator: "GunbleGenerator"
+  assistant: "Claude Opus 5.5 (assistant pilote)"
   confidence: 0.5
   open_questions:
     - "« mi » initial : nous (mí) ou vous (mì) ? Le français parallèle suggère « nous »."
@@ -62,6 +63,6 @@ tags:
   - "remerciement"
 
 metadata:
-  contributor: "Jules Mahounou"
+  contributor: "Jules TODJINOU"
   created_at: "2026-12-01"
   updated_at: "2026-12-01"

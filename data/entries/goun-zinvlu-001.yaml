@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/ecc-lot-01.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-zinvlu-001
+headword: zinvlu
+headword_ascii: zinvlu
+pos: nom
+senses:
+- id: 1
+  definition_fr: ténèbres, obscurité
+  definition_en: darkness
+  domain: nature
+  examples:
+  - goun: Zinvlu ma sogan siyon hinhon ji
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_155#1.1
+  - goun: Zinvlu ma gan dù dé ji
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_196#1.1
+  - goun: Yé he to zinvlu mẹ lẹ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_260#7.3
+  translations:
+    fr: ténèbres, obscurité
+    en: darkness
+attested_forms:
+- form: zinvlu
+  source: ecc-cantiques
+  count: 23
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_155#1.1
+  - ecc-cantiques:goun_196#1.1
+  - ecc-cantiques:goun_260#7.3
+  - ecc-cantiques:goun_26#2.4
+  - ecc-cantiques:goun_26#2.6
+  - ecc-cantiques:goun_44#1.3
+  - ecc-cantiques:goun_124#5.4
+  - ecc-cantiques:goun_155#1.2
+  - ecc-cantiques:goun_195#3.1
+  - ecc-cantiques:goun_195#3.2
+  confidence: 0.85
+  open_questions:
+  - 'Bible 1923 : zinvlu = « ténèbres » (0.75).'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: zinvlu
+    verses: 10
+    candidates_fr:
+    - ténèbres (0.75, 6)
+    - lumière (0.40, 3)
+    - obscurité (0.31, 2)
+    candidates_en:
+    - darkness (0.95, 9)
+    - thick (0.27, 2)
+    - deep (0.25, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- ecc-lot-01
+- cantique

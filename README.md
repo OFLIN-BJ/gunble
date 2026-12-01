@@ -77,3 +77,20 @@ python scripts/validate_entries.py
 Avant de contribuer, il est fortement recommandé de lire la documentation :
 - [Phonologie et Tons](data/phonology/phonologie-goun.md)
 - [Grammaire GOUN](data/grammar/grammaire-goun.md)
+
+## 👤 Auteur
+
+Projet initié et mené par **Jules TODJINOU** — julestodjinou1@gmail.com
+
+**Assistant pilote :** Claude Opus (Anthropic).
+
+### Outils Gunble
+
+| Outil | Script | Rôle |
+|---|---|---|
+| **GunbleTokenizer** | `scripts/extract_ecc_corpus.py` | Extrait des cantiques un corpus attesté (vers, formes, fréquences, concordance) |
+| **GunbleAligner** | `scripts/align_bible.py` | Aligne la Bible gun avec le français et l'anglais, et vérifie les propositions |
+| **GunbleGenerator** | `scripts/build_proposed_entries.py` | Génère les entrées `proposed` à partir des lots d'hypothèses et des preuves |
+
+Chaque entrée proposée indique l'outil qui l'a produite (`provenance.generator`) et l'assistant
+qui a aidé à la rédiger (`provenance.assistant`).

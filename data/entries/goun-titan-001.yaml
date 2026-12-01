@@ -15,7 +15,7 @@ senses:
     definition_en: "One; first; unit."
     domain: "nombres"
     register: "neutre"
-    exemples:
+    examples:
       - goun: "Titan jẹ aotọ"
         fr: "Du premier au dixième"
         en: "For the first to the tenth"
@@ -24,7 +24,7 @@ senses:
       en: "first; one"
 
 metadata:
-  contributor: "Jules Mahounou"
+  contributor: "Jules TODJINOU"
   source: "errain — Porto-Novo 2026"
   created_at: "2026-08-14"
   updated_at: "2026-08-14"

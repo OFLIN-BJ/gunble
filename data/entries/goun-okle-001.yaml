@@ -1,0 +1,70 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/ecc-lot-01.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-okle-001
+headword: okle
+headword_ascii: okle
+pos: nom
+senses:
+- id: 1
+  definition_fr: le jour, la clarté du jour (opposé à la nuit)
+  definition_en: day, daytime
+  domain: temps
+  examples:
+  - goun: Yiseno wàzon whenu Oklé to te
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_210#13.1
+  - goun: Jiyẹwhe m'ton t'oklé
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_127#1.3
+  - goun: Owhé ma na hù we to oklé
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_202#2.3
+  translations:
+    fr: le jour, la clarté du jour
+    en: day, daytime
+attested_forms:
+- form: oklé
+  source: ecc-cantiques
+  count: 7
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_210#13.1
+  - ecc-cantiques:goun_127#1.3
+  - ecc-cantiques:goun_202#2.3
+  - ecc-cantiques:goun_318#1.2
+  - ecc-cantiques:goun_361#3.1
+  - ecc-cantiques:goun_382#2.5
+  - ecc-cantiques:goun_423#1.3
+  confidence: 0.6
+  open_questions:
+  - 'Gen 1:5 : la lumière est appelée « okle », les ténèbres « ozán ». « To oklé t''ozan » = de jour et de nuit ?'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: okle
+    verses: 19
+    candidates_fr:
+    - nuit (0.38, 14)
+    - nuits (0.35, 4)
+    - nuée (0.25, 7)
+    candidates_en:
+    - night (0.41, 14)
+    - nights (0.35, 4)
+    - cloud (0.25, 7)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- ecc-lot-01
+- cantique

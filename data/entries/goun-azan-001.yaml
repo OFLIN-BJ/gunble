@@ -1,14 +1,14 @@
 # PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
-# Lot : data/proposals/ecc-lot-01.yaml  |  Générateur : claude-opus-5-5
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/ecc-lot-01.yaml  |  Outil : GunbleGenerator
 # Si vous corrigez cette entrée, passez `status` à draft ou review.
 
 id: goun-azan-001
-headword: azan
+headword: azán
 headword_ascii: azan
 pos: nom
 senses:
 - id: 1
-  definition_fr: jour
+  definition_fr: 'jour (unité de temps qu''on compte : azán dopo = premier jour)'
   definition_en: day
   domain: temps
   examples:
@@ -35,8 +35,9 @@ attested_forms:
   source: ecc-cantiques
   count: 1
 provenance:
-  origin: ia_proposition
-  generator: claude-opus-5-5
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
   corpus_refs:
   - ecc-cantiques:goun_256#4.4
   - ecc-cantiques:goun_265#11.2
@@ -48,11 +49,26 @@ provenance:
   - ecc-cantiques:goun_251#1.3
   - ecc-cantiques:goun_251#3.6
   - ecc-cantiques:goun_257#1.4
-  confidence: 0.8
+  confidence: 0.85
   open_questions:
+  - Distinct de ozán (nuit) et de okle (le jour, opposé à la nuit) ?
   - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: azán
+    verses: 284
+    candidates_fr:
+    - jour (0.64, 154)
+    - jours (0.57, 116)
+    - pendant (0.26, 48)
+    candidates_en:
+    - day (0.65, 169)
+    - days (0.62, 133)
+    - on (0.31, 84)
 metadata:
-  contributor: Claude (IA) — ecc-lot-01
+  contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/
   created_at: '2026-12-01'
   updated_at: '2026-12-01'

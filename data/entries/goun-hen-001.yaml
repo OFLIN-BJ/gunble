@@ -1,5 +1,5 @@
 # PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
-# Lot : data/proposals/ecc-lot-01.yaml  |  Générateur : claude-opus-5-5
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/ecc-lot-01.yaml  |  Outil : GunbleGenerator
 # Si vous corrigez cette entrée, passez `status` à draft ou review.
 
 id: goun-hen-001
@@ -32,8 +32,9 @@ attested_forms:
   source: ecc-cantiques
   count: 2
 provenance:
-  origin: ia_proposition
-  generator: claude-opus-5-5
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
   corpus_refs:
   - ecc-cantiques:goun_52#3.1
   - ecc-cantiques:goun_89#2.2
@@ -48,8 +49,22 @@ provenance:
   confidence: 0.6
   open_questions:
   - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: hẹn
+    verses: 557
+    candidates_fr:
+    - et (0.24, 428)
+    - l (0.22, 284)
+    - je (0.22, 120)
+    candidates_en:
+    - brought (0.36, 127)
+    - bring (0.34, 126)
+    - to (0.25, 220)
 metadata:
-  contributor: Claude (IA) — ecc-lot-01
+  contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/
   created_at: '2026-12-01'
   updated_at: '2026-12-01'

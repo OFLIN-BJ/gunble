@@ -1,5 +1,5 @@
 # PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
-# Lot : data/proposals/ecc-lot-01.yaml  |  Générateur : claude-opus-5-5
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/ecc-lot-01.yaml  |  Outil : GunbleGenerator
 # Si vous corrigez cette entrée, passez `status` à draft ou review.
 
 id: goun-angeli-001
@@ -34,8 +34,9 @@ attested_forms:
   source: ecc-cantiques
   count: 6
 provenance:
-  origin: ia_proposition
-  generator: claude-opus-5-5
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
   corpus_refs:
   - ecc-cantiques:goun_1#1.3
   - ecc-cantiques:goun_5#2.5
@@ -50,8 +51,22 @@ provenance:
   confidence: 0.95
   open_questions:
   - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: angẹli
+    verses: 28
+    candidates_fr:
+    - ange (0.86, 24)
+    - ânesse (0.26, 5)
+    - chemin (0.21, 6)
+    candidates_en:
+    - angel (0.87, 24)
+    - angels (0.20, 3)
+    - ass (0.18, 5)
 metadata:
-  contributor: Claude (IA) — ecc-lot-01
+  contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/
   created_at: '2026-12-01'
   updated_at: '2026-12-01'
