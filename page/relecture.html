@@ -1,0 +1,666 @@
+<title>Relecture Gunble</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Noto+Sans:wght@400;500;600&family=Noto+Serif:wght@500;600&display=swap">
+<style>
+/* Mise en page : une fiche à la fois, au centre, comme une carte de lexique posée sur la table ;
+   barre d'action fixe sous la fiche. Indigo des pagnes teints, ocre du raphia. */
+:root {
+  --bg: #f2f3f8;
+  --surface: #ffffff;
+  --sunk: #e9ebf3;
+  --ink: #1a2040;
+  --muted: #5a6182;
+  --line: #d9dceb;
+  --accent: #2b3c9b;
+  --accent-ink: #ffffff;
+  --accent-soft: #e3e7fb;
+  --raffia: #b5842a;
+  --raffia-soft: #f6ecd7;
+  --ok: #1d7a4b;
+  --ok-soft: #dff3e8;
+  --bad: #b3261e;
+  --bad-soft: #fbe3e1;
+  --font-display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Noto Sans", "Segoe UI", system-ui, sans-serif;
+  --font-gun: "Noto Serif", "Georgia", "Times New Roman", serif;
+  --radius: 14px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f1220; --surface: #171b2d; --sunk: #1f2439; --ink: #e9ebf5; --muted: #9ca2c0; --line: #2b3150;
+    --accent: #95a6ff; --accent-ink: #0c1030; --accent-soft: #232c5c; --raffia: #e2b85c; --raffia-soft: #3a2f17;
+    --ok: #63d39b; --ok-soft: #173826; --bad: #ff8f86; --bad-soft: #43201d; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0f1220; --surface: #171b2d; --sunk: #1f2439; --ink: #e9ebf5; --muted: #9ca2c0; --line: #2b3150;
+  --accent: #95a6ff; --accent-ink: #0c1030; --accent-soft: #232c5c; --raffia: #e2b85c; --raffia-soft: #3a2f17;
+  --ok: #63d39b; --ok-soft: #173826; --bad: #ff8f86; --bad-soft: #43201d; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 15px; line-height: 1.55;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 0 96px;
+}
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+.wrap { max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; gap: 18px; }
+header.top {
+  position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg);
+  padding-block: 14px 10px; display: flex; flex-direction: column; gap: 10px; border-bottom: 1px solid var(--line);
+}
+.brand { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.brand h1 { font-family: var(--font-display); font-weight: 700; font-size: 1.35rem; margin: 0; letter-spacing: -0.01em; }
+.brand h1 span { color: var(--raffia); }
+.store-state { font-size: 0.8rem; color: var(--muted); }
+.store-state b { color: var(--ink); font-weight: 600; }
+nav.tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+nav.tabs button {
+  font: 600 0.9rem var(--font-display); border: 1px solid var(--line); background: var(--surface); color: var(--muted);
+  padding: 7px 14px; border-radius: 999px; cursor: pointer;
+}
+nav.tabs button[aria-selected="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+nav.tabs button .n { font-family: var(--font-body); font-weight: 500; opacity: 0.8; margin-left: 4px; font-variant-numeric: tabular-nums; }
+button:focus-visible, select:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px solid var(--raffia); outline-offset: 2px; }
+
+.filters { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; font-size: 0.85rem; color: var(--muted); }
+.filters select { font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 4px 8px; }
+.filters label { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; }
+.progress { height: 6px; background: var(--sunk); border-radius: 999px; overflow: hidden; }
+.progress i { display: block; height: 100%; background: var(--raffia); width: 0; transition: width .3s; }
+.progress-label { font-size: 0.8rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px clamp(16px, 4vw, 30px); display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+.card-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; flex-wrap: wrap; }
+.hw { font-family: var(--font-gun); font-weight: 600; font-size: clamp(2.2rem, 7vw, 3.2rem); line-height: 1.1; margin: 0; overflow-wrap: anywhere; }
+.chips { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+.chip { font-size: 0.75rem; padding: 3px 9px; border-radius: 999px; background: var(--sunk); color: var(--muted); white-space: nowrap; }
+.chip.lot { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+.chip.reviewed { background: var(--ok-soft); color: var(--ok); font-weight: 600; }
+.meter { display: inline-flex; gap: 3px; align-items: center; font-size: 0.75rem; color: var(--muted); }
+.meter i { width: 12px; height: 6px; border-radius: 2px; background: var(--sunk); }
+.meter i.on { background: var(--raffia); }
+.sense { display: flex; flex-direction: column; gap: 8px; padding-top: 12px; border-top: 1px solid var(--line); }
+.sense:first-of-type { border-top: 0; padding-top: 0; }
+.def { font-size: 1.15rem; font-weight: 500; margin: 0; }
+.def small { color: var(--muted); font-weight: 400; font-size: 0.9rem; }
+.ex { margin: 0; padding: 10px 14px; background: var(--sunk); border-radius: 10px; display: flex; flex-direction: column; gap: 2px; }
+.ex .g { font-family: var(--font-gun); font-size: 1.05rem; overflow-wrap: anywhere; }
+.ex .t { color: var(--muted); font-size: 0.88rem; }
+.ex .r { color: var(--muted); font-size: 0.72rem; letter-spacing: 0.03em; text-transform: uppercase; }
+.proof { font-size: 0.85rem; color: var(--muted); }
+.proof b { color: var(--ink); font-weight: 600; }
+.questions { margin: 0; padding: 12px 14px 12px 32px; background: var(--raffia-soft); border-radius: 10px; font-size: 0.88rem; display: flex; flex-direction: column; gap: 4px; }
+.questions-title { font-weight: 600; font-size: 0.75rem; letter-spacing: 0.05em; text-transform: uppercase; color: var(--raffia); }
+
+.actions { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.btn { font: 600 0.95rem var(--font-display); border-radius: 12px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); padding: 12px 10px; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.btn kbd { font: 500 0.7rem var(--font-body); color: var(--muted); }
+.btn.ok { background: var(--ok-soft); color: var(--ok); border-color: transparent; }
+.btn.bad { background: var(--bad-soft); color: var(--bad); border-color: transparent; }
+.btn.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.btn:disabled { opacity: 0.5; cursor: default; }
+@media (max-width: 520px) { .actions { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+form.panel { display: flex; flex-direction: column; gap: 12px; padding: 16px; border: 1px dashed var(--line); border-radius: 12px; }
+form.panel label { display: flex; flex-direction: column; gap: 4px; font-size: 0.85rem; color: var(--muted); }
+form.panel input, form.panel textarea { font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 9px 11px; width: 100%; }
+form.panel input.gun, form.panel textarea.gun { font-family: var(--font-gun); font-size: 1.1rem; }
+.keys { display: flex; flex-wrap: wrap; gap: 4px; }
+.keys button { font-family: var(--font-gun); font-size: 1rem; min-width: 36px; padding: 4px 8px; border-radius: 8px; border: 1px solid var(--line); background: var(--sunk); color: var(--ink); cursor: pointer; }
+.row { display: flex; gap: 8px; flex-wrap: wrap; }
+
+.ask { font-family: var(--font-display); font-weight: 600; font-size: 1rem; color: var(--muted); margin: 0; }
+.ask-word { font-family: var(--font-display); font-weight: 700; font-size: clamp(2rem, 6vw, 2.8rem); margin: 0; line-height: 1.1; }
+.ask-en { color: var(--muted); }
+
+.empty { text-align: center; color: var(--muted); padding: 40px 10px; }
+.list { display: flex; flex-direction: column; gap: 8px; }
+.item { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 12px; align-items: center; padding: 10px 14px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
+.item .w { font-family: var(--font-gun); font-weight: 600; }
+.item .d { font-size: 0.85rem; color: var(--muted); grid-column: 1; overflow-wrap: anywhere; }
+.verdict { font-size: 0.75rem; font-weight: 600; padding: 2px 8px; border-radius: 999px; }
+.verdict.juste { background: var(--ok-soft); color: var(--ok); }
+.verdict.faux { background: var(--bad-soft); color: var(--bad); }
+.verdict.corrige, .verdict.propose { background: var(--accent-soft); color: var(--accent); }
+.verdict.sais_pas { background: var(--sunk); color: var(--muted); }
+.linkbtn { background: none; border: 0; color: var(--accent); cursor: pointer; font: inherit; font-size: 0.85rem; padding: 0; }
+h2.section { font-family: var(--font-display); font-size: 1.05rem; margin: 6px 0 0; }
+.note { font-size: 0.85rem; color: var(--muted); }
+textarea.export { width: 100%; min-height: 160px; font: 0.8rem ui-monospace, Consolas, monospace; color: var(--ink); background: var(--sunk); border: 1px solid var(--line); border-radius: 10px; padding: 10px; }
+.toast { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(18px + env(safe-area-inset-bottom, 0px)); background: var(--ink); color: var(--bg); padding: 10px 16px; border-radius: 999px; font-size: 0.9rem; display: flex; gap: 12px; align-items: center; z-index: 20; max-width: calc(100% - 32px); }
+.toast button { background: none; border: 0; color: var(--raffia); font: 600 0.9rem var(--font-body); cursor: pointer; }
+@media (prefers-reduced-motion: reduce) { .progress i { transition: none; } }
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <div class="brand">
+      <h1>Gunble <span>·</span> relecture</h1>
+      <div class="store-state" id="store-state">Connexion à la base…</div>
+    </div>
+    <nav class="tabs" role="tablist">
+      <button role="tab" id="tab-verify" aria-selected="true" data-mode="verify">Vérifier <span class="n" id="n-verify"></span></button>
+      <button role="tab" id="tab-collect" aria-selected="false" data-mode="collect">Collecter <span class="n" id="n-collect"></span></button>
+      <button role="tab" id="tab-mine" aria-selected="false" data-mode="mine">Mes réponses <span class="n" id="n-mine"></span></button>
+    </nav>
+  </header>
+
+  <section id="view-verify">
+    <div class="filters">
+      <label>Lot
+        <select id="f-lot"><option value="">tous</option></select>
+      </label>
+      <label>Domaine
+        <select id="f-dom"><option value="">tous</option></select>
+      </label>
+      <label><input type="checkbox" id="f-names"> noms propres</label>
+      <label><input type="checkbox" id="f-unsure"> les moins sûres d'abord</label>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:4px;margin-block:10px 12px">
+      <div class="progress"><i id="bar-verify"></i></div>
+      <div class="progress-label" id="lbl-verify"></div>
+    </div>
+    <div id="verify-card"></div>
+  </section>
+
+  <section id="view-collect" hidden>
+    <div style="display:flex;flex-direction:column;gap:4px;margin-block:4px 12px">
+      <div class="progress"><i id="bar-collect"></i></div>
+      <div class="progress-label" id="lbl-collect"></div>
+    </div>
+    <div id="collect-card"></div>
+  </section>
+
+  <section id="view-mine" hidden>
+    <div id="mine"></div>
+  </section>
+</div>
+<div class="toast" id="toast" hidden><span id="toast-msg"></span><button id="toast-undo" type="button">Annuler</button></div>
+
+<script>
+"use strict";
+// ---------------------------------------------------------------------------------------------
+// Données et état
+// ---------------------------------------------------------------------------------------------
+const LOTS = {
+  "ecc-lot-01": "Cantiques", "bible-lot-02": "Bible · lot 2", "bible-lot-03": "Bible · lot 3",
+  "vie-courante-lot-04": "Vie courante", "locuteur-01": "Contributions", "saisie manuelle": "Saisie manuelle"
+};
+const POS = { nom: "nom", nom_propre: "nom propre", verbe: "verbe", adjectif: "adjectif", adverbe: "adverbe",
+  pronom: "pronom", conjonction: "conjonction", "préposition": "préposition", postposition: "postposition",
+  interjection: "interjection", "numéral": "nombre", "déterminant": "déterminant", particule: "particule", locution: "locution" };
+const VERDICTS = { juste: "Juste", faux: "Faux", corrige: "Corrigé", sais_pas: "Je ne sais pas", propose: "Proposé" };
+const GUN_KEYS = ["ɛ", "ɔ", "ɖ", "ẹ", "ọ", "ŋ", "́", "̀", "̂", "̃"];
+const GUN_KEY_LABEL = { "́": "◌́", "̀": "◌̀", "̂": "◌̂", "̃": "◌̃" };
+
+const state = {
+  data: { entries: [], collect: [] },
+  answers: new Map(),     // id d'entrée -> réponse
+  collected: new Map(),   // clé du mot -> réponse
+  mode: "verify",
+  filters: { lot: "", dom: "", names: false, unsure: false },
+  verifyId: null, collectKey: null, panel: null, history: [],
+};
+const store = { kind: "local", db: null, uid: null, touched: false };
+const LOCAL_KEY = "gunble-relecture-v1";
+
+const $ = (id) => document.getElementById(id);
+function el(tag, props = {}, ...children) {
+  const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(props)) {
+    if (k === "class") n.className = v;
+    else if (k === "text") n.textContent = v;
+    else if (k.startsWith("on")) n.addEventListener(k.slice(2), v);
+    else if (v !== undefined && v !== null && v !== false) n.setAttribute(k, v === true ? "" : v);
+  }
+  for (const c of children.flat()) if (c !== null && c !== undefined && c !== false) n.append(c);
+  return n;
+}
+const slug = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "mot";
+const nowIso = () => new Date().toISOString();
+
+// ---------------------------------------------------------------------------------------------
+// Stockage : base partagée (db) si disponible, sinon ce navigateur
+// ---------------------------------------------------------------------------------------------
+function loadLocal() {
+  try {
+    const raw = localStorage.getItem(LOCAL_KEY);
+    if (!raw) return;
+    const saved = JSON.parse(raw);
+    for (const a of saved.answers || []) state.answers.set(a.entree, a);
+    for (const c of saved.collected || []) state.collected.set(c.cle, c);
+  } catch (e) { /* stockage indisponible : on continue sans */ }
+}
+function saveLocal() {
+  try {
+    localStorage.setItem(LOCAL_KEY, JSON.stringify({ answers: [...state.answers.values()], collected: [...state.collected.values()] }));
+  } catch (e) { /* ignore */ }
+}
+function setStoreState(text, strong) {
+  const s = $("store-state");
+  s.textContent = "";
+  if (strong) s.append(el("b", { text: strong }), " ");
+  s.append(text);
+}
+
+async function initStore() {
+  if (!window.claude || typeof window.claude.use !== "function") {
+    setStoreState("tes réponses restent dans ce navigateur (copie-les depuis « Mes réponses »).", "Mode local :");
+    return;
+  }
+  try {
+    const [db, user] = await Promise.all([window.claude.use("db"), window.claude.use("user")]);
+    const uid = user ? await user.id() : null;
+    if (!db || !uid) {
+      setStoreState("connecte-toi à claude.ai pour enregistrer dans la base partagée. En attendant, tout reste dans ce navigateur.", "Mode local :");
+      return;
+    }
+    const canWrite = await user.can("data.write");
+    if (canWrite === false) {
+      setStoreState("tu peux consulter, mais pas enregistrer dans la base partagée. Tes réponses restent dans ce navigateur.", "Lecture seule :");
+      return;
+    }
+    store.kind = "db"; store.db = db; store.uid = uid;
+    setStoreState("tes réponses sont enregistrées dans la base Gunble.", "Connecté :");
+    subscribe();
+  } catch (e) {
+    setStoreState("la base n'a pas répondu ; tes réponses restent dans ce navigateur.", "Mode local :");
+  }
+}
+
+function subscribe() {
+  const base = `avis/${store.uid}`;
+  let pending = 2;
+  const timer = setTimeout(() => { if (pending > 0) setStoreState("la base tarde à répondre ; les réponses affichées peuvent être incomplètes.", "Patience :"); }, 10000);
+  const done = (snap) => { if (!snap.metadata.fromCache && pending > 0 && --pending === 0) clearTimeout(timer); };
+  const fail = (e) => { clearTimeout(timer); setStoreState(`la base est indisponible (${e.code}).`, "Attention :"); };
+  store.db.collection(`${base}/reponses`).onSnapshot((snap) => {
+    state.answers.clear();
+    for (const d of snap.docs) { const v = d.data(); if (v && v.entree) state.answers.set(v.entree, v); }
+    done(snap); render(true);
+  }, fail);
+  store.db.collection(`${base}/collecte`).onSnapshot((snap) => {
+    state.collected.clear();
+    for (const d of snap.docs) { const v = d.data(); if (v && v.cle) state.collected.set(v.cle, v); }
+    done(snap); render(true);
+  }, fail);
+}
+
+async function touchProfile() {
+  if (store.kind !== "db" || store.touched) return;
+  store.touched = true;
+  try { await store.db.doc(`avis/${store.uid}`).set({ derniere_activite: nowIso(), page: "Relecture Gunble" }); } catch (e) { store.touched = false; }
+}
+
+async function putAnswer(kind, key, record) {
+  const map = kind === "reponses" ? state.answers : state.collected;
+  const prev = map.get(key);
+  map.set(key, record);
+  render();
+  if (store.kind === "db") {
+    try {
+      await store.db.doc(`avis/${store.uid}/${kind}/${docId(key)}`).set(record);
+      touchProfile();
+    } catch (e) {
+      if (e && e.code === "invalid_argument") {
+        store.kind = "local";
+        setStoreState("la base a refusé l'enregistrement ; tes réponses restent dans ce navigateur.", "Mode local :");
+        saveLocal();
+      } else {
+        if (prev) map.set(key, prev); else map.delete(key);
+        render();
+        toast(`Pas enregistré (${e && e.code || "erreur"}). Réessaie dans un instant.`);
+        return false;
+      }
+    }
+  } else saveLocal();
+  return true;
+}
+async function removeAnswer(kind, key) {
+  const map = kind === "reponses" ? state.answers : state.collected;
+  map.delete(key);
+  render();
+  if (store.kind === "db") {
+    try { await store.db.doc(`avis/${store.uid}/${kind}/${docId(key)}`).delete(); }
+    catch (e) { toast(`Suppression impossible (${e && e.code || "erreur"}).`); }
+  } else saveLocal();
+}
+const docId = (key) => key.replace(/[^A-Za-z0-9_\-.~:@+]/g, "_");
+
+// ---------------------------------------------------------------------------------------------
+// File de vérification
+// ---------------------------------------------------------------------------------------------
+function verifyPool() {
+  const f = state.filters;
+  return state.data.entries.filter((e) =>
+    (f.names || e.pos !== "nom_propre") && (!f.lot || e.lot === f.lot) && (!f.dom || e.dom === f.dom));
+}
+function verifyQueue() {
+  const pool = verifyPool().filter((e) => !state.answers.has(e.id));
+  if (state.filters.unsure) pool.sort((a, b) => (a.c ?? 0.5) - (b.c ?? 0.5) || b.freq - a.freq);
+  return pool;
+}
+function currentEntry() {
+  const q = verifyQueue();
+  if (!q.length) return null;
+  const keep = q.find((e) => e.id === state.verifyId);
+  return keep || q[0];
+}
+function skipEntry(e) {
+  const q = verifyQueue();
+  const i = q.findIndex((x) => x.id === e.id);
+  state.history.push(e.id);
+  state.verifyId = q.length > 1 ? q[(i + 1) % q.length].id : null;
+  state.panel = null;
+  render();
+}
+
+async function answer(e, verdict, extra = {}) {
+  const rec = { entree: e.id, mot: e.hw, lot: e.lot, verdict, date: nowIso(), ...extra };
+  const q = verifyQueue();
+  const i = q.findIndex((x) => x.id === e.id);
+  const next = q[i + 1] || q[i - 1] || null;
+  state.history.push(e.id);
+  state.verifyId = next ? next.id : null;
+  state.panel = null;
+  const ok = await putAnswer("reponses", e.id, rec);
+  if (ok) toast(`${e.hw} : ${VERDICTS[verdict].toLowerCase()}`, () => { removeAnswer("reponses", e.id); state.verifyId = e.id; render(); });
+}
+
+// ---------------------------------------------------------------------------------------------
+// Rendu
+// ---------------------------------------------------------------------------------------------
+function meter(c) {
+  if (c === null || c === undefined) return null;
+  const on = Math.round(c * 5);
+  return el("span", { class: "meter", title: `confiance ${Math.round(c * 100)} %` },
+    ...[0, 1, 2, 3, 4].map((i) => el("i", { class: i < on ? "on" : "" })), ` ${Math.round(c * 100)} %`);
+}
+function refLabel(ref) {
+  if (!ref) return "";
+  if (ref.startsWith("ecc-cantiques:")) return "Cantique " + ref.split(":")[1].replace(/^goun_/, "").replace(/#.*/, "");
+  if (ref.startsWith("bible-bwl23:")) return "Bible 1923 · " + ref.split(":")[1].replace(/\./, " ").replace(/\./, ":");
+  return ref;
+}
+function keysFor(input) {
+  return el("div", { class: "keys", "aria-label": "Lettres et tons du gun" },
+    GUN_KEYS.map((k) => el("button", { type: "button", text: GUN_KEY_LABEL[k] || k, title: GUN_KEY_LABEL[k] ? "accent de ton (après la voyelle)" : `insérer ${k}`,
+      onclick: () => { insertAt(input(), k); } })));
+}
+function insertAt(input, text) {
+  if (!input) return;
+  const s = input.selectionStart ?? input.value.length, t = input.selectionEnd ?? input.value.length;
+  input.value = (input.value.slice(0, s) + text + input.value.slice(t)).normalize("NFC");
+  input.focus();
+  const pos = Math.min(input.value.length, s + text.length);
+  try { input.setSelectionRange(pos, pos); } catch (e) { /* ignore */ }
+}
+
+function renderVerify() {
+  const pool = verifyPool();
+  const done = pool.filter((e) => state.answers.has(e.id)).length;
+  $("bar-verify").style.width = pool.length ? `${(100 * done) / pool.length}%` : "0";
+  $("lbl-verify").textContent = `${done} vérifiée${done > 1 ? "s" : ""} sur ${pool.length} dans cette sélection · raccourcis : J juste, F faux, C corriger, → passer`;
+  const box = $("verify-card");
+  box.textContent = "";
+  const e = currentEntry();
+  if (!e) {
+    box.append(el("div", { class: "card empty" }, el("p", { text: "Tout est vérifié dans cette sélection. Change de lot ou de domaine pour continuer." })));
+    return;
+  }
+  state.verifyId = e.id;
+  const card = el("article", { class: "card", "aria-live": "polite" });
+  card.append(el("div", { class: "card-head" },
+    el("div", {}, el("p", { class: "hw", lang: "guw", text: e.hw })),
+    el("div", { class: "chips" },
+      el("span", { class: "chip", text: POS[e.pos] || e.pos }),
+      el("span", { class: "chip lot", text: LOTS[e.lot] || e.lot }),
+      e.status === "review" ? el("span", { class: "chip reviewed", text: "déjà relue" }) : null,
+      meter(e.c))));
+  e.senses.forEach((s, i) => {
+    const sec = el("section", { class: "sense" });
+    sec.append(el("p", { class: "def" }, e.senses.length > 1 ? `${i + 1}. ` : "", s.fr, s.en ? el("small", { text: ` · ${s.en}` }) : null));
+    for (const x of s.ex) {
+      sec.append(el("figure", { class: "ex" },
+        el("span", { class: "g", lang: "guw", text: x.g }),
+        x.fr ? el("span", { class: "t", text: x.fr }) : null,
+        el("span", { class: "r", text: refLabel(x.ref) })));
+    }
+    if (s.proof && s.proof.length) {
+      const m = /^(.*) \(([\d.]+), (\d+)\)$/.exec(s.proof[0]);
+      sec.append(el("p", { class: "proof" }, "Dans la Bible, ce mot accompagne surtout ",
+        el("b", { text: `« ${m ? m[1] : s.proof[0]} »` }), m ? ` (score ${m[2]}, ${m[3]} versets).` : "."));
+    }
+    card.append(sec);
+  });
+  if (e.q.length) {
+    card.append(el("div", {}, el("p", { class: "questions-title", text: "Questions pour toi" }),
+      el("ul", { class: "questions" }, e.q.map((q) => el("li", { text: q })))));
+  }
+  if (state.panel === "corrige" || state.panel === "faux") card.append(correctionForm(e, state.panel));
+  else card.append(el("div", { class: "actions" },
+    el("button", { class: "btn ok", type: "button", onclick: () => answer(e, "juste") }, "✓ Juste", el("kbd", { text: "J" })),
+    el("button", { class: "btn bad", type: "button", onclick: () => { state.panel = "faux"; render(); } }, "✗ Faux", el("kbd", { text: "F" })),
+    el("button", { class: "btn", type: "button", onclick: () => { state.panel = "corrige"; render(); } }, "✎ Corriger", el("kbd", { text: "C" })),
+    el("button", { class: "btn", type: "button", onclick: () => skipEntry(e) }, "Passer", el("kbd", { text: "→" }))));
+  box.append(card);
+}
+
+function correctionForm(e, kind) {
+  const form = el("form", { class: "panel", id: "form-correct" });
+  const def = el("input", { id: "c-def", type: "text", placeholder: kind === "faux" ? "Le bon sens, si tu le connais" : "Le sens juste" });
+  const ex = el("textarea", { id: "c-ex", class: "gun", rows: "2", placeholder: "Une phrase en gun qui emploie ce mot (facultatif)" });
+  const note = el("input", { id: "c-note", type: "text", placeholder: "Ton, autre forme, nuance… (facultatif)" });
+  if (kind === "corrige") def.value = e.senses.map((s) => s.fr).join(" ; ");
+  form.append(
+    el("p", { class: "ask", text: kind === "faux" ? `« ${e.hw} » ne veut pas dire ça. Que veut-il dire ?` : `Corriger « ${e.hw} »` }),
+    el("label", { for: "c-def" }, "Sens", def),
+    el("label", { for: "c-ex" }, "Exemple", ex, keysFor(() => ex)),
+    el("label", { for: "c-note" }, "Remarque", note),
+    el("div", { class: "row" },
+      el("button", { class: "btn primary", type: "submit" }, "Enregistrer"),
+      el("button", { class: "btn", type: "button", onclick: () => { state.panel = null; render(); } }, "Annuler")));
+  form.addEventListener("submit", (ev) => {
+    ev.preventDefault();
+    const extra = {};
+    if (def.value.trim()) extra.sens = def.value.trim();
+    if (ex.value.trim()) extra.exemple = ex.value.trim().normalize("NFC");
+    if (note.value.trim()) extra.note = note.value.trim();
+    answer(e, kind, extra);
+  });
+  setTimeout(() => def.focus(), 0);
+  return form;
+}
+
+function collectQueue() { return state.data.collect.filter((w) => !state.collected.has(slug(w.fr))); }
+function renderCollect() {
+  const all = state.data.collect;
+  const done = all.length - collectQueue().length;
+  $("bar-collect").style.width = all.length ? `${(100 * done) / all.length}%` : "0";
+  $("lbl-collect").textContent = `${done} mot${done > 1 ? "s" : ""} sur ${all.length} · ces mots n'ont pas d'équivalent fiable dans les cantiques ni dans la Bible de 1923`;
+  const box = $("collect-card");
+  box.textContent = "";
+  const q = collectQueue();
+  const w = q.find((x) => slug(x.fr) === state.collectKey) || q[0];
+  if (!w) { box.append(el("div", { class: "card empty" }, el("p", { text: "Tous les mots de la liste ont une réponse. Merci !" }))); return; }
+  state.collectKey = slug(w.fr);
+  const gun = el("input", { id: "k-gun", class: "gun", type: "text", placeholder: "Le mot en gun", autocomplete: "off" });
+  const ex = el("textarea", { id: "k-ex", class: "gun", rows: "2", placeholder: "Une phrase qui l'emploie (facultatif)" });
+  const note = el("input", { id: "k-note", type: "text", placeholder: "Variante, région, ton… (facultatif)" });
+  let focused = gun;
+  gun.addEventListener("focus", () => { focused = gun; });
+  ex.addEventListener("focus", () => { focused = ex; });
+  const form = el("form", { class: "panel", id: "form-collect" },
+    el("label", { for: "k-gun" }, "En gun", gun),
+    keysFor(() => focused),
+    el("label", { for: "k-ex" }, "Exemple", ex),
+    el("label", { for: "k-note" }, "Remarque", note),
+    el("div", { class: "actions" },
+      el("button", { class: "btn primary", type: "submit" }, "Enregistrer"),
+      el("button", { class: "btn", type: "button", onclick: () => collect(w, "sais_pas", {}) }, "Je ne sais pas"),
+      el("button", { class: "btn", type: "button", onclick: () => { const i = q.indexOf(w); state.collectKey = q.length > 1 ? slug(q[(i + 1) % q.length].fr) : null; render(); } }, "Passer")));
+  form.addEventListener("submit", (ev) => {
+    ev.preventDefault();
+    if (!gun.value.trim()) { gun.focus(); return; }
+    const extra = { gun: gun.value.trim().normalize("NFC") };
+    if (ex.value.trim()) extra.exemple = ex.value.trim().normalize("NFC");
+    if (note.value.trim()) extra.note = note.value.trim();
+    collect(w, "propose", extra);
+  });
+  box.append(el("article", { class: "card" },
+    el("p", { class: "ask", text: "Comment dit-on en gun…" }),
+    el("div", { class: "card-head" },
+      el("div", {}, el("p", { class: "ask-word", text: w.fr }), el("span", { class: "ask-en", text: w.en ? `(en anglais : ${w.en})` : "" })),
+      el("div", { class: "chips" }, el("span", { class: "chip", text: POS[w.pos] || w.pos }), el("span", { class: "chip lot", text: w.dom.replace(/_/g, " ") }))),
+    el("p", { class: "note", text: `Pourquoi on te le demande : ${w.why}.` }),
+    form));
+}
+async function collect(w, verdict, extra) {
+  const key = slug(w.fr);
+  const q = collectQueue();
+  const i = q.indexOf(w);
+  const next = q[i + 1] || q[i - 1] || null;
+  state.collectKey = next ? slug(next.fr) : null;
+  const ok = await putAnswer("collecte", key, { cle: key, fr: w.fr, en: w.en, domaine: w.dom, verdict, date: nowIso(), ...extra });
+  if (ok) toast(verdict === "propose" ? `« ${w.fr} » = ${extra.gun}` : `« ${w.fr} » : passé`, () => { removeAnswer("collecte", key); state.collectKey = key; render(); });
+}
+
+function yamlExport() {
+  const line = (o) => "  - {" + Object.entries(o).map(([k, v]) => `${k}: ${JSON.stringify(v)}`).join(", ") + "}";
+  const ans = [...state.answers.values()].sort((a, b) => (a.date < b.date ? -1 : 1));
+  const col = [...state.collected.values()].sort((a, b) => (a.date < b.date ? -1 : 1));
+  return [
+    `# Réponses de relecture Gunble — exportées le ${new Date().toLocaleString("fr-FR")}`,
+    "# À transmettre pour intégration dans un lot de locuteur (data/proposals/locuteur-NN.yaml).",
+    "reponses:", ...(ans.length ? ans.map(line) : ["  []"]),
+    "collecte:", ...(col.length ? col.map(line) : ["  []"]), ""].join("\n");
+}
+
+function renderMine() {
+  const box = $("mine");
+  box.textContent = "";
+  const ans = [...state.answers.values()].sort((a, b) => (a.date < b.date ? 1 : -1));
+  const col = [...state.collected.values()].sort((a, b) => (a.date < b.date ? 1 : -1));
+  const counts = {};
+  for (const a of ans) counts[a.verdict] = (counts[a.verdict] || 0) + 1;
+  box.append(el("p", { class: "note" },
+    store.kind === "db" ? "Tes réponses sont dans la base Gunble : elles seront intégrées au dictionnaire, avec ton nom comme relecteur."
+      : "Tes réponses sont dans ce navigateur. Copie-les ci-dessous pour les transmettre."));
+  box.append(el("h2", { class: "section", text: `Vérifications (${ans.length})` }),
+    el("p", { class: "note", text: Object.entries(counts).map(([k, v]) => `${VERDICTS[k]} : ${v}`).join(" · ") || "Aucune pour l'instant." }));
+  const list = el("div", { class: "list" });
+  for (const a of ans.slice(0, 200)) {
+    list.append(el("div", { class: "item" },
+      el("span", { class: "w", lang: "guw", text: a.mot }),
+      el("span", { class: `verdict ${a.verdict}`, text: VERDICTS[a.verdict] || a.verdict }),
+      el("span", { class: "d", text: [a.sens, a.exemple, a.note].filter(Boolean).join(" · ") || LOTS[a.lot] || a.lot }),
+      el("button", { class: "linkbtn", type: "button", text: "Annuler", onclick: () => removeAnswer("reponses", a.entree) })));
+  }
+  box.append(list);
+  box.append(el("h2", { class: "section", text: `Mots collectés (${col.length})` }));
+  const list2 = el("div", { class: "list" });
+  for (const c of col) {
+    list2.append(el("div", { class: "item" },
+      el("span", { class: "w", lang: "guw", text: c.gun ? `${c.fr} → ${c.gun}` : c.fr }),
+      el("span", { class: `verdict ${c.verdict}`, text: VERDICTS[c.verdict] || c.verdict }),
+      el("span", { class: "d", text: [c.exemple, c.note].filter(Boolean).join(" · ") || "" }),
+      el("button", { class: "linkbtn", type: "button", text: "Annuler", onclick: () => removeAnswer("collecte", c.cle) })));
+  }
+  box.append(list2);
+  const ta = el("textarea", { class: "export", id: "export", readonly: true, "aria-label": "Export de tes réponses" });
+  ta.value = yamlExport();
+  box.append(el("h2", { class: "section", text: "Exporter" }),
+    el("p", { class: "note", text: "Le même contenu, au format des lots Gunble." }), ta,
+    el("div", { class: "row" },
+      el("button", { class: "btn", type: "button", onclick: async () => {
+        try { await navigator.clipboard.writeText(ta.value); toast("Copié"); } catch (e) { ta.select(); toast("Sélectionné : copie avec Ctrl+C"); }
+      } }, "Copier"),
+      el("button", { class: "btn", type: "button", id: "dl-btn", onclick: download }, "Télécharger")));
+}
+async function download() {
+  try {
+    const dl = window.claude && window.claude.use ? await window.claude.use("downloads") : null;
+    if (!dl) { toast("Téléchargement indisponible ici : utilise « Copier »."); return; }
+    await dl.save({ filename: `gunble-relecture-${new Date().toISOString().slice(0, 10)}.yaml`, data: yamlExport() });
+  } catch (e) { toast(e && e.code === "declined" ? "Téléchargement annulé." : "Téléchargement impossible : utilise « Copier »."); }
+}
+
+function render(fromSnapshot = false) {
+  for (const m of ["verify", "collect", "mine"]) {
+    $(`view-${m}`).hidden = state.mode !== m;
+    $(`tab-${m}`).setAttribute("aria-selected", String(state.mode === m));
+  }
+  $("n-verify").textContent = verifyQueue().length;
+  $("n-collect").textContent = collectQueue().length;
+  $("n-mine").textContent = state.answers.size + state.collected.size;
+  // une mise à jour venue de la base ne doit pas effacer un formulaire en cours de saisie
+  const typing = (sel) => fromSnapshot && document.activeElement && document.activeElement.closest(sel);
+  if (state.mode === "verify") { if (!typing("#form-correct")) renderVerify(); }
+  else if (state.mode === "collect") { if (!typing("#form-collect")) renderCollect(); }
+  else renderMine();
+}
+
+let toastTimer = null, toastUndo = null;
+function toast(msg, undo) {
+  $("toast-msg").textContent = msg;
+  toastUndo = undo || null;
+  $("toast-undo").hidden = !undo;
+  $("toast").hidden = false;
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => { $("toast").hidden = true; }, 5000);
+}
+$("toast-undo").addEventListener("click", () => { if (toastUndo) toastUndo(); $("toast").hidden = true; });
+
+// ---------------------------------------------------------------------------------------------
+// Interactions
+// ---------------------------------------------------------------------------------------------
+document.querySelectorAll("nav.tabs button").forEach((b) => b.addEventListener("click", () => {
+  state.mode = b.dataset.mode; state.panel = null;
+  if (location.hash !== `#${state.mode}`) history.replaceState(null, "", `#${state.mode}`);
+  render();
+}));
+for (const [id, key, prop] of [["f-lot", "lot", "value"], ["f-dom", "dom", "value"], ["f-names", "names", "checked"], ["f-unsure", "unsure", "checked"]]) {
+  $(id).addEventListener("change", (ev) => { state.filters[key] = ev.target[prop]; state.verifyId = null; render(); });
+}
+document.addEventListener("keydown", (ev) => {
+  if (state.mode !== "verify" || state.panel || ev.ctrlKey || ev.metaKey || ev.altKey) return;
+  if (ev.target.closest && ev.target.closest("input, textarea, select")) return;
+  const e = currentEntry();
+  if (!e) return;
+  const k = ev.key.toLowerCase();
+  if (k === "j") { ev.preventDefault(); answer(e, "juste"); }
+  else if (k === "f") { ev.preventDefault(); state.panel = "faux"; render(); }
+  else if (k === "c") { ev.preventDefault(); state.panel = "corrige"; render(); }
+  else if (ev.key === "ArrowRight") { ev.preventDefault(); skipEntry(e); }
+});
+window.addEventListener("hashchange", () => {
+  const m = location.hash.slice(1);
+  if (["verify", "collect", "mine"].includes(m)) { state.mode = m; render(); }
+});
+
+// ---------------------------------------------------------------------------------------------
+// Démarrage
+// ---------------------------------------------------------------------------------------------
+async function start() {
+  const m = location.hash.slice(1);
+  if (["verify", "collect", "mine"].includes(m)) state.mode = m;
+  loadLocal();
+  try {
+    const res = await fetch("data.json");
+    state.data = await res.json();
+  } catch (e) {
+    $("verify-card").append(el("div", { class: "card empty" }, el("p", { text: "Les données du dictionnaire n'ont pas pu être chargées. Recharge la page." })));
+    return;
+  }
+  const lots = [...new Set(state.data.entries.map((e) => e.lot))];
+  for (const l of lots) $("f-lot").append(el("option", { value: l, text: LOTS[l] || l }));
+  const doms = [...new Set(state.data.entries.map((e) => e.dom).filter(Boolean))].sort();
+  for (const d of doms) $("f-dom").append(el("option", { value: d, text: d.replace(/_/g, " ") }));
+  render();
+  initStore();
+}
+start();
+</script>
