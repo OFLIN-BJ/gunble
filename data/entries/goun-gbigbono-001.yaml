@@ -1,0 +1,81 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-gbigbono-001
+headword: gbigbɔnɔ
+headword_ascii: gbigbono
+pos: adjectif
+senses:
+- id: 1
+  definition_fr: spirituel
+  definition_en: spiritual
+  domain: religion
+  examples:
+  - goun: Mi ni do yin agùn gbigbonọ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_89#7.4
+  - goun: bọ yé ome po dù núdùdù gbigbọnọ dopolọ;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CO.10.3
+    fr: qu’ils ont tous mangé le même aliment spirituel,
+    en: And did all eat the same spiritual meat;
+    translation_status: proposed
+  - goun: … po ṣẹnṣẹn, podọ núdidá gbigbọnọ dopodopo nútẹgbè lẹpo tọn; …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.9.15
+  translations:
+    fr: spirituel
+    en: spiritual
+attested_forms:
+- form: gbigbonọ
+  source: ecc-cantiques
+  count: 1
+- form: gbigbọnọ
+  source: bible-bwl23
+  count: 28
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_89#7.4
+  - bible-bwl23:GEN.9.15
+  - bible-bwl23:GEN.9.16
+  - bible-bwl23:ROM.1.11
+  - bible-bwl23:ROM.7.14
+  - bible-bwl23:ROM.12.1
+  - bible-bwl23:ROM.15.27
+  - bible-bwl23:1CO.2.13
+  - bible-bwl23:1CO.2.15
+  - bible-bwl23:1CO.3.1
+  confidence: 0.59
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: gbigbọnọ
+    verses: 24
+    candidates_fr:
+    - spirituels (0.48, 8)
+    - spirituel (0.42, 7)
+    - spirituelle (0.22, 3)
+    candidates_en:
+    - spiritual (0.89, 21)
+    - carnal (0.24, 4)
+    - hymns (0.15, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- cantique
+- bible

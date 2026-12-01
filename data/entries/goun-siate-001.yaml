@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-siate-001
+headword: ṣiatɛ
+headword_ascii: siate
+pos: verbe
+senses:
+- id: 1
+  definition_fr: se révolter
+  definition_en: to rebel
+  domain: culture
+  examples:
+  - goun: … lẹ lọ, na mì ṣiatẹ do ohó ṣie go …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.20.24
+  - goun: … yi gba, ṣigba bo ṣiatẹ do gbèdide OKLUNỌ lọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:DEU.1.26
+  - goun: … ewọ yín he na ṣiatẹ do gbèdide towe go, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOS.1.18
+  translations:
+    fr: se révolter
+    en: to rebel
+attested_forms:
+- form: ṣiatẹ
+  source: bible-bwl23
+  count: 46
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:NUM.20.24
+  - bible-bwl23:NUM.27.14
+  - bible-bwl23:DEU.1.26
+  - bible-bwl23:DEU.1.43
+  - bible-bwl23:DEU.9.23
+  - bible-bwl23:JOS.1.18
+  - bible-bwl23:JOS.22.16
+  - bible-bwl23:JOS.22.18
+  - bible-bwl23:JOS.22.19
+  - bible-bwl23:JOS.22.29
+  confidence: 0.43
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: ṣiatẹ
+    verses: 44
+    candidates_fr:
+    - rebelles (0.21, 10)
+    - révolter (0.18, 4)
+    - révolta (0.16, 4)
+    candidates_en:
+    - rebelled (0.50, 19)
+    - rebel (0.36, 10)
+    - conspired (0.19, 6)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

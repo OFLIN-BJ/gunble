@@ -1,0 +1,79 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-asafi-001
+headword: Asafi
+headword_ascii: asafi
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Asaph (nom propre biblique)
+  definition_en: Asaph
+  domain: noms_propres
+  examples:
+  - goun: 'Hànjitọ lẹ: ovi Asafi tọn lẹ, kantọ̀nsinatọ̀n.'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EZR.2.41
+    fr: 'Chantres: les fils d’Asaph, cent vingt-huit.'
+    en: '¶ The singers: the children of Asaph, an hundred twenty and eight.'
+    translation_status: proposed
+  - goun: 'Hànjitọ lẹ: ovi Asafi tọn lẹ, kantọ̀nkòatọ̀nnukunatọ̀n.'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NEH.7.44
+    fr: 'Chantres: les fils d’Asaph, cent quarante-huit.'
+    en: '¶ The singers: the children of Asaph, an hundred forty and eight.'
+    translation_status: proposed
+  - goun: … po, po Joa visunnu Asafi tọn tòhówókantọ lọ po …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2KI.18.18
+  translations:
+    fr: Asaph
+    en: Asaph
+attested_forms:
+- form: asafi
+  source: bible-bwl23
+  count: 29
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:2KI.18.18
+  - bible-bwl23:2KI.18.37
+  - bible-bwl23:1CH.6.39
+  - bible-bwl23:1CH.9.15
+  - bible-bwl23:1CH.15.17
+  - bible-bwl23:1CH.15.19
+  - bible-bwl23:1CH.16.5
+  - bible-bwl23:1CH.16.7
+  - bible-bwl23:1CH.16.37
+  - bible-bwl23:1CH.25.1
+  confidence: 0.8
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: asafi
+    verses: 25
+    candidates_fr:
+    - asaph (0.83, 25)
+    - héman (0.26, 5)
+    - cymbales (0.25, 5)
+    candidates_en:
+    - asaph (0.76, 25)
+    - cymbals (0.25, 5)
+    - heman (0.25, 5)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-zeluia-001
+headword: Zeluia
+headword_ascii: zeluia
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Tseruja (nom propre biblique)
+  definition_en: Zeruiah
+  domain: noms_propres
+  examples:
+  - goun: … podọ hlan Abisai visunnu Zeluia tọn, nọvisunnu hlan Joabi, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1SA.26.6
+  - goun: Joabi visunnu Zeluia tọn, po mẹmẹsi Davidi …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2SA.2.13
+  - goun: … lẹn hẹ Joabi visunnu Zeluia tọn podọ hẹ Abiatali …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1KI.1.7
+  translations:
+    fr: Tseruja
+    en: Zeruiah
+attested_forms:
+- form: zeluia
+  source: bible-bwl23
+  count: 23
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:1SA.26.6
+  - bible-bwl23:2SA.2.13
+  - bible-bwl23:2SA.2.18
+  - bible-bwl23:2SA.3.39
+  - bible-bwl23:2SA.8.16
+  - bible-bwl23:2SA.14.1
+  - bible-bwl23:2SA.16.9
+  - bible-bwl23:2SA.16.10
+  - bible-bwl23:2SA.18.2
+  - bible-bwl23:2SA.19.21
+  confidence: 0.88
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: zeluia
+    verses: 23
+    candidates_fr:
+    - tseruja (0.96, 23)
+    - abischaï (0.33, 8)
+    - joab (0.22, 16)
+    candidates_en:
+    - zeruiah (0.96, 23)
+    - abishai (0.34, 8)
+    - joab (0.22, 16)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

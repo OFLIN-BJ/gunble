@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-kohati-001
+headword: Kohati
+headword_ascii: kohati
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Kehath (nom propre biblique)
+  definition_en: Kohath
+  domain: noms_propres
+  examples:
+  - goun: VISUNNU Levi tọn lẹ; Gẹlṣọni, Kohati, po Mẹlali po.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.6.1
+    fr: 'Fils de Lévi: Guerschom, Kehath et Merari.'
+    en: The sons of Levi; Gershon, Kohath, and Merari.
+    translation_status: proposed
+  - goun: … lẹ po; Gelsoni, po Kohati po, po Mẹlali po.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.46.11
+  - goun: '… yetọn lẹ: Gelsoni po Kohati po, po Mẹlali po: …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.6.16
+  translations:
+    fr: Kehath
+    en: Kohath
+attested_forms:
+- form: kohati
+  source: bible-bwl23
+  count: 32
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.46.11
+  - bible-bwl23:EXO.6.16
+  - bible-bwl23:EXO.6.18
+  - bible-bwl23:NUM.3.17
+  - bible-bwl23:NUM.3.19
+  - bible-bwl23:NUM.3.27
+  - bible-bwl23:NUM.3.29
+  - bible-bwl23:NUM.4.2
+  - bible-bwl23:NUM.4.4
+  - bible-bwl23:NUM.4.15
+  confidence: 0.9
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: kohati
+    verses: 29
+    candidates_fr:
+    - kehath (1.00, 29)
+    - jitsehar (0.37, 7)
+    - amram (0.29, 6)
+    candidates_en:
+    - kohath (1.00, 29)
+    - izhar (0.32, 6)
+    - amram (0.29, 6)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

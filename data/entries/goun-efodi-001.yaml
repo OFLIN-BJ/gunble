@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-efodi-001
+headword: efɔdi
+headword_ascii: efodi
+pos: nom
+senses:
+- id: 1
+  definition_fr: éphod (vêtement du prêtre)
+  definition_en: ephod
+  domain: religion
+  examples:
+  - goun: … titò lẹ po, na efọdi lọ, podọ na tùnudó …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.25.7
+  - goun: … do nẹ́ bo yí efọdi lọ do e ji, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.8.7
+  - goun: Gideoni sọ basi awu efọdi etọn de, bo yí …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JDG.8.27
+  translations:
+    fr: éphod
+    en: ephod
+attested_forms:
+- form: efọdi
+  source: bible-bwl23
+  count: 40
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:EXO.25.7
+  - bible-bwl23:EXO.28.4
+  - bible-bwl23:EXO.28.6
+  - bible-bwl23:EXO.28.12
+  - bible-bwl23:EXO.28.15
+  - bible-bwl23:EXO.28.25
+  - bible-bwl23:EXO.28.26
+  - bible-bwl23:EXO.28.27
+  - bible-bwl23:EXO.28.28
+  - bible-bwl23:EXO.28.31
+  confidence: 0.82
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: efọdi
+    verses: 31
+    candidates_fr:
+    - éphod (0.87, 31)
+    - pectoral (0.38, 10)
+    - épaulettes (0.31, 6)
+    candidates_en:
+    - ephod (0.85, 31)
+    - breastplate (0.36, 10)
+    - teraphim (0.32, 6)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

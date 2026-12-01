@@ -1,0 +1,79 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-jelemia-001
+headword: Jɛlemia
+headword_ascii: jelemia
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Jérémie (nom propre biblique)
+  definition_en: Jeremiah
+  domain: noms_propres
+  examples:
+  - goun: Selaia, Azalia, Jẹlemia;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NEH.10.2
+    fr: Sédécias, Seraja, Azaria, Jérémie,
+    en: Seraiah, Azariah, Jeremiah,
+    translation_status: proposed
+  - goun: OHÓ hewá Jẹlemia de sọn OKLUNỌ de, dọmọ,
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JER.7.1
+    fr: 'La parole qui fut adressée à Jérémie de la part de l’Éternel, en ces mots:'
+    en: The word that came to Jeremiah from the LORD, saying,
+    translation_status: proposed
+  - goun: 'Jẹlemia sọ doavigbè na Josia: …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2CH.35.25
+  translations:
+    fr: Jérémie
+    en: Jeremiah
+attested_forms:
+- form: jẹlemia
+  source: bible-bwl23
+  count: 127
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:2CH.35.25
+  - bible-bwl23:2CH.36.12
+  - bible-bwl23:2CH.36.22
+  - bible-bwl23:EZR.1.1
+  - bible-bwl23:NEH.10.2
+  - bible-bwl23:NEH.12.1
+  - bible-bwl23:NEH.12.12
+  - bible-bwl23:NEH.12.34
+  - bible-bwl23:JER.1.1
+  - bible-bwl23:JER.1.11
+  confidence: 0.85
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: jẹlemia
+    verses: 116
+    candidates_fr:
+    - jérémie (0.92, 113)
+    - adressée (0.25, 31)
+    - mots (0.19, 22)
+    candidates_en:
+    - jeremiah (0.92, 111)
+    - prophet (0.20, 34)
+    - zedekiah (0.16, 14)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

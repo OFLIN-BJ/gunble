@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-ogaba-001
+headword: ogába
+headword_ascii: ogaba
+pos: nom
+senses:
+- id: 1
+  definition_fr: arc
+  definition_en: bow
+  domain: artisanat
+  examples:
+  - goun: … yí gbéyannu towe lẹ, ogába towe, po ogágọ towe …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.27.3
+  - goun: … awà ṣie lẹ dẹ́ ogába gànvẹ̃ tọn de.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2SA.22.35
+  - goun: Jehu sọ dọ̀n ogába etọn po huhlọn etọn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2KI.9.24
+  translations:
+    fr: arc
+    en: bow
+attested_forms:
+- form: ogába
+  source: bible-bwl23
+  count: 32
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.27.3
+  - bible-bwl23:2SA.22.35
+  - bible-bwl23:2KI.9.24
+  - bible-bwl23:2KI.13.15
+  - bible-bwl23:2KI.13.16
+  - bible-bwl23:1CH.12.2
+  - bible-bwl23:2CH.17.17
+  - bible-bwl23:2CH.18.33
+  - bible-bwl23:2CH.26.14
+  - bible-bwl23:PSA.11.2
+  confidence: 0.61
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: ogába
+    verses: 30
+    candidates_fr:
+    - arc (0.51, 20)
+    - arcs (0.39, 7)
+    - flèches (0.21, 5)
+    candidates_en:
+    - bow (0.38, 24)
+    - bows (0.32, 7)
+    - bent (0.21, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

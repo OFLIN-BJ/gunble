@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-jesse-001
+headword: Jɛsse
+headword_ascii: jesse
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Isaï (nom propre biblique)
+  definition_en: Jesse
+  domain: noms_propres
+  examples:
+  - goun: Boazi ji Obẹdi, Obẹdi ji Jẹsse;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.2.12
+    fr: Boaz engendra Obed. Obed engendra Isaï.
+    en: And Boaz begat Obed, and Obed begat Jesse,
+    translation_status: proposed
+  - goun: … na do we hlan Jẹsse Bẹti-lehẹmìnu dena yen ko …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1SA.16.1
+  - goun: '… ogú de to visunnú Jẹsse tọn mẹ: omẹ dopodopo …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2SA.20.1
+  translations:
+    fr: Isaï
+    en: Jesse
+attested_forms:
+- form: jẹsse
+  source: bible-bwl23
+  count: 31
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:1SA.16.1
+  - bible-bwl23:1SA.16.3
+  - bible-bwl23:1SA.16.5
+  - bible-bwl23:1SA.16.8
+  - bible-bwl23:1SA.16.9
+  - bible-bwl23:1SA.16.10
+  - bible-bwl23:1SA.16.11
+  - bible-bwl23:1SA.16.18
+  - bible-bwl23:1SA.16.19
+  - bible-bwl23:1SA.16.20
+  confidence: 0.77
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: jẹsse
+    verses: 29
+    candidates_fr:
+    - isaï (0.78, 26)
+    - bethléhémite (0.21, 3)
+    - abinadab (0.16, 3)
+    candidates_en:
+    - jesse (0.79, 29)
+    - lehemite (0.18, 3)
+    - abinadab (0.15, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

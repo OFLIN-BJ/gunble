@@ -1,0 +1,81 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-gigono-001
+headword: gigonɔ
+headword_ascii: gigono
+pos: adjectif
+senses:
+- id: 1
+  definition_fr: glorieux
+  definition_en: glorious
+  domain: religion
+  examples:
+  - goun: N'Ahol' gigonọ ni bio whégbé
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_23#2.1
+  - goun: P'angẹli gigono lon ton lẹ po
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_25#1.3
+  - goun: T'Ogan Gigonọ lo nukon,
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_36#1.3
+  translations:
+    fr: glorieux
+    en: glorious
+attested_forms:
+- form: gigono
+  source: ecc-cantiques
+  count: 13
+- form: gigonọ
+  source: ecc-cantiques
+  count: 9
+- form: gigonọ
+  source: bible-bwl23
+  count: 38
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_23#2.1
+  - ecc-cantiques:goun_25#1.3
+  - ecc-cantiques:goun_36#1.3
+  - ecc-cantiques:goun_23#2.5
+  - ecc-cantiques:goun_40#2.5
+  - ecc-cantiques:goun_40#2.6
+  - ecc-cantiques:goun_125#1.1
+  - ecc-cantiques:goun_193#2.1
+  - ecc-cantiques:goun_193#2.2
+  - ecc-cantiques:goun_251#2.4
+  confidence: 0.49
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: gigonọ
+    verses: 38
+    candidates_fr:
+    - glorieux (0.31, 8)
+    - excellent (0.19, 4)
+    - glorieuse (0.13, 3)
+    candidates_en:
+    - glorious (0.66, 27)
+    - excellent (0.14, 5)
+    - ministration (0.09, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- cantique
+- bible

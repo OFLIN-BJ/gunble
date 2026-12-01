@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-betani-001
+headword: Bɛtani
+headword_ascii: betani
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Béthanie (nom propre biblique)
+  definition_en: Bethany
+  domain: noms_propres
+  examples:
+  - goun: Dinvie Bẹtani dòn sẹpọ́ Jelusalẹm yì stade fọtọ̀n;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JHN.11.18
+    fr: Et, comme Béthanie était près de Jérusalem, à quinze stades environ,
+    en: 'Now Bethany was nigh unto Jerusalem, about fifteen furlongs off:'
+    translation_status: proposed
+  - goun: … otò lọ mẹ yì Bẹtani; bo sọ nò finẹ.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:MAT.21.17
+  - goun: … Jelusalẹm, jẹ Berfagi po Bẹtani po dali, to osó …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:MRK.11.1
+  translations:
+    fr: Béthanie
+    en: Bethany
+attested_forms:
+- form: bẹtani
+  source: bible-bwl23
+  count: 11
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:MAT.21.17
+  - bible-bwl23:MAT.26.6
+  - bible-bwl23:MRK.11.1
+  - bible-bwl23:MRK.11.11
+  - bible-bwl23:MRK.11.12
+  - bible-bwl23:MRK.14.3
+  - bible-bwl23:LUK.19.29
+  - bible-bwl23:LUK.24.50
+  - bible-bwl23:JHN.11.1
+  - bible-bwl23:JHN.11.18
+  confidence: 0.85
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: bẹtani
+    verses: 11
+    candidates_fr:
+    - béthanie (0.92, 11)
+    - bethphagé (0.29, 2)
+    - lazare (0.14, 2)
+    candidates_en:
+    - bethany (1.00, 11)
+    - bethphage (0.29, 2)
+    - olives (0.16, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

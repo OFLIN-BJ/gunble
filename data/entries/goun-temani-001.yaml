@@ -1,0 +1,79 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-temani-001
+headword: Temani
+headword_ascii: temani
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Théman (nom propre biblique)
+  definition_en: Teman
+  domain: noms_propres
+  examples:
+  - goun: ahọvitògán Kẹnazi, ahọvitògán Temani, ahọvitògán Mibzali;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.1.53
+    fr: le chef Kenaz, le chef Théman, le chef Mibtsar,
+    en: Duke Kenaz, duke Teman, duke Mibzar,
+    translation_status: proposed
+  - goun: Kenazi ogán daho, Temani ogán daho; Mibzali ogán daho;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.36.42
+    fr: le chef Kenaz, le chef Théman, le chef Mibtsar,
+    en: Duke Kenaz, duke Teman, duke Mibzar,
+    translation_status: proposed
+  - goun: … ma sọ tin to Temani mẹ wẹ? bé yè …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JER.49.7
+  translations:
+    fr: Théman
+    en: Teman
+attested_forms:
+- form: temani
+  source: bible-bwl23
+  count: 12
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.36.11
+  - bible-bwl23:GEN.36.15
+  - bible-bwl23:GEN.36.34
+  - bible-bwl23:GEN.36.42
+  - bible-bwl23:1CH.1.36
+  - bible-bwl23:1CH.1.53
+  - bible-bwl23:JER.49.7
+  - bible-bwl23:JER.49.20
+  - bible-bwl23:EZK.25.13
+  - bible-bwl23:AMO.1.12
+  confidence: 0.76
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: temani
+    verses: 12
+    candidates_fr:
+    - théman (0.76, 11)
+    - kenaz (0.43, 5)
+    - omar (0.40, 3)
+    candidates_en:
+    - teman (0.96, 11)
+    - kenaz (0.43, 5)
+    - omar (0.40, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

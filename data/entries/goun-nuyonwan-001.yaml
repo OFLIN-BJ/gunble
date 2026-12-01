@@ -1,0 +1,79 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-nuyonwan-001
+headword: nuyɔnwán
+headword_ascii: nuyonwan
+pos: nom
+senses:
+- id: 1
+  definition_fr: encens, parfum
+  definition_en: incense
+  domain: religion
+  examples:
+  - goun: ṣivi sikanọ dopo ṣekẹli dopo tọn, gọ́ na nuyọnwán;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.7.14
+    fr: une coupe d’or de dix sicles, pleine de parfum;
+    en: 'One spoon of ten shekels of gold, full of incense:'
+    translation_status: proposed
+  - goun: … lẹ po, yé hẹn nuyọnwan po núsisa po, po …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.37.25
+  - goun: … lepo po, po agbà nuyọnwán tọn lọ po,
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.30.27
+  translations:
+    fr: encens, parfum
+    en: incense
+attested_forms:
+- form: nuyọnwán
+  source: bible-bwl23
+  count: 59
+- form: nuyọnwan
+  source: bible-bwl23
+  count: 25
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:EXO.30.27
+  - bible-bwl23:EXO.30.35
+  - bible-bwl23:EXO.30.37
+  - bible-bwl23:EXO.31.11
+  - bible-bwl23:EXO.35.8
+  - bible-bwl23:EXO.35.28
+  - bible-bwl23:EXO.37.29
+  - bible-bwl23:EXO.40.27
+  - bible-bwl23:NUM.4.16
+  - bible-bwl23:NUM.7.14
+  confidence: 0.59
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: nuyọnwán
+    verses: 55
+    candidates_fr:
+    - parfum (0.48, 27)
+    - parfums (0.40, 22)
+    - odoriférant (0.22, 7)
+    candidates_en:
+    - incense (0.55, 48)
+    - spoon (0.37, 12)
+    - shekels (0.20, 13)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

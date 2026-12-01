@@ -1,0 +1,79 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-leubeni-001
+headword: Lɛubeni
+headword_ascii: leubeni
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Ruben (nom propre biblique)
+  definition_en: Reuben
+  domain: noms_propres
+  examples:
+  - goun: Lẹubeni, Simeoni, Levi, po Juda po;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.1.2
+    fr: Ruben, Siméon, Lévi, Juda,
+    en: Reuben, Simeon, Levi, and Judah,
+    translation_status: proposed
+  - goun: Lẹubeni sọ tọ́nyì to olikún …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.30.14
+  - goun: '… to mì de: sọn Lẹubeni mẹ; Elizuli visunnu Sedeuli …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.1.5
+  translations:
+    fr: Ruben
+    en: Reuben
+attested_forms:
+- form: lẹubeni
+  source: bible-bwl23
+  count: 36
+- form: leubẹni
+  source: bible-bwl23
+  count: 31
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.30.14
+  - bible-bwl23:GEN.35.22
+  - bible-bwl23:GEN.35.23
+  - bible-bwl23:GEN.37.22
+  - bible-bwl23:GEN.37.29
+  - bible-bwl23:GEN.42.22
+  - bible-bwl23:GEN.42.37
+  - bible-bwl23:GEN.46.8
+  - bible-bwl23:GEN.46.9
+  - bible-bwl23:GEN.48.5
+  confidence: 0.67
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: lẹubeni
+    verses: 33
+    candidates_fr:
+    - ruben (0.62, 32)
+    - schedéur (0.26, 5)
+    - élitsur (0.26, 5)
+    candidates_en:
+    - reuben (0.62, 32)
+    - elizur (0.26, 5)
+    - shedeur (0.26, 5)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

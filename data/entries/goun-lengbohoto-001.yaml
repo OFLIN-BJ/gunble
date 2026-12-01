@@ -1,0 +1,81 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-lengbohoto-001
+headword: lɛngbɔhɔtɔ
+headword_ascii: lengbohoto
+pos: nom
+senses:
+- id: 1
+  definition_fr: berger, pasteur
+  definition_en: shepherd
+  domain: animaux
+  examples:
+  - goun: N'sè gbè lẹngbohoto ton
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_277#1.1
+  - goun: Lẹngbohoto dagbé wẹ Klisti
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_25#2.4
+  - goun: Lẹngbohoto dagbe
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_335#3.6
+  translations:
+    fr: berger, pasteur
+    en: shepherd
+attested_forms:
+- form: lẹngbohoto
+  source: ecc-cantiques
+  count: 4
+- form: lẹngbọhọtọ
+  source: bible-bwl23
+  count: 43
+- form: lẹngbọhótọ
+  source: bible-bwl23
+  count: 22
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_277#1.1
+  - ecc-cantiques:goun_25#2.4
+  - ecc-cantiques:goun_335#3.6
+  - ecc-cantiques:goun_277#1.2
+  - bible-bwl23:GEN.29.9
+  - bible-bwl23:EXO.2.17
+  - bible-bwl23:NUM.14.33
+  - bible-bwl23:NUM.27.17
+  - bible-bwl23:1KI.22.17
+  - bible-bwl23:2KI.10.12
+  confidence: 0.57
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: lẹngbọhọtọ
+    verses: 42
+    candidates_fr:
+    - berger (0.45, 15)
+    - bergers (0.31, 11)
+    - pasteur (0.15, 4)
+    candidates_en:
+    - shepherd (0.55, 23)
+    - shepherds (0.27, 10)
+    - pastors (0.16, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- cantique
+- bible

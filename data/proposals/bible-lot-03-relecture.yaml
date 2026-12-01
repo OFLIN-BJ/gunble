@@ -1,0 +1,434 @@
+# Relecture du brouillon bible-lot-03 (appliquée par GunbleHarvester)
+# =====================================================================
+# Auteur : Jules TODJINOU — relecture assistée (Claude Opus, assistant pilote).
+# Clé = mot vedette (ou expression) du brouillon. Valeur : {pos, fr, en, d, c, q, merge} ou "drop".
+
+relecture:
+  # --- déjà écartés au lot 2 (mots grammaticaux composés, alignements douteux) ---------------
+  "nido": "drop"
+  "yèdɔ": "drop"
+  "ba": "drop"
+  "sinai": "drop"
+  "dagbedagbe": "drop"
+  "dewe": "drop"
+  "humɔ": "drop"
+  "mɛhetɔn": "drop"
+  # --- écartés : alignements peu fiables ou variantes d'entrées existantes ----------------------
+  "winyanwinyan": "drop"
+  "sikanɔ": "drop"
+  "oṣinyɔn": "drop"
+  "odi": "drop"
+  "hiɔ": "drop"
+  "okanta": "drop"
+  "haji": "drop"
+  "yìgodo": "drop"
+  "mɛdida": "drop"
+  "anà": "drop"
+  "madaotɔ": "drop"
+  "hallelujah": "drop"
+  "ojɛgbakun": "drop"   # variante de jɛgbakun (couronne, lot 1), que la Bible confirme
+
+  # --- ajouts ---------------------------------------------------------------------------------------
+  "amiyɔn": {pos: nom, fr: "gauche (côté gauche)", en: "left (hand)", d: espace}
+  "gbɔfufu": {pos: nom, fr: "souffle, respiration", en: "breath", d: corps_humain}
+  "wàdevizɔ́n": {pos: verbe, fr: "servir, exercer un ministère (litt. « faire le travail de serviteur »)", en: "to minister", d: religion}
+
+  # --- doublons d'écriture fusionnés -------------------------------------------------------------
+  "jikun": {pos: nom, fr: "pluie", en: "rain", d: meteo, merge: ["ojikun"]}
+  "ojikun": "drop"
+  "hɔ́ntɔn": {pos: nom, fr: "ami", en: "friend", d: vie_quotidienne, merge: ["hɔntɔn"]}
+  "hɔntɔn": "drop"
+  "oplɔnji": {pos: nom, fr: "premier-né", en: "firstborn", d: famille, merge: ["plɔnji"]}
+  "plɔnji": "drop"
+  "omé": {pos: nom, fr: "nudité", en: "nakedness", d: corps_humain, merge: ["omɛ́"]}
+  "omɛ́": "drop"
+  "osɔ́nɔ": {pos: nom, fr: "cavalier", en: "horseman", d: culture, merge: ["osónɔ"]}
+  "osónɔ": "drop"
+  "nuyɔnwán": {pos: nom, fr: "encens, parfum", en: "incense", d: religion, merge: ["nuyɔnwan"]}
+  "nuyɔnwan": "drop"
+  "wekantɔ": {pos: nom, fr: "scribe, secrétaire", en: "scribe", d: communication, merge: ["wékantɔ"]}
+  "wékantɔ": "drop"
+  "lɛngbɔhɔtɔ": {pos: nom, fr: "berger, pasteur", en: "shepherd", d: animaux, merge: ["lɛngbɔhótɔ"]}
+  "lɛngbɔhótɔ": "drop"
+  "sinawetɔ": {pos: numéral, fr: "septième", en: "seventh", d: nombres, merge: ["ṣinawetɔ"]}
+  "ṣinawetɔ": "drop"
+  "kɛlubi": {pos: nom, fr: "chérubin", en: "cherub", d: religion, merge: ["kɛlubimi"]}
+  "kɛlubimi": "drop"
+  "ɛfa": {pos: nom, fr: "épha (mesure de capacité)", en: "ephah", d: nombres, merge: ["efa"]}
+  "efa": "drop"
+
+  # --- nombres et mesures --------------------------------------------------------------------------
+  "ɛnɛtɔ": {pos: numéral, fr: "quatrième", en: "fourth", d: nombres}
+  "atóntɔ": {pos: numéral, fr: "cinquième", en: "fifth", d: nombres}
+  "sidopotɔ": {pos: numéral, fr: "sixième", en: "sixth", d: nombres}
+  "aotɔ": {pos: numéral, fr: "dixième", en: "tenth", d: nombres}
+  "wiawetɔ": {pos: numéral, fr: "douzième", en: "twelfth", d: nombres}
+  "wiɛnɛtɔ": {pos: numéral, fr: "quatorzième", en: "fourteenth", d: nombres}
+  "widopo": {pos: numéral, fr: "onze", en: "eleven", d: nombres}
+  "wiɛnɛ": {pos: numéral, fr: "quatorze", en: "fourteen", d: nombres}
+  "fɔtɔ̀nnukunatɔ̀n": {pos: numéral, fr: "dix-huit (litt. « quinze plus trois »)", en: "eighteen", d: nombres,
+                        q: ["Ne pas confondre fɔtɔ̀n (quinze) et fɔtɔ́n (mille) : le ton fait la différence ?"]}
+  "kandegbàn": {pos: numéral, fr: "soixante-dix (litt. « quarante + trente »)", en: "seventy", d: nombres}
+  "whladopo": {pos: adverbe, fr: "une fois", en: "once", d: nombres, c: 0.95,
+               et: "whla (fois) + dopo (un).",
+               status: review, reviewers: ["Jules TODJINOU"],
+               note: "Sens confirmé par Jules TODJINOU (locuteur) le 2026-12-01 : whla = fois, dopo = un."}
+  "talɛnti": {pos: nom, fr: "talent (poids, monnaie)", en: "talent", d: economie}
+  "bati": {pos: nom, fr: "bath (mesure de capacité)", en: "bath", d: nombres}
+  "kuɛ": {pos: nom, fr: "denier (pièce de monnaie)", en: "penny, denarius", d: economie}
+  "madao": {pos: nom, fr: "dîme", en: "tithe", d: religion}
+  "ogblo": {pos: nom, fr: "largeur", en: "breadth", d: nombres}
+
+  # --- personnes ----------------------------------------------------------------------------------
+  "apɔsteli": {pos: nom, fr: "apôtre", en: "apostle", d: religion}
+  "aovi": {pos: nom, fr: "démon", en: "devil, demon", d: religion}
+  "lɛgba": {pos: nom, fr: "diable", en: "devil", d: religion,
+            q: ["Legba est aussi une divinité vodun : la Bible de 1923 a repris ce nom pour « diable ». À documenter."]}
+  "awhli": {pos: nom, fr: "vierge, jeune fille", en: "virgin", d: famille}
+  "mɛjitɔ": {pos: nom, fr: "parent (père ou mère)", en: "parent", d: famille}
+  "devisunnu": {pos: nom, fr: "serviteur", en: "manservant", d: famille}
+  "yɔnnuyiyi": {pos: nom, fr: "concubine", en: "concubine", d: famille}
+  "yɔpɔsunnu": {pos: nom, fr: "jeune garçon", en: "lad, boy", d: famille}
+  "agɔ̀gbɔnɛn": {pos: nom, fr: "le plus jeune, cadet", en: "youngest", d: famille}
+  "ahɔsi": {pos: nom, fr: "reine", en: "queen", d: culture}
+  "ojɔ": {pos: nom, fr: "eunuque", en: "eunuch", d: culture}
+  "ogàntɔ": {pos: nom, fr: "prisonnier", en: "prisoner", d: culture}
+  "awhanvipɛ": {pos: nom, fr: "soldat", en: "soldier", d: culture}
+  "awhànfuntɔ": {pos: nom, fr: "armée, troupe", en: "army", d: culture}
+  "whɛ̀datɔ": {pos: nom, fr: "juge", en: "judge", d: culture}
+  "ajotɔ": {pos: nom, fr: "voleur", en: "thief", d: culture}
+  "mɛhùtɔ": {pos: nom, fr: "meurtrier", en: "slayer, murderer", d: culture}
+  "mɛvlɛtɔ": {pos: nom, fr: "moqueur", en: "scorner", d: culture}
+  "atɛsitɔ": {pos: nom, fr: "rebelle", en: "rebel", d: culture}
+  "lalonɔ": {pos: nom, fr: "menteur ; faux", en: "liar; false", d: culture}
+  "hónamɛtɔ": {pos: nom, fr: "conseiller", en: "counsellor", d: communication}
+  "tòhódɔtɔ": {pos: nom, fr: "conseil, sanhédrin (assemblée qui juge)", en: "council", d: culture}
+  "hànjitɔ": {pos: nom, fr: "chantre, chanteur", en: "singer", d: musique}
+  "adɔkunnɔ": {pos: nom, fr: "riche (personne)", en: "rich man", d: economie}
+  "agbátɔnɔ": {pos: nom, fr: "indigent, nécessiteux", en: "needy", d: economie}
+  "nukuntɔ́nnɔ": {pos: nom, fr: "aveugle", en: "blind person", d: sante}
+  "osɔ́": {pos: nom, fr: "cheval", en: "horse", d: animaux}
+
+  # --- corps, santé ---------------------------------------------------------------------------------
+  "adú": {pos: nom, fr: "dent", en: "tooth", d: corps_humain}
+  "abɔ́": {pos: nom, fr: "épaule", en: "shoulder", d: corps_humain}
+  "adaja": {pos: nom, fr: "reins", en: "loins", d: corps_humain}
+  "alɔviyɛyɛ": {pos: nom, fr: "doigt", en: "finger", d: corps_humain}
+  "ofún": {pos: nom, fr: "poil, cheveu", en: "hair", d: corps_humain}
+  "awutugonu": {pos: nom, fr: "membre (du corps)", en: "member, limb", d: corps_humain}
+  "amlɔn": {pos: nom, fr: "sommeil", en: "sleep", d: vie_quotidienne}
+  "dasìn": {pos: nom, fr: "larmes", en: "tears", d: corps_humain}
+  "azònylankan": {pos: nom, fr: "peste, épidémie", en: "pestilence", d: sante}
+  "azɔ̀ndèmɛ": {pos: nom, fr: "plaie (maladie), lèpre", en: "plague", d: sante}
+  "ohùvé": {pos: nom, fr: "famine", en: "famine", d: sante}
+  "awugble": {pos: nom, fr: "blessure, mal", en: "hurt", d: sante}
+  "alán": {pos: nom, fr: "plaie, blessure", en: "wound", d: sante}
+  "unbɔpɛn": {pos: adjectif, fr: "muet", en: "dumb, mute", d: sante}
+  "mɔhò": {pos: verbe, fr: "concevoir (un enfant), être enceinte", en: "to conceive", d: famille}
+
+  # --- nature, animaux, plantes ----------------------------------------------------------------------
+  "sunwhlɛvu": {pos: nom, fr: "étoile", en: "star", d: nature}
+  "ahún": {pos: nom, fr: "rosée", en: "dew", d: meteo}
+  "avivɔ": {pos: nom, fr: "froid", en: "cold", d: meteo}
+  "azɔ̀": {pos: nom, fr: "fumée", en: "smoke", d: nature}
+  "afín": {pos: nom, fr: "cendre", en: "ashes", d: nature}
+  "akán": {pos: nom, fr: "charbon, braise", en: "coal", d: nature}
+  "oyɛ́": {pos: nom, fr: "ombre", en: "shadow", d: nature}
+  "agbowhɛn": {pos: nom, fr: "vague, flot", en: "wave", d: eau}
+  "aigbaslo": {pos: nom, fr: "caverne", en: "cave", d: nature}
+  "okiti": {pos: nom, fr: "monceau, tas", en: "heap", d: nature}
+  "zùnkan": {pos: nom, fr: "forêt", en: "forest", d: nature}
+  "titli": {pos: adverbe, fr: "ferme, fermement ; (nuit) noire, épaisse (« la nuit ferme »)", en: "firmly; thick (darkness)", d: nature, c: 0.85,
+            status: review, reviewers: ["Jules TODJINOU"],
+            note: "Sens précisé par Jules TODJINOU (locuteur) le 2026-12-01 : « ferme, fermement, comme la nuit ferme ». La Bible l'emploie pour l'obscurité épaisse."}
+  "odàn": {pos: nom, fr: "serpent", en: "serpent", d: animaux}
+  "akùn": {pos: nom, fr: "aigle", en: "eagle", d: animaux}
+  "avún": {pos: nom, fr: "chien", en: "dog", d: animaux}
+  "whevi": {pos: nom, fr: "poisson", en: "fish", d: animaux}
+  "owhle": {pos: nom, fr: "tourterelle, pigeon", en: "dove, pigeon", d: animaux}
+  "gbɔgbɔɛ": {pos: nom, fr: "bouc, chèvre", en: "goat", d: animaux}
+  "alunkùn": {pos: nom, fr: "bouc, chevreau", en: "kid, goat", d: animaux, c: 0.5}
+  "oyìnvú": {pos: nom, fr: "veau", en: "calf", d: animaux}
+  "kanlinyìnyìn": {pos: nom, fr: "bétail, troupeaux", en: "cattle", d: animaux}
+  "kanlinpá": {pos: nom, fr: "troupeau (gros bétail)", en: "herd", d: animaux, c: 0.5}
+  "kanklosɔpoawenɔ": {pos: nom, fr: "chameau", en: "camel", d: animaux,
+                      q: ["Composé descriptif (« animal à deux … » ?) : à décomposer avec des locuteurs."]}
+  "dlagɔni": {pos: nom, fr: "dragon", en: "dragon", d: animaux}
+  "lìn": {pos: verbe, fr: "ramper ; reptile", en: "to creep", d: animaux}
+  "vɛ̃ngle": {pos: nom, fr: "vigne", en: "vineyard", d: plantes}
+  "ovotin": {pos: nom, fr: "figuier", en: "fig tree", d: plantes}
+  "olivieli": {pos: nom, fr: "olivier", en: "olive tree", d: plantes}
+  "akasia": {pos: nom, fr: "acacia", en: "acacia (shittim)", d: plantes}
+  "pomeglanate": {pos: nom, fr: "grenade (fruit)", en: "pomegranate", d: plantes}
+  "amà": {pos: nom, fr: "feuille", en: "leaf", d: plantes}
+  "omá": {pos: nom, fr: "herbe", en: "herb, grass", d: plantes}
+  "owùn": {pos: nom, fr: "épine", en: "thorn", d: plantes}
+  "ofán": {pos: nom, fr: "roseau, canne", en: "reed", d: plantes}
+  "ojijɛ": {pos: nom, fr: "moisson", en: "harvest", d: sol_agriculture}
+  "oli": {pos: nom, fr: "froment, blé", en: "wheat", d: alimentation}
+  "bale": {pos: nom, fr: "orge", en: "barley", d: alimentation}
+
+  # --- alimentation, habitat, objets -------------------------------------------------------------
+  "owín": {pos: nom, fr: "miel", en: "honey", d: alimentation}
+  "linfin": {pos: nom, fr: "farine", en: "flour", d: alimentation}
+  "aklahihi": {pos: nom, fr: "gâteau", en: "cake", d: alimentation}
+  "madotón": {pos: adjectif, fr: "sans levain", en: "unleavened", d: alimentation}
+  "ahàn": {pos: nom, fr: "boisson forte, liqueur", en: "strong drink", d: alimentation}
+  "tenu": {pos: nom, fr: "souper, repas du soir", en: "supper", d: alimentation}
+  "nùbibla": {pos: nom, fr: "jeûne", en: "fasting", d: religion}
+  "nugbla": {pos: nom, fr: "soif", en: "thirst", d: alimentation}
+  "ojipa": {pos: nom, fr: "jardin", en: "garden", d: habitat}
+  "alihogbo": {pos: nom, fr: "rue", en: "street", d: habitat}
+  "agbègbèji": {pos: nom, fr: "environs, banlieue (d'une ville)", en: "suburbs", d: habitat}
+  "agbóhomɛ": {pos: nom, fr: "environs, banlieue (d'une ville)", en: "suburbs", d: habitat, c: 0.5}
+  "tòpɛvi": {pos: nom, fr: "bourg, petite ville", en: "town", d: habitat}
+  "otògùn": {pos: nom, fr: "parvis, cour extérieure", en: "court", d: habitat}
+  "fibɛ̀tado": {pos: nom, fr: "refuge, cachette", en: "refuge", d: habitat}
+  "aisintɛn": {pos: nom, fr: "siège ; propitiatoire", en: "seat; mercy seat", d: habitat}
+  "oslò": {pos: nom, fr: "socle, base", en: "socket, base", d: habitat}
+  "owhlɛ": {pos: nom, fr: "planche", en: "board", d: artisanat}
+  "opòtin": {pos: nom, fr: "chapiteau (de colonne)", en: "chapiter", d: habitat}
+  "avɔ̀dido": {pos: nom, fr: "rideau, tenture", en: "curtain", d: habitat}
+  "avɔ̀ajlalanɔ": {pos: nom, fr: "voile", en: "veil", d: vetements}
+  "avɔ̀ahóvɛ̃": {pos: nom, fr: "étoffe bleue (pourpre violette)", en: "blue (cloth)", d: vetements}
+  "avɔ̀vɛ̃sɛsɛ": {pos: nom, fr: "étoffe cramoisie", en: "scarlet (cloth)", d: vetements}
+  "alavɔ̀": {pos: nom, fr: "lin (étoffe)", en: "linen", d: vetements}
+  "sislo": {pos: adjectif, fr: "retors (fil)", en: "twined", d: vetements}
+  "otewu": {pos: nom, fr: "robe, manteau", en: "robe", d: vetements}
+  "homɛbla": {pos: nom, fr: "ceinture", en: "girdle, belt", d: vetements}
+  "afɔpa": {pos: nom, fr: "sandale, soulier", en: "shoe, sandal", d: vetements}
+  "odɛ́vɔ̀": {pos: nom, fr: "sac (toile de sac, signe de deuil)", en: "sackcloth", d: vetements}
+  "otùnudo": {pos: nom, fr: "pectoral (vêtement du prêtre)", en: "breastplate", d: religion}
+  "efɔdi": {pos: nom, fr: "éphod (vêtement du prêtre)", en: "ephod", d: religion}
+  "alɔkɛ": {pos: nom, fr: "anneau, bague", en: "ring", d: vetements}
+  "agbánvla": {pos: nom, fr: "plat, bassin", en: "charger, dish", d: habitat}
+  "miyɔngbán": {pos: nom, fr: "lampe", en: "lamp", d: habitat}
+  "miyɔngbántin": {pos: nom, fr: "chandelier", en: "candlestick", d: habitat}
+  "kɛkɛfɔ": {pos: nom, fr: "roue", en: "wheel", d: artisanat}
+  "vàtlɛ": {pos: nom, fr: "barque, bateau", en: "ship, boat", d: peche}
+  "kinkɔ̀n": {pos: adjectif, fr: "fondu (métal)", en: "molten", d: artisanat}
+  "owhán": {pos: nom, fr: "lance", en: "spear", d: artisanat}
+  "awɔyínu": {pos: nom, fr: "bouclier", en: "shield", d: artisanat}
+  "ogába": {pos: nom, fr: "arc", en: "bow", d: artisanat}
+  "hiadonu": {pos: nom, fr: "sceau", en: "seal", d: artisanat}
+  "ohówé": {pos: nom, fr: "lettre (courrier)", en: "letter", d: communication}
+  "ajalɛn": {pos: nom, fr: "harpe", en: "harp", d: musique}
+  "hànjinu": {pos: nom, fr: "instrument de musique (luth, harpe)", en: "psaltery", d: musique}
+  "nútindo": {pos: nom, fr: "possession, propriété", en: "possession", d: economie}
+  "ogblannu": {pos: nom, fr: "butin", en: "spoil, plunder", d: economie}
+  "oglepònu": {pos: nom, fr: "joug", en: "yoke", d: sol_agriculture}
+
+  # --- religion ---------------------------------------------------------------------------------
+  "sinagɔgu": {pos: nom, fr: "synagogue", en: "synagogue", d: religion}
+  "baptizi": {pos: verbe, fr: "baptiser", en: "to baptize", d: religion}
+  "jubile": {pos: nom, fr: "jubilé", en: "jubilee", d: religion}
+  "oló": {pos: nom, fr: "parabole", en: "parable", d: communication}
+  "aṣɛdai": {pos: nom, fr: "témoignage ; précepte", en: "testimony", d: religion}
+  "ogbèdai": {pos: nom, fr: "ordonnance, précepte", en: "precept", d: religion}
+  "okunnuhó": {pos: nom, fr: "témoignage", en: "testimony", d: religion}
+  "zédlanga": {pos: nom, fr: "offrande élevée (présentée en l'élevant)", en: "heave offering", d: religion}
+  "avɔ̀sánnu": {pos: nom, fr: "offrande", en: "oblation", d: religion}
+  "sisá": {pos: nom, fr: "onction", en: "anointing", d: religion}
+  "owhɛgbo": {pos: nom, fr: "circoncision", en: "circumcision", d: religion}
+  "gbowhɛna": {pos: verbe, fr: "circoncire", en: "to circumcise", d: religion}
+  "whlepón": {pos: nom, fr: "tentation, épreuve", en: "temptation", d: religion}
+  "fɔ́nsɔnku": {pos: nom, fr: "résurrection (litt. « se lever d'entre les morts »)", en: "resurrection", d: religion}
+  "ofligò": {pos: nom, fr: "rédemption", en: "redemption", d: religion}
+  "kɔndopɔ": {pos: nom, fr: "communion", en: "fellowship", d: religion}
+  "nudabla": {pos: nom, fr: "mystère", en: "mystery", d: religion}
+  "gigodaho": {pos: nom, fr: "majesté", en: "majesty", d: religion}
+  "odona": {pos: nom, fr: "bénédiction", en: "blessing", d: religion}
+  "pagigona": {pos: verbe, fr: "glorifier", en: "to glorify", d: religion}
+  "sùwhɛna": {pos: verbe, fr: "justifier", en: "to justify", d: religion}
+  "dɔyɛwheho": {pos: verbe, fr: "prêcher", en: "to preach", d: religion}
+  "gbigbɔnɔ": {pos: adjectif, fr: "spirituel", en: "spiritual", d: religion}
+  "gigonɔ": {pos: adjectif, fr: "glorieux", en: "glorious", d: religion}
+  "lɛblanunɔ": {pos: adjectif, fr: "miséricordieux", en: "merciful", d: religion}
+  "dagbenɔ": {pos: adjectif, fr: "bon, compatissant", en: "gracious", d: religion}
+  "mawàdódó": {pos: nom, fr: "injustice", en: "unrighteousness", d: religion}
+  "mawàdódónɔ": {pos: adjectif, fr: "injuste", en: "unrighteous", d: religion}
+  "homɛvɔnɔ": {pos: adjectif, fr: "innocent", en: "innocent", d: religion}
+
+  # --- vie morale, sentiments, société -------------------------------------------------------------
+  "homɛwlu": {pos: nom, fr: "fureur", en: "fury", d: culture}
+  "homɛkɛn": {pos: nom, fr: "persécution", en: "persecution", d: culture}
+  "homɛmimiɔn": {pos: nom, fr: "consolation", en: "consolation", d: culture}
+  "homɛfa": {pos: nom, fr: "patience, persévérance", en: "patience", d: culture}
+  "tugbigbo": {pos: nom, fr: "assurance, hardiesse", en: "boldness", d: culture}
+  "vivɛnu": {pos: nom, fr: "zèle", en: "zeal", d: culture}
+  "awuwhàn": {pos: nom, fr: "jalousie", en: "jealousy", d: culture}
+  "wantúntún": {pos: nom, fr: "convoitise", en: "lust", d: culture}
+  "sakla": {pos: nom, fr: "orgueil", en: "pride", d: culture}
+  "saklanɔ": {pos: adjectif, fr: "orgueilleux", en: "proud", d: culture}
+  "nululu": {pos: nom, fr: "folie", en: "folly", d: culture}
+  "avùn": {pos: nom, fr: "querelle, dispute", en: "strife", d: culture}
+  "ogbɔjɛ": {pos: nom, fr: "repos", en: "rest", d: vie_quotidienne}
+  "oflin": {pos: nom, fr: "souvenir, mémoire", en: "remembrance", d: communication}
+  "opagbe": {pos: nom, fr: "promesse", en: "promise", d: communication}
+  "whiwhle": {pos: nom, fr: "serment", en: "oath", d: communication}
+  "okanbiɔ": {pos: nom, fr: "demande, requête", en: "petition", d: communication}
+  "otadèna": {pos: nom, fr: "interprétation, explication", en: "interpretation", d: communication}
+  "ahididona": {pos: nom, fr: "estimation, évaluation", en: "estimation", d: economie}
+  "awusɔhia": {pos: nom, fr: "aspect, apparence", en: "appearance", d: vie_quotidienne}
+  "apajlɛ": {pos: nom, fr: "image, ressemblance", en: "likeness", d: culture}
+  "whɛgbledo": {pos: nom, fr: "condamnation", en: "condemnation", d: culture}
+  "ahɔluigba": {pos: nom, fr: "domination, pouvoir royal", en: "dominion", d: culture}
+  "ahɔsuyí": {pos: nom, fr: "vengeance", en: "vengeance", d: culture}
+  "owu": {pos: nom, fr: "embuscade", en: "ambush", d: culture}
+  "alɔwle": {pos: nom, fr: "noces, mariage", en: "marriage", d: ceremonies}
+  "avi": {pos: nom, fr: "pleurs", en: "weeping", d: culture}
+  "avigbè": {pos: nom, fr: "complainte, lamentation", en: "lamentation", d: musique}
+  "gbéjizɔnlin": {pos: nom, fr: "voyage", en: "journey", d: espace}
+  "bibiɔ": {pos: nom, fr: "entrée (le fait d'entrer)", en: "entering", d: espace}
+  "whèyihɔ": {pos: nom, fr: "occident, ouest (litt. « là où le soleil s'en va »)", en: "west", d: espace}
+  "osò": {pos: adverbe, fr: "demain", en: "tomorrow", d: temps}
+  "afɔdoponɛji": {pos: adverbe, fr: "aussitôt, immédiatement", en: "immediately", d: temps}
+  "ajiji": {pos: adverbe, fr: "soudain, tout à coup", en: "suddenly", d: temps}
+  "gbahu": {pos: adverbe, fr: "trop", en: "too (much)", d: grammaire}
+  "fidepope": {pos: adverbe, fr: "partout (où)", en: "whithersoever", d: espace}
+  "eya": {pos: adverbe, fr: "peut-être", en: "peradventure, perhaps", d: grammaire}
+  "sɔle": {pos: conjonction, fr: "puisque", en: "forasmuch as", d: grammaire}
+  "lélé": {pos: adverbe, fr: "fort, à haute voix", en: "loud", d: communication}
+  "gbidigbidi": {pos: adverbe, fr: "entièrement, complètement", en: "utterly", d: grammaire}
+  "sɔwhiwhe": {pos: adverbe, fr: "soigneusement, avec diligence", en: "diligently", d: grammaire}
+
+  # --- qualificatifs --------------------------------------------------------------------------------
+  "húhú": {pos: adjectif, fr: "sec", en: "dry", d: grammaire}
+  "wéwé": {pos: adjectif, fr: "blanc", en: "white", d: grammaire}
+  "mú": {pos: adjectif, fr: "vert ; cru", en: "green", d: grammaire}
+  "gbigblo": {pos: adjectif, fr: "large", en: "broad", d: grammaire}
+  "dida": {pos: adjectif, fr: "aigu, tranchant", en: "sharp", d: grammaire}
+  "dobu": {pos: adjectif, fr: "redoutable, terrible", en: "terrible", d: grammaire}
+  "madogánnɔ": {pos: adjectif, fr: "faible", en: "weak", d: grammaire}
+  "dòkɔnɔ": {pos: adjectif, fr: "fortifié (ville)", en: "fenced, fortified", d: habitat}
+  "sinsɛ́nnɔ": {pos: adjectif, fr: "fécond, qui porte du fruit", en: "fruitful", d: plantes}
+  "adidɔnɔ": {pos: adjectif, fr: "paresseux", en: "slothful", d: culture}
+  "alɔkɛyi": {pos: adjectif, fr: "agréable, acceptable", en: "acceptable", d: culture}
+  "jijɔhonɔ": {pos: adjectif, fr: "paisible, heureux", en: "peaceful, happy", d: culture}
+  "wunvinɔ": {pos: adjectif, fr: "simple, ignorant", en: "simple", d: culture}
+  "godotɔn": {pos: adjectif, fr: "dernier", en: "last", d: temps}
+  "sadi": {pos: verbe, fr: "se fâcher, s'irriter (« whleawu nado sadi » : lent à la colère)", en: "to be angry", d: culture, c: 0.5,
+           q: ["Corrigé grâce à whleawu (Jules TODJINOU, 2026-12-01) : dans « é whleawu nado sadi », whleawu = lent/patient, sadi = se fâcher."]}
+  "tùntùn": {pos: adjectif, d: artisanat, c: 0.85,
+             senses: [
+               {fr: "battu (métal battu)", en: "beaten", bible: ["tùntùn"]},
+               {fr: "expulsion ; le fait de sortir avec force (ex. la vapeur qui s'échappe)", en: "expulsion, escaping (of steam)", d: nature, bible: []}],
+             status: review, reviewers: ["Jules TODJINOU"],
+             note: "Sens 2 apporté par Jules TODJINOU (locuteur) le 2026-12-01 : « expulsion, le fait que la vapeur sort ». Exemple à recueillir."}
+
+  # --- verbes ----------------------------------------------------------------------------------------
+  "dla": {pos: verbe, fr: "visiter", en: "to visit", d: vie_quotidienne}
+  "jlado": {pos: verbe, fr: "réparer", en: "to repair", d: artisanat}
+  "buali": {pos: verbe, fr: "s'égarer", en: "to go astray, err", d: espace}
+  "dowezun": {pos: verbe, fr: "courir", en: "to run", d: espace}
+  "ṣiatɛ": {pos: verbe, fr: "se révolter", en: "to rebel", d: culture}
+  "jimiyɔn": {pos: verbe, fr: "s'enflammer, brûler", en: "to be kindled", d: nature}
+  "nahuhlɔn": {pos: verbe, fr: "fortifier, donner de la force", en: "to strengthen", d: culture}
+  "sètónuna": {pos: verbe, fr: "obéir", en: "to obey", d: communication}
+  "dugú": {pos: verbe, fr: "hériter", en: "to inherit", d: culture}
+  "gblewhɛdo": {pos: verbe, fr: "condamner", en: "to condemn", d: culture}
+  "sayahɛ": {pos: verbe, fr: "punir, châtier", en: "to punish", d: culture}
+  "wlealɔ": {pos: verbe, fr: "épouser, se marier", en: "to marry", d: ceremonies}
+  "dozinvlu": {pos: verbe, fr: "s'obscurcir", en: "to be darkened", d: nature}
+  "lùn": {pos: verbe, fr: "raser", en: "to shave", d: corps_humain}
+  "ṣi": {pos: verbe, fr: "s'éteindre", en: "to be quenched", d: nature}
+  "dohomɛkɛn": {pos: verbe, fr: "persécuter", en: "to persecute", d: culture}
+  "kún": {pos: verbe, fr: "sonner (de la trompette)", en: "to blow (a trumpet)", d: musique}
+  "dɔnúdo": {pos: verbe, fr: "saluer", en: "to greet, salute", d: salutations}
+  "wáwási": {pos: verbe, fr: "séjourner (en étranger)", en: "to sojourn", d: espace}
+  "blawu": {pos: verbe, fr: "porter le deuil", en: "to mourn", d: ceremonies}
+  "sisɔ": {pos: verbe, fr: "trembler", en: "to tremble", d: culture}
+  "sisɔsisɔ": {pos: nom, fr: "tremblement", en: "trembling", d: culture}
+  "món": {pos: verbe, fr: "renier", en: "to deny", d: communication}
+  "yígbéjizɔnlin": {pos: verbe, fr: "se mettre en route, partir", en: "to set out", d: espace, c: 0.5}
+  "whèsla": {pos: verbe, fr: "camper, dresser le camp", en: "to pitch (camp)", d: habitat}
+
+  # --- noms propres : corrections --------------------------------------------------------------------
+  "Owàlɔ": {pos: nom, fr: "actions, faits (récit, chroniques)", en: "acts, chronicles", d: culture}
+  "Wɛndagbe": {pos: nom, fr: "Évangile, bonne nouvelle (litt. « bonne parole »)", en: "gospel", d: religion}
+  "Bɛti": "drop"
+  "Kadesi": {fr: "Kadès (nom propre biblique)", en: "Kadesh"}
+
+  # --- expressions : retenues ------------------------------------------------------------------------
+  "le wɛ oklunɔ": {fr: "ainsi (parle) l'Éternel", en: "thus saith the LORD", d: religion}
+  "ohó oklunɔ tɔn": {fr: "la parole de l'Éternel", en: "the word of the LORD", d: religion}
+  "oklunɔ awhànpa": {fr: "l'Éternel des armées", en: "the LORD of hosts", d: religion}
+  "islaeli tɔn lɛ": {fr: "(les enfants) d'Israël (formule « ovi Islaeli tọn lẹ »)", en: "(the children) of Israel", d: religion}
+  "yɛwhenɔ daho": {fr: "souverain sacrificateur, grand prêtre", en: "high priest", d: religion}
+  "ogán yɛwhenɔ": {fr: "chef des prêtres, principal sacrificateur", en: "chief priest", d: religion}
+  "avɔ́nunina ylando": {fr: "sacrifice d'expiation (pour le péché)", en: "sin offering", d: religion}
+  "jijɔho tɔn": {fr: "(sacrifice) de paix, d'actions de grâces", en: "(offering) of peace", d: religion}
+  "basi gbɔn miyɔn": {fr: "(offrande) consumée par le feu (litt. « faite par le feu »)", en: "made by fire", d: religion}
+  "miyɔn dali": {fr: "par le feu", en: "by fire", d: religion}
+  "do satin go": {fr: "crucifier (litt. « mettre sur la croix »)", en: "to crucify", d: religion}
+  "owé wiwe": {fr: "les Écritures (litt. « le livre saint »)", en: "the Scriptures", d: religion}
+  "onú wiwe": {fr: "les choses saintes", en: "holy things", d: religion}
+  "onù ohi": {fr: "le tranchant de l'épée (litt. « la bouche de l'épée »)", en: "the edge of the sword", d: culture}
+  "ote kakadoi": {fr: "(dure) à toujours (« dagbewanyi etọn to ote kakadoi » : sa miséricorde dure à toujours)", en: "endureth for ever", d: religion}
+  "damlɔn po": {fr: "se coucher avec (ses pères) : mourir (euphémisme)", en: "to sleep with (one's fathers)", d: ceremonies}
+  "yè sɔ di": {fr: "et on l'enterra (di : enterrer)", en: "and they buried him", d: ceremonies}
+  "to otɛn etɔn": {fr: "à sa place (« X dùahọlu to otẹn etọn » : X régna à sa place)", en: "in his stead", d: culture}
+  "yɔnɛn dɔ yɛn": {fr: "savoir que je (suis l'Éternel) — formule prophétique", en: "know that I (am the LORD)", d: religion}
+  "sɔ dɔhó hlan": {fr: "et parla à (dọhó hlan : adresser la parole à)", en: "and spake unto", d: communication}
+  "do mi hlan": {fr: "m'envoyer (do … hlan : envoyer quelqu'un)", en: "to send me", d: communication}
+  "otɛn yìaga": {fr: "hauts lieux (lieux de culte en hauteur)", en: "high places", d: religion}
+  "sɔn owhè": {fr: "âgé de (… ans)", en: "… years old", d: temps}
+  "to owhè": {fr: "en l'année (datation : « to owhè … »)", en: "in the year", d: temps}
+  "mɛho podɔ humɔ": {fr: "vieux et avancé en âge", en: "old and well stricken in age", d: famille}
+  "azán awetɔ": {fr: "le lendemain (litt. « le deuxième jour »)", en: "the next day, the morrow", d: temps}
+  "kakajɛ whèjai": {fr: "jusqu'au soir", en: "until the evening", d: temps}
+  "kɛdɛdi osɔha": {fr: "selon le nombre (de)", en: "according to the number", d: nombres}
+  "fiwiwe lɔ tɔn": {fr: "du sanctuaire (« sicle du sanctuaire » : unité de poids)", en: "of the sanctuary", d: religion}
+  "amì do hò": {fr: "pétri à l'huile", en: "mingled with oil", d: alimentation}
+  "pipòtɔ owàlɔ": {fr: "le reste des actions (de …) — formule des Chroniques", en: "the rest of the acts (of …)", d: culture}
+
+  # --- expressions : écartées (pluriels simples, formules répétées, doublons) -------------------------
+  "awhànpa lɛ": "drop"
+  "yɛwhenɔ lɛ": "drop"
+  "osé lɛ": "drop"
+  "ovi lɔ": "drop"
+  "yɛwhenɔ lɛ tɔn": "drop"
+  "dɔhó hlan moṣe": "drop"
+  "hlan moṣe dɔmɔ": "drop"
+  "lɔ sɔ dɔhó": "drop"
+  "sɔ yɔnɛn dɔ": "drop"
+  "na sɔ yɔnɛn": "drop"
+  "mì yì": "drop"
+  "mì sè": "drop"
+  "na jai": "drop"
+  "yè basi gbɔn": "drop"
+  "etɔn to ote": "drop"
+  "sɔ di i": "drop"
+  "wlan yé to": "drop"
+  "osùnú de": "drop"
+  "yí onù": "drop"
+  "podɔ humɔ": "drop"
+  "mɛho podɔ": "drop"
+  "dùahɔlu to otɛn": "drop"
+  "osìn mɛ": "drop"
+  "he yɛn degbèna": "drop"
+  "yɛn degbèna we": "drop"
+  "onɔ etɔn tɔn": "drop"
+  "ohi tɔn": "drop"
+  "visunnu etɔn sɔ": "drop"
+  "jeloboami visunnu": "drop"
+  "yè ma ka": "drop"
+  "dagbewanyi etɔn to": "drop"
+  "na dagbewanyi etɔn": "drop"
+  "otɔ́ etɔn lɛ": "drop"
+  "po otɔ́ etɔn": "drop"
+  "etɔn sɔ dùahɔlu": "drop"
+  "dinvie pipòtɔ": "drop"
+  "ka wlan": "drop"
+  "yé to owé": "drop"
+  "yí sika": "drop"
+  "na yín hùhù": "drop"
+  "gbɔn whɛndo": "drop"
+  "dẽ dɔmɔ": "drop"
+  "whèjai lɔ": "drop"
+  "nado dó": "drop"
+  "po owín po": "drop"
+  "sɔ wlan": "drop"
+  "yé he gbɛwanna": "drop"
+  "yí amì do": "drop"
+  "yè yí amì": "drop"

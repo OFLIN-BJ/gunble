@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-okiti-001
+headword: okiti
+headword_ascii: okiti
+pos: nom
+senses:
+- id: 1
+  definition_fr: monceau, tas
+  definition_en: heap
+  domain: nature
+  examples:
+  - goun: … sọ yiosé, bo fli okiti; yé sọ dùnú to …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.31.46
+  - goun: … na tò yé do okiti awe mẹ, ṣidopo to …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.24.6
+  - goun: '… é bo na yín okiti de kakadoi: é ma …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:DEU.13.16
+  translations:
+    fr: monceau, tas
+    en: heap
+attested_forms:
+- form: okiti
+  source: bible-bwl23
+  count: 48
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.31.46
+  - bible-bwl23:GEN.31.48
+  - bible-bwl23:GEN.31.51
+  - bible-bwl23:GEN.31.52
+  - bible-bwl23:LEV.24.6
+  - bible-bwl23:LEV.24.7
+  - bible-bwl23:DEU.13.16
+  - bible-bwl23:JOS.7.26
+  - bible-bwl23:JOS.8.28
+  - bible-bwl23:JOS.8.29
+  confidence: 0.67
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: okiti
+    verses: 44
+    candidates_fr:
+    - monceau (0.61, 19)
+    - ruines (0.22, 10)
+    - monceaux (0.22, 5)
+    candidates_en:
+    - heap (0.51, 20)
+    - heaps (0.41, 13)
+    - ruinous (0.13, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

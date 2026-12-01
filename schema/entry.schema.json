@@ -52,6 +52,7 @@
       "description": "Catégorie grammaticale (Part of Speech)",
       "enum": [
         "nom",
+        "nom_propre",
         "verbe",
         "adjectif",
         "adverbe",

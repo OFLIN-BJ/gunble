@@ -1,0 +1,67 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-hamani-001
+headword: Hamani
+headword_ascii: hamani
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Haman (nom propre biblique)
+  definition_en: Haman
+  domain: noms_propres
+  examples:
+  - goun: … wẹ ahọlu Ahasuelusi zé Hamani visunnu Hamedata Agaginu lọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EST.3.1
+  translations:
+    fr: Haman
+    en: Haman
+attested_forms:
+- form: hamani
+  source: bible-bwl23
+  count: 53
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:EST.3.1
+  - bible-bwl23:EST.3.2
+  - bible-bwl23:EST.3.4
+  - bible-bwl23:EST.3.5
+  - bible-bwl23:EST.3.6
+  - bible-bwl23:EST.3.7
+  - bible-bwl23:EST.3.8
+  - bible-bwl23:EST.3.10
+  - bible-bwl23:EST.3.11
+  - bible-bwl23:EST.3.12
+  confidence: 0.87
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: hamani
+    verses: 45
+    candidates_fr:
+    - haman (0.95, 42)
+    - mardochée (0.35, 17)
+    - esther (0.31, 14)
+    candidates_en:
+    - haman (1.00, 45)
+    - mordecai (0.35, 17)
+    - esther (0.31, 14)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-mikaeli-001
+headword: Mikaɛli
+headword_ascii: mikaeli
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Micaël (nom propre biblique)
+  definition_en: Michael
+  domain: noms_propres
+  examples:
+  - goun: Visunnu Mikaẹli tọn, visunnu Baaseia tọn, visunnu Malkija tọn;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.6.40
+    fr: fils de Micaël, fils de Baaséja, fils de Malkija,
+    en: The son of Michael, the son of Baaseiah, the son of Malchiah,
+    translation_status: proposed
+  - goun: … lẹ mẹ, Zebadia visunnu Mikaẹli tọn; podọ to e …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EZR.8.8
+  - goun: … azán kònukundopo; ṣigba, pọ́n, Mikaẹli, dopo to ahọvi nukọntọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:DAN.10.13
+  translations:
+    fr: Micaël
+    en: Michael
+attested_forms:
+- form: mikaẹli
+  source: bible-bwl23
+  count: 13
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:1CH.5.13
+  - bible-bwl23:1CH.5.14
+  - bible-bwl23:1CH.6.40
+  - bible-bwl23:1CH.7.3
+  - bible-bwl23:1CH.8.16
+  - bible-bwl23:1CH.12.20
+  - bible-bwl23:1CH.27.18
+  - bible-bwl23:EZR.8.8
+  - bible-bwl23:DAN.10.13
+  - bible-bwl23:DAN.10.21
+  confidence: 0.83
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: mikaẹli
+    verses: 13
+    candidates_fr:
+    - micaël (0.88, 11)
+    - élihu (0.18, 2)
+    - chef (0.02, 3)
+    candidates_en:
+    - michael (0.93, 13)
+    - elihu (0.17, 2)
+    - prince (0.05, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

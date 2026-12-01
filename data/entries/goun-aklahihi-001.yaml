@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-aklahihi-001
+headword: aklahihi
+headword_ascii: aklahihi
+pos: nom
+senses:
+- id: 1
+  definition_fr: gâteau
+  definition_en: cake
+  domain: alimentation
+  examples:
+  - goun: … akla madotón po, po aklahihi lẹ po madotónnọ he …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.29.2
+  - goun: … mẹ, é na yín aklahihi madotónnọ olinfín dagbedagbe tọn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.2.4
+  - goun: … madoton tọn de po, aklahihi linfin dagbedagbe tọn he …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.6.15
+  translations:
+    fr: gâteau
+    en: cake
+attested_forms:
+- form: aklahihi
+  source: bible-bwl23
+  count: 28
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:EXO.29.2
+  - bible-bwl23:EXO.29.23
+  - bible-bwl23:LEV.2.4
+  - bible-bwl23:LEV.7.12
+  - bible-bwl23:LEV.7.13
+  - bible-bwl23:LEV.8.26
+  - bible-bwl23:LEV.24.5
+  - bible-bwl23:NUM.6.15
+  - bible-bwl23:NUM.6.19
+  - bible-bwl23:NUM.11.8
+  confidence: 0.62
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: aklahihi
+    verses: 24
+    candidates_fr:
+    - gâteaux (0.53, 12)
+    - gâteau (0.51, 10)
+    - arrosées (0.29, 4)
+    candidates_en:
+    - cakes (0.57, 13)
+    - cake (0.56, 10)
+    - wafers (0.28, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

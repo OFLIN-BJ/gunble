@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-gleki-001
+headword: Gleki
+headword_ascii: gleki
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Grec (nom propre biblique)
+  definition_en: Greeks
+  domain: noms_propres
+  examples:
+  - goun: Gleki wẹ nawe lọ, Silofénisiatọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:MRK.7.26
+  - goun: … taligbé etọn, to ogbè Gleki tọn, Latini tọn, po …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LUK.23.38
+  - goun: Dinvie Gleki dele tin to yé …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JHN.12.20
+  translations:
+    fr: Grec
+    en: Greeks
+attested_forms:
+- form: gleki
+  source: bible-bwl23
+  count: 28
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:MRK.7.26
+  - bible-bwl23:LUK.23.38
+  - bible-bwl23:JHN.12.20
+  - bible-bwl23:JHN.19.20
+  - bible-bwl23:ACT.6.1
+  - bible-bwl23:ACT.11.20
+  - bible-bwl23:ACT.14.1
+  - bible-bwl23:ACT.16.1
+  - bible-bwl23:ACT.16.3
+  - bible-bwl23:ACT.17.4
+  confidence: 0.62
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: gleki
+    verses: 28
+    candidates_fr:
+    - grec (0.53, 10)
+    - grecs (0.45, 9)
+    - juif (0.14, 4)
+    candidates_en:
+    - greeks (0.62, 13)
+    - greek (0.60, 12)
+    - jew (0.13, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

@@ -1,0 +1,70 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-ulimi-001
+headword: Ulimi
+headword_ascii: ulimi
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Urim (nom propre biblique)
+  definition_en: Urim
+  domain: noms_propres
+  examples:
+  - goun: Hiẹ nasọ yí Ulimi lọ po Tumimi lọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.28.30
+  - goun: '… ji: é sọ yí Ulimi lọ po Tumimi lọ …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.8.8
+  - goun: … na ẹn gbọn whẹ̀dida Ulimi lọ tọn lọ dali …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.27.21
+  translations:
+    fr: Urim
+    en: Urim
+attested_forms:
+- form: ulimi
+  source: bible-bwl23
+  count: 7
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:EXO.28.30
+  - bible-bwl23:LEV.8.8
+  - bible-bwl23:NUM.27.21
+  - bible-bwl23:DEU.33.8
+  - bible-bwl23:1SA.28.6
+  - bible-bwl23:EZR.2.63
+  - bible-bwl23:NEH.7.65
+  confidence: 0.9
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: ulimi
+    verses: 7
+    candidates_fr:
+    - urim (1.00, 7)
+    - thummim (0.83, 5)
+    - consulté (0.29, 2)
+    candidates_en:
+    - urim (1.00, 7)
+    - thummim (0.83, 5)
+    - tirshatha (0.33, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

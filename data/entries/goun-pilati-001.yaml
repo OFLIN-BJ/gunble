@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-pilati-001
+headword: Pilati
+headword_ascii: pilati
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Pilate (nom propre biblique)
+  definition_en: Pilate
+  domain: noms_propres
+  examples:
+  - goun: ENẸWUTU whenenu we Pilati yí Jesu, bo hò e.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JHN.19.1
+    fr: Alors Pilate prit Jésus, et le fit battre de verges.
+    en: Then Pilate therefore took Jesus, and scourged him.
+    translation_status: proposed
+  - goun: … jo e na Pọntiu Pilati ọtògán lo.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:MAT.27.2
+  - goun: … bo jo é hlan Pilati.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:MRK.15.1
+  translations:
+    fr: Pilate
+    en: Pilate
+attested_forms:
+- form: pilati
+  source: bible-bwl23
+  count: 55
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:MAT.27.2
+  - bible-bwl23:MAT.27.13
+  - bible-bwl23:MAT.27.22
+  - bible-bwl23:MAT.27.24
+  - bible-bwl23:MAT.27.58
+  - bible-bwl23:MAT.27.62
+  - bible-bwl23:MAT.27.65
+  - bible-bwl23:MRK.15.1
+  - bible-bwl23:MRK.15.2
+  - bible-bwl23:MRK.15.4
+  confidence: 0.87
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: pilati
+    verses: 53
+    candidates_fr:
+    - pilate (0.95, 53)
+    - ponce (0.14, 4)
+    - principaux (0.12, 8)
+    candidates_en:
+    - pilate (0.99, 53)
+    - pontius (0.14, 4)
+    - crucify (0.12, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

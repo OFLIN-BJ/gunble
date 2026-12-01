@@ -1,0 +1,65 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-bikli-001
+headword: Bikli
+headword_ascii: bikli
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Bicri (nom propre biblique)
+  definition_en: Bichri
+  domain: noms_propres
+  examples:
+  - goun: '… mẹhetọn yín Ṣeba, visunnu Bikli tọn, Bẹnjamininu de: ewọ …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2SA.20.1
+  translations:
+    fr: Bicri
+    en: Bichri
+attested_forms:
+- form: bikli
+  source: bible-bwl23
+  count: 8
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:2SA.20.1
+  - bible-bwl23:2SA.20.2
+  - bible-bwl23:2SA.20.6
+  - bible-bwl23:2SA.20.7
+  - bible-bwl23:2SA.20.10
+  - bible-bwl23:2SA.20.13
+  - bible-bwl23:2SA.20.21
+  - bible-bwl23:2SA.20.22
+  confidence: 0.9
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: bikli
+    verses: 8
+    candidates_fr:
+    - bicri (1.00, 8)
+    - schéba (0.26, 8)
+    - abischaï (0.18, 3)
+    candidates_en:
+    - bichri (1.00, 8)
+    - sheba (0.19, 8)
+    - pursue (0.17, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

@@ -1,0 +1,50 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: ph-bible-expr-ohooklunoton
+type: expression
+goun: ohó oklunọ tọn
+goun_normalized: ohó oklunɔ tɔn
+segmentation:
+- form: ohó
+  gloss_fr: parole
+- form: oklunọ
+  gloss_fr: éternel
+- form: tọn
+  gloss_fr: '?'
+fr: la parole de l'Éternel
+en: the word of the LORD
+examples:
+- goun: Ohó OKLUNỌ tọn sọ wá dẽ, dọmọ,
+  fr: 'Et la parole de l’Éternel me fut adressée, en ces mots:'
+  en: Again the word of the LORD came unto me, saying,
+  ref: bible-bwl23:EZK.11.14
+- goun: Ohó OKLUNỌ tọn sọ wá Sọlọmọni de, dọmọ,
+  fr: 'L’Éternel adressa la parole à Salomon, et lui dit: Tu bâtis cette maison!'
+  en: ¶ And the word of the LORD came to Solomon, saying,
+  ref: bible-bwl23:1KI.6.11
+- goun: Whenẹnu wẹ ohó OKLUNỌ tọn wá dẽ, dọmọ,
+  fr: 'La parole de l’Éternel me fut adressée, en ces mots:'
+  en: Then the word of the LORD came unto me, saying,
+  ref: bible-bwl23:JER.1.4
+source:
+  corpus: bible-bwl23
+  ref: EZK.11.14
+domain: religion
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.63
+  open_questions:
+  - 'Alignement biblique : « adressée » 0.55 pour l''expression, contre 0.17 au mieux pour un mot seul (225 versets).'
+  - Sens et découpage à confirmer par des locuteurs.
+status: proposed
+tags:
+- bible-lot-03
+- expression
+metadata:
+  contributor: Jules TODJINOU
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'

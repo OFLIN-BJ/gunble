@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-abneli-001
+headword: Abneli
+headword_ascii: abneli
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Abner (nom propre biblique)
+  definition_en: Abner
+  domain: noms_propres
+  examples:
+  - goun: … awhànpa etọn tọn wẹ Abneli visunnu Nẹli tọn, tavé …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1SA.14.50
+  - goun: Dinvie Abneli visunnu Nẹli tọn awhàngán …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2SA.2.8
+  - goun: … Kisi tọn po, pò Abneli visunnu Nẹli tọn po, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.26.28
+  translations:
+    fr: Abner
+    en: Abner
+attested_forms:
+- form: abneli
+  source: bible-bwl23
+  count: 60
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:1SA.14.50
+  - bible-bwl23:1SA.14.51
+  - bible-bwl23:1SA.17.55
+  - bible-bwl23:1SA.17.57
+  - bible-bwl23:1SA.20.25
+  - bible-bwl23:1SA.26.5
+  - bible-bwl23:1SA.26.7
+  - bible-bwl23:1SA.26.14
+  - bible-bwl23:1SA.26.15
+  - bible-bwl23:2SA.2.8
+  confidence: 0.88
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: abneli
+    verses: 50
+    candidates_fr:
+    - abner (0.96, 49)
+    - ner (0.34, 11)
+    - asaël (0.22, 7)
+    candidates_en:
+    - abner (0.97, 50)
+    - ner (0.33, 11)
+    - asahel (0.24, 8)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

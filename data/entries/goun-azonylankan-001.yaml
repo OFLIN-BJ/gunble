@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-azonylankan-001
+headword: azònylankan
+headword_ascii: azonylankan
+pos: nom
+senses:
+- id: 1
+  definition_fr: peste, épidémie
+  definition_en: pestilence
+  domain: sante
+  examples:
+  - goun: OKLUNỌ sọ yí azònylankan lẹ do doazòn Falo …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.12.17
+  - goun: … he mẹ na do azònylankan ṣie lẹpo hlan aigba …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.9.14
+  - goun: … yẹn bo nasọ do azònylankan lọ hlan mì ṣẹnṣẹn; …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.26.25
+  translations:
+    fr: peste, épidémie
+    en: pestilence
+attested_forms:
+- form: azònylankan
+  source: bible-bwl23
+  count: 70
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.12.17
+  - bible-bwl23:EXO.9.14
+  - bible-bwl23:EXO.9.15
+  - bible-bwl23:EXO.11.1
+  - bible-bwl23:EXO.12.13
+  - bible-bwl23:LEV.26.25
+  - bible-bwl23:NUM.8.19
+  - bible-bwl23:NUM.14.37
+  - bible-bwl23:NUM.16.46
+  - bible-bwl23:NUM.16.47
+  confidence: 0.61
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: azònylankan
+    verses: 69
+    candidates_fr:
+    - peste (0.52, 30)
+    - plaie (0.27, 22)
+    - famine (0.26, 20)
+    candidates_en:
+    - pestilence (0.52, 30)
+    - plagues (0.33, 15)
+    - plague (0.30, 22)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

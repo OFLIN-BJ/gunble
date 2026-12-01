@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-baluki-001
+headword: Baluki
+headword_ascii: baluki
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Baruc (nom propre biblique)
+  definition_en: Baruch
+  domain: noms_propres
+  examples:
+  - goun: Daniẹli, Ginetọni, Baluki;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NEH.10.6
+    fr: Daniel, Guinnethon, Baruc,
+    en: Daniel, Ginnethon, Baruch,
+    translation_status: proposed
+  - goun: Yẹn sọ nasẹ Baluki to yé nukọn, dọmọ,
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JER.32.13
+    fr: 'Et je donnai devant eux cet ordre à Baruc:'
+    en: ¶ And I charged Baruch before them, saying,
+    translation_status: proposed
+  translations:
+    fr: Baruc
+    en: Baruch
+attested_forms:
+- form: baluki
+  source: bible-bwl23
+  count: 26
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:NEH.3.20
+  - bible-bwl23:NEH.10.6
+  - bible-bwl23:NEH.11.5
+  - bible-bwl23:JER.32.12
+  - bible-bwl23:JER.32.13
+  - bible-bwl23:JER.32.16
+  - bible-bwl23:JER.36.4
+  - bible-bwl23:JER.36.5
+  - bible-bwl23:JER.36.8
+  - bible-bwl23:JER.36.10
+  confidence: 0.9
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: baluki
+    verses: 24
+    candidates_fr:
+    - baruc (1.00, 24)
+    - nérija (0.53, 9)
+    - dictée (0.33, 5)
+    candidates_en:
+    - baruch (1.00, 24)
+    - neriah (0.53, 9)
+    - roll (0.16, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

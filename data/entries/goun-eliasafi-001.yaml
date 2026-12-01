@@ -1,0 +1,66 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-eliasafi-001
+headword: Eliasafi
+headword_ascii: eliasafi
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Éliasaph (nom propre biblique)
+  definition_en: Eliasaph
+  domain: noms_propres
+  examples:
+  - goun: Sọn Gadi mẹ, Eliasafi visunnu Deueli tọn lọ.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.1.14
+    fr: 'pour Gad: Éliasaph, fils de Déuel;'
+    en: Of Gad; Eliasaph the son of Deuel.
+    translation_status: proposed
+  translations:
+    fr: Éliasaph
+    en: Eliasaph
+attested_forms:
+- form: eliasafi
+  source: bible-bwl23
+  count: 6
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:NUM.1.14
+  - bible-bwl23:NUM.2.14
+  - bible-bwl23:NUM.3.24
+  - bible-bwl23:NUM.7.42
+  - bible-bwl23:NUM.7.47
+  - bible-bwl23:NUM.10.20
+  confidence: 0.9
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: eliasafi
+    verses: 6
+    candidates_fr:
+    - éliasaph (1.00, 6)
+    - déuel (0.91, 5)
+    - gad (0.10, 4)
+    candidates_en:
+    - eliasaph (1.00, 6)
+    - deuel (0.80, 4)
+    - gad (0.10, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

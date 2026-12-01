@@ -1,0 +1,70 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-labani-001
+headword: Labani
+headword_ascii: labani
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Laban (nom propre biblique)
+  definition_en: Laban
+  domain: noms_propres
+  examples:
+  - goun: '… oyín etọn nọ yín Labani: Labani sọ dowezun jẹgbonu …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.24.29
+  - goun: … po Tofeli po, po Labani po, po Hazeloti po, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:DEU.1.1
+  translations:
+    fr: Laban
+    en: Laban
+attested_forms:
+- form: labani
+  source: bible-bwl23
+  count: 55
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.24.29
+  - bible-bwl23:GEN.24.50
+  - bible-bwl23:GEN.25.20
+  - bible-bwl23:GEN.27.43
+  - bible-bwl23:GEN.28.2
+  - bible-bwl23:GEN.28.5
+  - bible-bwl23:GEN.29.5
+  - bible-bwl23:GEN.29.10
+  - bible-bwl23:GEN.29.13
+  - bible-bwl23:GEN.29.14
+  confidence: 0.86
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: labani
+    verses: 47
+    candidates_fr:
+    - laban (0.94, 46)
+    - rachel (0.20, 9)
+    - araméen (0.15, 4)
+    candidates_en:
+    - laban (1.00, 46)
+    - rachel (0.20, 9)
+    - bethuel (0.14, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

@@ -1,0 +1,71 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-musi-001
+headword: Muṣi
+headword_ascii: musi
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Muschi (nom propre biblique)
+  definition_en: Mushi
+  domain: noms_propres
+  examples:
+  - goun: … Mẹlali tọn lẹ; Mahlipo Muṣi po. Ehelẹ wẹ ohẹnnu …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.6.19
+  - goun: … lẹ dali; Mahli po Muṣi po. Ehelẹ wẹ whédo …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.3.20
+  - goun: … tọn lẹ; Mahlì po Muṣi po. Ehelẹ wẹ whédo …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.6.19
+  translations:
+    fr: Muschi
+    en: Mushi
+attested_forms:
+- form: muṣi
+  source: bible-bwl23
+  count: 8
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:EXO.6.19
+  - bible-bwl23:NUM.3.20
+  - bible-bwl23:1CH.6.19
+  - bible-bwl23:1CH.6.47
+  - bible-bwl23:1CH.23.21
+  - bible-bwl23:1CH.23.23
+  - bible-bwl23:1CH.24.26
+  - bible-bwl23:1CH.24.30
+  confidence: 0.86
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: muṣi
+    verses: 8
+    candidates_fr:
+    - muschi (0.94, 8)
+    - machli (0.80, 8)
+    - éder (0.31, 2)
+    candidates_en:
+    - mushi (1.00, 8)
+    - mahli (0.78, 7)
+    - eder (0.36, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

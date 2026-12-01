@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-gblewhedo-001
+headword: gblewhɛdo
+headword_ascii: gblewhedo
+pos: verbe
+senses:
+- id: 1
+  definition_fr: condamner
+  definition_en: to condemn
+  domain: culture
+  examples:
+  - goun: … dódónọ lọ, bo sọ gblewhẹdo mẹylankan lọ;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:DEU.25.1
+  - goun: '… onù ṣie titi na gblewhẹdo mi: Yín yẹn tlẹ …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOB.9.20
+  - goun: Gblewhẹdo yé, Jiwheyẹwhe È, Na …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:PSA.5.10
+  translations:
+    fr: condamner
+    en: to condemn
+attested_forms:
+- form: gblewhẹdo
+  source: bible-bwl23
+  count: 24
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:DEU.25.1
+  - bible-bwl23:JOB.9.20
+  - bible-bwl23:PSA.5.10
+  - bible-bwl23:PSA.94.21
+  - bible-bwl23:ISA.54.17
+  - bible-bwl23:MAT.12.37
+  - bible-bwl23:MAT.27.3
+  - bible-bwl23:MRK.14.64
+  - bible-bwl23:MRK.16.16
+  - bible-bwl23:LUK.11.31
+  confidence: 0.51
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: gblewhẹdo
+    verses: 24
+    candidates_fr:
+    - condamné (0.35, 6)
+    - condamnera (0.19, 3)
+    - jugés (0.19, 4)
+    candidates_en:
+    - condemned (0.51, 11)
+    - condemn (0.38, 9)
+    - justify (0.11, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-balnaba-001
+headword: Balnaba
+headword_ascii: balnaba
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Barnabas (nom propre biblique)
+  definition_en: Barnabas
+  domain: noms_propres
+  examples:
+  - goun: Balnaba sọ tón yi Talsu, na nado din Saulu.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:ACT.11.25
+    fr: Barnabas se rendit ensuite à Tarse, pour chercher Saul;
+    en: 'Then departed Barnabas to Tarsus, for to seek Saul:'
+    translation_status: proposed
+  - goun: Kavi yẹn po Balnaba po kẹdẹ, be mí …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CO.9.6
+  - goun: … hẹji yì Jelusalẹm po Balnaba po, bo sọ hẹn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GAL.2.1
+  translations:
+    fr: Barnabas
+    en: Barnabas
+attested_forms:
+- form: balnaba
+  source: bible-bwl23
+  count: 28
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:ACT.4.36
+  - bible-bwl23:ACT.9.27
+  - bible-bwl23:ACT.11.22
+  - bible-bwl23:ACT.11.25
+  - bible-bwl23:ACT.11.30
+  - bible-bwl23:ACT.12.25
+  - bible-bwl23:ACT.13.1
+  - bible-bwl23:ACT.13.2
+  - bible-bwl23:ACT.13.7
+  - bible-bwl23:ACT.13.46
+  confidence: 0.85
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: balnaba
+    verses: 27
+    candidates_fr:
+    - barnabas (0.92, 27)
+    - saul (0.27, 7)
+    - marc (0.23, 4)
+    candidates_en:
+    - barnabas (0.98, 27)
+    - antioch (0.18, 4)
+    - apostles (0.12, 5)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

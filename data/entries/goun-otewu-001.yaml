@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-otewu-001
+headword: otewu
+headword_ascii: otewu
+pos: nom
+senses:
+- id: 1
+  definition_fr: robe, manteau
+  definition_en: robe
+  domain: vetements
+  examples:
+  - goun: … efọdi de po, po otewu de po, po odòwu …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.28.4
+  - goun: … blagbajána ẹn, bo yi otewu lọ do nẹ́ bo …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.8.7
+  - goun: … abọẹ, bo sán tónuyínyẹn otewu Sauli tọn tọn.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1SA.24.4
+  translations:
+    fr: robe, manteau
+    en: robe
+attested_forms:
+- form: otewu
+  source: bible-bwl23
+  count: 24
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:EXO.28.4
+  - bible-bwl23:EXO.28.31
+  - bible-bwl23:EXO.29.5
+  - bible-bwl23:EXO.39.22
+  - bible-bwl23:EXO.39.23
+  - bible-bwl23:EXO.39.24
+  - bible-bwl23:EXO.39.25
+  - bible-bwl23:EXO.39.26
+  - bible-bwl23:LEV.8.7
+  - bible-bwl23:1SA.24.4
+  confidence: 0.61
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: otewu
+    verses: 23
+    candidates_fr:
+    - robe (0.51, 10)
+    - bleue (0.25, 3)
+    - éphod (0.21, 6)
+    candidates_en:
+    - robe (0.67, 16)
+    - robes (0.24, 4)
+    - ephod (0.18, 6)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

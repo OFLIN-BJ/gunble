@@ -1,0 +1,69 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-diboni-001
+headword: Dibɔni
+headword_ascii: diboni
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Dibon (nom propre biblique)
+  definition_en: Dibon
+  domain: noms_propres
+  examples:
+  - goun: … va Hẹṣbọni yèdọ jẹ Dibọni, Mìlẹ bo ko sọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.21.30
+  - goun: … tọn lẹpo po jẹ Dibọni;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOS.13.9
+  - goun: … lẹ po, podọ to Dibọni mẹ po otò etọn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NEH.11.25
+  translations:
+    fr: Dibon
+    en: Dibon
+attested_forms:
+- form: dibọni
+  source: bible-bwl23
+  count: 6
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:NUM.21.30
+  - bible-bwl23:JOS.13.9
+  - bible-bwl23:JOS.13.17
+  - bible-bwl23:NEH.11.25
+  - bible-bwl23:JER.48.18
+  - bible-bwl23:JER.48.22
+  confidence: 0.73
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: dibọni
+    verses: 6
+    candidates_fr:
+    - dibon (0.71, 6)
+    - médeba (0.36, 2)
+    - hesbon (0.10, 2)
+    candidates_en:
+    - dibon (0.71, 6)
+    - medeba (0.36, 2)
+    - heshbon (0.09, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

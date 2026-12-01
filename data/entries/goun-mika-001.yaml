@@ -1,0 +1,79 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-mika-001
+headword: Mika
+headword_ascii: mika
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Mica (nom propre biblique)
+  definition_en: Micah
+  domain: noms_propres
+  examples:
+  - goun: 'Mika, Lẹhobi, Hasabia:'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NEH.10.11
+    fr: Michée, Rehob, Haschabia,
+    en: Micha, Rehob, Hashabiah,
+    translation_status: proposed
+  - goun: Mika visunnu etọn, Leaia visunnu etọn, Baali visunnu etọn;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.5.5
+    fr: Michée, son fils; Reaja, son fils; Baal, son fils;
+    en: Micah his son, Reaia his son, Baal his son,
+    translation_status: proposed
+  - goun: … oyín mẹhetọn nọ yín Mika.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JDG.17.1
+  translations:
+    fr: Mica
+    en: Micah
+attested_forms:
+- form: mika
+  source: bible-bwl23
+  count: 37
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:JDG.17.1
+  - bible-bwl23:JDG.17.4
+  - bible-bwl23:JDG.17.5
+  - bible-bwl23:JDG.17.8
+  - bible-bwl23:JDG.17.9
+  - bible-bwl23:JDG.17.10
+  - bible-bwl23:JDG.17.12
+  - bible-bwl23:JDG.17.13
+  - bible-bwl23:JDG.18.2
+  - bible-bwl23:JDG.18.3
+  confidence: 0.74
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: mika
+    verses: 34
+    candidates_fr:
+    - mica (0.74, 20)
+    - michée (0.42, 14)
+    - prêtre (0.26, 7)
+    candidates_en:
+    - micah (0.87, 27)
+    - micha (0.21, 4)
+    - levite (0.19, 6)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

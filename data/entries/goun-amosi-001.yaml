@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-amosi-001
+headword: Amɔsi
+headword_ascii: amosi
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Amos (nom propre biblique)
+  definition_en: Amos
+  domain: noms_propres
+  examples:
+  - goun: AGBAN Babylọni tọn, he Isaia ovi Amọsi tọn mọ.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:ISA.13.1
+    fr: Oracle sur Babylone, révélé à Ésaïe, fils d’Amots.
+    en: The burden of Babylon, which Isaiah the son of Amoz did see.
+    translation_status: proposed
+  - goun: … dọ hlan mi, dọ, Amọsi, etẹ́ hiẹ mọ? Yẹn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:AMO.7.8
+  translations:
+    fr: Amos
+    en: Amos
+attested_forms:
+- form: amọsi
+  source: bible-bwl23
+  count: 12
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:ISA.1.1
+  - bible-bwl23:ISA.2.1
+  - bible-bwl23:ISA.13.1
+  - bible-bwl23:ISA.37.2
+  - bible-bwl23:ISA.37.21
+  - bible-bwl23:ISA.38.1
+  - bible-bwl23:AMO.7.8
+  - bible-bwl23:AMO.7.10
+  - bible-bwl23:AMO.7.11
+  - bible-bwl23:AMO.7.12
+  confidence: 0.66
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: amọsi
+    verses: 12
+    candidates_fr:
+    - amos (0.60, 6)
+    - amots (0.48, 6)
+    - pardonnerai (0.17, 2)
+    candidates_en:
+    - amos (0.60, 6)
+    - amoz (0.48, 6)
+    - isaiah (0.27, 6)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

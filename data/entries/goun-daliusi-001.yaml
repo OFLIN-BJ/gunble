@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-daliusi-001
+headword: Daliusi
+headword_ascii: daliusi
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Darius (nom propre biblique)
+  definition_en: Darius
+  domain: noms_propres
+  examples:
+  - goun: … gbè, yèdọ kakajẹ ahọludu Daliusi ahọlu Pẹlsia tọn mẹ.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EZR.4.5
+  - goun: … lẹ ga, to ahọludu Daliusi Pẹlṣianu lọ tọn mẹ.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NEH.12.22
+  - goun: Bọ Daliusi Medianu lọ sọ yí …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:DAN.5.31
+  translations:
+    fr: Darius
+    en: Darius
+attested_forms:
+- form: daliusi
+  source: bible-bwl23
+  count: 25
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:EZR.4.5
+  - bible-bwl23:EZR.4.24
+  - bible-bwl23:EZR.5.5
+  - bible-bwl23:EZR.5.6
+  - bible-bwl23:EZR.5.7
+  - bible-bwl23:EZR.6.1
+  - bible-bwl23:EZR.6.12
+  - bible-bwl23:EZR.6.13
+  - bible-bwl23:EZR.6.14
+  - bible-bwl23:EZR.6.15
+  confidence: 0.9
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: daliusi
+    verses: 25
+    candidates_fr:
+    - darius (1.00, 25)
+    - perse (0.23, 5)
+    - iddo (0.17, 3)
+    candidates_en:
+    - darius (1.00, 25)
+    - haggai (0.17, 3)
+    - cyrus (0.16, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

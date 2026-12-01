@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-01",
+  "entrees": 1285,
+  "sens": 1295,
+  "phrases_expressions": 41,
+  "statuts": {
+    "proposed": 1275,
+    "draft": 3,
+    "review": 7
+  },
+  "origines": {
+    "generateur": 1278,
+    "saisie manuelle": 3,
+    "contributeur": 4
+  },
+  "categories": {
+    "pronom": 15,
+    "nom_propre": 627,
+    "nom": 398,
+    "adjectif": 37,
+    "adverbe": 31,
+    "interjection": 5,
+    "numéral": 27,
+    "verbe": 104,
+    "conjonction": 7,
+    "préposition": 9,
+    "déterminant": 7,
+    "postposition": 10,
+    "particule": 7,
+    "locution": 1
+  },
+  "lots": {
+    "ecc-lot-01": {
+      "proposed": 136
+    },
+    "bible-lot-03": {
+      "proposed": 894,
+      "review": 3
+    },
+    "bible-lot-02": {
+      "proposed": 240
+    },
+    "saisie manuelle": {
+      "draft": 3
+    },
+    "locuteur-01": {
+      "review": 4,
+      "proposed": 5
+    }
+  },
+  "domaines": {
+    "grammaire": 105,
+    "noms_propres": 627,
+    "habitat": 30,
+    "corps_humain": 24,
+    "culture": 91,
+    "economie": 16,
+    "espace": 31,
+    "nature": 25,
+    "temps": 19,
+    "vetements": 10,
+    "religion": 106,
+    "animaux": 24,
+    "eau": 3,
+    "famille": 23,
+    "alimentation": 15,
+    "meteo": 5,
+    "musique": 7,
+    "plantes": 13,
+    "sante": 9,
+    "vie_quotidienne": 12,
+    "ceremonies": 3,
+    "nombres": 44,
+    "artisanat": 15,
+    "sol_agriculture": 4,
+    "communication": 30,
+    "salutations": 1,
+    "espace_temps": 1,
+    "commerce": 1,
+    "peche": 1
+  },
+  "preuves_par_sens": {
+    "a_verifier": 17,
+    "confirme": 1270,
+    "absent_bible": 4
+  },
+  "confiance": {
+    "faible (< 0,6)": 258,
+    "élevée (≥ 0,8)": 519,
+    "moyenne (0,6 – 0,8)": 505,
+    "non renseignée": 3
+  },
+  "sources": {
+    "cantiques seulement": 131,
+    "Bible seulement": 925,
+    "cantiques + Bible": 226,
+    "aucun corpus (saisie manuelle)": 3
+  },
+  "exemples": {
+    "total": 3655,
+    "cantiques": 934,
+    "bible": 2716,
+    "avec_traduction": 515,
+    "entrees_sans_exemple": 0
+  },
+  "questions_ouvertes": 2689,
+  "relues_par_locuteur": [
+    {
+      "id": "goun-titli-001",
+      "headword": "titli",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-tuntun-001",
+      "headword": "tùntùn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-whla-001",
+      "headword": "whla",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-whladopo-001",
+      "headword": "whladopo",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-whlaton-001",
+      "headword": "whlatón",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-whleawu-001",
+      "headword": "whleawu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-wleawu-001",
+      "headword": "wleawu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    }
+  ],
+  "relecteurs": {
+    "Jules TODJINOU": 7
+  },
+  "contributeurs": {
+    "Jules TODJINOU": 1284,
+    "Jules Todjinou": 1
+  },
+  "couverture_cantiques": {
+    "tokens": 29052,
+    "tokens_couverts": 22208,
+    "pct_tokens": 76.4,
+    "formes": 2196,
+    "formes_couvertes": 606
+  },
+  "couverture_bible": {
+    "tokens": 865167,
+    "tokens_couverts": 114096,
+    "pct_tokens": 13.2,
+    "formes": 25329,
+    "formes_couvertes": 1232
+  },
+  "domaines_vides": [
+    "cuisine",
+    "ingredients",
+    "proverbes"
+  ]
+}

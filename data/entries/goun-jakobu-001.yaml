@@ -1,0 +1,82 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-jakobu-001
+headword: Jakobu
+headword_ascii: jakobu
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Jacob (nom propre biblique)
+  definition_en: Jacob
+  domain: noms_propres
+  examples:
+  - goun: Bilha mọhò, bo ji visunnu de na Jakobu.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.30.5
+    fr: Bilha devint enceinte, et enfanta un fils à Jacob.
+    en: And Bilhah conceived, and bare Jacob a son.
+    translation_status: proposed
+  - goun: Ẹliudi ji Ẹleazali; Ẹleazali ji Matani; Matani ji Jakobu;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:MAT.1.15
+    fr: Éliud engendra Éléazar; Éléazar engendra Matthan; Matthan engendra Jacob;
+    en: And Eliud begat Eleazar; and Eleazar begat Matthan; and Matthan begat Jacob;
+    translation_status: proposed
+  - goun: … etọn po wá po Jakobu po.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.1.1
+  translations:
+    fr: Jacob
+    en: Jacob
+attested_forms:
+- form: jakobu
+  source: bible-bwl23
+  count: 301
+- form: jakob
+  source: bible-bwl23
+  count: 112
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.25.26
+  - bible-bwl23:GEN.25.27
+  - bible-bwl23:GEN.25.28
+  - bible-bwl23:GEN.25.29
+  - bible-bwl23:GEN.25.30
+  - bible-bwl23:GEN.25.31
+  - bible-bwl23:GEN.25.33
+  - bible-bwl23:GEN.25.34
+  - bible-bwl23:GEN.27.6
+  - bible-bwl23:GEN.27.11
+  confidence: 0.73
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: jakobu
+    verses: 274
+    candidates_fr:
+    - jacob (0.72, 204)
+    - jacques (0.25, 35)
+    - isaac (0.18, 33)
+    candidates_en:
+    - jacob (0.75, 220)
+    - james (0.26, 38)
+    - isaac (0.18, 34)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

@@ -1,0 +1,74 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-falo-001
+headword: Falo
+headword_ascii: falo
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Pharaon (nom propre biblique)
+  definition_en: Pharaoh
+  domain: noms_propres
+  examples:
+  - goun: Moṣe sọ tón sọn Falo de, bo vó OKLUNỌ.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.8.30
+    en: And Moses went out from Pharaoh, and intreated the LORD.
+  - goun: Ahọvi Falo tọn lẹ sọ mọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.12.15
+  - goun: … ovi towe dọ, Afànumẹ Falo tọn wẹ mí yín …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:DEU.6.21
+  translations:
+    fr: Pharaon
+    en: Pharaoh
+attested_forms:
+- form: falo
+  source: bible-bwl23
+  count: 272
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.12.15
+  - bible-bwl23:GEN.12.17
+  - bible-bwl23:GEN.12.18
+  - bible-bwl23:GEN.12.20
+  - bible-bwl23:GEN.37.36
+  - bible-bwl23:GEN.40.2
+  - bible-bwl23:GEN.40.7
+  - bible-bwl23:GEN.40.11
+  - bible-bwl23:GEN.40.13
+  - bible-bwl23:GEN.40.14
+  confidence: 0.88
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: falo
+    verses: 235
+    candidates_fr:
+    - pharaon (0.97, 206)
+    - égypte (0.19, 69)
+    - joseph (0.12, 28)
+    candidates_en:
+    - pharaoh (0.99, 235)
+    - egypt (0.18, 73)
+    - hardened (0.12, 16)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

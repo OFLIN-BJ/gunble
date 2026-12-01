@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-mizpa-001
+headword: Mizpa
+headword_ascii: mizpa
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Mitspa (nom propre biblique)
+  definition_en: Mizpah
+  domain: noms_propres
+  examples:
+  - goun: podọ Mizpa ; na é dọmọ, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.31.49
+  - goun: … hlan OKLUNỌ de to Mizpa.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JDG.20.1
+  - goun: … pli Islaeli lẹpo do Mizpa, yen na sọ hodẹ̀ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1SA.7.5
+  translations:
+    fr: Mitspa
+    en: Mizpah
+attested_forms:
+- form: mizpa
+  source: bible-bwl23
+  count: 36
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.31.49
+  - bible-bwl23:JDG.20.1
+  - bible-bwl23:JDG.20.3
+  - bible-bwl23:JDG.21.1
+  - bible-bwl23:JDG.21.5
+  - bible-bwl23:JDG.21.8
+  - bible-bwl23:1SA.7.5
+  - bible-bwl23:1SA.7.6
+  - bible-bwl23:1SA.7.7
+  - bible-bwl23:1SA.7.11
+  confidence: 0.86
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: mizpa
+    verses: 33
+    candidates_fr:
+    - mitspa (0.93, 33)
+    - guedalia (0.38, 12)
+    - nethania (0.30, 8)
+    candidates_en:
+    - mizpah (0.78, 21)
+    - mizpeh (0.44, 12)
+    - gedaliah (0.38, 12)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

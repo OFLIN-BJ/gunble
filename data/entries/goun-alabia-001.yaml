@@ -1,0 +1,69 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-alabia-001
+headword: Alabia
+headword_ascii: alabia
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Arabie (nom propre biblique)
+  definition_en: Arabia
+  domain: noms_propres
+  examples:
+  - goun: '… hẹn wá tọn: ahọlu Alabia tọn lẹpo po otògán …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2CH.9.14
+  - goun: Agbàn Alabia tọn. Ozùnkan Alabia tọn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:ISA.21.13
+  - goun: po ahọlu Alabia tọn lẹpo po, po …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JER.25.24
+  translations:
+    fr: Arabie
+    en: Arabia
+attested_forms:
+- form: alabia
+  source: bible-bwl23
+  count: 7
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:2CH.9.14
+  - bible-bwl23:ISA.21.13
+  - bible-bwl23:JER.25.24
+  - bible-bwl23:EZK.27.21
+  - bible-bwl23:GAL.1.17
+  - bible-bwl23:GAL.4.25
+  confidence: 0.78
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: alabia
+    verses: 6
+    candidates_fr:
+    - arabie (0.80, 6)
+    - rois (0.01, 2)
+    - jérusalem (0.01, 2)
+    candidates_en:
+    - arabia (0.92, 6)
+    - merchants (0.12, 2)
+    - kings (0.01, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

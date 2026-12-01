@@ -1,0 +1,81 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-jikun-001
+headword: jikun
+headword_ascii: jikun
+pos: nom
+senses:
+- id: 1
+  definition_fr: pluie
+  definition_en: rain
+  domain: meteo
+  examples:
+  - goun: Jikun gbigbo wiwé ton na ja
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_171#1.1
+  - goun: Wâ ja jikun mana dona
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_164#1.3
+  - goun: Jikun ja b'aigba de ji ton
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_166#3.2
+  translations:
+    fr: pluie
+    en: rain
+attested_forms:
+- form: jikun
+  source: ecc-cantiques
+  count: 18
+- form: jikun
+  source: bible-bwl23
+  count: 57
+- form: ojikun
+  source: bible-bwl23
+  count: 35
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_171#1.1
+  - ecc-cantiques:goun_164#1.3
+  - ecc-cantiques:goun_166#3.2
+  - ecc-cantiques:goun_166#2.1
+  - ecc-cantiques:goun_167#1.2
+  - ecc-cantiques:goun_171#1.3
+  - ecc-cantiques:goun_171#1.7
+  - ecc-cantiques:goun_171#2.1
+  - ecc-cantiques:goun_171#2.3
+  - ecc-cantiques:goun_171#2.7
+  confidence: 0.7
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: jikun
+    verses: 51
+    candidates_fr:
+    - pluie (0.66, 42)
+    - grêle (0.18, 7)
+    - printemps (0.15, 4)
+    candidates_en:
+    - rain (0.65, 45)
+    - clouds (0.14, 7)
+    - hail (0.12, 5)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- cantique
+- bible

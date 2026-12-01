@@ -1,0 +1,72 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-evi-001
+headword: Evi
+headword_ascii: evi
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Eve (nom propre biblique)
+  definition_en: Eve
+  domain: noms_propres
+  examples:
+  - goun: Na Adam whé wẹ yè da, enẹgodo Evi.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1TI.2.13
+    fr: Car Adam a été formé le premier, Eve ensuite;
+    en: For Adam was first formed, then Eve.
+    translation_status: proposed
+  - goun: … asi etọn tọn dọ Evi; na ewọ wẹ onọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.3.20
+  - goun: … yetọn lẹ tọn po; Evi, po Lekimi po, po …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.31.8
+  translations:
+    fr: Eve
+    en: Eve
+attested_forms:
+- form: evi
+  source: bible-bwl23
+  count: 6
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.3.20
+  - bible-bwl23:GEN.4.1
+  - bible-bwl23:NUM.31.8
+  - bible-bwl23:JOS.13.21
+  - bible-bwl23:2CO.11.3
+  - bible-bwl23:1TI.2.13
+  confidence: 0.6
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: evi
+    verses: 6
+    candidates_fr:
+    - eve (0.50, 2)
+    - réba (0.50, 2)
+    - ève (0.50, 2)
+    candidates_en:
+    - eve (0.80, 4)
+    - evi (0.50, 2)
+    - reba (0.50, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-joabi-001
+headword: Joabi
+headword_ascii: joabi
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Joab (nom propre biblique)
+  definition_en: Joab
+  domain: noms_propres
+  examples:
+  - goun: … Zeluia tọn, nọvisunnu hlan Joabi, dọmọ, Mẹnu wẹ na …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1SA.26.6
+  - goun: Joabi visunnu Zeluia tọn, po …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2SA.2.13
+  - goun: E sọ lẹn hẹ Joabi visunnu Zeluia tọn podọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1KI.1.7
+  translations:
+    fr: Joab
+    en: Joab
+attested_forms:
+- form: joabi
+  source: bible-bwl23
+  count: 144
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:1SA.26.6
+  - bible-bwl23:2SA.2.13
+  - bible-bwl23:2SA.2.14
+  - bible-bwl23:2SA.2.18
+  - bible-bwl23:2SA.2.22
+  - bible-bwl23:2SA.2.24
+  - bible-bwl23:2SA.2.26
+  - bible-bwl23:2SA.2.27
+  - bible-bwl23:2SA.2.28
+  - bible-bwl23:2SA.2.30
+  confidence: 0.88
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: joabi
+    verses: 123
+    candidates_fr:
+    - joab (0.96, 119)
+    - tseruja (0.24, 18)
+    - abischaï (0.19, 14)
+    candidates_en:
+    - joab (0.99, 123)
+    - zeruiah (0.24, 18)
+    - abishai (0.18, 13)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

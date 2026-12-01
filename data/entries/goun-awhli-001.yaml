@@ -1,0 +1,77 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-awhli-001
+headword: awhli
+headword_ascii: awhli
+pos: nom
+senses:
+- id: 1
+  definition_fr: vierge, jeune fille
+  definition_en: virgin
+  domain: famille
+  examples:
+  - goun: Ahọsi kandeko wẹ tin, yọnnu họ́ntọn kanwe, Awhli madohihia.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:SNG.6.8
+    en: There are threescore queens, and fourscore concubines, and virgins without number.
+  - goun: Dawe lọ tindo oviyọnnu ẹnẹ, awhli, he nọ dọdọdai.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:ACT.21.9
+    fr: Il avait quatre filles vierges qui prophétisaient.
+    en: And the same man had four daughters, virgins, which did prophesy.
+    translation_status: proposed
+  - goun: … é ni jọ dọ, awhli he yẹn na dọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.24.14
+  translations:
+    fr: vierge, jeune fille
+    en: virgin
+attested_forms:
+- form: awhli
+  source: bible-bwl23
+  count: 70
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.24.14
+  - bible-bwl23:GEN.24.16
+  - bible-bwl23:GEN.24.28
+  - bible-bwl23:GEN.24.43
+  - bible-bwl23:GEN.24.55
+  - bible-bwl23:GEN.24.57
+  - bible-bwl23:GEN.24.61
+  - bible-bwl23:GEN.34.3
+  - bible-bwl23:GEN.34.4
+  - bible-bwl23:GEN.34.11
+  confidence: 0.62
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: awhli
+    verses: 67
+    candidates_fr:
+    - vierge (0.53, 26)
+    - vierges (0.31, 13)
+    - fille (0.14, 27)
+    candidates_en:
+    - virgin (0.59, 29)
+    - virgins (0.36, 16)
+    - damsel (0.24, 13)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

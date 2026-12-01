@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-lehoboami-001
+headword: Lehoboami
+headword_ascii: lehoboami
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Roboam (nom propre biblique)
+  definition_en: Rehoboam
+  domain: noms_propres
+  examples:
+  - goun: '… otọ etọn tọn mẹ: Lehoboami visunnu etọn sọ dùahọlu …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1KI.11.43
+  - goun: Visunnu Sọlọmọni tọn wẹ Lehoboami, Abija visunnu etọn, Asa …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.3.10
+  - goun: '… etọn tọn lọ mẹ: Lehoboami visunnu etọn sọ dùahọlu …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2CH.9.31
+  translations:
+    fr: Roboam
+    en: Rehoboam
+attested_forms:
+- form: lehoboami
+  source: bible-bwl23
+  count: 50
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:1KI.11.43
+  - bible-bwl23:1KI.12.1
+  - bible-bwl23:1KI.12.3
+  - bible-bwl23:1KI.12.6
+  - bible-bwl23:1KI.12.12
+  - bible-bwl23:1KI.12.17
+  - bible-bwl23:1KI.12.18
+  - bible-bwl23:1KI.12.21
+  - bible-bwl23:1KI.12.23
+  - bible-bwl23:1KI.12.27
+  confidence: 0.87
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: lehoboami
+    verses: 41
+    candidates_fr:
+    - roboam (0.95, 40)
+    - schischak (0.13, 3)
+    - naama (0.12, 3)
+    candidates_en:
+    - rehoboam (1.00, 41)
+    - ammonitess (0.13, 3)
+    - naamah (0.13, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

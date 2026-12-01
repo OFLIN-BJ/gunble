@@ -1,0 +1,64 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-alauna-001
+headword: Alauna
+headword_ascii: alauna
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Aravna (nom propre biblique)
+  definition_en: Araunah
+  domain: noms_propres
+  examples:
+  - goun: … ko tin to vẹ́nlitẹn Alauna Jẹbusinu tọn dali.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2SA.24.16
+  translations:
+    fr: Aravna
+    en: Araunah
+attested_forms:
+- form: alauna
+  source: bible-bwl23
+  count: 9
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:2SA.24.16
+  - bible-bwl23:2SA.24.18
+  - bible-bwl23:2SA.24.20
+  - bible-bwl23:2SA.24.21
+  - bible-bwl23:2SA.24.22
+  - bible-bwl23:2SA.24.23
+  - bible-bwl23:2SA.24.24
+  confidence: 0.9
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: alauna
+    verses: 7
+    candidates_fr:
+    - aravna (1.00, 7)
+    - jébusien (0.31, 2)
+    - aire (0.25, 5)
+    candidates_en:
+    - araunah (1.00, 7)
+    - threshingfloor (0.25, 3)
+    - jebusite (0.19, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

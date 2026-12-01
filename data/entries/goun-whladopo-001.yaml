@@ -1,0 +1,78 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-whladopo-001
+headword: whladopo
+headword_ascii: whladopo
+pos: adverbe
+senses:
+- id: 1
+  definition_fr: une fois
+  definition_en: once
+  domain: nombres
+  examples:
+  - goun: … bló, yẹn nasọ dọhó whladopo dogọ. Eya ao wẹ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.18.32
+  - goun: … ylando ṣie na mi whladopo he kẹdẹ, bo vẹ́ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.10.17
+  - goun: … sukún yé tọn do whladopo gba, okanlin nukanmẹ tọn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:DEU.7.22
+  translations:
+    fr: une fois
+    en: once
+etymology:
+  notes: whla (fois) + dopo (un).
+attested_forms:
+- form: whladopo
+  source: bible-bwl23
+  count: 43
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.18.32
+  - bible-bwl23:EXO.10.17
+  - bible-bwl23:EXO.30.10
+  - bible-bwl23:DEU.7.22
+  - bible-bwl23:JOS.6.3
+  - bible-bwl23:JOS.6.11
+  - bible-bwl23:JOS.6.14
+  - bible-bwl23:JDG.6.39
+  - bible-bwl23:JDG.16.18
+  - bible-bwl23:JDG.16.28
+  confidence: 0.95
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: whladopo
+    verses: 41
+    candidates_fr:
+    - fois (0.22, 29)
+    - paons (0.10, 2)
+    - singes (0.10, 2)
+    candidates_en:
+    - once (0.80, 38)
+    - twice (0.11, 3)
+    - apes (0.10, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+  reviewers:
+  - Jules TODJINOU
+  notes: 'Sens confirmé par Jules TODJINOU (locuteur) le 2026-12-01 : whla = fois, dopo = un.'
+status: review
+tags:
+- bible-lot-03
+- bible

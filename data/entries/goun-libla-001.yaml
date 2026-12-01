@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-libla-001
+headword: Libla
+headword_ascii: libla
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Ribla (nom propre biblique)
+  definition_en: Riblah
+  domain: noms_propres
+  examples:
+  - goun: … sọn ṣefami mẹ jẹ Libla, to awà whèzẹtẹn Aini …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.34.11
+  - goun: … gànhó lẹ mẹ to Libla to aigba Hamati tọn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2KI.23.33
+  - goun: … Babilọni tọn de jẹ Libla to aigba Hama tọn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JER.39.5
+  translations:
+    fr: Ribla
+    en: Riblah
+attested_forms:
+- form: libla
+  source: bible-bwl23
+  count: 11
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:NUM.34.11
+  - bible-bwl23:2KI.23.33
+  - bible-bwl23:2KI.25.6
+  - bible-bwl23:2KI.25.20
+  - bible-bwl23:2KI.25.21
+  - bible-bwl23:JER.39.5
+  - bible-bwl23:JER.39.6
+  - bible-bwl23:JER.52.9
+  - bible-bwl23:JER.52.10
+  - bible-bwl23:JER.52.26
+  confidence: 0.9
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: libla
+    verses: 11
+    candidates_fr:
+    - ribla (1.00, 11)
+    - sentence (0.22, 3)
+    - hamath (0.21, 5)
+    candidates_en:
+    - riblah (1.00, 11)
+    - hamath (0.23, 5)
+    - adan (0.15, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

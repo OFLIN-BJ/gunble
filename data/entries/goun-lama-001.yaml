@@ -1,0 +1,79 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-lama-001
+headword: Lama
+headword_ascii: lama
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Rama (nom propre biblique)
+  definition_en: Ramah
+  domain: noms_propres
+  examples:
+  - goun: Hazoli, Lama, Gitaimi;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NEH.11.33
+    fr: à Hatsor, à Rama, à Guitthaïm,
+    en: Hazor, Ramah, Gittaim,
+    translation_status: proposed
+  - goun: Ovi Lama po Geba po tọn lẹ, nuọntọ̀nkònukundopo.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EZR.2.26
+    fr: les fils de Rama et de Guéba, six cent vingt et un;
+    en: The children of Ramah and Gaba, six hundred twenty and one.
+    translation_status: proposed
+  - goun: '… po Sabta po, po Lama po, po Sabteka po: …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.10.7
+  translations:
+    fr: Rama
+    en: Ramah
+attested_forms:
+- form: lama
+  source: bible-bwl23
+  count: 38
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.10.7
+  - bible-bwl23:JDG.4.5
+  - bible-bwl23:JDG.19.13
+  - bible-bwl23:1SA.1.19
+  - bible-bwl23:1SA.2.11
+  - bible-bwl23:1SA.7.17
+  - bible-bwl23:1SA.8.4
+  - bible-bwl23:1SA.15.34
+  - bible-bwl23:1SA.16.13
+  - bible-bwl23:1SA.19.18
+  confidence: 0.83
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: lama
+    verses: 35
+    candidates_fr:
+    - rama (0.88, 30)
+    - najoth (0.21, 4)
+    - baescha (0.20, 6)
+    candidates_en:
+    - ramah (0.90, 31)
+    - naioth (0.25, 5)
+    - baasha (0.20, 6)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

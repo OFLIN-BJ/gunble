@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-jude-001
+headword: Judé
+headword_ascii: jude
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Judée (nom propre biblique)
+  definition_en: Judæa
+  domain: noms_propres
+  examples:
+  - goun: é jo Judé do bo sọ gọ̀yì Galili.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JHN.4.3
+    fr: Alors il quitta la Judée, et retourna en Galilée.
+    en: He left Judæa, and departed again into Galilee.
+    translation_status: proposed
+  - goun: … ji Jesu to Betlẹhẹm Judé tọn, to ahọlu Helodi …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:MAT.2.1
+  - goun: Otò Judé tọn lẹpo, po omẹ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:MRK.1.5
+  translations:
+    fr: Judée
+    en: Judæa
+attested_forms:
+- form: judé
+  source: bible-bwl23
+  count: 43
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:MAT.2.1
+  - bible-bwl23:MAT.2.5
+  - bible-bwl23:MAT.2.6
+  - bible-bwl23:MAT.2.22
+  - bible-bwl23:MAT.3.1
+  - bible-bwl23:MAT.3.5
+  - bible-bwl23:MAT.4.25
+  - bible-bwl23:MAT.19.1
+  - bible-bwl23:MAT.24.16
+  - bible-bwl23:MRK.1.5
+  confidence: 0.83
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: judé
+    verses: 43
+    candidates_fr:
+    - judée (0.88, 38)
+    - galilée (0.24, 13)
+    - fuient (0.10, 3)
+    candidates_en:
+    - judæa (0.76, 28)
+    - judaea (0.44, 12)
+    - galilee (0.23, 13)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

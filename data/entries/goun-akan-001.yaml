@@ -1,0 +1,78 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-akan-001
+headword: akán
+headword_ascii: akan
+pos: nom
+senses:
+- id: 1
+  definition_fr: charbon, braise
+  definition_en: coal
+  domain: nature
+  examples:
+  - goun: Mẹ dopo akan
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_381#2.3
+  - goun: … yí nuwhénwángbán de gọ́na akán miyọn tọn lẹ sọn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.16.12
+  - goun: … huliwhan, Bo sọ yí akán jiji lẹ do sú …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:DEU.32.24
+  translations:
+    fr: charbon, braise
+    en: coal
+attested_forms:
+- form: akan
+  source: ecc-cantiques
+  count: 1
+- form: akán
+  source: bible-bwl23
+  count: 24
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_381#2.3
+  - bible-bwl23:LEV.16.12
+  - bible-bwl23:DEU.32.24
+  - bible-bwl23:2SA.14.7
+  - bible-bwl23:2SA.22.9
+  - bible-bwl23:2SA.22.13
+  - bible-bwl23:1KI.19.6
+  - bible-bwl23:JOB.41.21
+  - bible-bwl23:PSA.18.8
+  - bible-bwl23:PSA.120.4
+  confidence: 0.69
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: akán
+    verses: 23
+    candidates_fr:
+    - charbons (0.65, 10)
+    - ardents (0.46, 6)
+    - charbon (0.27, 3)
+    candidates_en:
+    - coals (0.81, 19)
+    - burning (0.18, 7)
+    - smith (0.15, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- cantique
+- bible

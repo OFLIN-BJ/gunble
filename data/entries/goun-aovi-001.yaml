@@ -1,0 +1,78 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-aovi-001
+headword: aovi
+headword_ascii: aovi
+pos: nom
+senses:
+- id: 1
+  definition_fr: démon
+  definition_en: devil, demon
+  domain: religion
+  examples:
+  - goun: Son' gbè mẹ aovi lẹ si,
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_232#2.4
+  - goun: … yé he tindo gbigbọ aovi tọn lẹ de blo, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.19.31
+  - goun: … wédotọ de po gbigbọ aovi tọn de po, kavi …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:DEU.18.11
+  translations:
+    fr: démon
+    en: devil, demon
+attested_forms:
+- form: aovi
+  source: ecc-cantiques
+  count: 1
+- form: aovi
+  source: bible-bwl23
+  count: 73
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_232#2.4
+  - bible-bwl23:LEV.19.31
+  - bible-bwl23:LEV.20.6
+  - bible-bwl23:LEV.20.27
+  - bible-bwl23:DEU.18.11
+  - bible-bwl23:DEU.32.17
+  - bible-bwl23:2KI.21.6
+  - bible-bwl23:2KI.23.24
+  - bible-bwl23:PSA.106.37
+  - bible-bwl23:MAT.8.31
+  confidence: 0.68
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: aovi
+    verses: 66
+    candidates_fr:
+    - démons (0.64, 33)
+    - démon (0.41, 18)
+    - chasse (0.21, 10)
+    candidates_en:
+    - devils (0.65, 37)
+    - devil (0.36, 22)
+    - beelzebub (0.16, 6)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- cantique
+- bible

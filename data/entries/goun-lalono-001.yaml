@@ -1,0 +1,78 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-lalono-001
+headword: lalonɔ
+headword_ascii: lalono
+pos: nom
+senses:
+- id: 1
+  definition_fr: menteur ; faux
+  definition_en: liar; false
+  domain: culture
+  examples:
+  - goun: B'a yin' mẹvlẹto kavi lalono?
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_252#3.1
+  - goun: … kunnudetọ lọ yín kunnudetọ lalonọ de, bo ko yí …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:DEU.19.18
+  - goun: … bo na yín gbigbọ lalonọ de to onù yẹwhegán …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2CH.18.21
+  translations:
+    fr: menteur
+    en: liar
+attested_forms:
+- form: lalono
+  source: ecc-cantiques
+  count: 1
+- form: lalonọ
+  source: bible-bwl23
+  count: 57
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_252#3.1
+  - bible-bwl23:DEU.19.18
+  - bible-bwl23:2CH.18.21
+  - bible-bwl23:2CH.18.22
+  - bible-bwl23:JOB.24.25
+  - bible-bwl23:PSA.27.12
+  - bible-bwl23:PSA.35.11
+  - bible-bwl23:PSA.62.9
+  - bible-bwl23:PRO.12.17
+  - bible-bwl23:PRO.14.5
+  confidence: 0.59
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: lalonọ
+    verses: 54
+    candidates_fr:
+    - faux (0.49, 25)
+    - menteur (0.36, 12)
+    - menteurs (0.23, 7)
+    candidates_en:
+    - false (0.51, 29)
+    - liar (0.36, 12)
+    - liars (0.16, 5)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- cantique
+- bible

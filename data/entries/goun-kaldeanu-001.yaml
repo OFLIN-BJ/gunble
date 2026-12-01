@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-kaldeanu-001
+headword: Kaldeanu
+headword_ascii: kaldeanu
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Chaldéens (nom propre biblique)
+  definition_en: Chaldeans
+  domain: noms_propres
+  examples:
+  - goun: … sọ do awhàn gbẹ Kaldeanu lẹ tọn lẹ hlan …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2KI.24.2
+  - goun: … wẹ é hẹn ahọlu Kaldeanu lẹ tọn wá yé …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2CH.36.17
+  - goun: … wá ga, bo dọmọ, Kaldeanu lẹ basi ogbẹ́ atọ̀n, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOB.1.17
+  translations:
+    fr: Chaldéens
+    en: Chaldeans
+attested_forms:
+- form: kaldeanu
+  source: bible-bwl23
+  count: 68
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:2KI.24.2
+  - bible-bwl23:2KI.25.4
+  - bible-bwl23:2KI.25.5
+  - bible-bwl23:2KI.25.10
+  - bible-bwl23:2KI.25.13
+  - bible-bwl23:2KI.25.25
+  - bible-bwl23:2KI.25.26
+  - bible-bwl23:2CH.36.17
+  - bible-bwl23:JOB.1.17
+  - bible-bwl23:JER.21.4
+  confidence: 0.85
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: kaldeanu
+    verses: 67
+    candidates_fr:
+    - chaldéens (0.91, 65)
+    - babylone (0.14, 23)
+    - astrologues (0.11, 4)
+    candidates_en:
+    - chaldeans (0.88, 58)
+    - chaldees (0.18, 7)
+    - babylon (0.13, 21)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

@@ -1,0 +1,10 @@
+headword	sens	sens_propose	verdict	forme_bible	nb_versets	candidats_fr	candidats_en
+wleawu	1	se préparer, se tenir prêt	confirme	wleawu	162	préparé (0.12, 10) | préparer (0.11, 9) | prépare (0.11, 9)	ready (0.39, 51) | prepare (0.35, 42) | prepared (0.32, 42)
+whleawu	1	compatissant, patient (« lent à la colère »)	confirme	whleawu	13	lent (0.64, 9) | compatissant (0.31, 4) | miséricordieux (0.24, 4)	slow (0.62, 8) | gracious (0.19, 4) | merciful (0.16, 4)
+whla	1	fois (se combine avec un nombre : whladopo, whlawe, whlatón…)	confirme	whla	223	fois (0.33, 71) | caché (0.12, 15) | sept (0.10, 30)	hide (0.30, 45) | hid (0.29, 51) | times (0.29, 52)
+whlatón	1	cinq fois	confirme	whlatón	2	fois (0.02, 2) | cinq (0.02, 2) | des (0.00, 2)	times (0.03, 2) | five (0.01, 2) | of (0.00, 2)
+whlatòn	1	trois fois	confirme	whlatọ̀n	4	fois (0.04, 4) | trois (0.02, 4) | s (0.00, 2)	times (0.03, 2) | three (0.01, 2) | upon (0.00, 2)
+whlawe	1	deux fois	confirme	whlawe	14	renieras (0.24, 2) | chante (0.17, 2) | coq (0.17, 2)	twice (0.76, 11) | crow (0.20, 2) | cock (0.17, 2)
+whlaṣinawe	1	sept fois	absent_bible		0		
+whlawetɔ	1	la deuxième fois, une seconde fois	confirme	whlawetọ	27	seconde (0.33, 17) | fois (0.16, 19) | mots (0.06, 4)	second (0.20, 19) | once (0.10, 4) | twice (0.09, 2)
+whlatòntɔ	1	la troisième fois	confirme	whlatòntọ	6	troisième (0.07, 5) | fois (0.04, 5) | jésus (0.00, 2)	third (0.07, 6) | time (0.02, 6) | am (0.00, 2)

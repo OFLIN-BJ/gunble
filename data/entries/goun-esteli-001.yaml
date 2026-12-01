@@ -1,0 +1,70 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-esteli-001
+headword: Esteli
+headword_ascii: esteli
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Esther (nom propre biblique)
+  definition_en: Esther
+  domain: noms_propres
+  examples:
+  - goun: Yé sọ dọ ohó Esteli tọn lẹ na Mọldekai.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EST.4.12
+    fr: Lorsque les paroles d’Esther eurent été rapportées à Mardochée,
+    en: And they told to Mordecai Esther’s words.
+    translation_status: proposed
+  translations:
+    fr: Esther
+    en: Esther
+attested_forms:
+- form: esteli
+  source: bible-bwl23
+  count: 55
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:EST.2.7
+  - bible-bwl23:EST.2.8
+  - bible-bwl23:EST.2.10
+  - bible-bwl23:EST.2.11
+  - bible-bwl23:EST.2.15
+  - bible-bwl23:EST.2.16
+  - bible-bwl23:EST.2.17
+  - bible-bwl23:EST.2.18
+  - bible-bwl23:EST.2.20
+  - bible-bwl23:EST.2.22
+  confidence: 0.89
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: esteli
+    verses: 45
+    candidates_fr:
+    - esther (0.99, 45)
+    - mardochée (0.39, 19)
+    - reine (0.37, 18)
+    candidates_en:
+    - esther (0.99, 45)
+    - mordecai (0.39, 19)
+    - queen (0.37, 18)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-heblu-001
+headword: Heblu
+headword_ascii: heblu
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Hébreux (nom propre biblique)
+  definition_en: Hebrew
+  domain: noms_propres
+  examples:
+  - goun: … bo dọ na Ablam Heblu lọ; na ewọ tin …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.14.13
+  - goun: … Egipti tọn dọhó na ajinọ Heblu tọn lẹ, sọn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.1.15
+  - goun: Eyín nọvisunnu towe, sunnusi Heblu de, kavi yọnnusi Heblu …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:DEU.15.12
+  translations:
+    fr: Hébreux
+    en: Hebrew
+attested_forms:
+- form: heblu
+  source: bible-bwl23
+  count: 47
+- form: ajinọ
+  source: bible-bwl23
+  count: 10
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.14.13
+  - bible-bwl23:GEN.39.14
+  - bible-bwl23:GEN.39.17
+  - bible-bwl23:GEN.40.15
+  - bible-bwl23:GEN.41.12
+  - bible-bwl23:GEN.43.32
+  - bible-bwl23:EXO.1.15
+  - bible-bwl23:EXO.1.16
+  - bible-bwl23:EXO.1.19
+  - bible-bwl23:EXO.2.6
+  confidence: 0.75
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: heblu
+    verses: 44
+    candidates_fr:
+    - hébreux (0.75, 25)
+    - hébreu (0.47, 14)
+    - hébraïque (0.13, 3)
+    candidates_en:
+    - hebrew (0.70, 24)
+    - hebrews (0.65, 21)
+    - greek (0.11, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

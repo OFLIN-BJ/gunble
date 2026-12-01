@@ -1,0 +1,70 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-ahasuelusi-001
+headword: Ahasuelusi
+headword_ascii: ahasuelusi
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Assuérus (nom propre biblique)
+  definition_en: Ahasuerus
+  domain: noms_propres
+  examples:
+  - goun: Podọ to ahọludu Ahasuelusi tọn mẹ, to whewhẹwhenu …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EZR.4.6
+  - goun: … wá jọ to azán Ahasuelusi tọn lẹ mẹ, (ehe …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EST.1.1
+  translations:
+    fr: Assuérus
+    en: Ahasuerus
+attested_forms:
+- form: ahasuelusi
+  source: bible-bwl23
+  count: 30
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:EZR.4.6
+  - bible-bwl23:EST.1.1
+  - bible-bwl23:EST.1.2
+  - bible-bwl23:EST.1.9
+  - bible-bwl23:EST.1.10
+  - bible-bwl23:EST.1.15
+  - bible-bwl23:EST.1.16
+  - bible-bwl23:EST.1.17
+  - bible-bwl23:EST.1.19
+  - bible-bwl23:EST.2.1
+  confidence: 0.89
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: ahasuelusi
+    verses: 29
+    candidates_fr:
+    - assuérus (0.98, 29)
+    - vasthi (0.31, 6)
+    - provinces (0.25, 7)
+    candidates_en:
+    - ahasuerus (0.98, 29)
+    - vashti (0.31, 6)
+    - provinces (0.24, 7)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

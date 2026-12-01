@@ -1,0 +1,70 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-kalea-001
+headword: Kalea
+headword_ascii: kalea
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Karéach (nom propre biblique)
+  definition_en: Kareah
+  domain: noms_propres
+  examples:
+  - goun: … tọn, po Johanani visunnu Kalea tọn po, po Ṣelaia …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2KI.25.23
+  - goun: Humọ Jonatani visunnu Kalea tọn, po awhàngan awhànfuntọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JER.40.13
+  translations:
+    fr: Karéach
+    en: Kareah
+attested_forms:
+- form: kalea
+  source: bible-bwl23
+  count: 13
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:2KI.25.23
+  - bible-bwl23:JER.40.13
+  - bible-bwl23:JER.40.15
+  - bible-bwl23:JER.40.16
+  - bible-bwl23:JER.41.11
+  - bible-bwl23:JER.41.13
+  - bible-bwl23:JER.41.14
+  - bible-bwl23:JER.41.16
+  - bible-bwl23:JER.42.1
+  - bible-bwl23:JER.42.8
+  confidence: 0.88
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: kalea
+    verses: 13
+    candidates_fr:
+    - karéach (0.96, 13)
+    - jochanan (0.57, 13)
+    - troupes (0.32, 9)
+    candidates_en:
+    - kareah (0.92, 12)
+    - johanan (0.65, 13)
+    - forces (0.55, 8)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

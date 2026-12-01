@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-vengle-001
+headword: vɛ̃ngle
+headword_ascii: vengle
+pos: nom
+senses:
+- id: 1
+  definition_fr: vigne
+  definition_en: vineyard
+  domain: plantes
+  examples:
+  - goun: 'Noa glepọ̀tọ lọ sè bo sọ dó vẹ̃ngle de:'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.9.20
+    fr: Noé commença à cultiver la terre, et planta de la vigne.
+    en: 'And Noah began to be an husbandman, and he planted a vineyard:'
+    translation_status: proposed
+  - goun: … na bẹ́ sinsẹ́n jija vẹ̃ngle towe tọn pli gba; …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.19.10
+  - goun: … dànji gba, kavi biọ vẹ̃ngle mẹ gba; mí ma …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.21.22
+  translations:
+    fr: vigne
+    en: vineyard
+attested_forms:
+- form: vẹ̃ngle
+  source: bible-bwl23
+  count: 64
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.9.20
+  - bible-bwl23:LEV.19.10
+  - bible-bwl23:NUM.21.22
+  - bible-bwl23:NUM.22.24
+  - bible-bwl23:JOS.24.13
+  - bible-bwl23:JDG.14.5
+  - bible-bwl23:2KI.5.26
+  - bible-bwl23:2KI.18.32
+  - bible-bwl23:2KI.19.29
+  - bible-bwl23:1CH.27.27
+  confidence: 0.57
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: vẹ̃ngle
+    verses: 58
+    candidates_fr:
+    - vigne (0.45, 36)
+    - vignes (0.40, 21)
+    - vignerons (0.24, 9)
+    candidates_en:
+    - vineyard (0.62, 36)
+    - vineyards (0.45, 23)
+    - husbandmen (0.23, 9)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-moldekai-001
+headword: Mɔldekai
+headword_ascii: moldekai
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Mardochée (nom propre biblique)
+  definition_en: Mordecai
+  domain: noms_propres
+  examples:
+  - goun: Yé sọ dọ ohó Esteli tọn lẹ na Mọldekai.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EST.4.12
+    fr: Lorsque les paroles d’Esther eurent été rapportées à Mardochée,
+    en: And they told to Mordecai Esther’s words.
+    translation_status: proposed
+  - goun: … Jeṣua, Nẹhemia, Selaia, Leẹlaia, Mọldekai, Bilsani, Mispali, Bigvai, Lẹhumi, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EZR.2.2
+  translations:
+    fr: Mardochée
+    en: Mordecai
+attested_forms:
+- form: mọldekai
+  source: bible-bwl23
+  count: 56
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:EZR.2.2
+  - bible-bwl23:EST.2.5
+  - bible-bwl23:EST.2.7
+  - bible-bwl23:EST.2.10
+  - bible-bwl23:EST.2.11
+  - bible-bwl23:EST.2.15
+  - bible-bwl23:EST.2.20
+  - bible-bwl23:EST.2.21
+  - bible-bwl23:EST.2.22
+  - bible-bwl23:EST.3.2
+  confidence: 0.88
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: mọldekai
+    verses: 49
+    candidates_fr:
+    - mardochée (0.97, 49)
+    - esther (0.40, 19)
+    - haman (0.33, 15)
+    candidates_en:
+    - mordecai (0.97, 49)
+    - esther (0.40, 19)
+    - haman (0.34, 16)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

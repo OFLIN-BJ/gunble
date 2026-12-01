@@ -1,0 +1,85 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-josua-001
+headword: Jɔṣua
+headword_ascii: josua
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Josué (nom propre biblique)
+  definition_en: Joshua
+  domain: noms_propres
+  examples:
+  - goun: OKLUNỌ sọ dọhó hlan Jọṣua, dọmọ,
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOS.4.15
+    fr: 'L’Éternel dit à Josué:'
+    en: And the LORD spake unto Joshua, saying,
+    translation_status: proposed
+  - goun: Nuni visunnu etọn, Jọsua viéunnu etọn.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.7.27
+    fr: Nun, son fils; Josué, son fils.
+    en: Non his son, Jehoshua his son.
+    translation_status: proposed
+  - goun: Angẹli OKLUNỌ tọn lọ sakunnu hlan Jọsua, dọmo,
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:ZEC.3.6
+    fr: 'L’ange de l’Éternel fit à Josué cette déclaration:'
+    en: And the angel of the LORD protested unto Joshua, saying,
+    translation_status: proposed
+  translations:
+    fr: Josué
+    en: Joshua
+attested_forms:
+- form: jọṣua
+  source: bible-bwl23
+  count: 117
+- form: jọsua
+  source: bible-bwl23
+  count: 96
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:NUM.27.22
+  - bible-bwl23:NUM.32.28
+  - bible-bwl23:DEU.31.3
+  - bible-bwl23:DEU.31.23
+  - bible-bwl23:DEU.34.9
+  - bible-bwl23:JOS.1.1
+  - bible-bwl23:JOS.2.1
+  - bible-bwl23:JOS.3.1
+  - bible-bwl23:JOS.3.5
+  - bible-bwl23:JOS.3.6
+  confidence: 0.67
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: jọṣua
+    verses: 110
+    candidates_fr:
+    - josué (0.62, 108)
+    - nun (0.19, 13)
+    - aï (0.11, 8)
+    candidates_en:
+    - joshua (0.72, 110)
+    - nun (0.19, 13)
+    - ai (0.14, 10)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-zebadia-001
+headword: Zebadia
+headword_ascii: zebadia
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Zebadia (nom propre biblique)
+  definition_en: Zebadiah
+  domain: noms_propres
+  examples:
+  - goun: po Zebadia po, po Aladi po, po Edeli po;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.8.15
+    fr: Zebadja, Arad, Éder,
+    en: And Zebadiah, and Arad, and Ader,
+    translation_status: proposed
+  - goun: … po Nẹtania po, po Zebadia po, po Asahẹli po, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2CH.17.8
+  - goun: … Sẹfatia tọn lẹ mẹ, Zebadia visunnu Mikaẹli tọn; podọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EZR.8.8
+  translations:
+    fr: Zebadia
+    en: Zebadiah
+attested_forms:
+- form: zebadia
+  source: bible-bwl23
+  count: 7
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:1CH.8.15
+  - bible-bwl23:1CH.8.17
+  - bible-bwl23:1CH.12.7
+  - bible-bwl23:1CH.26.2
+  - bible-bwl23:2CH.17.8
+  - bible-bwl23:2CH.19.11
+  - bible-bwl23:EZR.8.8
+  confidence: 0.73
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: zebadia
+    verses: 7
+    candidates_fr:
+    - zebadia (0.71, 5)
+    - zebadja (0.44, 2)
+    - lévites (0.02, 2)
+    candidates_en:
+    - zebadiah (0.88, 7)
+    - levites (0.02, 2)
+    - sons (0.01, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

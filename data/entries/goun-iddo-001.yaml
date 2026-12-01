@@ -1,0 +1,79 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-iddo-001
+headword: Iddo
+headword_ascii: iddo
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Iddo (nom propre biblique)
+  definition_en: Iddo
+  domain: noms_propres
+  examples:
+  - goun: Iddo, Ginnetọi, Abija;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NEH.12.4
+    fr: Iddo, Guinnethoï, Abija,
+    en: Iddo, Ginnetho, Abijah,
+    translation_status: proposed
+  - goun: Ahinadabi visunnu Iddo tọn, to Mahanaimi mẹ;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1KI.4.14
+    fr: Achinadab, fils d’Iddo, à Mahanaïm.
+    en: 'Ahinadab the son of Iddo had Mahanaim:'
+    translation_status: proposed
+  - goun: Joa visunnu etọn, Iddo visunnu etọn, Zela visunnu …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.6.21
+  translations:
+    fr: Iddo
+    en: Iddo
+attested_forms:
+- form: iddo
+  source: bible-bwl23
+  count: 13
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:1KI.4.14
+  - bible-bwl23:1CH.6.21
+  - bible-bwl23:1CH.27.21
+  - bible-bwl23:2CH.9.29
+  - bible-bwl23:2CH.12.15
+  - bible-bwl23:2CH.13.22
+  - bible-bwl23:EZR.5.1
+  - bible-bwl23:EZR.6.14
+  - bible-bwl23:EZR.8.17
+  - bible-bwl23:EZR.10.43
+  confidence: 0.76
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: iddo
+    verses: 12
+    candidates_fr:
+    - iddo (0.76, 8)
+    - aggée (0.18, 2)
+    - dernières (0.17, 2)
+    candidates_en:
+    - iddo (0.88, 11)
+    - haggai (0.17, 2)
+    - zechariah (0.16, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

@@ -1,0 +1,71 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-anania-001
+headword: Anania
+headword_ascii: anania
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Ananias (nom propre biblique)
+  definition_en: Ananias
+  domain: noms_propres
+  examples:
+  - goun: to Anatoti, Nobi, Anania;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NEH.11.32
+    fr: à Anathoth, à Nob, à Hanania,
+    en: And at Anathoth, Nob, Ananiah,
+    translation_status: proposed
+  - goun: … he ye nọ ylọ Anania; ewọ wẹ Oklunọ dọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:ACT.9.10
+  translations:
+    fr: Ananias
+    en: Ananias
+attested_forms:
+- form: anania
+  source: bible-bwl23
+  count: 9
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:NEH.3.23
+  - bible-bwl23:NEH.11.32
+  - bible-bwl23:ACT.9.10
+  - bible-bwl23:ACT.9.13
+  - bible-bwl23:ACT.9.17
+  - bible-bwl23:ACT.22.12
+  - bible-bwl23:ACT.23.2
+  - bible-bwl23:ACT.24.1
+  confidence: 0.65
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: anania
+    verses: 8
+    candidates_fr:
+    - ananias (0.59, 5)
+    - nommé (0.08, 3)
+    - damas (0.06, 2)
+    candidates_en:
+    - ananias (0.67, 6)
+    - ananiah (0.40, 2)
+    - named (0.06, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

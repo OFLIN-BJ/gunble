@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-kalebi-001
+headword: Kalɛbi
+headword_ascii: kalebi
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Caleb (nom propre biblique)
+  definition_en: Caleb
+  domain: noms_propres
+  examples:
+  - goun: … Juda tọn lọ me, Kalẹbi visunnu Jẹfunne tọn lọ.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.13.6
+  - goun: adavo Kalẹbi visunnu Jẹfunnẹ tọn lọ, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:DEU.1.36
+  - goun: … sọ na Heblọni hlan Kalẹbi visunnu jẹfunnẹ tọn na …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOS.14.13
+  translations:
+    fr: Caleb
+    en: Caleb
+attested_forms:
+- form: kalẹbi
+  source: bible-bwl23
+  count: 28
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:NUM.13.6
+  - bible-bwl23:NUM.13.30
+  - bible-bwl23:NUM.14.6
+  - bible-bwl23:NUM.14.30
+  - bible-bwl23:NUM.14.38
+  - bible-bwl23:DEU.1.36
+  - bible-bwl23:JOS.14.13
+  - bible-bwl23:JOS.15.13
+  - bible-bwl23:JOS.15.16
+  - bible-bwl23:JOS.15.17
+  confidence: 0.82
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: kalẹbi
+    verses: 28
+    candidates_fr:
+    - caleb (0.86, 28)
+    - jephunné (0.41, 9)
+    - acsa (0.30, 5)
+    candidates_en:
+    - caleb (0.86, 28)
+    - jephunneh (0.41, 9)
+    - achsah (0.30, 5)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

@@ -1,0 +1,78 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-adaja-001
+headword: adaja
+headword_ascii: adaja
+pos: nom
+senses:
+- id: 1
+  definition_fr: reins
+  definition_en: loins
+  domain: corps_humain
+  examples:
+  - goun: Bo so lẹpon-adaja sie
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_259#2.3
+  - goun: Adaja wiwe Eton mẹ,
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_241#2.6
+  - goun: Ayiha he tón sọn adaja Jakobu tọn lẹ mẹ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.1.5
+  translations:
+    fr: reins
+    en: loins
+attested_forms:
+- form: adaja
+  source: ecc-cantiques
+  count: 2
+- form: adaja
+  source: bible-bwl23
+  count: 48
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_259#2.3
+  - ecc-cantiques:goun_241#2.6
+  - bible-bwl23:EXO.1.5
+  - bible-bwl23:DEU.33.11
+  - bible-bwl23:1KI.12.10
+  - bible-bwl23:1KI.18.46
+  - bible-bwl23:1KI.20.31
+  - bible-bwl23:1KI.20.32
+  - bible-bwl23:2KI.1.8
+  - bible-bwl23:2KI.4.29
+  confidence: 0.63
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: adaja
+    verses: 47
+    candidates_fr:
+    - reins (0.55, 26)
+    - ceinture (0.24, 10)
+    - ceins (0.14, 3)
+    candidates_en:
+    - loins (0.67, 36)
+    - girdle (0.15, 6)
+    - gird (0.14, 5)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- cantique
+- bible

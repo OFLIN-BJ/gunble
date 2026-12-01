@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-wiaweto-001
+headword: wiawetɔ
+headword_ascii: wiaweto
+pos: numéral
+senses:
+- id: 1
+  definition_fr: douzième
+  definition_en: twelfth
+  domain: nombres
+  examples:
+  - goun: widopotọ jẹ Eliasibi de, wiawetọ jẹ Jahimi de;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.24.12
+    fr: le onzième, à Éliaschib; le douzième, à Jakim;
+    en: The eleventh to Eliashib, the twelfth to Jakim,
+    translation_status: proposed
+  - goun: To azán wiawetọ lọ gbè Ahila visunnu …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.7.78
+  - goun: '… etọn, ewọ, sọ tò wiawetọ kọ̀n: Ẹlija sọ juyì …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1KI.19.19
+  translations:
+    fr: douzième
+    en: twelfth
+attested_forms:
+- form: wiawetọ
+  source: bible-bwl23
+  count: 20
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:NUM.7.78
+  - bible-bwl23:1KI.19.19
+  - bible-bwl23:2KI.8.25
+  - bible-bwl23:2KI.17.1
+  - bible-bwl23:2KI.25.27
+  - bible-bwl23:1CH.24.12
+  - bible-bwl23:1CH.25.19
+  - bible-bwl23:1CH.27.15
+  - bible-bwl23:2CH.34.3
+  - bible-bwl23:EZR.8.31
+  confidence: 0.85
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: wiawetọ
+    verses: 18
+    candidates_fr:
+    - douzième (0.95, 18)
+    - adar (0.30, 4)
+    - treizième (0.21, 3)
+    candidates_en:
+    - twelfth (0.95, 18)
+    - adar (0.28, 4)
+    - thirteenth (0.21, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

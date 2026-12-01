@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-asa-001
+headword: Asa
+headword_ascii: asa
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Asa (nom propre biblique)
+  definition_en: Asa
+  domain: noms_propres
+  examples:
+  - goun: Sọlọmoni ji Lọbọami; Lọbọami ji Abia; Abia ji Asa;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:MAT.1.7
+    fr: Salomon engendra Roboam; Roboam engendra Abia; Abia engendra Asa;
+    en: And Solomon begat Roboam; and Roboam begat Abia; and Abia begat Asa;
+    translation_status: proposed
+  - goun: '… tòdaho Davidi tọn mẹ: Asa visunnu etọn sọ dùahọlu …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1KI.15.8
+  - goun: … Lehoboami, Abija visunnu etọn, Asa visunnu etọn, Jehosafati visunnu …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.3.10
+  translations:
+    fr: Asa
+    en: Asa
+attested_forms:
+- form: asa
+  source: bible-bwl23
+  count: 60
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:1KI.15.8
+  - bible-bwl23:1KI.15.9
+  - bible-bwl23:1KI.15.11
+  - bible-bwl23:1KI.15.13
+  - bible-bwl23:1KI.15.14
+  - bible-bwl23:1KI.15.16
+  - bible-bwl23:1KI.15.17
+  - bible-bwl23:1KI.15.18
+  - bible-bwl23:1KI.15.20
+  - bible-bwl23:1KI.15.22
+  confidence: 0.9
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: asa
+    verses: 54
+    candidates_fr:
+    - asa (1.00, 44)
+    - baescha (0.29, 10)
+    - thirtsa (0.13, 4)
+    candidates_en:
+    - asa (1.00, 54)
+    - baasha (0.25, 10)
+    - reign (0.11, 12)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

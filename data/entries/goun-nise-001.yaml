@@ -1,0 +1,80 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-nise-001
+headword: Niṣɛ
+headword_ascii: nise
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Amen (nom propre biblique)
+  definition_en: Amen
+  domain: noms_propres
+  examples:
+  - goun: Donanọ OKLUNỌ ni yín kakadoi. Niṣẹ, Niṣẹ.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:PSA.89.52
+    en: Blessed be the LORD for evermore. Amen, and Amen.
+  - goun: na mehe gigo tin na kaka doidọi. Niṣẹ.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GAL.1.5
+    fr: à qui soit la gloire aux siècles des siècles! Amen!
+    en: To whom be glory for ever and ever. Amen.
+    translation_status: proposed
+  - goun: Ojọmiọn ni tin to mì omẹ popo de. Niṣẹ.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:HEB.13.25
+    fr: Que la grâce soit avec vous tous! Amen!
+    en: Grace be with you all. Amen.
+    translation_status: proposed
+  translations:
+    fr: Amen
+    en: Amen
+attested_forms:
+- form: niṣẹ
+  source: bible-bwl23
+  count: 77
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:NUM.5.22
+  - bible-bwl23:DEU.27.15
+  - bible-bwl23:DEU.27.16
+  - bible-bwl23:DEU.27.17
+  - bible-bwl23:DEU.27.18
+  - bible-bwl23:DEU.27.19
+  - bible-bwl23:DEU.27.20
+  - bible-bwl23:DEU.27.21
+  - bible-bwl23:DEU.27.22
+  - bible-bwl23:DEU.27.23
+  confidence: 0.8
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: niṣẹ
+    verses: 72
+    candidates_fr:
+    - amen (0.84, 50)
+    - siècles (0.29, 15)
+    - maudit (0.20, 12)
+    candidates_en:
+    - amen (0.99, 71)
+    - cursed (0.17, 12)
+    - grace (0.14, 16)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

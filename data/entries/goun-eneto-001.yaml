@@ -1,0 +1,79 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-eneto-001
+headword: ɛnɛtɔ
+headword_ascii: eneto
+pos: numéral
+senses:
+- id: 1
+  definition_fr: quatrième
+  definition_en: fourth
+  domain: nombres
+  examples:
+  - goun: Nẹtanẹli ẹnẹtọ, Ladai atọ̀ntọ;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.2.14
+    fr: Nethaneel le quatrième, Raddaï le cinquième,
+    en: Nethaneel the fourth, Raddai the fifth,
+    translation_status: proposed
+  - goun: Whèjai wá, afọnnu sọ wá azán ẹnẹtọ.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.1.19
+    fr: 'Ainsi, il y eut un soir, et il y eut un matin: ce fut le quatrième jour.'
+    en: And the evening and the morning were the fourth day.
+    translation_status: proposed
+  - goun: podọ oha ẹnẹtọ lọ kalsidoni de, po …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.28.20
+  translations:
+    fr: quatrième
+    en: fourth
+attested_forms:
+- form: ẹnẹtọ
+  source: bible-bwl23
+  count: 60
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.1.19
+  - bible-bwl23:GEN.2.14
+  - bible-bwl23:EXO.28.20
+  - bible-bwl23:EXO.34.7
+  - bible-bwl23:EXO.39.13
+  - bible-bwl23:LEV.19.24
+  - bible-bwl23:NUM.7.30
+  - bible-bwl23:NUM.14.18
+  - bible-bwl23:NUM.29.23
+  - bible-bwl23:DEU.5.9
+  confidence: 0.8
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: ẹnẹtọ
+    verses: 57
+    candidates_fr:
+    - quatrième (0.84, 53)
+    - troisième (0.15, 14)
+    - cinquième (0.15, 8)
+    candidates_en:
+    - fourth (0.84, 57)
+    - third (0.14, 15)
+    - fifth (0.14, 8)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

@@ -1,0 +1,78 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-dla-001
+headword: dla
+headword_ascii: dla
+pos: verbe
+senses:
+- id: 1
+  definition_fr: visiter
+  definition_en: to visit
+  domain: vie_quotidienne
+  examples:
+  - goun: Dla agùn wiwe lo pon
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_404#1.4
+  - goun: Ali devo de ma tin he dla do 'lon
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_317#2.5
+  - goun: OKLUNỌ sọ dla Sala pọ́n dile é …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.21.1
+  translations:
+    fr: visiter
+    en: to visit
+attested_forms:
+- form: dla
+  source: ecc-cantiques
+  count: 2
+- form: dla
+  source: bible-bwl23
+  count: 56
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_404#1.4
+  - ecc-cantiques:goun_317#2.5
+  - bible-bwl23:GEN.21.1
+  - bible-bwl23:GEN.50.24
+  - bible-bwl23:GEN.50.25
+  - bible-bwl23:EXO.3.16
+  - bible-bwl23:EXO.4.31
+  - bible-bwl23:EXO.13.19
+  - bible-bwl23:EXO.20.5
+  - bible-bwl23:EXO.32.34
+  confidence: 0.41
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: dla
+    verses: 54
+    candidates_fr:
+    - visité (0.18, 5)
+    - visitera (0.15, 4)
+    - remonter (0.14, 4)
+    candidates_en:
+    - visit (0.67, 30)
+    - visited (0.42, 16)
+    - visiting (0.14, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- cantique
+- bible

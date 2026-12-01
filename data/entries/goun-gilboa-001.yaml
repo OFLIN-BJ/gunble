@@ -1,0 +1,71 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-gilboa-001
+headword: Gilboa
+headword_ascii: gilboa
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Guilboa (nom propre biblique)
+  definition_en: Gilboa
+  domain: noms_propres
+  examples:
+  - goun: … yé sọ whèsla do Gilboa mẹ.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1SA.28.4
+  - goun: … okòsọ dali to osé Gilboa ji, dayi e go, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2SA.1.6
+  - goun: … jai alántọsiọ to osé Gilboa mẹ.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.10.1
+  translations:
+    fr: Guilboa
+    en: Gilboa
+attested_forms:
+- form: gilboa
+  source: bible-bwl23
+  count: 8
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:1SA.28.4
+  - bible-bwl23:1SA.31.1
+  - bible-bwl23:1SA.31.8
+  - bible-bwl23:2SA.1.6
+  - bible-bwl23:2SA.1.21
+  - bible-bwl23:2SA.21.12
+  - bible-bwl23:1CH.10.1
+  - bible-bwl23:1CH.10.8
+  confidence: 0.9
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: gilboa
+    verses: 8
+    candidates_fr:
+    - guilboa (1.00, 8)
+    - dépouiller (0.27, 2)
+    - livrèrent (0.16, 2)
+    candidates_en:
+    - gilboa (1.00, 8)
+    - strip (0.27, 2)
+    - fought (0.06, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

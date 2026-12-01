@@ -1,0 +1,79 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-naboti-001
+headword: Naboti
+headword_ascii: naboti
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Naboth (nom propre biblique)
+  definition_en: Naboth
+  domain: noms_propres
+  examples:
+  - goun: … lẹ tọn mí po vẹ̃npa lẹpo gba hiẹ na …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.16.14
+  - goun: Whenuena hiẹ to ovẹ̃nsínsẹ́n vẹ̃npa towe mẹ tọn bé …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:DEU.24.21
+  - goun: … ogle mìtọn lẹ, po vẹ̃npa mìtọn lẹ po, po …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1SA.8.14
+  translations:
+    fr: Naboth
+    en: Naboth
+attested_forms:
+- form: naboti
+  source: bible-bwl23
+  count: 22
+- form: vẹ̃npa
+  source: bible-bwl23
+  count: 15
+- form: jẹzleẹlinu
+  source: bible-bwl23
+  count: 11
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:1KI.21.1
+  - bible-bwl23:1KI.21.2
+  - bible-bwl23:1KI.21.3
+  - bible-bwl23:1KI.21.4
+  - bible-bwl23:1KI.21.6
+  - bible-bwl23:1KI.21.7
+  - bible-bwl23:1KI.21.8
+  - bible-bwl23:1KI.21.9
+  - bible-bwl23:1KI.21.12
+  - bible-bwl23:1KI.21.13
+  confidence: 0.88
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: naboti
+    verses: 18
+    candidates_fr:
+    - naboth (0.97, 18)
+    - jizreel (0.28, 8)
+    - cède (0.18, 2)
+    candidates_en:
+    - naboth (1.00, 18)
+    - jezreelite (0.62, 8)
+    - vineyard (0.18, 7)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

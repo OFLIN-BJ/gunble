@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-zioni-001
+headword: Ziɔni
+headword_ascii: zioni
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Sion (nom propre biblique)
+  definition_en: Zion
+  domain: noms_propres
+  examples:
+  - goun: Sọn Ziọni, pipé whanpẹ tọn, Jiwheyẹwhe to hinhọ́n ta.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:PSA.50.2
+    fr: De Sion, beauté parfaite, Dieu resplendit.
+    en: Out of Zion, the perfection of beauty, God hath shined.
+    translation_status: proposed
+  - goun: Ṣogãn Davidi yí figángán Ziọni tọn; doponẹ wẹ todaho …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2SA.5.7
+  - goun: … mẹ wá, ehe yín Ziọni.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1KI.8.1
+  translations:
+    fr: Sion
+    en: Zion
+attested_forms:
+- form: ziọni
+  source: bible-bwl23
+  count: 151
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:2SA.5.7
+  - bible-bwl23:1KI.8.1
+  - bible-bwl23:2KI.19.21
+  - bible-bwl23:2CH.5.2
+  - bible-bwl23:PSA.2.6
+  - bible-bwl23:PSA.9.11
+  - bible-bwl23:PSA.9.14
+  - bible-bwl23:PSA.20.2
+  - bible-bwl23:PSA.48.2
+  - bible-bwl23:PSA.48.11
+  confidence: 0.86
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: ziọni
+    verses: 151
+    candidates_fr:
+    - sion (0.93, 127)
+    - montagne (0.11, 28)
+    - fille (0.10, 23)
+    candidates_en:
+    - zion (0.93, 142)
+    - daughter (0.12, 27)
+    - mount (0.11, 22)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

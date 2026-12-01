@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-owhegbo-001
+headword: owhɛgbo
+headword_ascii: owhegbo
+pos: nom
+senses:
+- id: 1
+  definition_fr: circoncision
+  definition_en: circumcision
+  domain: religion
+  examples:
+  - goun: … de wẹ hiẹ, na owhẹgbo lẹ tọn wutu.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.4.26
+  - goun: E yi alènu owhẹgbo tọn na ẹn; mọwẹ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:ACT.7.8
+  - goun: Na owhẹgbo doale nugbonugbo, eyín hiẹ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:ROM.2.25
+  translations:
+    fr: circoncision
+    en: circumcision
+attested_forms:
+- form: owhẹgbo
+  source: bible-bwl23
+  count: 29
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:EXO.4.26
+  - bible-bwl23:ACT.7.8
+  - bible-bwl23:ACT.10.45
+  - bible-bwl23:ACT.11.2
+  - bible-bwl23:ROM.2.25
+  - bible-bwl23:ROM.2.28
+  - bible-bwl23:ROM.3.1
+  - bible-bwl23:ROM.3.30
+  - bible-bwl23:ROM.4.9
+  - bible-bwl23:ROM.4.10
+  confidence: 0.61
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: owhẹgbo
+    verses: 26
+    candidates_fr:
+    - circoncision (0.52, 11)
+    - circoncis (0.52, 17)
+    - incirconcis (0.26, 9)
+    candidates_en:
+    - circumcision (0.90, 26)
+    - uncircumcision (0.50, 10)
+    - availeth (0.13, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

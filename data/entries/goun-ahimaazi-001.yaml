@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-ahimaazi-001
+headword: Ahimaazi
+headword_ascii: ahimaazi
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Achimaats (nom propre biblique)
+  definition_en: Ahimaaz
+  domain: noms_propres
+  examples:
+  - goun: Zadọki visunnu etọn, Ahimaazi visunnu etọn.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.6.53
+    fr: Tsadok, son fils; Achimaats, son fils.
+    en: Zadok his son, Ahimaaz his son.
+    translation_status: proposed
+  - goun: '… tọn wẹ Ahinoami viyọnnu Ahimaazi tọn: oyín awhàngán awhànpa …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1SA.14.50
+  - goun: … po po hiẹ po, Ahimaazi visunnu towe po Jonatani …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2SA.15.27
+  translations:
+    fr: Achimaats
+    en: Ahimaaz
+attested_forms:
+- form: ahimaazi
+  source: bible-bwl23
+  count: 14
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:1SA.14.50
+  - bible-bwl23:2SA.15.27
+  - bible-bwl23:2SA.17.17
+  - bible-bwl23:2SA.17.20
+  - bible-bwl23:2SA.18.19
+  - bible-bwl23:2SA.18.22
+  - bible-bwl23:2SA.18.23
+  - bible-bwl23:2SA.18.27
+  - bible-bwl23:2SA.18.28
+  - bible-bwl23:2SA.18.29
+  confidence: 0.84
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: ahimaazi
+    verses: 14
+    candidates_fr:
+    - achimaats (0.90, 14)
+    - courir (0.31, 4)
+    - tsadok (0.19, 6)
+    candidates_en:
+    - ahimaaz (0.97, 14)
+    - howsoever (0.22, 2)
+    - zadok (0.19, 6)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

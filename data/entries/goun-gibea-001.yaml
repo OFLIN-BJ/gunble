@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-gibea-001
+headword: Gibea
+headword_ascii: gibea
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Guibea (nom propre biblique)
+  definition_en: Gibeah
+  domain: noms_propres
+  examples:
+  - goun: … mí na ju yì Gibea.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JDG.19.12
+  - goun: … owhé etọn gbè to Gibea; awhànpa lọ sọ yì …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1SA.10.26
+  - goun: … aga hlan OKLUNỌ to Gibea Sauli tọn mẹ, mẹdidè …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2SA.21.6
+  translations:
+    fr: Guibea
+    en: Gibeah
+attested_forms:
+- form: gibea
+  source: bible-bwl23
+  count: 42
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:JDG.19.12
+  - bible-bwl23:JDG.19.13
+  - bible-bwl23:JDG.19.14
+  - bible-bwl23:JDG.19.15
+  - bible-bwl23:JDG.19.16
+  - bible-bwl23:JDG.20.4
+  - bible-bwl23:JDG.20.5
+  - bible-bwl23:JDG.20.9
+  - bible-bwl23:JDG.20.10
+  - bible-bwl23:JDG.20.13
+  confidence: 0.85
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: gibea
+    verses: 41
+    candidates_fr:
+    - guibea (0.92, 39)
+    - benjamites (0.24, 6)
+    - benjamin (0.16, 15)
+    candidates_en:
+    - gibeah (0.91, 40)
+    - benjamin (0.18, 18)
+    - benjamites (0.12, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

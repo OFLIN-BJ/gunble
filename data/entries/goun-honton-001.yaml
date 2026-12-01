@@ -1,0 +1,84 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-honton-001
+headword: hɔ́ntɔn
+headword_ascii: honton
+pos: nom
+senses:
+- id: 1
+  definition_fr: ami
+  definition_en: friend
+  domain: vie_quotidienne
+  examples:
+  - goun: Honton he ma sogân dio gbéde
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_25#2.2
+  - goun: Honton he ma no blu gbede,
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_386#3.3
+  - goun: Honton dodono wẹ Ewo yin
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_17#3.4
+  translations:
+    fr: ami
+    en: friend
+attested_forms:
+- form: honton
+  source: ecc-cantiques
+  count: 15
+- form: hontọn
+  source: ecc-cantiques
+  count: 1
+- form: họ́ntọn
+  source: bible-bwl23
+  count: 48
+- form: họntọn
+  source: bible-bwl23
+  count: 40
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_25#2.2
+  - ecc-cantiques:goun_386#3.3
+  - ecc-cantiques:goun_17#3.4
+  - ecc-cantiques:goun_18#1.2
+  - ecc-cantiques:goun_62#1.1
+  - ecc-cantiques:goun_108#3.1
+  - ecc-cantiques:goun_110#2.1
+  - ecc-cantiques:goun_121#1.2
+  - ecc-cantiques:goun_306#1.6
+  - ecc-cantiques:goun_315#1.3
+  confidence: 0.55
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: họ́ntọn
+    verses: 46
+    candidates_fr:
+    - ami (0.41, 19)
+    - amis (0.28, 13)
+    - huschaï (0.11, 3)
+    candidates_en:
+    - friend (0.55, 26)
+    - friends (0.34, 16)
+    - acquaintance (0.11, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- cantique
+- bible

@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-talsisi-001
+headword: Talsisi
+headword_ascii: talsisi
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Tarsis (nom propre biblique)
+  definition_en: Tarshish
+  domain: noms_propres
+  examples:
+  - goun: … ohù mẹ awhàn ohún Talsisi tọn lẹ de, po …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1KI.10.22
+  - goun: … po Zetani po, po Talsisi po, po Ahisahali po.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.7.10
+  - goun: … lẹ he nọ yì Talsisi po mẹmẹsi Hulami tọn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2CH.9.21
+  translations:
+    fr: Tarsis
+    en: Tarshish
+attested_forms:
+- form: talsisi
+  source: bible-bwl23
+  count: 15
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:1KI.10.22
+  - bible-bwl23:1KI.22.48
+  - bible-bwl23:1CH.7.10
+  - bible-bwl23:2CH.9.21
+  - bible-bwl23:2CH.20.36
+  - bible-bwl23:2CH.20.37
+  - bible-bwl23:EST.1.14
+  - bible-bwl23:ISA.60.9
+  - bible-bwl23:JER.10.9
+  - bible-bwl23:EZK.10.9
+  confidence: 0.69
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: talsisi
+    verses: 13
+    candidates_fr:
+    - tarsis (0.65, 10)
+    - paons (0.31, 2)
+    - singes (0.31, 2)
+    candidates_en:
+    - tarshish (0.53, 9)
+    - tharshish (0.38, 3)
+    - apes (0.27, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

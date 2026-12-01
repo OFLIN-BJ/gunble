@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-beliali-001
+headword: Beliali
+headword_ascii: beliali
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Pervers (nom propre biblique)
+  definition_en: Belial
+  domain: noms_propres
+  examples:
+  - goun: '… deviyọnnu towe na viyọnnu Beliali tọn de blo: na …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1SA.1.16
+  - goun: OMẸ Beliali tọn de dúkosọ nado …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2SA.20.1
+  - goun: … dè sunnusi awe, visunnu Beliali tọn lẹ, do e …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1KI.21.10
+  translations:
+    fr: Pervers
+    en: Belial
+attested_forms:
+- form: beliali
+  source: bible-bwl23
+  count: 12
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:1SA.1.16
+  - bible-bwl23:1SA.2.12
+  - bible-bwl23:1SA.10.27
+  - bible-bwl23:1SA.25.17
+  - bible-bwl23:1SA.25.25
+  - bible-bwl23:1SA.30.22
+  - bible-bwl23:2SA.20.1
+  - bible-bwl23:1KI.21.10
+  - bible-bwl23:1KI.21.13
+  - bible-bwl23:2CH.13.7
+  confidence: 0.38
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: beliali
+    verses: 11
+    candidates_fr:
+    - pervers (0.14, 2)
+    - maudit (0.06, 2)
+    - méchant (0.05, 3)
+    candidates_en:
+    - belial (0.81, 11)
+    - blaspheme (0.19, 2)
+    - handmaid (0.08, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

@@ -1,0 +1,70 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-gibeoninu-001
+headword: Gibeɔninu
+headword_ascii: gibeoninu
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Gabaonites (nom propre biblique)
+  definition_en: Gibeonites
+  domain: noms_propres
+  examples:
+  - goun: … etọn, na ewọ hù. Gibeọninu lẹ wutu.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2SA.21.1
+  - goun: po Isinaia Gibeọninu lọ po, omẹ hlọnhlọnnọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.12.4
+  - goun: … yé de wẹ Mẹlatia Gibeọninu lọ, po Jadoni Mẹlonọtinu …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NEH.3.7
+  translations:
+    fr: Gabaonites
+    en: Gibeonites
+attested_forms:
+- form: gibeọninu
+  source: bible-bwl23
+  count: 8
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:2SA.21.1
+  - bible-bwl23:2SA.21.2
+  - bible-bwl23:2SA.21.3
+  - bible-bwl23:2SA.21.4
+  - bible-bwl23:2SA.21.9
+  - bible-bwl23:1CH.12.4
+  - bible-bwl23:NEH.3.7
+  confidence: 0.8
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: gibeọninu
+    verses: 7
+    candidates_fr:
+    - gabaonites (0.83, 5)
+    - gabaon (0.09, 2)
+    - saül (0.02, 3)
+    candidates_en:
+    - gibeonites (0.83, 5)
+    - gibeonite (0.44, 2)
+    - saul (0.02, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

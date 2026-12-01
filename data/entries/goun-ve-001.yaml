@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-ve-001
+headword: Vɛ̃
+headword_ascii: ve
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Rouge (nom propre biblique)
+  definition_en: Red
+  domain: noms_propres
+  examples:
+  - goun: '… tọn dali gbọn Ohù Vẹ̃ mẹ: ovi Islaeli tọn …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.13.18
+  - goun: … mẹ gbọn aliho Ohù Vẹ̃ tọn lọ dali.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.14.25
+  - goun: … lọ dali jẹ Ohù Vẹ̃ lọ kòn.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:DEU.1.40
+  translations:
+    fr: Rouge
+    en: Red
+attested_forms:
+- form: vẹ̃
+  source: bible-bwl23
+  count: 29
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:EXO.13.18
+  - bible-bwl23:EXO.15.4
+  - bible-bwl23:EXO.15.22
+  - bible-bwl23:EXO.33.18
+  - bible-bwl23:NUM.14.25
+  - bible-bwl23:NUM.21.4
+  - bible-bwl23:NUM.21.14
+  - bible-bwl23:NUM.33.10
+  - bible-bwl23:NUM.33.11
+  - bible-bwl23:DEU.1.40
+  confidence: 0.73
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: vẹ̃
+    verses: 29
+    candidates_fr:
+    - rouge (0.71, 23)
+    - mer (0.13, 23)
+    - direction (0.13, 3)
+    candidates_en:
+    - red (0.62, 25)
+    - sea (0.13, 24)
+    - drowned (0.12, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

@@ -1,0 +1,40 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: ph-bible-expr-pipotoowalo
+type: expression
+goun: pipòtọ owàlọ
+goun_normalized: pipòtɔ owàlɔ
+segmentation:
+- form: pipòtọ
+  gloss_fr: reste
+- form: owàlọ
+  gloss_fr: chroniques
+fr: le reste des actions (de …) — formule des Chroniques
+en: the rest of the acts (of …)
+examples:
+- goun: Dinvie pipòtọ owàlọ Sọlọmọni tọn lẹ tọn, …
+  ref: bible-bwl23:1KI.11.41
+- goun: Dinvie pipòtọ owàlọ Ahazia tọn lẹ tọn …
+  ref: bible-bwl23:2KI.1.18
+source:
+  corpus: bible-bwl23
+  ref: 1KI.11.41
+domain: culture
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.82
+  open_questions:
+  - 'Alignement biblique : « chroniques » 0.86 pour l''expression, contre 0.54 au mieux pour un mot seul (29 versets).'
+  - Sens et découpage à confirmer par des locuteurs.
+status: proposed
+tags:
+- bible-lot-03
+- expression
+metadata:
+  contributor: Jules TODJINOU
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'

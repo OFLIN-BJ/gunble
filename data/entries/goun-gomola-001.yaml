@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-gomola-001
+headword: Gɔmɔla
+headword_ascii: gomola
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Gomorrhe (nom propre biblique)
+  definition_en: Gomorrah
+  domain: noms_propres
+  examples:
+  - goun: … a sọ jei Sọdọmu, Gọmọla, Adina, Zeboimu, kaka jẹ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.10.19
+  - goun: … na ko sọ taidi Gomọla.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:ISA.1.9
+  - goun: … Jiwheyẹwhe sisé Sọdọmi po Gomọla po po todaho sẹpo …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JER.50.40
+  translations:
+    fr: Gomorrhe
+    en: Gomorrah
+attested_forms:
+- form: gọmọla
+  source: bible-bwl23
+  count: 11
+- form: gomọla
+  source: bible-bwl23
+  count: 7
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.10.19
+  - bible-bwl23:GEN.13.10
+  - bible-bwl23:GEN.14.2
+  - bible-bwl23:GEN.14.8
+  - bible-bwl23:GEN.14.10
+  - bible-bwl23:GEN.14.11
+  - bible-bwl23:GEN.18.20
+  - bible-bwl23:GEN.19.24
+  - bible-bwl23:ROM.9.29
+  - bible-bwl23:2PE.2.6
+  confidence: 0.69
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: gọmọla
+    verses: 11
+    candidates_fr:
+    - gomorrhe (0.65, 11)
+    - adma (0.40, 3)
+    - sodome (0.38, 11)
+    candidates_en:
+    - gomorrah (0.53, 8)
+    - admah (0.38, 3)
+    - gomorrha (0.38, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

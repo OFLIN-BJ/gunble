@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-unbopen-001
+headword: unbɔpɛn
+headword_ascii: unbopen
+pos: adjectif
+senses:
+- id: 1
+  definition_fr: muet
+  definition_en: dumb, mute
+  domain: sante
+  examples:
+  - goun: … yí gbẹtọ do basi unbọpẹn, kavi tokunọ, kavi númọtọ, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.4.11
+  - goun: … ma sè; Podọ di unbọpẹn he ma kẹnu etọn.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:PSA.38.13
+  - goun: Kẹ̀ onù towe na unbọpẹn lẹTo owhè yé he …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:PRO.31.8
+  translations:
+    fr: muet
+    en: dumb, mute
+attested_forms:
+- form: unbọpẹn
+  source: bible-bwl23
+  count: 26
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:EXO.4.11
+  - bible-bwl23:PSA.38.13
+  - bible-bwl23:PSA.39.2
+  - bible-bwl23:PSA.39.9
+  - bible-bwl23:PRO.31.8
+  - bible-bwl23:ISA.35.6
+  - bible-bwl23:ISA.53.7
+  - bible-bwl23:ISA.56.10
+  - bible-bwl23:EZK.3.26
+  - bible-bwl23:EZK.24.27
+  confidence: 0.69
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: unbọpẹn
+    verses: 25
+    candidates_fr:
+    - muet (0.65, 11)
+    - muets (0.29, 4)
+    - muette (0.25, 3)
+    candidates_en:
+    - dumb (0.96, 25)
+    - deaf (0.20, 4)
+    - maimed (0.12, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

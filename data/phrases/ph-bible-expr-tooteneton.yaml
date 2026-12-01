@@ -1,0 +1,44 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: ph-bible-expr-tooteneton
+type: expression
+goun: to otẹn etọn
+goun_normalized: to otɛn etɔn
+segmentation:
+- form: to
+  gloss_fr: '?'
+- form: otẹn
+  gloss_fr: place
+- form: etọn
+  gloss_fr: '?'
+fr: 'à sa place (« X dùahọlu to otẹn etọn » : X régna à sa place)'
+en: in his stead
+examples:
+- goun: '… Moabu tọn sọ duahọlu to otẹn etọn me: oyín otò etọn …'
+  ref: bible-bwl23:GEN.36.35
+- goun: … visunnu he yín yẹwhenọ to otẹn etọn mẹ lọ na do …
+  ref: bible-bwl23:EXO.29.30
+- goun: … lọ he na tin to otẹn etọn mẹ sọn visunnu eton …
+  ref: bible-bwl23:LEV.6.22
+source:
+  corpus: bible-bwl23
+  ref: GEN.36.35
+domain: culture
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.6
+  open_questions:
+  - 'Alignement biblique : « régna » 0.50 pour l''expression, contre 0.14 au mieux pour un mot seul (74 versets).'
+  - Sens et découpage à confirmer par des locuteurs.
+status: proposed
+tags:
+- bible-lot-03
+- expression
+metadata:
+  contributor: Jules TODJINOU
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'

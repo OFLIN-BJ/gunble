@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-alunkun-001
+headword: alunkùn
+headword_ascii: alunkun
+pos: nom
+senses:
+- id: 1
+  definition_fr: bouc, chevreau
+  definition_en: kid, goat
+  domain: animaux
+  examples:
+  - goun: Mìwlẹ nasọ yí alunkùn dopo na na avọ́nunina …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.23.19
+  - goun: … oyín awe, agbò atọ́n, alunkùn atọ́n, lẹngbọvu asú owhè …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.7.17
+  - goun: … é lán nuọntọ̀nkanweko, po alunkùn fọtọ́n ṣinawe é lán …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2CH.17.11
+  translations:
+    fr: bouc, chevreau
+    en: kid, goat
+attested_forms:
+- form: alunkùn
+  source: bible-bwl23
+  count: 29
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:LEV.23.19
+  - bible-bwl23:NUM.7.17
+  - bible-bwl23:NUM.7.23
+  - bible-bwl23:NUM.7.29
+  - bible-bwl23:NUM.7.35
+  - bible-bwl23:NUM.7.41
+  - bible-bwl23:NUM.7.47
+  - bible-bwl23:NUM.7.53
+  - bible-bwl23:NUM.7.59
+  - bible-bwl23:NUM.7.65
+  confidence: 0.5
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: alunkùn
+    verses: 28
+    candidates_fr:
+    - boucs (0.53, 20)
+    - béliers (0.48, 20)
+    - agneaux (0.38, 18)
+    candidates_en:
+    - goats (0.39, 24)
+    - rams (0.38, 20)
+    - lambs (0.35, 19)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

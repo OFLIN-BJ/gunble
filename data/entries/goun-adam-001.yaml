@@ -1,0 +1,79 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-adam-001
+headword: Adam
+headword_ascii: adam
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Adam (nom propre biblique)
+  definition_en: Adam
+  domain: noms_propres
+  examples:
+  - goun: ADAM, Sẹti, Enọsi;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.1.1
+    fr: Adam, Seth, Énosch,
+    en: Adam, Sheth, Enosh,
+    translation_status: proposed
+  - goun: Na Adam whé wẹ yè da, enẹgodo Evi.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1TI.2.13
+    fr: Car Adam a été formé le premier, Eve ensuite;
+    en: For Adam was first formed, then Eve.
+    translation_status: proposed
+  - goun: E sọ dọ hlan Adam, dọmọ, Na hiẹ ko …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.3.17
+  translations:
+    fr: Adam
+    en: Adam
+attested_forms:
+- form: adam
+  source: bible-bwl23
+  count: 21
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.3.17
+  - bible-bwl23:GEN.3.20
+  - bible-bwl23:GEN.3.21
+  - bible-bwl23:GEN.4.1
+  - bible-bwl23:GEN.4.25
+  - bible-bwl23:GEN.5.1
+  - bible-bwl23:GEN.5.2
+  - bible-bwl23:GEN.5.3
+  - bible-bwl23:GEN.5.4
+  - bible-bwl23:GEN.5.5
+  confidence: 0.82
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: adam
+    verses: 19
+    candidates_fr:
+    - adam (0.86, 16)
+    - seth (0.34, 5)
+    - ève (0.19, 2)
+    candidates_en:
+    - adam (0.78, 18)
+    - seth (0.30, 4)
+    - eve (0.26, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

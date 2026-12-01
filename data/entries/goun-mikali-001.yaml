@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-mikali-001
+headword: Mikali
+headword_ascii: mikali
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Mical (nom propre biblique)
+  definition_en: Michal
+  domain: noms_propres
+  examples:
+  - goun: '… Mẹlabi, oyín nọvipẹvi tọn Mikali:'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1SA.14.49
+  - goun: … ṣie adavo hiẹ hẹn Mikali viyọnnu Sauli tọn wá …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2SA.3.13
+  - goun: … Davidi tọn mẹ, we Mikali viyọnnu Sauli tọn to …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.15.29
+  translations:
+    fr: Mical
+    en: Michal
+attested_forms:
+- form: mikali
+  source: bible-bwl23
+  count: 18
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:1SA.14.49
+  - bible-bwl23:1SA.18.20
+  - bible-bwl23:1SA.18.27
+  - bible-bwl23:1SA.18.28
+  - bible-bwl23:1SA.19.11
+  - bible-bwl23:1SA.19.12
+  - bible-bwl23:1SA.19.13
+  - bible-bwl23:1SA.19.17
+  - bible-bwl23:1SA.25.44
+  - bible-bwl23:2SA.3.13
+  confidence: 0.86
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: mikali
+    verses: 17
+    candidates_fr:
+    - mical (0.94, 15)
+    - prépuces (0.20, 2)
+    - danser (0.19, 2)
+    candidates_en:
+    - michal (1.00, 17)
+    - window (0.18, 3)
+    - foreskins (0.18, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

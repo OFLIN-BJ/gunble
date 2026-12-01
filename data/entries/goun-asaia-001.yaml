@@ -1,0 +1,70 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-asaia-001
+headword: Asaia
+headword_ascii: asaia
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Asaja (nom propre biblique)
+  definition_en: Asaiah
+  domain: noms_propres
+  examples:
+  - goun: Simea visunnu etọn, Hagia visunnu etọn, Asaia visunnu etọn.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.6.30
+    fr: Schimea, son fils; Hagguija, son fils; Asaja, son fils.
+    en: Shimea his son, Haggiah his son, Asaiah his son.
+    translation_status: proposed
+  - goun: … wékantọ lọ po, po Asaia mẹmẹsi ahọlu lọ tọn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2KI.22.12
+  translations:
+    fr: Asaja
+    en: Asaiah
+attested_forms:
+- form: asaia
+  source: bible-bwl23
+  count: 7
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:2KI.22.12
+  - bible-bwl23:2KI.22.14
+  - bible-bwl23:1CH.4.36
+  - bible-bwl23:1CH.6.30
+  - bible-bwl23:1CH.9.5
+  - bible-bwl23:1CH.15.6
+  - bible-bwl23:1CH.15.11
+  confidence: 0.86
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: asaia
+    verses: 7
+    candidates_fr:
+    - asaja (0.93, 7)
+    - acbor (0.29, 2)
+    - achikam (0.15, 2)
+    candidates_en:
+    - asaiah (0.77, 5)
+    - asahiah (0.44, 2)
+    - achbor (0.29, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

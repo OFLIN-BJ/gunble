@@ -1,0 +1,71 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-semesi-001
+headword: Semɛsi
+headword_ascii: semesi
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Schémesch (nom propre biblique)
+  definition_en: Shemesh
+  domain: noms_propres
+  examples:
+  - goun: Naftali ma yàn tòmẹnu Bẹti-semẹsi tọn lẹ jẹgbonu, kavi …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JDG.1.33
+  - goun: … titi tọn dali hlan Bẹti-semẹsi dali, be whenẹnu ewọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1SA.6.9
+  - goun: … mẹ, bo ko yí Bẹti-semẹsi, po Aijalọni po, po …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2CH.28.18
+  translations:
+    fr: Schémesch
+    en: Shemesh
+attested_forms:
+- form: semẹsi
+  source: bible-bwl23
+  count: 10
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:JDG.1.33
+  - bible-bwl23:1SA.6.9
+  - bible-bwl23:1SA.6.12
+  - bible-bwl23:1SA.6.13
+  - bible-bwl23:1SA.6.15
+  - bible-bwl23:1SA.6.20
+  - bible-bwl23:2CH.28.18
+  - bible-bwl23:JER.43.13
+  confidence: 0.6
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: semẹsi
+    verses: 8
+    candidates_fr:
+    - schémesch (0.50, 8)
+    - beth (0.15, 8)
+    - frontière (0.08, 2)
+    candidates_en:
+    - shemesh (0.53, 8)
+    - beth (0.08, 8)
+    - ark (0.02, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

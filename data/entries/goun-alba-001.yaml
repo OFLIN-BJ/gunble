@@ -1,0 +1,71 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-alba-001
+headword: Alba
+headword_ascii: alba
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Arba (nom propre biblique)
+  definition_en: Arba
+  domain: noms_propres
+  examples:
+  - goun: Sala sọ kú to Kiliati-alba, (enẹ wẹ Hẹblon) to …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.23.2
+  - goun: … Heblọni tọn daidai wẹ Kiliati-alba; Alba he yín omẹ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOS.14.15
+  - goun: … Heblọni tọn daidai we Kìliati-alba:) yé sọ hò Ẹesai, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JDG.1.10
+  translations:
+    fr: Arba
+    en: Arba
+attested_forms:
+- form: alba
+  source: bible-bwl23
+  count: 11
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.23.2
+  - bible-bwl23:GEN.35.27
+  - bible-bwl23:JOS.14.15
+  - bible-bwl23:JOS.15.13
+  - bible-bwl23:JOS.15.54
+  - bible-bwl23:JOS.21.11
+  - bible-bwl23:JDG.1.10
+  - bible-bwl23:NEH.11.25
+  confidence: 0.86
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: alba
+    verses: 8
+    candidates_fr:
+    - arba (0.94, 8)
+    - kirjath (0.38, 8)
+    - anak (0.24, 2)
+    candidates_en:
+    - arba (0.88, 7)
+    - kirjath (0.26, 5)
+    - anak (0.25, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

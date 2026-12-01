@@ -1,0 +1,197 @@
+{
+ "lot": "locuteur-01.yaml",
+ "corpus": "bible-bwl23",
+ "generated_at": "2026-12-01",
+ "entries": [
+  {
+   "index": 0,
+   "hw": "wleawu",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "wleawu",
+     "verses": 162,
+     "candidates_fr": [
+      "préparé (0.12, 10)",
+      "préparer (0.11, 9)",
+      "prépare (0.11, 9)"
+     ],
+     "candidates_en": [
+      "ready (0.39, 51)",
+      "prepare (0.35, 42)",
+      "prepared (0.32, 42)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "hw": "whleawu",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "whleawu",
+     "verses": 13,
+     "candidates_fr": [
+      "lent (0.64, 9)",
+      "compatissant (0.31, 4)",
+      "miséricordieux (0.24, 4)"
+     ],
+     "candidates_en": [
+      "slow (0.62, 8)",
+      "gracious (0.19, 4)",
+      "merciful (0.16, 4)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "hw": "whla",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "whla",
+     "verses": 223,
+     "candidates_fr": [
+      "fois (0.33, 71)",
+      "caché (0.12, 15)",
+      "sept (0.10, 30)"
+     ],
+     "candidates_en": [
+      "hide (0.30, 45)",
+      "hid (0.29, 51)",
+      "times (0.29, 52)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "hw": "whlatón",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "whlatón",
+     "verses": 2,
+     "candidates_fr": [
+      "fois (0.02, 2)",
+      "cinq (0.02, 2)",
+      "des (0.00, 2)"
+     ],
+     "candidates_en": [
+      "times (0.03, 2)",
+      "five (0.01, 2)",
+      "of (0.00, 2)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "hw": "whlatòn",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "whlatọ̀n",
+     "verses": 4,
+     "candidates_fr": [
+      "fois (0.04, 4)",
+      "trois (0.02, 4)",
+      "s (0.00, 2)"
+     ],
+     "candidates_en": [
+      "times (0.03, 2)",
+      "three (0.01, 2)",
+      "upon (0.00, 2)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "hw": "whlawe",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "whlawe",
+     "verses": 14,
+     "candidates_fr": [
+      "renieras (0.24, 2)",
+      "chante (0.17, 2)",
+      "coq (0.17, 2)"
+     ],
+     "candidates_en": [
+      "twice (0.76, 11)",
+      "crow (0.20, 2)",
+      "cock (0.17, 2)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "hw": "whlaṣinawe",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "absent_bible",
+     "form": "",
+     "verses": 0,
+     "candidates_fr": [],
+     "candidates_en": []
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "hw": "whlawetɔ",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "whlawetọ",
+     "verses": 27,
+     "candidates_fr": [
+      "seconde (0.33, 17)",
+      "fois (0.16, 19)",
+      "mots (0.06, 4)"
+     ],
+     "candidates_en": [
+      "second (0.20, 19)",
+      "once (0.10, 4)",
+      "twice (0.09, 2)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "hw": "whlatòntɔ",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "whlatòntọ",
+     "verses": 6,
+     "candidates_fr": [
+      "troisième (0.07, 5)",
+      "fois (0.04, 5)",
+      "jésus (0.00, 2)"
+     ],
+     "candidates_en": [
+      "third (0.07, 6)",
+      "time (0.02, 6)",
+      "am (0.00, 2)"
+     ]
+    }
+   ]
+  }
+ ]
+}

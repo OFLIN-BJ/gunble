@@ -1,0 +1,69 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-peoli-001
+headword: Peoli
+headword_ascii: peoli
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Peor (nom propre biblique)
+  definition_en: Peor
+  domain: noms_propres
+  examples:
+  - goun: … hẹn Balaami jẹ aga Peoli tọn lọ, he pànnukọn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.23.28
+  - goun: … lọ mẹ titegbè pannùkọn Beti-peoli.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:DEU.3.29
+  translations:
+    fr: Peor
+    en: Peor
+attested_forms:
+- form: peoli
+  source: bible-bwl23
+  count: 11
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:NUM.23.28
+  - bible-bwl23:NUM.25.3
+  - bible-bwl23:NUM.25.5
+  - bible-bwl23:NUM.25.18
+  - bible-bwl23:NUM.31.16
+  - bible-bwl23:DEU.3.29
+  - bible-bwl23:DEU.4.3
+  - bible-bwl23:DEU.4.46
+  - bible-bwl23:DEU.34.6
+  confidence: 0.79
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: peoli
+    verses: 9
+    candidates_fr:
+    - peor (0.82, 9)
+    - affaire (0.10, 2)
+    - occasion (0.07, 2)
+    candidates_en:
+    - peor (0.82, 9)
+    - joined (0.08, 2)
+    - balaam (0.06, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

@@ -1,0 +1,82 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-oplonji-001
+headword: oplɔnji
+headword_ascii: oplonji
+pos: nom
+senses:
+- id: 1
+  definition_fr: premier-né
+  definition_en: firstborn
+  domain: famille
+  examples:
+  - goun: Kanaani ji Zidoni oplọnji etọn, po Hẹti po;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.1.13
+    fr: Canaan engendra Sidon, son premier-né, et Heth,
+    en: And Canaan begat Zidon his firstborn, and Heth,
+    translation_status: proposed
+  - goun: Kenani sọ ji Zidọni oplọnji etọn, po Heti po;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.10.15
+    fr: Canaan engendra Sidon, son premier-né, et Heth;
+    en: ¶ And Canaan begat Sidon his firstborn, and Heth,
+    translation_status: proposed
+  - goun: '… Islaeli wẹ visunnu ṣie, oplọnji ṣie:'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.4.22
+  translations:
+    fr: premier-né
+    en: firstborn
+attested_forms:
+- form: oplọnji
+  source: bible-bwl23
+  count: 63
+- form: plọnji
+  source: bible-bwl23
+  count: 60
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.10.15
+  - bible-bwl23:GEN.19.31
+  - bible-bwl23:GEN.19.33
+  - bible-bwl23:GEN.19.34
+  - bible-bwl23:GEN.19.37
+  - bible-bwl23:GEN.27.19
+  - bible-bwl23:GEN.41.51
+  - bible-bwl23:EXO.4.22
+  - bible-bwl23:EXO.4.23
+  - bible-bwl23:EXO.6.14
+  confidence: 0.59
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: oplọnji
+    verses: 54
+    candidates_fr:
+    - né (0.49, 45)
+    - premier (0.29, 45)
+    - aînée (0.13, 4)
+    candidates_en:
+    - firstborn (0.60, 46)
+    - firstling (0.16, 5)
+    - pallu (0.10, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-oflin-001
+headword: oflin
+headword_ascii: oflin
+pos: nom
+senses:
+- id: 1
+  definition_fr: souvenir, mémoire
+  definition_en: remembrance
+  domain: communication
+  examples:
+  - goun: Yẹn dopéna Jiwheyẹwhe ṣie to oflin mìtọn lepo mẹ,
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:PHP.1.3
+    fr: Je rends grâces à mon Dieu de tout le souvenir que je garde de vous,
+    en: I thank my God upon every remembrance of you,
+    translation_status: proposed
+  - goun: … kakadoidoi ehe sọ wẹ oflin ṣie hlan whẹndo lẹpo.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.3.15
+  - goun: … hinhẹn oylankan wá je oflin mẹ.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.5.15
+  translations:
+    fr: souvenir, mémoire
+    en: remembrance
+attested_forms:
+- form: oflin
+  source: bible-bwl23
+  count: 50
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:EXO.3.15
+  - bible-bwl23:EXO.13.9
+  - bible-bwl23:EXO.17.14
+  - bible-bwl23:EXO.28.29
+  - bible-bwl23:NUM.5.15
+  - bible-bwl23:DEU.25.19
+  - bible-bwl23:JOS.4.7
+  - bible-bwl23:2SA.18.18
+  - bible-bwl23:1KI.17.18
+  - bible-bwl23:JOB.18.17
+  confidence: 0.56
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: oflin
+    verses: 48
+    candidates_fr:
+    - mémoire (0.43, 13)
+    - souvenir (0.35, 16)
+    - rappellera (0.13, 3)
+    candidates_en:
+    - remembrance (0.62, 31)
+    - memorial (0.25, 10)
+    - memory (0.22, 6)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

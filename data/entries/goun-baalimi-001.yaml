@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-baalimi-001
+headword: Baalimi
+headword_ascii: baalimi
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Baals (nom propre biblique)
+  definition_en: Baalim
+  domain: noms_propres
+  examples:
+  - goun: … tọn mẹ, bo sẹ̀n Baalimi.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JDG.2.11
+  - goun: … Islaeli tọn lẹ dè Baalimi po Asitalọti po só, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1SA.7.4
+  - goun: … bọ hiẹ sọ to Baalimi hodo.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1KI.18.18
+  translations:
+    fr: Baals
+    en: Baalim
+attested_forms:
+- form: baalimi
+  source: bible-bwl23
+  count: 17
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:JDG.2.11
+  - bible-bwl23:JDG.3.7
+  - bible-bwl23:JDG.8.33
+  - bible-bwl23:JDG.10.6
+  - bible-bwl23:JDG.10.10
+  - bible-bwl23:1SA.7.4
+  - bible-bwl23:1KI.18.18
+  - bible-bwl23:2CH.17.3
+  - bible-bwl23:2CH.24.7
+  - bible-bwl23:2CH.28.2
+  confidence: 0.88
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: baalimi
+    verses: 17
+    candidates_fr:
+    - baals (0.97, 14)
+    - servirent (0.27, 4)
+    - déplaît (0.24, 3)
+    candidates_en:
+    - baalim (0.97, 17)
+    - forgat (0.16, 2)
+    - groves (0.15, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

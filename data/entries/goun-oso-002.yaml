@@ -1,0 +1,81 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-oso-002
+headword: osò
+headword_ascii: oso
+pos: adverbe
+senses:
+- id: 1
+  definition_fr: demain
+  definition_en: tomorrow
+  domain: temps
+  examples:
+  - goun: Mi pon hlan oso lo ji
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_188#1.7
+  - goun: Hlan oso lẹ lo ji
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_202#1.2
+  - goun: Pon-En t'oso kẹtẹkẹtẹ lo ji
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_326#1.3
+  translations:
+    fr: demain
+    en: tomorrow
+attested_forms:
+- form: oso
+  source: ecc-cantiques
+  count: 3
+- form: osô
+  source: ecc-cantiques
+  count: 1
+- form: osò
+  source: bible-bwl23
+  count: 63
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_188#1.7
+  - ecc-cantiques:goun_202#1.2
+  - ecc-cantiques:goun_326#1.3
+  - ecc-cantiques:goun_379#3.6
+  - bible-bwl23:EXO.8.29
+  - bible-bwl23:EXO.9.18
+  - bible-bwl23:EXO.9.28
+  - bible-bwl23:EXO.9.29
+  - bible-bwl23:EXO.9.33
+  - bible-bwl23:EXO.9.34
+  confidence: 0.57
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: osò
+    verses: 62
+    candidates_fr:
+    - demain (0.45, 24)
+    - tonnerres (0.32, 11)
+    - tonnerre (0.24, 8)
+    candidates_en:
+    - morrow (0.38, 31)
+    - thunder (0.30, 12)
+    - thunders (0.15, 5)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- cantique
+- bible

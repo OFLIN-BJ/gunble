@@ -1,0 +1,42 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: ph-bible-expr-avonuninaylando
+type: expression
+goun: avọ́nunina ylando
+goun_normalized: avɔ́nunina ylando
+segmentation:
+- form: avọ́nunina
+  gloss_fr: offrande
+- form: ylando
+  gloss_fr: péchés
+fr: sacrifice d'expiation (pour le péché)
+en: sin offering
+examples:
+- goun: '… gbonu osla lọ tọn: avọ́nunina ylando de tọn wẹ.'
+  ref: bible-bwl23:EXO.29.14
+- goun: … hlan OKLUNỌ lọ na avọ́nunina ylando tọn de.
+  ref: bible-bwl23:LEV.4.3
+- goun: … yí dopo na na avọ́nunina ylando de tọn, podo awetọ …
+  ref: bible-bwl23:NUM.6.11
+source:
+  corpus: bible-bwl23
+  ref: EXO.29.14
+domain: religion
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.65
+  open_questions:
+  - 'Alignement biblique : « expiation » 0.59 pour l''expression, contre 0.27 au mieux pour un mot seul (69 versets).'
+  - Sens et découpage à confirmer par des locuteurs.
+status: proposed
+tags:
+- bible-lot-03
+- expression
+metadata:
+  contributor: Jules TODJINOU
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'

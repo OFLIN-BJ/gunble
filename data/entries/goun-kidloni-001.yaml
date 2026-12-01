@@ -1,0 +1,71 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-kidloni-001
+headword: Kidlɔni
+headword_ascii: kidloni
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Cédron (nom propre biblique)
+  definition_en: Kidron
+  domain: noms_propres
+  examples:
+  - goun: … gbonu, bo juyì tòpẹsẹ Kidlọni gododọ̃n, hie ni yọnẹn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1KI.2.37
+  - goun: … Jelusalẹm tọn to danji Kidlọni tọn lẹ mẹ, bo …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2KI.23.4
+  - goun: … mè ẹn to tọpẹsẹ Kidlọni kọ̀n.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2CH.15.16
+  translations:
+    fr: Cédron
+    en: Kidron
+attested_forms:
+- form: kidlọni
+  source: bible-bwl23
+  count: 9
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:1KI.2.37
+  - bible-bwl23:2KI.23.4
+  - bible-bwl23:2KI.23.6
+  - bible-bwl23:2KI.23.12
+  - bible-bwl23:2CH.15.16
+  - bible-bwl23:2CH.29.16
+  - bible-bwl23:2CH.30.14
+  - bible-bwl23:JER.31.40
+  confidence: 0.8
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: kidlọni
+    verses: 8
+    candidates_fr:
+    - cédron (0.84, 8)
+    - réduisit (0.29, 2)
+    - astarté (0.23, 3)
+    candidates_en:
+    - kidron (0.89, 8)
+    - brook (0.32, 7)
+    - grove (0.24, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

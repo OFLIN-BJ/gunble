@@ -1,0 +1,81 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-amlon-001
+headword: amlɔn
+headword_ascii: amlon
+pos: nom
+senses:
+- id: 1
+  definition_fr: sommeil
+  definition_en: sleep
+  domain: vie_quotidienne
+  examples:
+  - goun: When' mẹ susu d'amlọn
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_22#1.3
+  - goun: Donano wẹ mehe d'amlon
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_295#1.1
+  - goun: Nado no aboẹ toto do d'amlon
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_305#2.3
+  translations:
+    fr: sommeil
+    en: sleep
+attested_forms:
+- form: amlon
+  source: ecc-cantiques
+  count: 2
+- form: amlọn
+  source: ecc-cantiques
+  count: 1
+- form: amlọn
+  source: bible-bwl23
+  count: 47
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_22#1.3
+  - ecc-cantiques:goun_295#1.1
+  - ecc-cantiques:goun_305#2.3
+  - bible-bwl23:GEN.2.21
+  - bible-bwl23:GEN.15.12
+  - bible-bwl23:GEN.28.16
+  - bible-bwl23:GEN.31.40
+  - bible-bwl23:JDG.4.21
+  - bible-bwl23:JDG.16.14
+  - bible-bwl23:JDG.16.20
+  confidence: 0.73
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: amlọn
+    verses: 45
+    candidates_fr:
+    - sommeil (0.72, 27)
+    - assoupissement (0.23, 6)
+    - réveilla (0.19, 5)
+    candidates_en:
+    - sleep (0.68, 40)
+    - awaked (0.19, 5)
+    - slumber (0.18, 5)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- cantique
+- bible

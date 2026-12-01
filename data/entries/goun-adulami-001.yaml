@@ -1,0 +1,74 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-adulami-001
+headword: Adulami
+headword_ascii: adulami
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Adullam (nom propre biblique)
+  definition_en: Adullam
+  domain: noms_propres
+  examples:
+  - goun: Ahọlu Libna tọn, dopo; ahọlu Adulami tọn, dopo;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOS.12.15
+    fr: le roi de Libna, un; le roi d’Adullam, un;
+    en: The king of Libnah, one; the king of Adullam, one;
+    translation_status: proposed
+  - goun: '… bo họ̀ngán hlan aigbaslo Adulami tọn dali: whenuena mẹmẹsunnu …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1SA.22.1
+  - goun: … ojibẹ whenu jẹ aigbaslo Adulami tọn kọ̀n; yè sọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2SA.23.13
+  translations:
+    fr: Adullam
+    en: Adullam
+attested_forms:
+- form: adulami
+  source: bible-bwl23
+  count: 8
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:JOS.12.15
+  - bible-bwl23:JOS.15.35
+  - bible-bwl23:1SA.22.1
+  - bible-bwl23:2SA.23.13
+  - bible-bwl23:1CH.11.15
+  - bible-bwl23:2CH.11.7
+  - bible-bwl23:NEH.11.30
+  - bible-bwl23:MIC.1.15
+  confidence: 0.86
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: adulami
+    verses: 8
+    candidates_fr:
+    - adullam (0.94, 8)
+    - azéka (0.27, 2)
+    - soco (0.27, 2)
+    candidates_en:
+    - adullam (1.00, 8)
+    - rephaim (0.29, 2)
+    - azekah (0.27, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

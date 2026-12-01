@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-nazaleti-001
+headword: Nazalɛti
+headword_ascii: nazaleti
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Nazareth (nom propre biblique)
+  definition_en: Nazareth
+  domain: noms_propres
+  examples:
+  - goun: '… yè nọ ylọ dọ Nazalẹti mẹ: na ehe yè …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:MAT.2.23
+  - goun: … wẹ Jesu tọ́n sọn Nazalẹti Galili tọn wá, yè …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:MRK.1.9
+  - goun: … he yè nọ ylọ Nazalẹti,
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LUK.1.26
+  translations:
+    fr: Nazareth
+    en: Nazareth
+attested_forms:
+- form: nazalẹti
+  source: bible-bwl23
+  count: 16
+- form: nazaleti
+  source: bible-bwl23
+  count: 10
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:MAT.2.23
+  - bible-bwl23:MAT.21.11
+  - bible-bwl23:MRK.1.9
+  - bible-bwl23:MRK.1.24
+  - bible-bwl23:MRK.14.67
+  - bible-bwl23:LUK.1.26
+  - bible-bwl23:LUK.2.4
+  - bible-bwl23:LUK.2.39
+  - bible-bwl23:LUK.4.16
+  - bible-bwl23:LUK.18.37
+  confidence: 0.72
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: nazalẹti
+    verses: 16
+    candidates_fr:
+    - nazareth (0.70, 15)
+    - nazaréen (0.22, 2)
+    - appelée (0.14, 3)
+    candidates_en:
+    - nazareth (0.71, 16)
+    - galilee (0.11, 5)
+    - jesus (0.02, 11)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

@@ -1,0 +1,82 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-benjamini-001
+headword: Bɛnjamini
+headword_ascii: benjamini
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Benjamin (nom propre biblique)
+  definition_en: Benjamin
+  domain: noms_propres
+  examples:
+  - goun: Bẹnjamini, Maluki, Ṣemalia.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EZR.10.32
+    fr: Benjamin, Malluc et Schemaria;
+    en: Benjamin, Malluch, and Shemariah.
+    translation_status: proposed
+  - goun: Issakali, Zẹbuluni, po Bẹnjamini po;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.1.3
+    fr: Issacar, Zabulon, Benjamin,
+    en: Issachar, Zebulun, and Benjamin,
+    translation_status: proposed
+  - goun: Ṣimei visunnu Ela tọn, to Bẹnjamini mẹ
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1KI.4.18
+    fr: Schimeï, fils d’Éla, en Benjamin.
+    en: 'Shimei the son of Elah, in Benjamin:'
+    translation_status: proposed
+  translations:
+    fr: Benjamin
+    en: Benjamin
+attested_forms:
+- form: bẹnjamini
+  source: bible-bwl23
+  count: 153
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.35.18
+  - bible-bwl23:GEN.35.24
+  - bible-bwl23:GEN.42.4
+  - bible-bwl23:GEN.42.36
+  - bible-bwl23:GEN.43.14
+  - bible-bwl23:GEN.43.15
+  - bible-bwl23:GEN.43.16
+  - bible-bwl23:GEN.43.29
+  - bible-bwl23:GEN.43.34
+  - bible-bwl23:GEN.44.12
+  confidence: 0.85
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: bẹnjamini
+    verses: 148
+    candidates_fr:
+    - benjamin (0.91, 135)
+    - guibea (0.18, 17)
+    - tribu (0.12, 22)
+    candidates_en:
+    - benjamin (0.95, 146)
+    - gibeah (0.19, 18)
+    - tribe (0.12, 21)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

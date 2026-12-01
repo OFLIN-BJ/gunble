@@ -1,0 +1,79 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-ebeli-001
+headword: Ebɛli
+headword_ascii: ebeli
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Péleg (nom propre biblique)
+  definition_en: Peleg
+  domain: noms_propres
+  examples:
+  - goun: Ebẹli, Pelẹgi, Lẹu;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.1.25
+    fr: Héber, Péleg, Rehu,
+    en: Eber, Peleg, Reu,
+    translation_status: proposed
+  - goun: 'Ebẹli sọ nò owhè gbànnukunẹnẹ, bo ji Pelegi:'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.11.16
+    fr: Héber, âgé de trente-quatre ans, engendra Péleg.
+    en: 'And Eber lived four and thirty years, and begat Peleg:'
+    translation_status: proposed
+  translations:
+    fr: Péleg
+    en: Peleg
+attested_forms:
+- form: ebẹli
+  source: bible-bwl23
+  count: 6
+- form: pelẹgi
+  source: bible-bwl23
+  count: 6
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.11.16
+  - bible-bwl23:GEN.11.17
+  - bible-bwl23:1CH.1.18
+  - bible-bwl23:1CH.1.19
+  - bible-bwl23:1CH.1.25
+  - bible-bwl23:1CH.5.13
+  - bible-bwl23:GEN.10.25
+  - bible-bwl23:GEN.11.17
+  - bible-bwl23:GEN.11.18
+  - bible-bwl23:GEN.11.19
+  confidence: 0.67
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: ebẹli
+    verses: 6
+    candidates_fr:
+    - péleg (0.62, 4)
+    - héber (0.38, 5)
+    - engendra (0.05, 3)
+    candidates_en:
+    - peleg (0.62, 4)
+    - eber (0.53, 5)
+    - lived (0.06, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

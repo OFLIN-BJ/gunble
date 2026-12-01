@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-moabinu-001
+headword: Moabinu
+headword_ascii: moabinu
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Moabites (nom propre biblique)
+  definition_en: Moabites
+  domain: noms_propres
+  examples:
+  - goun: … Anakimi lẹ lọ; ṣigba Moabinu lẹ lọ nọ ylọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:DEU.2.11
+  - goun: … ko jó kẹ̀ntọ mìtọn Moabinu lẹ do alọ mìtọn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JDG.3.28
+  - goun: … nado hla do ogbẹ̀. Moabinu lẹ sọ lẹzùn mẹmẹsi …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2SA.8.2
+  translations:
+    fr: Moabites
+    en: Moabites
+attested_forms:
+- form: moabinu
+  source: bible-bwl23
+  count: 19
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:DEU.2.11
+  - bible-bwl23:DEU.2.29
+  - bible-bwl23:DEU.23.3
+  - bible-bwl23:JDG.3.28
+  - bible-bwl23:2SA.8.2
+  - bible-bwl23:1KI.11.1
+  - bible-bwl23:1KI.11.7
+  - bible-bwl23:2KI.3.18
+  - bible-bwl23:2KI.3.21
+  - bible-bwl23:2KI.3.22
+  confidence: 0.74
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: moabinu
+    verses: 17
+    candidates_fr:
+    - moabites (0.73, 11)
+    - ammonites (0.19, 3)
+    - payèrent (0.18, 2)
+    candidates_en:
+    - moabites (0.76, 13)
+    - moabite (0.22, 2)
+    - ammonites (0.11, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

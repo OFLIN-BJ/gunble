@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-hebloni-001
+headword: Heblɔni
+headword_ascii: hebloni
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Hébron (nom propre biblique)
+  definition_en: Hebron
+  domain: noms_propres
+  examples:
+  - goun: Ahọlu Jelusalẹm tọn, dopo; ahọlu Heblọni tọn, dopo;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOS.12.10
+    fr: le roi de Jérusalem, un; le roi d’Hébron, un;
+    en: The king of Jerusalem, one; the king of Hebron, one;
+    translation_status: proposed
+  - goun: '… Kananinu lẹ he nọnọ̀ Heblọni: (dinvie oyín Heblọni tọn …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JDG.1.10
+  - goun: … yé he tin to Heblọni mẹ lẹ, podọ hlan …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1SA.30.31
+  translations:
+    fr: Hébron
+    en: Hebron
+attested_forms:
+- form: heblọni
+  source: bible-bwl23
+  count: 58
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:JOS.10.3
+  - bible-bwl23:JOS.10.5
+  - bible-bwl23:JOS.10.23
+  - bible-bwl23:JOS.10.36
+  - bible-bwl23:JOS.10.39
+  - bible-bwl23:JOS.11.21
+  - bible-bwl23:JOS.12.10
+  - bible-bwl23:JOS.14.13
+  - bible-bwl23:JOS.14.14
+  - bible-bwl23:JOS.14.15
+  confidence: 0.83
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: heblọni
+    verses: 54
+    candidates_fr:
+    - hébron (0.89, 54)
+    - arba (0.19, 6)
+    - kirjath (0.14, 6)
+    candidates_en:
+    - hebron (0.89, 54)
+    - arba (0.19, 6)
+    - abner (0.13, 7)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

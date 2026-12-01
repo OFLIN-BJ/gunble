@@ -1,0 +1,82 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-seba-001
+headword: Seba
+headword_ascii: seba
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Schéba (nom propre biblique)
+  definition_en: Sheba
+  domain: noms_propres
+  examples:
+  - goun: Obali, po Abimaeli po, po Seba po;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.10.28
+    fr: Obal, Abimaël, Séba,
+    en: And Obal, and Abimael, and Sheba,
+    translation_status: proposed
+  - goun: po Ebali po, po Abimaẹli po, po Ṣeba po;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.1.22
+    fr: Ébal, Abimaël, Séba, Ophir, Havila et Jobab.
+    en: And Ebal, and Abimael, and Sheba,
+    translation_status: proposed
+  - goun: Po Hazali-suali po, po Beẹli-ṣeba po, po Biziọtia po;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOS.15.28
+  translations:
+    fr: Schéba
+    en: Sheba
+attested_forms:
+- form: seba
+  source: bible-bwl23
+  count: 45
+- form: ṣeba
+  source: bible-bwl23
+  count: 27
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.10.7
+  - bible-bwl23:GEN.10.28
+  - bible-bwl23:GEN.21.33
+  - bible-bwl23:GEN.28.10
+  - bible-bwl23:GEN.46.1
+  - bible-bwl23:GEN.46.5
+  - bible-bwl23:JDG.20.1
+  - bible-bwl23:1SA.3.20
+  - bible-bwl23:1SA.8.2
+  - bible-bwl23:2SA.3.10
+  confidence: 0.65
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: seba
+    verses: 43
+    candidates_fr:
+    - schéba (0.58, 28)
+    - beer (0.50, 20)
+    - séba (0.43, 14)
+    candidates_en:
+    - sheba (0.71, 42)
+    - beer (0.49, 20)
+    - bath (0.17, 5)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

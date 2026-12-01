@@ -1,0 +1,80 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-mose-001
+headword: Moṣe
+headword_ascii: mose
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Moïse (nom propre biblique)
+  definition_en: Moses
+  domain: noms_propres
+  examples:
+  - goun: OKLUNỌ sọ dọhó hlan Moṣe, dọmọ,
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.6.10
+    fr: 'L’Éternel parla à Moïse, et dit:'
+    en: And the LORD spake unto Moses, saying,
+    translation_status: proposed
+  - goun: OKLUNỌ sọ dọhó hlan Moṣe, dọmọ,
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.6.8
+    en: ¶ And the LORD spake unto Moses, saying,
+  - goun: OKLUNỌ lọ sọdọhó hlan Moṣe, dọmọ,
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.15.37
+    fr: 'L’Éternel dit à Moïse:'
+    en: ¶ And the LORD spake unto Moses, saying,
+    translation_status: proposed
+  translations:
+    fr: Moïse
+    en: Moses
+attested_forms:
+- form: moṣe
+  source: bible-bwl23
+  count: 828
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:EXO.2.10
+  - bible-bwl23:EXO.2.11
+  - bible-bwl23:EXO.2.14
+  - bible-bwl23:EXO.2.15
+  - bible-bwl23:EXO.2.17
+  - bible-bwl23:EXO.2.21
+  - bible-bwl23:EXO.3.1
+  - bible-bwl23:EXO.3.3
+  - bible-bwl23:EXO.3.4
+  - bible-bwl23:EXO.3.6
+  confidence: 0.88
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: moṣe
+    verses: 768
+    candidates_fr:
+    - moïse (0.97, 726)
+    - aaron (0.24, 127)
+    - parla (0.22, 97)
+    candidates_en:
+    - moses (0.99, 765)
+    - aaron (0.25, 139)
+    - spake (0.22, 151)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

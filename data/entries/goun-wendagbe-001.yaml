@@ -1,0 +1,79 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-wendagbe-001
+headword: Wɛndagbe
+headword_ascii: wendagbe
+pos: nom
+senses:
+- id: 1
+  definition_fr: Évangile, bonne nouvelle (litt. « bonne parole »)
+  definition_en: gospel
+  domain: religion
+  examples:
+  - goun: finẹ wẹ yé sọ dọyẹwheho wẹndagbe tọn te.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:ACT.14.7
+    fr: Et ils y annoncèrent la bonne nouvelle.
+    en: And there they preached the gospel.
+    translation_status: proposed
+  - goun: ṢAUNSAUN whenu wẹndagbe Jesu Klisti tọn, Ovi Jiwheyẹwhe tọn;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:MRK.1.1
+    fr: Commencement de l’Évangile de Jésus-Christ, Fils de Dieu.
+    en: The beginning of the gospel of Jesus Christ, the Son of God;
+    translation_status: proposed
+  - goun: … ovẹ́ to húhú, Mọwẹ wẹndagbe sọn aganu te.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:PRO.25.25
+  translations:
+    fr: Évangile, bonne nouvelle
+    en: gospel
+attested_forms:
+- form: wẹndagbe
+  source: bible-bwl23
+  count: 98
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:PRO.25.25
+  - bible-bwl23:ISA.18.2
+  - bible-bwl23:ISA.41.27
+  - bible-bwl23:ISA.52.7
+  - bible-bwl23:ISA.61.1
+  - bible-bwl23:MAT.4.23
+  - bible-bwl23:MAT.9.35
+  - bible-bwl23:MAT.11.5
+  - bible-bwl23:MAT.24.14
+  - bible-bwl23:MAT.26.13
+  confidence: 0.73
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: wẹndagbe
+    verses: 91
+    candidates_fr:
+    - évangile (0.71, 58)
+    - nouvelle (0.23, 23)
+    - bonne (0.21, 23)
+    candidates_en:
+    - gospel (0.85, 80)
+    - preached (0.25, 19)
+    - preach (0.20, 14)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

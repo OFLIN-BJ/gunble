@@ -1,0 +1,65 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-hadalezeli-001
+headword: Hadalezeli
+headword_ascii: hadalezeli
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Hadarézer (nom propre biblique)
+  definition_en: Hadarezer
+  domain: noms_propres
+  examples:
+  - goun: Davidi sọ hò Hadalezeli ahọlu Zoba tọn jẹ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.18.3
+  translations:
+    fr: Hadarézer
+    en: Hadarezer
+attested_forms:
+- form: hadalezeli
+  source: bible-bwl23
+  count: 9
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:1CH.18.3
+  - bible-bwl23:1CH.18.5
+  - bible-bwl23:1CH.18.7
+  - bible-bwl23:1CH.18.8
+  - bible-bwl23:1CH.18.9
+  - bible-bwl23:1CH.18.10
+  - bible-bwl23:1CH.19.16
+  - bible-bwl23:1CH.19.19
+  confidence: 0.83
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: hadalezeli
+    verses: 8
+    candidates_fr:
+    - hadarézer (0.89, 8)
+    - thohu (0.36, 2)
+    - tsoba (0.29, 3)
+    candidates_en:
+    - hadarezer (0.89, 8)
+    - tou (0.40, 2)
+    - zobah (0.29, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

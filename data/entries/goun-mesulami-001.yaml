@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-mesulami-001
+headword: Mɛṣulami
+headword_ascii: mesulami
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Meschullam (nom propre biblique)
+  definition_en: Meshullam
+  domain: noms_propres
+  examples:
+  - goun: Mẹṣulami, Abija, Mijamini;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NEH.10.7
+    fr: Meschullam, Abija, Mijamin,
+    en: Meshullam, Abijah, Mijamin,
+    translation_status: proposed
+  - goun: … visunnu Azalia tọn, visunnu Mẹṣulami tọn, wékantọ hlan, jẹ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2KI.22.3
+  - goun: … Zelubabẹli tọn lẹ po; Mẹṣulami, po Hanania po; Sẹlomiti …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.3.19
+  translations:
+    fr: Meschullam
+    en: Meshullam
+attested_forms:
+- form: mẹṣulami
+  source: bible-bwl23
+  count: 22
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:2KI.22.3
+  - bible-bwl23:1CH.3.19
+  - bible-bwl23:1CH.5.13
+  - bible-bwl23:1CH.8.17
+  - bible-bwl23:1CH.9.11
+  - bible-bwl23:1CH.9.12
+  - bible-bwl23:2CH.34.12
+  - bible-bwl23:EZR.8.16
+  - bible-bwl23:EZR.10.15
+  - bible-bwl23:EZR.10.29
+  confidence: 0.86
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: mẹṣulami
+    verses: 22
+    candidates_fr:
+    - meschullam (0.94, 22)
+    - pedaja (0.21, 3)
+    - bérékia (0.18, 3)
+    candidates_en:
+    - meshullam (0.94, 22)
+    - pedaiah (0.21, 3)
+    - berechiah (0.19, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

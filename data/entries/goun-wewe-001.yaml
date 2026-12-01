@@ -1,0 +1,81 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-wewe-001
+headword: wéwé
+headword_ascii: wewe
+pos: adjectif
+senses:
+- id: 1
+  definition_fr: blanc
+  definition_en: white
+  domain: grammaire
+  examples:
+  - goun: Yé na do awu wewé dé
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_241#4.4
+  - goun: Na jé p'asévè wéwé de po
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_298#3.3
+  - goun: T'awu wéwé makupẹ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_304#5.1
+  translations:
+    fr: blanc
+    en: white
+attested_forms:
+- form: wéwé
+  source: ecc-cantiques
+  count: 2
+- form: wewé
+  source: ecc-cantiques
+  count: 1
+- form: wéwé
+  source: bible-bwl23
+  count: 60
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_241#4.4
+  - ecc-cantiques:goun_298#3.3
+  - ecc-cantiques:goun_304#5.1
+  - bible-bwl23:GEN.30.35
+  - bible-bwl23:GEN.30.37
+  - bible-bwl23:GEN.40.16
+  - bible-bwl23:GEN.42.38
+  - bible-bwl23:GEN.44.29
+  - bible-bwl23:GEN.44.31
+  - bible-bwl23:EXO.16.31
+  confidence: 0.62
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: wéwé
+    verses: 54
+    candidates_fr:
+    - blanc (0.53, 22)
+    - blanche (0.31, 11)
+    - blancs (0.30, 11)
+    candidates_en:
+    - white (0.75, 45)
+    - skin (0.18, 11)
+    - bright (0.17, 7)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- cantique
+- bible

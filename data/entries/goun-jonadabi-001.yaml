@@ -1,0 +1,70 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-jonadabi-001
+headword: Jonadabi
+headword_ascii: jonadabi
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Jonadab (nom propre biblique)
+  definition_en: Jonadab
+  domain: noms_propres
+  examples:
+  - goun: … de, oyín mẹhetọn yin Jonadabi visunnu Simea tọn nọvisunnu …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2SA.13.3
+  - goun: '… ovẹ̃n de gba: na Jonadabi visunnu Lekabi otọ́ mítọn …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JER.35.6
+  translations:
+    fr: Jonadab
+    en: Jonadab
+attested_forms:
+- form: jonadabi
+  source: bible-bwl23
+  count: 12
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:2SA.13.3
+  - bible-bwl23:2SA.13.5
+  - bible-bwl23:2SA.13.32
+  - bible-bwl23:2SA.13.35
+  - bible-bwl23:JER.35.6
+  - bible-bwl23:JER.35.8
+  - bible-bwl23:JER.35.10
+  - bible-bwl23:JER.35.14
+  - bible-bwl23:JER.35.16
+  - bible-bwl23:JER.35.18
+  confidence: 0.85
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: jonadabi
+    verses: 11
+    candidates_fr:
+    - jonadab (0.92, 11)
+    - récab (0.42, 5)
+    - buvons (0.22, 2)
+    candidates_en:
+    - jonadab (1.00, 11)
+    - rechab (0.42, 5)
+    - shimeah (0.29, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

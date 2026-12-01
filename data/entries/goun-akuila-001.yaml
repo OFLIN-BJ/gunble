@@ -1,0 +1,69 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-akuila-001
+headword: Akuila
+headword_ascii: akuila
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Aquilas (nom propre biblique)
+  definition_en: Aquila
+  domain: noms_propres
+  examples:
+  - goun: … yè nọ ylọ dọ Akuila, omẹ Pọntu tọn de …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:ACT.18.2
+  - goun: Mì dọnúdo Pliskila po Akuila po, yé alọgọnamẹtọ ṣie …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:ROM.16.3
+  - goun: … tọn lẹ dọnúdo mì, Akuila po Pliskila po dọnudo …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CO.16.19
+  translations:
+    fr: Aquilas
+    en: Aquila
+attested_forms:
+- form: akuila
+  source: bible-bwl23
+  count: 6
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:ACT.18.2
+  - bible-bwl23:ACT.18.18
+  - bible-bwl23:ACT.18.26
+  - bible-bwl23:ROM.16.3
+  - bible-bwl23:1CO.16.19
+  - bible-bwl23:2TI.4.19
+  confidence: 0.9
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: akuila
+    verses: 6
+    candidates_fr:
+    - aquilas (1.00, 6)
+    - priscille (0.80, 4)
+    - prisca (0.50, 2)
+    candidates_en:
+    - aquila (1.00, 6)
+    - priscilla (0.91, 5)
+    - salute (0.10, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

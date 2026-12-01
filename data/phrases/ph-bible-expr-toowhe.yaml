@@ -1,0 +1,42 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: ph-bible-expr-toowhe
+type: expression
+goun: to owhè
+goun_normalized: to owhè
+segmentation:
+- form: to
+  gloss_fr: '?'
+- form: owhè
+  gloss_fr: ans
+fr: 'en l''année (datation : « to owhè … »)'
+en: in the year
+examples:
+- goun: To owhè núọntòntọ mẹ Noa gbwhenu …
+  ref: bible-bwl23:GEN.7.11
+- goun: … payi oséndoai he go to owhè etọn nù to whèmẹ …
+  ref: bible-bwl23:EXO.13.10
+- goun: … lẹpo tọn wutu whladapo to owhè lọ mẹ. Ewọ sọ …
+  ref: bible-bwl23:LEV.16.34
+source:
+  corpus: bible-bwl23
+  ref: GEN.7.11
+domain: temps
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.7
+  open_questions:
+  - 'Alignement biblique : « année » 0.66 pour l''expression, contre 0.42 au mieux pour un mot seul (245 versets).'
+  - Sens et découpage à confirmer par des locuteurs.
+status: proposed
+tags:
+- bible-lot-03
+- expression
+metadata:
+  contributor: Jules TODJINOU
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'

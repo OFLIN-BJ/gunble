@@ -1,0 +1,67 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-makeda-001
+headword: Makeda
+headword_ascii: makeda
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Makkéda (nom propre biblique)
+  definition_en: Makkedah
+  domain: noms_propres
+  examples:
+  - goun: Ahọlu Makeda tọn, dopo; ahọlu Bẹteli tọn, dopo;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOS.12.16
+    fr: le roi de Makkéda, un; le roi de Béthel, un;
+    en: The king of Makkedah, one; the king of Beth-el, one;
+    translation_status: proposed
+  translations:
+    fr: Makkéda
+    en: Makkedah
+attested_forms:
+- form: makeda
+  source: bible-bwl23
+  count: 8
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:JOS.10.10
+  - bible-bwl23:JOS.10.16
+  - bible-bwl23:JOS.10.17
+  - bible-bwl23:JOS.10.21
+  - bible-bwl23:JOS.10.28
+  - bible-bwl23:JOS.10.29
+  - bible-bwl23:JOS.12.16
+  confidence: 0.86
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: makeda
+    verses: 7
+    candidates_fr:
+    - makkéda (0.93, 7)
+    - caverne (0.10, 2)
+    - josué (0.03, 4)
+    candidates_en:
+    - makkedah (0.93, 7)
+    - cave (0.11, 2)
+    - joshua (0.04, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

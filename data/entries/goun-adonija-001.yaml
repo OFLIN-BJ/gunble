@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-adonija-001
+headword: Adonija
+headword_ascii: adonija
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Adonija (nom propre biblique)
+  definition_en: Adonijah
+  domain: noms_propres
+  examples:
+  - goun: ẹnẹtọ, Adonija visunnu Hagiti tọn; atóntọ, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2SA.3.4
+  - goun: Whenẹnu wẹ Adonija visunnu Haggiti tọn zé …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1KI.1.5
+  - goun: … Gẹsuli tọn tọn; ẹnẹtọ, Adonija visunnu Hagiti tọn;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.3.2
+  translations:
+    fr: Adonija
+    en: Adonijah
+attested_forms:
+- form: adonija
+  source: bible-bwl23
+  count: 24
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:2SA.3.4
+  - bible-bwl23:1KI.1.5
+  - bible-bwl23:1KI.1.7
+  - bible-bwl23:1KI.1.8
+  - bible-bwl23:1KI.1.9
+  - bible-bwl23:1KI.1.11
+  - bible-bwl23:1KI.1.13
+  - bible-bwl23:1KI.1.18
+  - bible-bwl23:1KI.1.24
+  - bible-bwl23:1KI.1.25
+  confidence: 0.84
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: adonija
+    verses: 24
+    candidates_fr:
+    - adonija (0.90, 23)
+    - haggith (0.34, 5)
+    - bath (0.15, 3)
+    candidates_en:
+    - adonijah (0.96, 24)
+    - haggith (0.34, 5)
+    - bath (0.15, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

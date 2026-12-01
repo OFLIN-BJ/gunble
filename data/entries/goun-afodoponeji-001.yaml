@@ -1,0 +1,79 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-afodoponeji-001
+headword: afɔdoponɛji
+headword_ascii: afodoponeji
+pos: adverbe
+senses:
+- id: 1
+  definition_fr: aussitôt, immédiatement
+  definition_en: immediately
+  domain: temps
+  examples:
+  - goun: Enewutu Pita sọ vó mọn, afọdoponẹji koklo dose.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JHN.18.27
+    fr: Pierre le nia de nouveau. Et aussitôt le coq chanta.
+    en: 'Peter then denied again: and immediately the cock crew.'
+    translation_status: proposed
+  - goun: Afọdoponẹji Gbigbọ sọ gọkó nẹ̃ jegbonu biọ zùngbo mẹ.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:MRK.1.12
+    fr: Aussitôt, l’Esprit poussa Jésus dans le désert,
+    en: And immediately the Spirit driveth him into the wilderness.
+    translation_status: proposed
+  - goun: … sọ hodo e to afọdoponẹji, Di oyin he jei …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:PRO.7.22
+  translations:
+    fr: aussitôt, immédiatement
+    en: immediately
+attested_forms:
+- form: afọdoponẹji
+  source: bible-bwl23
+  count: 63
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:PRO.7.22
+  - bible-bwl23:MAT.3.16
+  - bible-bwl23:MAT.4.22
+  - bible-bwl23:MAT.8.3
+  - bible-bwl23:MAT.13.21
+  - bible-bwl23:MAT.14.27
+  - bible-bwl23:MAT.14.31
+  - bible-bwl23:MAT.20.34
+  - bible-bwl23:MAT.21.2
+  - bible-bwl23:MAT.21.3
+  confidence: 0.59
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: afọdoponẹji
+    verses: 63
+    candidates_fr:
+    - aussitôt (0.48, 34)
+    - instant (0.14, 8)
+    - barque (0.11, 6)
+    candidates_en:
+    - immediately (0.47, 28)
+    - straightway (0.44, 23)
+    - forthwith (0.14, 5)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

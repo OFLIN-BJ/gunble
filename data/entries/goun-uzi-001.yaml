@@ -1,0 +1,82 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-uzi-001
+headword: Uzi
+headword_ascii: uzi
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Uzzi (nom propre biblique)
+  definition_en: Uzzi
+  domain: noms_propres
+  examples:
+  - goun: Abisua ji Buki, Buki sọ ji Uzi;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.6.5
+    fr: Abischua engendra Bukki; Bukki engendra Uzzi;
+    en: And Abishua begat Bukki, and Bukki begat Uzzi,
+    translation_status: proposed
+  - goun: Visunnu Diṣani tọn wẹ ehelẹ; Uzi, po Alani pa
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.36.28
+    fr: 'Voici les fils de Dischan: Uts et Aran.'
+    en: The children of Dishan are these; Uz, and Aran.
+    translation_status: proposed
+  - goun: podọ sọn Joialibi mẹ, Metẹnai; sọn Jedaia mẹ, Uzi;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NEH.12.19
+    fr: pour Jojarib, Matthnaï; pour Jedaeja, Uzzi;
+    en: And of Joiarib, Mattenai; of Jedaiah, Uzzi;
+    translation_status: proposed
+  translations:
+    fr: Uzzi
+    en: Uzzi
+attested_forms:
+- form: uzi
+  source: bible-bwl23
+  count: 17
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.10.23
+  - bible-bwl23:GEN.36.28
+  - bible-bwl23:1CH.1.17
+  - bible-bwl23:1CH.6.5
+  - bible-bwl23:1CH.6.6
+  - bible-bwl23:1CH.6.51
+  - bible-bwl23:1CH.7.2
+  - bible-bwl23:1CH.7.3
+  - bible-bwl23:1CH.7.7
+  - bible-bwl23:1CH.9.8
+  confidence: 0.77
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: uzi
+    verses: 17
+    candidates_fr:
+    - uzzi (0.79, 11)
+    - uts (0.48, 6)
+    - bukki (0.30, 3)
+    candidates_en:
+    - uzzi (0.79, 11)
+    - uz (0.50, 6)
+    - bukki (0.29, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

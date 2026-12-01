@@ -1,0 +1,67 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-gehazi-001
+headword: Gehazi
+headword_ascii: gehazi
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Guéhazi (nom propre biblique)
+  definition_en: Gehazi
+  domain: noms_propres
+  examples:
+  - goun: Ewọ sọ dọ hlan Gehazi mẹmẹsi etọn dọmọ, Ylọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2KI.4.12
+  translations:
+    fr: Guéhazi
+    en: Gehazi
+attested_forms:
+- form: gehazi
+  source: bible-bwl23
+  count: 12
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:2KI.4.12
+  - bible-bwl23:2KI.4.14
+  - bible-bwl23:2KI.4.25
+  - bible-bwl23:2KI.4.27
+  - bible-bwl23:2KI.4.29
+  - bible-bwl23:2KI.4.31
+  - bible-bwl23:2KI.4.36
+  - bible-bwl23:2KI.5.20
+  - bible-bwl23:2KI.5.21
+  - bible-bwl23:2KI.5.25
+  confidence: 0.8
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: gehazi
+    verses: 12
+    candidates_fr:
+    - guéhazi (0.83, 12)
+    - sunamite (0.30, 3)
+    - courir (0.17, 2)
+    candidates_en:
+    - gehazi (1.00, 12)
+    - shunammite (0.30, 3)
+    - naaman (0.15, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

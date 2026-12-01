@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-pelizinu-001
+headword: Pelizinu
+headword_ascii: pelizinu
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Phéréziens (nom propre biblique)
+  definition_en: Perizzites
+  domain: noms_propres
+  examples:
+  - goun: '… ṣẹnṣẹn: Kenaninu lẹ, po Pẹlizinu lẹ po sọ tin …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.13.7
+  - goun: … Hitinu lẹ, Amolinu lẹ, Pẹlizinu lẹ, Hivinu lẹ, po …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.3.8
+  - goun: … Kananinu lọ po, po Pelizinu lọ po, po Hivitenu …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:DEU.7.1
+  translations:
+    fr: Phéréziens
+    en: Perizzites
+attested_forms:
+- form: pelizinu
+  source: bible-bwl23
+  count: 11
+- form: pẹlizinu
+  source: bible-bwl23
+  count: 10
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.15.20
+  - bible-bwl23:DEU.7.1
+  - bible-bwl23:DEU.20.17
+  - bible-bwl23:JOS.3.10
+  - bible-bwl23:JOS.11.3
+  - bible-bwl23:JOS.12.8
+  - bible-bwl23:JOS.17.15
+  - bible-bwl23:JDG.1.4
+  - bible-bwl23:JDG.1.5
+  - bible-bwl23:JDG.3.5
+  confidence: 0.71
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: pelizinu
+    verses: 11
+    candidates_fr:
+    - phéréziens (0.69, 11)
+    - héthiens (0.43, 8)
+    - héviens (0.35, 6)
+    candidates_en:
+    - perizzites (0.69, 10)
+    - hittites (0.42, 7)
+    - girgashites (0.38, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

@@ -1,0 +1,78 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-adidono-001
+headword: adidɔnɔ
+headword_ascii: adidono
+pos: adjectif
+senses:
+- id: 1
+  definition_fr: paresseux
+  definition_en: slothful
+  domain: culture
+  examples:
+  - goun: Wẹ yin ogbè he adidono na sè
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_428#5.2
+  - goun: '… mẹ: na yé yín adidọnọ; enẹwutu wẹ yé awhádo, …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.5.8
+  - goun: Yì zánwhlan de, hiẹ adidọnọ, Dayi owàlọ etọn go, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:PRO.6.6
+  translations:
+    fr: paresseux
+    en: slothful
+attested_forms:
+- form: adidono
+  source: ecc-cantiques
+  count: 1
+- form: adidọnọ
+  source: bible-bwl23
+  count: 26
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_428#5.2
+  - bible-bwl23:EXO.5.8
+  - bible-bwl23:EXO.5.17
+  - bible-bwl23:PRO.6.6
+  - bible-bwl23:PRO.6.9
+  - bible-bwl23:PRO.10.26
+  - bible-bwl23:PRO.12.24
+  - bible-bwl23:PRO.12.27
+  - bible-bwl23:PRO.13.4
+  - bible-bwl23:PRO.15.19
+  confidence: 0.78
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: adidọnọ
+    verses: 25
+    candidates_fr:
+    - paresseux (0.80, 18)
+    - indolentes (0.21, 3)
+    - insouciantes (0.15, 2)
+    candidates_en:
+    - slothful (0.55, 11)
+    - sluggard (0.39, 6)
+    - idle (0.24, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- cantique
+- bible

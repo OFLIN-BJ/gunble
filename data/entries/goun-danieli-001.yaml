@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-danieli-001
+headword: Daniɛli
+headword_ascii: danieli
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Daniel (nom propre biblique)
+  definition_en: Daniel
+  domain: noms_propres
+  examples:
+  - goun: Daniẹli, Ginetọni, Baluki;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NEH.10.6
+    fr: Daniel, Guinnethon, Baruc,
+    en: Daniel, Ginnethon, Baruch,
+    translation_status: proposed
+  - goun: … Ahinoami Jezleẹlinuyọnnu de; awetọ, Daniẹli, sọn Abigaili Kalmẹlinuyọnnu de;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.3.1
+  - goun: '… Itamli tọn lẹ mẹ, Daniẹli: sọn visunnu Davidi tọn …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EZR.8.2
+  translations:
+    fr: Daniel
+    en: Daniel
+attested_forms:
+- form: daniẹli
+  source: bible-bwl23
+  count: 76
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:1CH.3.1
+  - bible-bwl23:EZR.8.2
+  - bible-bwl23:NEH.10.6
+  - bible-bwl23:EZK.14.14
+  - bible-bwl23:EZK.14.20
+  - bible-bwl23:EZK.28.3
+  - bible-bwl23:DAN.1.6
+  - bible-bwl23:DAN.1.7
+  - bible-bwl23:DAN.1.8
+  - bible-bwl23:DAN.1.9
+  confidence: 0.88
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: daniẹli
+    verses: 67
+    candidates_fr:
+    - daniel (0.96, 67)
+    - beltschatsar (0.16, 6)
+    - explication (0.13, 7)
+    candidates_en:
+    - daniel (0.96, 67)
+    - belteshazzar (0.16, 6)
+    - mishael (0.13, 5)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

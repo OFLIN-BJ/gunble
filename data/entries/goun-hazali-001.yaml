@@ -1,0 +1,70 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-hazali-001
+headword: Hazali
+headword_ascii: hazali
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Hatsar (nom propre biblique)
+  definition_en: Hazar
+  domain: noms_propres
+  examples:
+  - goun: … nasọ jẹgbonu yì jẹ Hazali-addali, bo sọ gbọn gãji …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.34.4
+  - goun: Po Hazali-gadda pó, pó Hẹsimọni po, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOS.15.27
+  - goun: podọ to Hazali-sua mẹ, podọ to Beẹli-seba …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NEH.11.27
+  translations:
+    fr: Hatsar
+    en: Hazar
+attested_forms:
+- form: hazali
+  source: bible-bwl23
+  count: 7
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:NUM.34.4
+  - bible-bwl23:JOS.15.27
+  - bible-bwl23:JOS.15.28
+  - bible-bwl23:JOS.19.3
+  - bible-bwl23:NEH.11.27
+  - bible-bwl23:EZK.47.17
+  - bible-bwl23:EZK.48.1
+  confidence: 0.74
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: hazali
+    verses: 7
+    candidates_fr:
+    - hatsar (0.74, 7)
+    - schual (0.46, 3)
+    - énon (0.40, 2)
+    candidates_en:
+    - hazar (0.70, 7)
+    - shual (0.46, 3)
+    - enan (0.25, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

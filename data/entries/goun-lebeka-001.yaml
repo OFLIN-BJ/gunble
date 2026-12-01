@@ -1,0 +1,67 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-lebeka-001
+headword: Lebeka
+headword_ascii: lebeka
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Rebecca (nom propre biblique)
+  definition_en: Rebekah
+  domain: noms_propres
+  examples:
+  - goun: 'Betueli sọ ji Lebeka: yé omẹ sinatón helẹ …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.22.23
+  translations:
+    fr: Rebecca
+    en: Rebekah
+attested_forms:
+- form: lebeka
+  source: bible-bwl23
+  count: 30
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.22.23
+  - bible-bwl23:GEN.24.15
+  - bible-bwl23:GEN.24.29
+  - bible-bwl23:GEN.24.30
+  - bible-bwl23:GEN.24.45
+  - bible-bwl23:GEN.24.51
+  - bible-bwl23:GEN.24.53
+  - bible-bwl23:GEN.24.58
+  - bible-bwl23:GEN.24.59
+  - bible-bwl23:GEN.24.60
+  confidence: 0.89
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: lebeka
+    verses: 29
+    candidates_fr:
+    - rebecca (0.98, 28)
+    - bethuel (0.21, 4)
+    - isaac (0.14, 11)
+    candidates_en:
+    - rebekah (1.00, 29)
+    - bethuel (0.21, 4)
+    - isaac (0.15, 11)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

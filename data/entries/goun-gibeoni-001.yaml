@@ -1,0 +1,79 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-gibeoni-001
+headword: Gibeɔni
+headword_ascii: gibeoni
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Gabaon (nom propre biblique)
+  definition_en: Gibeon
+  domain: noms_propres
+  examples:
+  - goun: Ovi Gibeọni tọn lẹ, kanwefọtọ̀n.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NEH.7.25
+    fr: les fils de Gabaon, quatre-vingt-quinze;
+    en: The children of Gibeon, ninety and five.
+    translation_status: proposed
+  - goun: Gibeọni, po Lamahi po, po Beẹlọti po;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOS.18.25
+    fr: Gabaon, Rama, Beéroth,
+    en: Gibeon, and Ramah, and Beeroth,
+    translation_status: proposed
+  - goun: Ahọlu sọ yì Gibeọni nado sanvó to finẹ; …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1KI.3.4
+  translations:
+    fr: Gabaon
+    en: Gibeon
+attested_forms:
+- form: gibeọni
+  source: bible-bwl23
+  count: 19
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:JOS.18.25
+  - bible-bwl23:JOS.21.17
+  - bible-bwl23:1KI.3.4
+  - bible-bwl23:1KI.3.5
+  - bible-bwl23:1KI.9.2
+  - bible-bwl23:1CH.8.29
+  - bible-bwl23:1CH.9.35
+  - bible-bwl23:1CH.14.16
+  - bible-bwl23:1CH.16.39
+  - bible-bwl23:1CH.21.29
+  confidence: 0.68
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: gibeọni
+    verses: 17
+    candidates_fr:
+    - gabaon (0.64, 17)
+    - nethania (0.11, 2)
+    - maaca (0.09, 2)
+    candidates_en:
+    - gibeon (0.65, 17)
+    - nethaniah (0.11, 2)
+    - mizpah (0.11, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

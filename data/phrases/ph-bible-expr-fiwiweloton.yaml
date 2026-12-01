@@ -1,0 +1,44 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: ph-bible-expr-fiwiweloton
+type: expression
+goun: fiwiwe lọ tọn
+goun_normalized: fiwiwe lɔ tɔn
+segmentation:
+- form: fiwiwe
+  gloss_fr: sanctuaire
+- form: lọ
+  gloss_fr: '?'
+- form: tọn
+  gloss_fr: '?'
+fr: 'du sanctuaire (« sicle du sanctuaire » : unité de poids)'
+en: of the sanctuary
+examples:
+- goun: … tọn dopo kẹdẹdi ṣekẹli fiwiwe lọ tọn:) odá ṣekẹli tọn dopo …
+  ref: bible-bwl23:EXO.30.13
+- goun: … he to ayipa aṣẹ fiwiwe lọ tọn go.
+  ref: bible-bwl23:NUM.3.28
+- goun: … ẹ wé kẹdẹdi yìnyìn fiwiwe lọ tọn.
+  ref: bible-bwl23:2CH.30.19
+source:
+  corpus: bible-bwl23
+  ref: EXO.30.13
+domain: religion
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.64
+  open_questions:
+  - 'Alignement biblique : « sicle » 0.56 pour l''expression, contre 0.24 au mieux pour un mot seul (32 versets).'
+  - Sens et découpage à confirmer par des locuteurs.
+status: proposed
+tags:
+- bible-lot-03
+- expression
+metadata:
+  contributor: Jules TODJINOU
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'

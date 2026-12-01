@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-magdaleni-001
+headword: Magdaleni
+headword_ascii: magdaleni
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Magdala (nom propre biblique)
+  definition_en: Magdalene
+  domain: noms_propres
+  examples:
+  - goun: Yé mehe mẹ Malia Magdaleni tin te, podọ Malia …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:MAT.27.56
+  - goun: … yé mẹhe mẹ Malia Magdaleni, po Malia onọ Jakobu …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:MRK.15.40
+  - goun: … he yè nọ ylọ Magdaleni, mẹhe mẹ aovi ṣinawe …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LUK.8.2
+  translations:
+    fr: Magdala
+    en: Magdalene
+attested_forms:
+- form: magdaleni
+  source: bible-bwl23
+  count: 12
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:MAT.27.56
+  - bible-bwl23:MAT.27.61
+  - bible-bwl23:MAT.28.1
+  - bible-bwl23:MRK.15.40
+  - bible-bwl23:MRK.15.47
+  - bible-bwl23:MRK.16.1
+  - bible-bwl23:MRK.16.9
+  - bible-bwl23:LUK.8.2
+  - bible-bwl23:LUK.24.10
+  - bible-bwl23:JHN.19.25
+  confidence: 0.9
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: magdaleni
+    verses: 12
+    candidates_fr:
+    - magdala (1.00, 12)
+    - marie (0.31, 12)
+    - salomé (0.29, 2)
+    candidates_en:
+    - magdalene (1.00, 12)
+    - mary (0.41, 12)
+    - joses (0.33, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

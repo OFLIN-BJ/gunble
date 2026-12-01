@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-jezebeli-001
+headword: Jɛzebɛli
+headword_ascii: jezebeli
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Jézabel (nom propre biblique)
+  definition_en: Jezebel
+  domain: noms_propres
+  examples:
+  - goun: … wẹ é do yí Jẹzebẹli viyọnnu Etibaali ahọlu Zidoninu …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1KI.16.31
+  - goun: … po tọn, to alọ Jẹzebẹli tọn mẹ.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2KI.9.7
+  - goun: … hiẹ dike nawe nẹ Jẹzebẹli, he to ede ylọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:REV.2.20
+  translations:
+    fr: Jézabel
+    en: Jezebel
+attested_forms:
+- form: jẹzebẹli
+  source: bible-bwl23
+  count: 23
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:1KI.16.31
+  - bible-bwl23:1KI.18.4
+  - bible-bwl23:1KI.18.13
+  - bible-bwl23:1KI.18.19
+  - bible-bwl23:1KI.19.1
+  - bible-bwl23:1KI.19.2
+  - bible-bwl23:1KI.21.5
+  - bible-bwl23:1KI.21.7
+  - bible-bwl23:1KI.21.11
+  - bible-bwl23:1KI.21.14
+  confidence: 0.9
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: jẹzebẹli
+    verses: 20
+    candidates_fr:
+    - jézabel (1.00, 20)
+    - jizreel (0.24, 7)
+    - naboth (0.21, 4)
+    candidates_en:
+    - jezebel (1.00, 20)
+    - jezreel (0.19, 5)
+    - naboth (0.16, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

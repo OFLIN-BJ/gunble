@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-gbahu-001
+headword: gbahu
+headword_ascii: gbahu
+pos: adverbe
+senses:
+- id: 1
+  definition_fr: trop
+  definition_en: too (much)
+  domain: grammaire
+  examples:
+  - goun: … na onú lọ pèn gbahu na we; hiẹ ma …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.18.18
+  - goun: … na é yín pinpọ́n gbahu na mi wutu.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.11.14
+  - goun: … owhèhó he yín sinsinyẹn gbahu na mì, mì na …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:DEU.1.17
+  translations:
+    fr: trop
+    en: too
+attested_forms:
+- form: gbahu
+  source: bible-bwl23
+  count: 45
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:EXO.18.18
+  - bible-bwl23:EXO.36.7
+  - bible-bwl23:NUM.11.14
+  - bible-bwl23:NUM.22.6
+  - bible-bwl23:DEU.1.17
+  - bible-bwl23:DEU.2.36
+  - bible-bwl23:DEU.12.21
+  - bible-bwl23:DEU.14.24
+  - bible-bwl23:DEU.30.11
+  - bible-bwl23:JOS.17.15
+  confidence: 0.45
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: gbahu
+    verses: 41
+    candidates_fr:
+    - trop (0.25, 11)
+    - forts (0.14, 4)
+    - étroit (0.12, 3)
+    candidates_en:
+    - too (0.61, 27)
+    - narrow (0.08, 2)
+    - strait (0.08, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

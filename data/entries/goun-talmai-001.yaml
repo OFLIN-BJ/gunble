@@ -1,0 +1,69 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-talmai-001
+headword: Talmai
+headword_ascii: talmai
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Talmaï (nom propre biblique)
+  definition_en: Talmai
+  domain: noms_propres
+  examples:
+  - goun: … Ahimani po, Ṣeṣai, po Talmai po, visunnu Anaki tọn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.13.22
+  - goun: … po Ahimani po, po Talmai po, ovi Anaki tọn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOS.15.14
+  - goun: … po Ahimani po, po Talmai po.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JDG.1.10
+  translations:
+    fr: Talmaï
+    en: Talmai
+attested_forms:
+- form: talmai
+  source: bible-bwl23
+  count: 6
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:NUM.13.22
+  - bible-bwl23:JOS.15.14
+  - bible-bwl23:JDG.1.10
+  - bible-bwl23:2SA.3.3
+  - bible-bwl23:2SA.13.37
+  - bible-bwl23:1CH.3.2
+  confidence: 0.9
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: talmai
+    verses: 6
+    candidates_fr:
+    - talmaï (1.00, 6)
+    - ahiman (0.67, 3)
+    - schéschaï (0.67, 3)
+    candidates_en:
+    - talmai (1.00, 6)
+    - sheshai (0.67, 3)
+    - ahiman (0.60, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

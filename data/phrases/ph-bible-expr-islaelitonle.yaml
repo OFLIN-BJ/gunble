@@ -1,0 +1,44 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: ph-bible-expr-islaelitonle
+type: expression
+goun: islaeli tọn lẹ
+goun_normalized: islaeli tɔn lɛ
+segmentation:
+- form: islaeli
+  gloss_fr: israël
+- form: tọn
+  gloss_fr: '?'
+- form: lẹ
+  gloss_fr: '?'
+fr: (les enfants) d'Israël (formule « ovi Islaeli tọn lẹ »)
+en: (the children) of Israel
+examples:
+- goun: … kusẹ. Enẹwutu wẹ ovi Islaeli tọn lẹ ma do nọ dù …
+  ref: bible-bwl23:GEN.32.31
+- goun: EHELẸ wẹ oyín ovi Islaeli tọn lẹ tọn, he wá Egipti; …
+  ref: bible-bwl23:EXO.1.1
+- goun: Dọhó hlan ovi Islaeli tọn lẹ, bo dọ hlan yé …
+  ref: bible-bwl23:LEV.1.2
+source:
+  corpus: bible-bwl23
+  ref: GEN.32.31
+domain: religion
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.62
+  open_questions:
+  - 'Alignement biblique : « enfants » 0.54 pour l''expression, contre 0.36 au mieux pour un mot seul (690 versets).'
+  - Sens et découpage à confirmer par des locuteurs.
+status: proposed
+tags:
+- bible-lot-03
+- expression
+metadata:
+  contributor: Jules TODJINOU
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'

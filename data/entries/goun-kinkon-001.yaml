@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-kinkon-001
+headword: kinkɔ̀n
+headword_ascii: kinkon
+pos: adjectif
+senses:
+- id: 1
+  definition_fr: fondu (métal)
+  definition_en: molten
+  domain: artisanat
+  examples:
+  - goun: '… mì sọ basi vòdún kinkọ̀n lẹ hlan mìde blo: …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.19.4
+  - goun: … yé ko basi oboṣiọ kinkọ̀n de na yéde.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:DEU.9.12
+  - goun: '… pipa de po boṣiọ kinkọ̀n de po: enẹwutu dinvie …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JDG.17.3
+  translations:
+    fr: fondu
+    en: molten
+attested_forms:
+- form: kinkọ̀n
+  source: bible-bwl23
+  count: 24
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:LEV.19.4
+  - bible-bwl23:DEU.9.12
+  - bible-bwl23:DEU.9.16
+  - bible-bwl23:DEU.12.27
+  - bible-bwl23:DEU.27.15
+  - bible-bwl23:JDG.17.3
+  - bible-bwl23:JDG.17.4
+  - bible-bwl23:JDG.18.17
+  - bible-bwl23:1KI.7.30
+  - bible-bwl23:1KI.7.37
+  confidence: 0.67
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: kinkọ̀n
+    verses: 24
+    candidates_fr:
+    - fonte (0.62, 17)
+    - taillée (0.22, 5)
+    - image (0.20, 7)
+    candidates_en:
+    - molten (0.57, 18)
+    - graven (0.18, 7)
+    - image (0.13, 7)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

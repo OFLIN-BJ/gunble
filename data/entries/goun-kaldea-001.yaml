@@ -1,0 +1,67 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-kaldea-001
+headword: Kaldea
+headword_ascii: kaldea
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Chaldée (nom propre biblique)
+  definition_en: Chaldea
+  domain: noms_propres
+  examples:
+  - goun: 'Podọ Kaldea na yín ogblannu de: …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JER.50.10
+  - goun: … tọn dali wá biọ Kaldea mẹ, jẹ yé mẹmẹglọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EZK.11.24
+  translations:
+    fr: Chaldée
+    en: Chaldea
+attested_forms:
+- form: kaldea
+  source: bible-bwl23
+  count: 7
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:JER.50.10
+  - bible-bwl23:JER.51.24
+  - bible-bwl23:JER.51.35
+  - bible-bwl23:EZK.11.24
+  - bible-bwl23:EZK.16.29
+  - bible-bwl23:EZK.23.15
+  - bible-bwl23:EZK.23.16
+  confidence: 0.74
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: kaldea
+    verses: 7
+    candidates_fr:
+    - chaldée (0.74, 7)
+    - sion (0.03, 2)
+    - babylone (0.02, 3)
+    candidates_en:
+    - chaldea (1.00, 7)
+    - satisfied (0.08, 2)
+    - zion (0.03, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-andle-001
+headword: Andlé
+headword_ascii: andle
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: André (nom propre biblique)
+  definition_en: Andrew
+  domain: noms_propres
+  examples:
+  - goun: Betsaidatọ we Filipi, otò Andlé po Pita po ton.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JHN.1.44
+    fr: Philippe était de Bethsaïda, de la ville d’André et de Pierre.
+    en: Now Philip was of Bethsaida, the city of Andrew and Peter.
+    translation_status: proposed
+  - goun: … nọ ylọ Pita, po Andlé nọvisunnu etọn po, yé …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:MAT.4.18
+  - goun: Andlé, Filipi, Batelemi, Matiu, Tomasi, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:MRK.3.18
+  translations:
+    fr: André
+    en: Andrew
+attested_forms:
+- form: andlé
+  source: bible-bwl23
+  count: 10
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:MAT.4.18
+  - bible-bwl23:MAT.10.2
+  - bible-bwl23:MRK.3.18
+  - bible-bwl23:MRK.13.3
+  - bible-bwl23:LUK.6.14
+  - bible-bwl23:JHN.1.40
+  - bible-bwl23:JHN.1.44
+  - bible-bwl23:JHN.6.8
+  - bible-bwl23:JHN.12.22
+  - bible-bwl23:ACT.1.13
+  confidence: 0.85
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: andlé
+    verses: 10
+    candidates_fr:
+    - andré (0.91, 10)
+    - barthélemy (0.43, 3)
+    - alphée (0.27, 2)
+    candidates_en:
+    - andrew (0.91, 10)
+    - bartholomew (0.43, 3)
+    - alphaeus (0.31, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

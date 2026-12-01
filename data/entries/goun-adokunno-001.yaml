@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-adokunno-001
+headword: adɔkunnɔ
+headword_ascii: adokunno
+pos: nom
+senses:
+- id: 1
+  definition_fr: riche (personne)
+  definition_en: rich man
+  domain: economie
+  examples:
+  - goun: Adọkunnọ lọ ma na na …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.30.15
+  - goun: … ewọ yín hinhẹn lẹzun adọkunnọ bo sọ mọ sùpé …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.25.26
+  - goun: … sunnu lẹ wamọnọ kavi adọkunnọ.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:RUT.3.10
+  translations:
+    fr: riche
+    en: rich man
+attested_forms:
+- form: adọkunnọ
+  source: bible-bwl23
+  count: 68
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:EXO.30.15
+  - bible-bwl23:LEV.25.26
+  - bible-bwl23:LEV.25.47
+  - bible-bwl23:LEV.25.49
+  - bible-bwl23:RUT.3.10
+  - bible-bwl23:1SA.2.7
+  - bible-bwl23:2SA.12.1
+  - bible-bwl23:2SA.12.2
+  - bible-bwl23:2SA.12.4
+  - bible-bwl23:JOB.15.29
+  confidence: 0.64
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: adọkunnọ
+    verses: 67
+    candidates_fr:
+    - riche (0.57, 33)
+    - riches (0.34, 15)
+    - pauvre (0.22, 15)
+    candidates_en:
+    - rich (0.83, 61)
+    - poor (0.17, 23)
+    - needle (0.09, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

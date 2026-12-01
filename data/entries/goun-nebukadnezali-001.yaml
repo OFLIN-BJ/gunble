@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-nebukadnezali-001
+headword: Nɛbukadnɛzali
+headword_ascii: nebukadnezali
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Nebucadnetsar (nom propre biblique)
+  definition_en: Nebuchadnezzar
+  domain: noms_propres
+  examples:
+  - goun: Ehe lẹpo wá ahọlu Nẹbukadnẹzali ji.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:DAN.4.28
+    fr: Toutes ces choses se sont accomplies sur le roi Nebucadnetsar.
+    en: ¶ All this came upon the king Nebuchadnezzar.
+    translation_status: proposed
+  - goun: … azán etọn mẹ wẹ Nẹbukadnẹzali ahọlu Babilọni tọn hẹji …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2KI.24.1
+  - goun: … po yì gbọn alọ Nẹbukadnẹzali tọn dali.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.6.15
+  translations:
+    fr: Nebucadnetsar
+    en: Nebuchadnezzar
+attested_forms:
+- form: nẹbukadnẹzali
+  source: bible-bwl23
+  count: 73
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:2KI.24.1
+  - bible-bwl23:2KI.24.10
+  - bible-bwl23:2KI.24.11
+  - bible-bwl23:2KI.25.1
+  - bible-bwl23:2KI.25.8
+  - bible-bwl23:2KI.25.22
+  - bible-bwl23:1CH.6.15
+  - bible-bwl23:2CH.36.6
+  - bible-bwl23:2CH.36.7
+  - bible-bwl23:2CH.36.10
+  confidence: 0.82
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: nẹbukadnẹzali
+    verses: 70
+    candidates_fr:
+    - nebucadnetsar (0.87, 65)
+    - babylone (0.22, 36)
+    - abed (0.15, 6)
+    candidates_en:
+    - nebuchadnezzar (0.89, 52)
+    - nebuchadrezzar (0.27, 13)
+    - babylon (0.23, 36)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

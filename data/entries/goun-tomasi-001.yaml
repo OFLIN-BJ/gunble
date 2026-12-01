@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-tomasi-001
+headword: Tɔmasi
+headword_ascii: tomasi
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Thomas (nom propre biblique)
+  definition_en: Thomas
+  domain: noms_propres
+  examples:
+  - goun: Matiu po Tọmasi po, Jakobu, ovisunnu Alfe …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LUK.6.15
+  - goun: Enẹwutu Tọmasi mehe yè nọ ylọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JHN.11.16
+  - goun: … Andlé po, Eilipi po Tọmasi po, Batelemi po Matiu …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:ACT.1.13
+  translations:
+    fr: Thomas
+    en: Thomas
+attested_forms:
+- form: tọmasi
+  source: bible-bwl23
+  count: 10
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:LUK.6.15
+  - bible-bwl23:JHN.11.16
+  - bible-bwl23:JHN.14.5
+  - bible-bwl23:JHN.20.24
+  - bible-bwl23:JHN.20.26
+  - bible-bwl23:JHN.20.27
+  - bible-bwl23:JHN.20.28
+  - bible-bwl23:JHN.20.29
+  - bible-bwl23:JHN.21.2
+  - bible-bwl23:ACT.1.13
+  confidence: 0.82
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: tọmasi
+    verses: 10
+    candidates_fr:
+    - thomas (0.86, 9)
+    - didyme (0.46, 3)
+    - zélote (0.33, 2)
+    candidates_en:
+    - thomas (0.91, 10)
+    - didymus (0.46, 3)
+    - zelotes (0.33, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

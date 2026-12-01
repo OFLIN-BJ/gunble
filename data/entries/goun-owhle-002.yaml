@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-owhle-002
+headword: owhle
+headword_ascii: owhle
+pos: nom
+senses:
+- id: 1
+  definition_fr: tourterelle, pigeon
+  definition_en: dove, pigeon
+  domain: animaux
+  examples:
+  - goun: … po odá po ogblo owhle dopodopo tọn.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.36.21
+  - goun: … ohó le tọn, whenẹnu owhle lẹ we e na …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.1.14
+  - goun: … gbè ewọ na hen owhle awe wá, kavi awhànnẹvu …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.6.10
+  translations:
+    fr: tourterelle, pigeon
+    en: dove, pigeon
+attested_forms:
+- form: owhle
+  source: bible-bwl23
+  count: 30
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:EXO.36.21
+  - bible-bwl23:EXO.36.26
+  - bible-bwl23:EXO.36.32
+  - bible-bwl23:LEV.1.14
+  - bible-bwl23:LEV.5.7
+  - bible-bwl23:LEV.5.11
+  - bible-bwl23:LEV.12.6
+  - bible-bwl23:LEV.12.8
+  - bible-bwl23:LEV.14.22
+  - bible-bwl23:LEV.14.30
+  confidence: 0.57
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: owhle
+    verses: 30
+    candidates_fr:
+    - tourterelles (0.45, 7)
+    - pigeons (0.40, 7)
+    - colombes (0.32, 5)
+    candidates_en:
+    - pigeons (0.45, 9)
+    - dove (0.33, 8)
+    - turtledoves (0.32, 6)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

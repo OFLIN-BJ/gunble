@@ -1,0 +1,70 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-doli-001
+headword: Dɔli
+headword_ascii: doli
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Dor (nom propre biblique)
+  definition_en: Dor
+  domain: noms_propres
+  examples:
+  - goun: … mẹ, podọ to aga Dọli tọn lẹ mẹ to …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOS.11.2
+  - goun: … lẹ po, kavi tomẹnu Dọli tọn lẹ po otò …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JDG.1.27
+  - goun: … kẹninsi tọn de to Ẹn-dọli.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1SA.28.7
+  translations:
+    fr: Dor
+    en: Dor
+attested_forms:
+- form: dọli
+  source: bible-bwl23
+  count: 9
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:JOS.11.2
+  - bible-bwl23:JOS.12.23
+  - bible-bwl23:JOS.17.11
+  - bible-bwl23:JDG.1.27
+  - bible-bwl23:1SA.28.7
+  - bible-bwl23:1KI.4.11
+  - bible-bwl23:1CH.7.29
+  confidence: 0.86
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: dọli
+    verses: 7
+    candidates_fr:
+    - dor (0.93, 7)
+    - schean (0.50, 3)
+    - thaanac (0.46, 3)
+    candidates_en:
+    - dor (0.86, 6)
+    - shean (0.50, 3)
+    - taanach (0.46, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

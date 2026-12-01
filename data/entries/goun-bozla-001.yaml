@@ -1,0 +1,70 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-bozla-001
+headword: Bozla
+headword_ascii: bozla
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Botsra (nom propre biblique)
+  definition_en: Bozrah
+  domain: noms_propres
+  examples:
+  - goun: … visunnu Zẹla tọn, sọn Bozla mẹ, sọ duahọlu to …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.36.33
+  - goun: … visunnu Zela tọn sọn Bozla mẹ sọ dùahọlu to …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.1.44
+  - goun: … Kẹlioti ji, podọ do Bozla ji, podọ do tòdaho …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JER.48.24
+  translations:
+    fr: Botsra
+    en: Bozrah
+attested_forms:
+- form: bozla
+  source: bible-bwl23
+  count: 7
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.36.33
+  - bible-bwl23:1CH.1.44
+  - bible-bwl23:JER.48.24
+  - bible-bwl23:JER.49.13
+  - bible-bwl23:JER.49.22
+  - bible-bwl23:AMO.1.12
+  - bible-bwl23:MIC.2.12
+  confidence: 0.78
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: bozla
+    verses: 7
+    candidates_fr:
+    - botsra (0.80, 6)
+    - jobab (0.25, 2)
+    - béla (0.19, 2)
+    candidates_en:
+    - bozrah (0.88, 7)
+    - jobab (0.25, 2)
+    - bela (0.20, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-yoposunnu-001
+headword: yɔpɔsunnu
+headword_ascii: yoposunnu
+pos: nom
+senses:
+- id: 1
+  definition_fr: jeune garçon
+  definition_en: lad, boy
+  domain: famille
+  examples:
+  - goun: 'Yọpọsunnu lẹ sọ whén: Esau …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.25.27
+  - goun: E sọ do yọpọsunnu lẹ hlan sọn ovi …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.24.5
+  - goun: Samsọni sọ dọ hlan yọpọsunnu he hẹn alo go …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JDG.16.26
+  translations:
+    fr: jeune garçon
+    en: lad, boy
+attested_forms:
+- form: yọpọsunnu
+  source: bible-bwl23
+  count: 29
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.25.27
+  - bible-bwl23:GEN.44.22
+  - bible-bwl23:GEN.44.30
+  - bible-bwl23:GEN.44.31
+  - bible-bwl23:GEN.44.32
+  - bible-bwl23:GEN.44.33
+  - bible-bwl23:GEN.44.34
+  - bible-bwl23:GEN.48.16
+  - bible-bwl23:EXO.24.5
+  - bible-bwl23:JDG.16.26
+  confidence: 0.41
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: yọpọsunnu
+    verses: 25
+    candidates_fr:
+    - ensevelirent (0.19, 2)
+    - emportèrent (0.11, 2)
+    - guéri (0.09, 2)
+    candidates_en:
+    - lad (0.54, 14)
+    - boys (0.15, 2)
+    - arrow (0.10, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

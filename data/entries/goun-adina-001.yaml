@@ -1,0 +1,69 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-adina-001
+headword: Adina
+headword_ascii: adina
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Adma (nom propre biblique)
+  definition_en: Admah
+  domain: noms_propres
+  examples:
+  - goun: … sọ jei Sọdọmu, Gọmọla, Adina, Zeboimu, kaka jẹ Lasa.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.10.19
+  - goun: … Gomola po tọn lọ, Adina po Zeboiimi po he …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:DEU.29.23
+  - goun: Adina visunnu Siza Leubẹninu lọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.11.42
+  translations:
+    fr: Adma
+    en: Admah
+attested_forms:
+- form: adina
+  source: bible-bwl23
+  count: 6
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.10.19
+  - bible-bwl23:GEN.14.2
+  - bible-bwl23:GEN.14.8
+  - bible-bwl23:DEU.29.23
+  - bible-bwl23:1CH.11.42
+  - bible-bwl23:HOS.11.8
+  confidence: 0.83
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: adina
+    verses: 6
+    candidates_fr:
+    - adma (0.89, 4)
+    - tseboïm (0.73, 4)
+    - gomorrhe (0.29, 4)
+    candidates_en:
+    - admah (0.91, 5)
+    - zeboim (0.55, 3)
+    - zeboiim (0.50, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

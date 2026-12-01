@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-wlealo-001
+headword: wlealɔ
+headword_ascii: wlealo
+pos: verbe
+senses:
+- id: 1
+  definition_fr: épouser, se marier
+  definition_en: to marry
+  domain: ceremonies
+  examples:
+  - goun: Mì ni nọ wlealọ hẹ mí; mì nọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.34.9
+  - goun: … lọ tọn ma na wlealọ to gbonu hlan ojónọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:DEU.25.5
+  - goun: … nẹ̃Po to gbẽgbe é wlealọ to ayajẹzán ayiha etọn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:SNG.3.11
+  translations:
+    fr: épouser, se marier
+    en: to marry
+attested_forms:
+- form: wlealọ
+  source: bible-bwl23
+  count: 22
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.34.9
+  - bible-bwl23:DEU.25.5
+  - bible-bwl23:SNG.3.11
+  - bible-bwl23:MAT.5.32
+  - bible-bwl23:MAT.19.9
+  - bible-bwl23:MAT.19.10
+  - bible-bwl23:MAT.22.25
+  - bible-bwl23:MAT.22.30
+  - bible-bwl23:MRK.12.25
+  - bible-bwl23:LUK.20.34
+  confidence: 0.49
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: wlealọ
+    verses: 17
+    candidates_fr:
+    - marier (0.31, 4)
+    - sauf (0.20, 2)
+    - marient (0.19, 2)
+    candidates_en:
+    - marry (0.67, 12)
+    - marriage (0.17, 3)
+    - married (0.14, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

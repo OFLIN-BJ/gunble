@@ -1,0 +1,72 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-binnui-001
+headword: Binnui
+headword_ascii: binnui
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Binnuï (nom propre biblique)
+  definition_en: Binnui
+  domain: noms_propres
+  examples:
+  - goun: Ovi Binnui tọn lẹ, nuọntọ̀nkandeṣinatọ́n.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NEH.7.15
+    fr: les fils de Binnuï, six cent quarante-huit;
+    en: The children of Binnui, six hundred forty and eight.
+    translation_status: proposed
+  - goun: po Bani po, po Binnui po, ṣimei;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EZR.10.38
+    fr: Bani, Binnuï, Schimeï,
+    en: And Bani, and Binnui, Shimei,
+    translation_status: proposed
+  translations:
+    fr: Binnuï
+    en: Binnui
+attested_forms:
+- form: binnui
+  source: bible-bwl23
+  count: 6
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:EZR.8.33
+  - bible-bwl23:EZR.10.30
+  - bible-bwl23:EZR.10.38
+  - bible-bwl23:NEH.3.24
+  - bible-bwl23:NEH.7.15
+  - bible-bwl23:NEH.12.8
+  confidence: 0.85
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: binnui
+    verses: 6
+    candidates_fr:
+    - binnuï (0.92, 6)
+    - matthania (0.19, 2)
+    - lévites (0.02, 2)
+    candidates_en:
+    - binnui (0.92, 6)
+    - mattaniah (0.19, 2)
+    - jeshua (0.11, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

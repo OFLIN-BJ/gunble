@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-madao-001
+headword: madao
+headword_ascii: madao
+pos: nom
+senses:
+- id: 1
+  definition_fr: dîme
+  definition_en: tithe
+  domain: religion
+  examples:
+  - goun: Dinvie omeh dopo yín madao efa dopo tọn.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.16.36
+    fr: L’omer est la dixième partie de l’épha.
+    en: Now an omer is the tenth part of an ephah.
+    translation_status: proposed
+  - goun: … yẹn na nọ na madao etọn hlan we dándán.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.28.22
+  - goun: Podọ madao aigba lọ ton lẹpo, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.27.30
+  translations:
+    fr: dîme
+    en: tithe
+attested_forms:
+- form: madao
+  source: bible-bwl23
+  count: 33
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.28.22
+  - bible-bwl23:EXO.16.36
+  - bible-bwl23:LEV.27.30
+  - bible-bwl23:LEV.27.31
+  - bible-bwl23:LEV.27.32
+  - bible-bwl23:NUM.18.21
+  - bible-bwl23:NUM.18.24
+  - bible-bwl23:NUM.18.26
+  - bible-bwl23:NUM.18.28
+  - bible-bwl23:DEU.12.6
+  confidence: 0.68
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: madao
+    verses: 27
+    candidates_fr:
+    - dîme (0.64, 18)
+    - dîmes (0.35, 6)
+    - menu (0.20, 5)
+    candidates_en:
+    - tithes (0.58, 13)
+    - tithe (0.54, 10)
+    - heave (0.24, 6)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

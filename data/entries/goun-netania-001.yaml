@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-netania-001
+headword: Nɛtania
+headword_ascii: netania
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Nethania (nom propre biblique)
+  definition_en: Nethaniah
+  domain: noms_propres
+  examples:
+  - goun: … Mizpa, yèdọ Iṣmaeli visunnu Nẹtania tọn, po Johanani visunnu …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2KI.25.23
+  - goun: atọ̀ntọ, lọ jẹ Nẹtania de, visunnu etọn lẹ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.25.12
+  - goun: … po, yèdọ Ṣemaia, po Nẹtania po, po Zebadia po, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2CH.17.8
+  translations:
+    fr: Nethania
+    en: Nethaniah
+attested_forms:
+- form: nẹtania
+  source: bible-bwl23
+  count: 19
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:2KI.25.23
+  - bible-bwl23:2KI.25.25
+  - bible-bwl23:1CH.25.12
+  - bible-bwl23:2CH.17.8
+  - bible-bwl23:JER.36.14
+  - bible-bwl23:JER.40.8
+  - bible-bwl23:JER.40.14
+  - bible-bwl23:JER.40.15
+  - bible-bwl23:JER.41.1
+  - bible-bwl23:JER.41.2
+  confidence: 0.88
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: nẹtania
+    verses: 19
+    candidates_fr:
+    - nethania (0.97, 19)
+    - ismaël (0.51, 16)
+    - guedalia (0.48, 12)
+    candidates_en:
+    - nethaniah (0.97, 19)
+    - ishmael (0.51, 16)
+    - gedaliah (0.48, 12)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

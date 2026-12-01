@@ -1,0 +1,42 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: ph-bible-expr-kedediosoha
+type: expression
+goun: kẹdẹdi osọha
+goun_normalized: kɛdɛdi osɔha
+segmentation:
+- form: kẹdẹdi
+  gloss_fr: familles
+- form: osọha
+  gloss_fr: comptant
+fr: selon le nombre (de)
+en: according to the number
+examples:
+- goun: Kẹdẹdi osọha owhè lẹ ton to …
+  ref: bible-bwl23:LEV.25.15
+- goun: … yetọn lẹ tọn dali, kẹdẹdi osọha oyín le lọ ton …
+  ref: bible-bwl23:NUM.1.18
+- goun: … lẹ lọ tọn lẹ. Kẹdẹdi osọha ovi Islaeli tọn lẹ …
+  ref: bible-bwl23:DEU.32.8
+source:
+  corpus: bible-bwl23
+  ref: LEV.25.15
+domain: nombres
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.69
+  open_questions:
+  - 'Alignement biblique : « comptant » 0.64 pour l''expression, contre 0.31 au mieux pour un mot seul (33 versets).'
+  - Sens et découpage à confirmer par des locuteurs.
+status: proposed
+tags:
+- bible-lot-03
+- expression
+metadata:
+  contributor: Jules TODJINOU
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'

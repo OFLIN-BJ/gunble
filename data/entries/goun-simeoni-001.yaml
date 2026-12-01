@@ -1,0 +1,82 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-simeoni-001
+headword: Simeoni
+headword_ascii: simeoni
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Siméon (nom propre biblique)
+  definition_en: Simeon
+  domain: noms_propres
+  examples:
+  - goun: Lẹubeni, Simeoni, Levi, po Juda po;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.1.2
+    fr: Ruben, Siméon, Lévi, Juda,
+    en: Reuben, Simeon, Levi, and Judah,
+    translation_status: proposed
+  - goun: Son Simeoni mẹ; Selumieli visunnu Zulisadai tọn lọ.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.1.6
+    fr: 'pour Siméon: Schelumiel, fils de Tsurischaddaï;'
+    en: Of Simeon; Shelumiel the son of Zurishaddai.
+    translation_status: proposed
+  - goun: … visunnu Jakobu tọn awe, Simeoni po Levi po, nọvisunnu …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.34.25
+  translations:
+    fr: Siméon
+    en: Simeon
+attested_forms:
+- form: simeoni
+  source: bible-bwl23
+  count: 24
+- form: simeọni
+  source: bible-bwl23
+  count: 24
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.34.25
+  - bible-bwl23:GEN.34.30
+  - bible-bwl23:GEN.35.23
+  - bible-bwl23:GEN.42.24
+  - bible-bwl23:GEN.42.36
+  - bible-bwl23:GEN.43.23
+  - bible-bwl23:GEN.46.10
+  - bible-bwl23:GEN.48.5
+  - bible-bwl23:GEN.49.5
+  - bible-bwl23:EXO.1.2
+  confidence: 0.7
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: simeoni
+    verses: 22
+    candidates_fr:
+    - siméon (0.66, 22)
+    - schelumiel (0.30, 4)
+    - tsurischaddaï (0.30, 4)
+    candidates_en:
+    - simeon (0.66, 22)
+    - shelumiel (0.30, 4)
+    - zurishaddai (0.30, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

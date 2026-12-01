@@ -1,0 +1,44 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: ph-bible-expr-amidoho
+type: expression
+goun: amì do hò
+goun_normalized: amì do hò
+segmentation:
+- form: amì
+  gloss_fr: huile
+- form: do
+  gloss_fr: '?'
+- form: hò
+  gloss_fr: frappa
+fr: pétri à l'huile
+en: mingled with oil
+examples:
+- goun: … madotónnọ he yè yi amì do hò, po aklawadawada lẹ po …
+  ref: bible-bwl23:EXO.29.2
+- goun: … tọn he yè yí amì do hò, kavi aklawadawada madotónnọ lẹ …
+  ref: bible-bwl23:LEV.2.4
+- goun: … tọn he yè yí amì do hò, po aklawadawada madotón tọn …
+  ref: bible-bwl23:NUM.6.15
+source:
+  corpus: bible-bwl23
+  ref: EXO.29.2
+domain: alimentation
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.8
+  open_questions:
+  - 'Alignement biblique : « pétrie » 0.83 pour l''expression, contre 0.31 au mieux pour un mot seul (28 versets).'
+  - Sens et découpage à confirmer par des locuteurs.
+status: proposed
+tags:
+- bible-lot-03
+- expression
+metadata:
+  contributor: Jules TODJINOU
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'

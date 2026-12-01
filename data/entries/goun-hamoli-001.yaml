@@ -1,0 +1,79 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-hamoli-001
+headword: Hamɔli
+headword_ascii: hamoli
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Hamor (nom propre biblique)
+  definition_en: Hamor
+  domain: noms_propres
+  examples:
+  - goun: Jakobu sọ wá Ṣẹkẹmi jijọhọ mẹ, ehe tin …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.33.18
+  - goun: … Jakobu họ̀ sọn visunnu Hamọli otọ́ Ṣekẹmi tọn tọn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOS.24.32
+  - goun: … mi nọ sẹ̀n omẹ Hamọli tọn lẹ otọ Ṣekẹmi …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JDG.9.28
+  translations:
+    fr: Hamor
+    en: Hamor
+attested_forms:
+- form: hamọli
+  source: bible-bwl23
+  count: 13
+- form: sẹkẹmi
+  source: bible-bwl23
+  count: 8
+- form: ṣẹkẹmi
+  source: bible-bwl23
+  count: 8
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.33.19
+  - bible-bwl23:GEN.34.2
+  - bible-bwl23:GEN.34.4
+  - bible-bwl23:GEN.34.6
+  - bible-bwl23:GEN.34.8
+  - bible-bwl23:GEN.34.13
+  - bible-bwl23:GEN.34.18
+  - bible-bwl23:GEN.34.20
+  - bible-bwl23:GEN.34.24
+  - bible-bwl23:GEN.34.26
+  confidence: 0.9
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: hamọli
+    verses: 12
+    candidates_fr:
+    - hamor (1.00, 12)
+    - sichem (0.35, 12)
+    - kesita (0.27, 2)
+    candidates_en:
+    - hamor (1.00, 12)
+    - shechem (0.36, 12)
+    - parcel (0.22, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

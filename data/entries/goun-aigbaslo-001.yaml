@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-aigbaslo-001
+headword: aigbaslo
+headword_ascii: aigbaslo
+pos: nom
+senses:
+- id: 1
+  definition_fr: caverne
+  definition_en: cave
+  domain: nature
+  examples:
+  - goun: '… Zoali: é sọ nọnọ̀ aigbaslo de mẹ, ewọ po …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.19.30
+  - goun: … bo whla yéde do aigbaslo mẹ to Makeda.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOS.10.16
+  - goun: … osé lẹ mẹ po aigbaslo lẹ po, po ofi …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JDG.6.2
+  translations:
+    fr: caverne
+    en: cave
+attested_forms:
+- form: aigbaslo
+  source: bible-bwl23
+  count: 36
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.19.30
+  - bible-bwl23:GEN.23.9
+  - bible-bwl23:GEN.23.11
+  - bible-bwl23:GEN.23.17
+  - bible-bwl23:GEN.23.19
+  - bible-bwl23:GEN.23.20
+  - bible-bwl23:GEN.25.9
+  - bible-bwl23:GEN.49.29
+  - bible-bwl23:GEN.49.30
+  - bible-bwl23:GEN.49.32
+  confidence: 0.78
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: aigbaslo
+    verses: 33
+    candidates_fr:
+    - caverne (0.80, 24)
+    - macpéla (0.35, 6)
+    - mamré (0.26, 5)
+    candidates_en:
+    - cave (0.88, 28)
+    - machpelah (0.31, 6)
+    - mamre (0.23, 5)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

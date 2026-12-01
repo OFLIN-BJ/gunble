@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-damasku-001
+headword: Damasku
+headword_ascii: damasku
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Damas (nom propre biblique)
+  definition_en: Damascus
+  domain: noms_propres
+  examples:
+  - goun: Whenuena Silianu Damasku tọn lẹ wá nado …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2SA.8.5
+  - goun: '… lẹ: yé sọ yì Damasku, bo nọ nọ̀ finẹmẹ, …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1KI.11.24
+  - goun: … po Falpali po, otọ́ Damasku tọn lẹ ma yín …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2KI.5.12
+  translations:
+    fr: Damas
+    en: Damascus
+attested_forms:
+- form: damasku
+  source: bible-bwl23
+  count: 59
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:2SA.8.5
+  - bible-bwl23:2SA.8.6
+  - bible-bwl23:1KI.11.24
+  - bible-bwl23:1KI.15.18
+  - bible-bwl23:1KI.19.15
+  - bible-bwl23:1KI.20.34
+  - bible-bwl23:2KI.5.12
+  - bible-bwl23:2KI.8.7
+  - bible-bwl23:2KI.8.9
+  - bible-bwl23:2KI.14.28
+  confidence: 0.88
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: damasku
+    verses: 54
+    candidates_fr:
+    - damas (0.96, 52)
+    - syrie (0.21, 12)
+    - hamath (0.14, 6)
+    candidates_en:
+    - damascus (0.98, 54)
+    - syria (0.20, 13)
+    - ben (0.14, 6)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

@@ -1,0 +1,79 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-ebali-001
+headword: Ebali
+headword_ascii: ebali
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Ébal (nom propre biblique)
+  definition_en: Ebal
+  domain: noms_propres
+  examples:
+  - goun: Ṣela sọ nò owhè ogbàn, bo ji Ebali.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.11.14
+    fr: Schélach, âgé de trente ans, engendra Héber.
+    en: 'And Salah lived thirty years, and begat Eber:'
+    translation_status: proposed
+  - goun: po Ebali po, po Abimaẹli po, po Ṣeba po;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.1.22
+    fr: Ébal, Abimaël, Séba, Ophir, Havila et Jobab.
+    en: And Ebal, and Abimael, and Sheba,
+    translation_status: proposed
+  - goun: … odẹ̀hodo lọ do osé Ebali ji.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:DEU.11.29
+  translations:
+    fr: Ébal
+    en: Ebal
+attested_forms:
+- form: ebali
+  source: bible-bwl23
+  count: 11
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.10.21
+  - bible-bwl23:GEN.11.14
+  - bible-bwl23:GEN.11.15
+  - bible-bwl23:GEN.36.23
+  - bible-bwl23:DEU.11.29
+  - bible-bwl23:DEU.27.4
+  - bible-bwl23:DEU.27.13
+  - bible-bwl23:JOS.8.30
+  - bible-bwl23:JOS.8.33
+  - bible-bwl23:1CH.1.22
+  confidence: 0.8
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: ebali
+    verses: 11
+    candidates_fr:
+    - ébal (0.84, 8)
+    - mont (0.33, 4)
+    - manahath (0.31, 2)
+    candidates_en:
+    - ebal (0.84, 8)
+    - manahath (0.29, 2)
+    - gerizim (0.27, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

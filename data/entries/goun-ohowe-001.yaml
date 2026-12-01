@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-ohowe-001
+headword: ohówé
+headword_ascii: ohowe
+pos: nom
+senses:
+- id: 1
+  definition_fr: lettre (courrier)
+  definition_en: letter
+  domain: communication
+  examples:
+  - goun: Mowẹ é kàn ohówé lẹ to oyín Ahabi …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1KI.21.8
+  - goun: … yẹn na sọ do ohówé de hlan ahọlu Islaeli …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2KI.5.5
+  - goun: Ohówé de sọ wá e …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2CH.21.12
+  translations:
+    fr: lettre
+    en: letter
+attested_forms:
+- form: ohówé
+  source: bible-bwl23
+  count: 43
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:1KI.21.8
+  - bible-bwl23:1KI.21.9
+  - bible-bwl23:1KI.21.11
+  - bible-bwl23:2KI.5.5
+  - bible-bwl23:2KI.5.6
+  - bible-bwl23:2KI.5.7
+  - bible-bwl23:2KI.10.1
+  - bible-bwl23:2KI.10.2
+  - bible-bwl23:2KI.10.6
+  - bible-bwl23:2KI.10.7
+  confidence: 0.58
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: ohówé
+    verses: 40
+    candidates_fr:
+    - lettre (0.46, 23)
+    - lettres (0.43, 16)
+    - artaxerxès (0.19, 5)
+    candidates_en:
+    - letter (0.53, 20)
+    - letters (0.53, 19)
+    - wrote (0.22, 11)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

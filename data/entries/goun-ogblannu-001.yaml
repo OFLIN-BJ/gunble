@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-ogblannu-001
+headword: ogblannu
+headword_ascii: ogblannu
+pos: nom
+senses:
+- id: 1
+  definition_fr: butin
+  definition_en: spoil, plunder
+  domain: economie
+  examples:
+  - goun: … mì dọ na yin ogblannu de, ye we yẹn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.14.31
+  - goun: '… ahọlu etọn po do: ogblannu etọn lẹ kẹdẹ, po …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOS.8.2
+  - goun: … mi sunnu dopodopo tòmẹnu ogblannu etọn tọn lẹ. (Na …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JDG.8.24
+  translations:
+    fr: butin
+    en: spoil, plunder
+attested_forms:
+- form: ogblannu
+  source: bible-bwl23
+  count: 36
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:NUM.14.31
+  - bible-bwl23:JOS.8.2
+  - bible-bwl23:JOS.8.27
+  - bible-bwl23:JOS.22.8
+  - bible-bwl23:JDG.8.24
+  - bible-bwl23:JDG.8.25
+  - bible-bwl23:JDG.14.19
+  - bible-bwl23:1SA.15.19
+  - bible-bwl23:1SA.15.21
+  - bible-bwl23:1SA.30.16
+  confidence: 0.61
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: ogblannu
+    verses: 33
+    candidates_fr:
+    - butin (0.52, 25)
+    - pillage (0.20, 6)
+    - dépouilles (0.19, 4)
+    candidates_en:
+    - spoil (0.42, 29)
+    - prey (0.20, 10)
+    - gerar (0.09, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

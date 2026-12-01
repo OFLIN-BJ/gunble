@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-amaleki-001
+headword: Amalɛki
+headword_ascii: amaleki
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Amalek (nom propre biblique)
+  definition_en: Amalek
+  domain: noms_propres
+  examples:
+  - goun: '… tọn; ewọ sọ ji Amalẹki hlan Ẹlifazi: ehelẹ sọ …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.36.12
+  - goun: '… tón yì, hoavùn hẹ Amalẹki: to osọ̀ yẹn na …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.17.9
+  - goun: Amalẹki nọnọ̀ aigba huwaji tọn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.13.29
+  translations:
+    fr: Amalek
+    en: Amalek
+attested_forms:
+- form: amalẹki
+  source: bible-bwl23
+  count: 24
+- form: amalẹkinu
+  source: bible-bwl23
+  count: 19
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.36.12
+  - bible-bwl23:GEN.36.16
+  - bible-bwl23:EXO.17.9
+  - bible-bwl23:EXO.17.10
+  - bible-bwl23:EXO.17.11
+  - bible-bwl23:EXO.17.13
+  - bible-bwl23:EXO.17.14
+  - bible-bwl23:EXO.17.16
+  - bible-bwl23:NUM.13.29
+  - bible-bwl23:NUM.24.20
+  confidence: 0.75
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: amalẹki
+    verses: 23
+    candidates_fr:
+    - amalek (0.75, 20)
+    - éliphaz (0.17, 3)
+    - gaetham (0.16, 2)
+    candidates_en:
+    - amalek (0.96, 22)
+    - eliphaz (0.16, 3)
+    - gatam (0.15, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

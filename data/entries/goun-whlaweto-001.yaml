@@ -1,0 +1,81 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/locuteur-01.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-whlaweto-001
+headword: whlawetɔ
+headword_ascii: whlaweto
+pos: adverbe
+senses:
+- id: 1
+  definition_fr: la deuxième fois, une seconde fois
+  definition_en: the second time
+  domain: nombres
+  examples:
+  - goun: Ohó OKLUNỌ tọn sọ wá dẽ whlawetọ, dọmọ,
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JER.13.3
+    fr: 'La parole de l’Éternel me fut adressée une seconde fois, en ces mots:'
+    en: And the word of the LORD came unto me the second time, saying,
+    translation_status: proposed
+  - goun: Angẹli OKLUNỌ tọn sọn olọn sọ ylọ Ablaham whlawetọ,
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.22.15
+    fr: L’ange de l’Éternel appela une seconde fois Abraham des cieux,
+    en: ¶ And the angel of the LORD called unto Abraham out of heaven the second time,
+    translation_status: proposed
+  - goun: … ovi Islaeli tọn lẹ whlawetọ.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOS.5.2
+  translations:
+    fr: la deuxième fois, une seconde fois
+    en: the second time
+etymology:
+  notes: whla (fois) + awetɔ (deuxième).
+attested_forms:
+- form: whlawetọ
+  source: bible-bwl23
+  count: 28
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.22.15
+  - bible-bwl23:GEN.41.5
+  - bible-bwl23:GEN.43.10
+  - bible-bwl23:JOS.5.2
+  - bible-bwl23:1SA.18.21
+  - bible-bwl23:1KI.9.2
+  - bible-bwl23:1KI.18.34
+  - bible-bwl23:1CH.29.22
+  - bible-bwl23:EST.2.19
+  - bible-bwl23:PSA.62.11
+  confidence: 0.7
+  open_questions:
+  - 'Déduit de la Bible (seconde : 0.33).'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: whlawetọ
+    verses: 27
+    candidates_fr:
+    - seconde (0.33, 17)
+    - fois (0.16, 19)
+    - mots (0.06, 4)
+    candidates_en:
+    - second (0.20, 19)
+    - once (0.10, 4)
+    - twice (0.09, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- locuteur-01
+- bible

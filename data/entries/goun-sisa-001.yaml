@@ -1,0 +1,81 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-sisa-001
+headword: sisá
+headword_ascii: sisa
+pos: nom
+senses:
+- id: 1
+  definition_fr: onction
+  definition_en: anointing
+  domain: religion
+  examples:
+  - goun: Na sisà ohùn T'we ton
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_46#6.4
+  - goun: Sisà don we dèdè Jeyi odomẹ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_395#1.3
+  - goun: Fi jijoho to sisà te,
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_303#3.10
+  translations:
+    fr: onction
+    en: anointing
+attested_forms:
+- form: sisà
+  source: ecc-cantiques
+  count: 8
+- form: sisa
+  source: ecc-cantiques
+  count: 3
+- form: sisá
+  source: bible-bwl23
+  count: 23
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_46#6.4
+  - ecc-cantiques:goun_395#1.3
+  - ecc-cantiques:goun_303#3.10
+  - ecc-cantiques:goun_307#3.4
+  - ecc-cantiques:goun_373#3.1
+  - ecc-cantiques:goun_374#1.4
+  - ecc-cantiques:goun_395#1.1
+  - ecc-cantiques:goun_395#1.12
+  - ecc-cantiques:goun_395#1.6
+  - ecc-cantiques:goun_395#1.7
+  confidence: 0.7
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: sisá
+    verses: 22
+    candidates_fr:
+    - onction (0.67, 18)
+    - odoriférant (0.41, 7)
+    - parfum (0.19, 8)
+    candidates_en:
+    - anointing (0.75, 18)
+    - flowing (0.18, 3)
+    - oil (0.17, 18)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- cantique
+- bible

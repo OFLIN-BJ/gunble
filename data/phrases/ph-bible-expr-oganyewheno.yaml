@@ -1,0 +1,42 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: ph-bible-expr-oganyewheno
+type: expression
+goun: ogán yẹwhenọ
+goun_normalized: ogán yɛwhenɔ
+segmentation:
+- form: ogán
+  gloss_fr: chef
+- form: yẹwhenọ
+  gloss_fr: sacrificateur
+fr: chef des prêtres, principal sacrificateur
+en: chief priest
+examples:
+- goun: … tọn sọ wle Sẹlaia ogán yẹwhenọ tọn, po Zẹfania yẹwhenọ …
+  ref: bible-bwl23:2KI.25.18
+- goun: … dayi e go, Amalia ogán yẹwhenọ lọ tin to mì …
+  ref: bible-bwl23:2CH.19.11
+- goun: '… tọn lọ, visunnu Aalọn ogán yẹwhenọ lọ tọn lọ:'
+  ref: bible-bwl23:EZR.7.5
+source:
+  corpus: bible-bwl23
+  ref: 2KI.25.18
+domain: religion
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.68
+  open_questions:
+  - 'Alignement biblique : « principaux » 0.63 pour l''expression, contre 0.25 au mieux pour un mot seul (56 versets).'
+  - Sens et découpage à confirmer par des locuteurs.
+status: proposed
+tags:
+- bible-lot-03
+- expression
+metadata:
+  contributor: Jules TODJINOU
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'

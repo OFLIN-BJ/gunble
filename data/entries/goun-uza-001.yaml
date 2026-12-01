@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-uza-001
+headword: Uza
+headword_ascii: uza
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Uzza (nom propre biblique)
+  definition_en: Uzza
+  domain: noms_propres
+  examples:
+  - goun: '… tin to okọta ji: Uza po Ahio po, visunnu …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2SA.6.3
+  - goun: '… tọn mẹ, to ojipa Uza tọn mẹ: Amoni visunnu …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2KI.21.18
+  - goun: … etọn, Semei visunnu etọn, Uza visunnu etọn;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.6.29
+  translations:
+    fr: Uzza
+    en: Uzza
+attested_forms:
+- form: uza
+  source: bible-bwl23
+  count: 15
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:2SA.6.3
+  - bible-bwl23:2SA.6.6
+  - bible-bwl23:2SA.6.7
+  - bible-bwl23:2SA.6.8
+  - bible-bwl23:2KI.21.18
+  - bible-bwl23:2KI.21.26
+  - bible-bwl23:1CH.6.29
+  - bible-bwl23:1CH.8.7
+  - bible-bwl23:1CH.13.9
+  - bible-bwl23:1CH.13.10
+  confidence: 0.86
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: uza
+    verses: 13
+    candidates_fr:
+    - uzza (0.93, 13)
+    - pencher (0.27, 2)
+    - paséach (0.24, 2)
+    candidates_en:
+    - uzza (0.78, 9)
+    - uzzah (0.47, 4)
+    - perez (0.22, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

@@ -1,0 +1,81 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-mikinasi-001
+headword: Mikinasi
+headword_ascii: mikinasi
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Micmasch (nom propre biblique)
+  definition_en: Michmash
+  domain: noms_propres
+  examples:
+  - goun: Omẹ Mikinasi tọn le, kàntọ̀nnukunawe.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EZR.2.27
+    fr: les gens de Micmas, cent vingt-deux;
+    en: The men of Michmas, an hundred twenty and two.
+    translation_status: proposed
+  - goun: Omẹ Mikinasi tọn lẹ, kantọ̀nukunawe.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NEH.7.31
+    fr: les gens de Micmas, cent vingt-deux;
+    en: The men of Michmas, an hundred and twenty and two.
+    translation_status: proposed
+  - goun: Otòwhàn Filistini lẹ tọn sọ tọ́n yì Mikinasi gòzizẹ.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1SA.13.23
+    fr: Un poste de Philistins vint s’établir au passage de Micmasch.
+    en: And the garrison of the Philistines went out to the passage of Michmash.
+    translation_status: proposed
+  translations:
+    fr: Micmasch
+    en: Michmash
+attested_forms:
+- form: mikinasi
+  source: bible-bwl23
+  count: 9
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:1SA.13.2
+  - bible-bwl23:1SA.13.5
+  - bible-bwl23:1SA.13.11
+  - bible-bwl23:1SA.13.16
+  - bible-bwl23:1SA.13.23
+  - bible-bwl23:1SA.14.5
+  - bible-bwl23:EZR.2.27
+  - bible-bwl23:NEH.7.31
+  - bible-bwl23:NEH.11.31
+  confidence: 0.77
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: mikinasi
+    verses: 9
+    candidates_fr:
+    - micmasch (0.78, 7)
+    - micmas (0.36, 2)
+    - guéba (0.23, 3)
+    candidates_en:
+    - michmash (0.78, 7)
+    - michmas (0.36, 2)
+    - gibeah (0.11, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

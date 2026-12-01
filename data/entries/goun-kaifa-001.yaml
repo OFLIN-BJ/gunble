@@ -1,0 +1,72 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-kaifa-001
+headword: Kaifa
+headword_ascii: kaifa
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Caïphe (nom propre biblique)
+  definition_en: Caiaphas
+  domain: noms_propres
+  examples:
+  - goun: … yè nọ ylọ dọ Kaifa,
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:MAT.26.3
+  - goun: … yẹwhenọ gándudu Ánna po Kaifa po tọn mẹ, wẹ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LUK.3.2
+  - goun: … me, mẹhe yè ylọ Kaifa, he yín yẹwhenọ daho …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JHN.11.49
+  translations:
+    fr: Caïphe
+    en: Caiaphas
+attested_forms:
+- form: kaifa
+  source: bible-bwl23
+  count: 9
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:MAT.26.3
+  - bible-bwl23:MAT.26.57
+  - bible-bwl23:LUK.3.2
+  - bible-bwl23:JHN.11.49
+  - bible-bwl23:JHN.18.13
+  - bible-bwl23:JHN.18.14
+  - bible-bwl23:JHN.18.24
+  - bible-bwl23:JHN.18.28
+  - bible-bwl23:ACT.4.6
+  confidence: 0.9
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: kaifa
+    verses: 9
+    candidates_fr:
+    - caïphe (1.00, 9)
+    - anne (0.30, 4)
+    - emmenèrent (0.13, 2)
+    candidates_en:
+    - caiaphas (1.00, 9)
+    - annas (0.62, 4)
+    - assembled (0.09, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

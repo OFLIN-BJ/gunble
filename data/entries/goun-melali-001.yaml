@@ -1,0 +1,79 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-melali-001
+headword: Mɛlali
+headword_ascii: melali
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Merari (nom propre biblique)
+  definition_en: Merari
+  domain: noms_propres
+  examples:
+  - goun: VISUNNU Levi tọn lẹ; Gẹlṣọni, Kohati, po Mẹlali po.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.6.1
+    fr: 'Fils de Lévi: Guerschom, Kehath et Merari.'
+    en: The sons of Levi; Gershon, Kohath, and Merari.
+    translation_status: proposed
+  - goun: … po Kohati po, po Mẹlali po.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.46.11
+  - goun: '… po Kohati po, po Mẹlali po: owhè ogbè Levi …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.6.16
+  translations:
+    fr: Merari
+    en: Merari
+attested_forms:
+- form: mẹlali
+  source: bible-bwl23
+  count: 23
+- form: melali
+  source: bible-bwl23
+  count: 13
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.46.11
+  - bible-bwl23:EXO.6.16
+  - bible-bwl23:EXO.6.19
+  - bible-bwl23:JOS.21.7
+  - bible-bwl23:JOS.21.34
+  - bible-bwl23:JOS.21.40
+  - bible-bwl23:1CH.6.1
+  - bible-bwl23:1CH.6.16
+  - bible-bwl23:1CH.6.19
+  - bible-bwl23:1CH.6.47
+  confidence: 0.74
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: mẹlali
+    verses: 23
+    candidates_fr:
+    - merari (0.73, 22)
+    - muschi (0.31, 5)
+    - machli (0.29, 5)
+    candidates_en:
+    - merari (0.75, 23)
+    - mushi (0.32, 5)
+    - mahli (0.24, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

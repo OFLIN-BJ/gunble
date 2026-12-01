@@ -1,0 +1,79 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-naftali-001
+headword: Naftali
+headword_ascii: naftali
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Nephthali (nom propre biblique)
+  definition_en: Naphtali
+  domain: noms_propres
+  examples:
+  - goun: Dani po Naftali po, Gadi po Aṣeli po.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.1.4
+    fr: Dan, Nephthali, Gad et Aser.
+    en: Dan, and Naphtali, Gad, and Asher.
+    translation_status: proposed
+  - goun: Sọn Naftali mẹ; Ahila visunnu Enani tọn lọ
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.1.15
+    fr: 'pour Nephthali: Ahira, fils d’Énan.'
+    en: Of Naphtali; Ahira the son of Enan.
+    translation_status: proposed
+  - goun: … ylọ oyín etọn dọ Naftali.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.30.8
+  translations:
+    fr: Nephthali
+    en: Naphtali
+attested_forms:
+- form: naftali
+  source: bible-bwl23
+  count: 45
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.30.8
+  - bible-bwl23:GEN.35.25
+  - bible-bwl23:GEN.46.24
+  - bible-bwl23:GEN.49.21
+  - bible-bwl23:EXO.1.4
+  - bible-bwl23:NUM.1.15
+  - bible-bwl23:NUM.1.42
+  - bible-bwl23:NUM.1.43
+  - bible-bwl23:NUM.2.29
+  - bible-bwl23:NUM.7.78
+  confidence: 0.85
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: naftali
+    verses: 41
+    candidates_fr:
+    - nephthali (0.91, 40)
+    - aser (0.19, 8)
+    - kédesch (0.19, 5)
+    candidates_en:
+    - naphtali (0.93, 41)
+    - asher (0.20, 8)
+    - zebulun (0.19, 8)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

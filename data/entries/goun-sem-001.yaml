@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-sem-001
+headword: Ṣɛm
+headword_ascii: sem
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Sem (nom propre biblique)
+  definition_en: Shem
+  domain: noms_propres
+  examples:
+  - goun: '… mẹho: Noa sọ ji Ṣẹm, Ham, po Jafẹti po.'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.5.32
+  - goun: … e do Mizpa po Ṣẹm po ṣẹnṣẹn, bo ylọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1SA.7.12
+  translations:
+    fr: Sem
+    en: Shem
+attested_forms:
+- form: ṣẹm
+  source: bible-bwl23
+  count: 9
+- form: sẹm
+  source: bible-bwl23
+  count: 6
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.5.32
+  - bible-bwl23:GEN.7.13
+  - bible-bwl23:GEN.9.18
+  - bible-bwl23:GEN.9.23
+  - bible-bwl23:GEN.9.26
+  - bible-bwl23:GEN.10.1
+  - bible-bwl23:GEN.11.10
+  - bible-bwl23:GEN.11.11
+  - bible-bwl23:1SA.7.12
+  - bible-bwl23:GEN.6.10
+  confidence: 0.67
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: ṣẹm
+    verses: 9
+    candidates_fr:
+    - sem (0.62, 8)
+    - japhet (0.50, 5)
+    - cham (0.33, 4)
+    candidates_en:
+    - shem (0.64, 8)
+    - japheth (0.50, 5)
+    - ham (0.32, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

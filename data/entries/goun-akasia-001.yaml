@@ -1,0 +1,70 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-akasia-001
+headword: akasia
+headword_ascii: akasia
+pos: nom
+senses:
+- id: 1
+  definition_fr: acacia
+  definition_en: acacia (shittim)
+  domain: plantes
+  examples:
+  - goun: … lẹ po, po atin akasia tọn po;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.25.5
+  - goun: … yẹn basi alki atin akasia tọn de, bo sọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:DEU.10.3
+  translations:
+    fr: acacia
+    en: acacia
+attested_forms:
+- form: akasia
+  source: bible-bwl23
+  count: 27
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:EXO.25.5
+  - bible-bwl23:EXO.25.10
+  - bible-bwl23:EXO.25.13
+  - bible-bwl23:EXO.25.23
+  - bible-bwl23:EXO.25.28
+  - bible-bwl23:EXO.26.15
+  - bible-bwl23:EXO.26.26
+  - bible-bwl23:EXO.26.32
+  - bible-bwl23:EXO.26.37
+  - bible-bwl23:EXO.27.1
+  confidence: 0.85
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: akasia
+    verses: 27
+    candidates_fr:
+    - acacia (0.98, 27)
+    - couvriras (0.24, 5)
+    - barres (0.24, 10)
+    candidates_en:
+    - shittim (0.90, 27)
+    - wood (0.34, 27)
+    - overlay (0.26, 5)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

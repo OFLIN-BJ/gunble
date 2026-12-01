@@ -1,0 +1,70 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-azondeme-001
+headword: azɔ̀ndèmɛ
+headword_ascii: azondeme
+pos: nom
+senses:
+- id: 1
+  definition_fr: plaie (maladie), lèpre
+  definition_en: plague
+  domain: sante
+  examples:
+  - goun: … bọ é sọ lèzùn azọ̀ndèmẹ opò tọn lọ to …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.13.2
+  - goun: Yẹn nasọ yí azọ̀ndèmẹ lọ do ho yé, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.14.12
+  translations:
+    fr: plaie
+    en: plague
+attested_forms:
+- form: azọ̀ndèmẹ
+  source: bible-bwl23
+  count: 58
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:LEV.13.2
+  - bible-bwl23:LEV.13.3
+  - bible-bwl23:LEV.13.4
+  - bible-bwl23:LEV.13.5
+  - bible-bwl23:LEV.13.6
+  - bible-bwl23:LEV.13.9
+  - bible-bwl23:LEV.13.12
+  - bible-bwl23:LEV.13.13
+  - bible-bwl23:LEV.13.17
+  - bible-bwl23:LEV.13.20
+  confidence: 0.67
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: azọ̀ndèmẹ
+    verses: 44
+    candidates_fr:
+    - plaie (0.62, 43)
+    - lèpre (0.50, 22)
+    - examinera (0.45, 15)
+    candidates_en:
+    - plague (0.66, 41)
+    - leprosy (0.49, 20)
+    - skin (0.36, 20)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

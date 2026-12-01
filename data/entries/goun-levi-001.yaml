@@ -1,0 +1,79 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-levi-001
+headword: Levi
+headword_ascii: levi
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Lévi (nom propre biblique)
+  definition_en: Levi
+  domain: noms_propres
+  examples:
+  - goun: Lẹubeni, Simeoni, Levi, po Juda po;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.1.2
+    fr: Ruben, Siméon, Lévi, Juda,
+    en: Reuben, Simeon, Levi, and Judah,
+    translation_status: proposed
+  - goun: VISUNNU Levi tọn lẹ; Gẹlṣọni, Kohati, po Mẹlali po.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.6.1
+    fr: 'Fils de Lévi: Guerschom, Kehath et Merari.'
+    en: The sons of Levi; Gershon, Kohath, and Merari.
+    translation_status: proposed
+  - goun: … ylọ oyín etọn dọ Levi.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.29.34
+  translations:
+    fr: Lévi
+    en: Levi
+attested_forms:
+- form: levi
+  source: bible-bwl23
+  count: 76
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.29.34
+  - bible-bwl23:GEN.34.25
+  - bible-bwl23:GEN.34.30
+  - bible-bwl23:GEN.35.23
+  - bible-bwl23:GEN.46.11
+  - bible-bwl23:GEN.49.5
+  - bible-bwl23:EXO.1.2
+  - bible-bwl23:EXO.2.1
+  - bible-bwl23:EXO.6.16
+  - bible-bwl23:EXO.32.26
+  confidence: 0.86
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: levi
+    verses: 73
+    candidates_fr:
+    - lévi (0.93, 69)
+    - kehath (0.20, 10)
+    - siméon (0.14, 8)
+    candidates_en:
+    - levi (0.96, 68)
+    - kohath (0.20, 10)
+    - simeon (0.14, 8)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

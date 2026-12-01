@@ -1,0 +1,79 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-hilkia-001
+headword: Hilkia
+headword_ascii: hilkia
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Hilkija (nom propre biblique)
+  definition_en: Hilkiah
+  domain: noms_propres
+  examples:
+  - goun: Ṣalumi ji Hilkia, Hilkia sọ jì Azalia;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.6.13
+    fr: Schallum engendra Hilkija; Hilkija engendra Azaria;
+    en: And Shallum begat Hilkiah, and Hilkiah begat Azariah,
+    translation_status: proposed
+  - goun: sọn Hilkia mẹ, Hasabia; sọn Jedaia mẹ, Nẹtanẹli.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NEH.12.21
+    fr: pour Hilkija, Haschabia; pour Jedaeja, Nethaneel.
+    en: Of Hilkiah, Hashabiah; of Jedaiah, Nethaneel.
+    translation_status: proposed
+  - goun: … hlan ahọlu, Eliakimi visunnu Hilkia tọn, ye tin to …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2KI.18.18
+  translations:
+    fr: Hilkija
+    en: Hilkiah
+attested_forms:
+- form: hilkia
+  source: bible-bwl23
+  count: 32
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:2KI.18.18
+  - bible-bwl23:2KI.18.26
+  - bible-bwl23:2KI.18.37
+  - bible-bwl23:2KI.22.4
+  - bible-bwl23:2KI.22.8
+  - bible-bwl23:2KI.22.10
+  - bible-bwl23:2KI.22.12
+  - bible-bwl23:2KI.22.14
+  - bible-bwl23:2KI.23.4
+  - bible-bwl23:2KI.23.24
+  confidence: 0.88
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: hilkia
+    verses: 29
+    candidates_fr:
+    - hilkija (0.97, 29)
+    - schaphan (0.30, 8)
+    - secrétaire (0.24, 8)
+    candidates_en:
+    - hilkiah (0.97, 29)
+    - shaphan (0.30, 8)
+    - scribe (0.23, 9)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

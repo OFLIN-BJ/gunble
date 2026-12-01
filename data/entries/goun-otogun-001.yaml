@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-otogun-001
+headword: otògùn
+headword_ascii: otogun
+pos: nom
+senses:
+- id: 1
+  definition_fr: parvis, cour extérieure
+  definition_en: court
+  domain: habitat
+  examples:
+  - goun: … OKLUNỌ tọn tọn, to otògùn lẹ mẹ, podọ to …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.23.28
+  - goun: … lẹ tọn mẹ, jẹ otògùn Hegai ojọ ahọlu lọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EST.2.3
+  - goun: … pipé do zinzọnlin to otògùn ṣie mẹ.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:PSA.101.2
+  translations:
+    fr: parvis, cour extérieure
+    en: court
+attested_forms:
+- form: otògùn
+  source: bible-bwl23
+  count: 39
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:1CH.23.28
+  - bible-bwl23:EST.2.3
+  - bible-bwl23:EST.2.8
+  - bible-bwl23:EST.2.14
+  - bible-bwl23:PSA.101.2
+  - bible-bwl23:EZK.40.17
+  - bible-bwl23:EZK.40.19
+  - bible-bwl23:EZK.40.20
+  - bible-bwl23:EZK.40.23
+  - bible-bwl23:EZK.40.27
+  confidence: 0.59
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: otògùn
+    verses: 32
+    candidates_fr:
+    - extérieur (0.49, 14)
+    - parvis (0.45, 27)
+    - intérieur (0.26, 11)
+    candidates_en:
+    - court (0.40, 26)
+    - inner (0.33, 11)
+    - utter (0.29, 11)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

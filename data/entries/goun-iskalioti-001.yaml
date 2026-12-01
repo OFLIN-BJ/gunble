@@ -1,0 +1,71 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-iskalioti-001
+headword: Iskaliɔti
+headword_ascii: iskalioti
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Iscariot (nom propre biblique)
+  definition_en: Iscariot
+  domain: noms_propres
+  examples:
+  - goun: … nọ ylọ dọ Juda Iskaliọti, yì ogán yẹwhenọ tọn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:MAT.26.14
+  - goun: po Juda Iskaliọti po mẹhe dè e …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:MRK.3.19
+  - goun: … Jakobu tọn, po Juda Iskaliọti po he yín mẹdehiatọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LUK.6.16
+  translations:
+    fr: Iscariot
+    en: Iscariot
+attested_forms:
+- form: iskaliọti
+  source: bible-bwl23
+  count: 8
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:MAT.26.14
+  - bible-bwl23:MRK.3.19
+  - bible-bwl23:MRK.14.10
+  - bible-bwl23:LUK.6.16
+  - bible-bwl23:LUK.22.3
+  - bible-bwl23:JHN.6.71
+  - bible-bwl23:JHN.13.2
+  - bible-bwl23:JHN.14.22
+  confidence: 0.8
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: iskaliọti
+    verses: 8
+    candidates_fr:
+    - iscariot (0.84, 8)
+    - judas (0.37, 7)
+    - jude (0.24, 2)
+    candidates_en:
+    - iscariot (0.84, 8)
+    - judas (0.40, 8)
+    - betray (0.23, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

@@ -1,0 +1,82 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-naholi-001
+headword: Nahɔli
+headword_ascii: naholi
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Nachor (nom propre biblique)
+  definition_en: Nahor
+  domain: noms_propres
+  examples:
+  - goun: Selugi, Nahọli, Tela;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.1.26
+    fr: Serug, Nachor, Térach,
+    en: Serug, Nahor, Terah,
+    translation_status: proposed
+  - goun: Selugi sọ nò owhè ogbàn, bo ji Nahọli.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.11.22
+    fr: Serug, âgé de trente ans, engendra Nachor.
+    en: 'And Serug lived thirty years, and begat Nahor:'
+    translation_status: proposed
+  - goun: '… Ablaham tọn, po otọ́ Nahọli tọn po: yé sọ …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOS.24.2
+  translations:
+    fr: Nachor
+    en: Nahor
+attested_forms:
+- form: nahọli
+  source: bible-bwl23
+  count: 11
+- form: naholi
+  source: bible-bwl23
+  count: 8
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.11.22
+  - bible-bwl23:GEN.11.23
+  - bible-bwl23:GEN.11.24
+  - bible-bwl23:GEN.11.25
+  - bible-bwl23:GEN.11.26
+  - bible-bwl23:GEN.11.27
+  - bible-bwl23:GEN.11.29
+  - bible-bwl23:JOS.24.2
+  - bible-bwl23:1CH.1.26
+  - bible-bwl23:LUK.3.34
+  confidence: 0.73
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: nahọli
+    verses: 10
+    candidates_fr:
+    - nachor (0.71, 10)
+    - térach (0.63, 6)
+    - serug (0.40, 3)
+    candidates_en:
+    - nahor (0.62, 8)
+    - terah (0.60, 6)
+    - serug (0.40, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

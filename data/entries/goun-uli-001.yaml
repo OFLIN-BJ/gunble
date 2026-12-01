@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-uli-001
+headword: Uli
+headword_ascii: uli
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Uri (nom propre biblique)
+  definition_en: Uri
+  domain: noms_propres
+  examples:
+  - goun: Huli sọ ji Uli, Uli sọ ji Bazalẹli
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.2.20
+    fr: Hur engendra Uri, et Uri engendra Betsaleel.
+    en: And Hur begat Uri, and Uri begat Bezaleel.
+    translation_status: proposed
+  - goun: … ji i te, to Uli Kaldetọ lẹ tọn.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.11.28
+  - goun: … oyín dali Bezaleli visunnu Uli tọn lọ, visunnu Huli …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.35.30
+  translations:
+    fr: Uri
+    en: Uri
+attested_forms:
+- form: uli
+  source: bible-bwl23
+  count: 11
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.11.28
+  - bible-bwl23:GEN.11.31
+  - bible-bwl23:GEN.15.7
+  - bible-bwl23:EXO.35.30
+  - bible-bwl23:EXO.38.22
+  - bible-bwl23:1KI.4.19
+  - bible-bwl23:1CH.2.20
+  - bible-bwl23:1CH.11.35
+  - bible-bwl23:2CH.1.5
+  - bible-bwl23:EZR.10.24
+  confidence: 0.73
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: uli
+    verses: 10
+    candidates_fr:
+    - uri (0.71, 6)
+    - ur (0.53, 4)
+    - betsaleel (0.42, 4)
+    candidates_en:
+    - uri (0.71, 6)
+    - ur (0.53, 4)
+    - bezaleel (0.42, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

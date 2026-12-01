@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-alami-001
+headword: Alami
+headword_ascii: alami
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Aram (nom propre biblique)
+  definition_en: Aram
+  domain: noms_propres
+  examples:
+  - goun: Alami ji Aminadabi; Aminadabi ji Nasoni; Nasoni ji Salmoni;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:MAT.1.4
+    fr: Aram engendra Aminadab; Aminadab engendra Naasson; Naasson engendra Salmon;
+    en: And Aram begat Aminadab; and Aminadab begat Naasson; and Naasson begat Salmon;
+    translation_status: proposed
+  - goun: … Lebeka viyọnnu Bẹtueli Silianu Padan-alami tọn, nọviyọnnu Labani Silianu …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.25.20
+  - goun: … olo etọn, bo dọmọ, Alami mẹ wẹ Balaki hẹn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.23.7
+  translations:
+    fr: Aram
+    en: Aram
+attested_forms:
+- form: alami
+  source: bible-bwl23
+  count: 19
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.25.20
+  - bible-bwl23:GEN.28.2
+  - bible-bwl23:GEN.28.5
+  - bible-bwl23:GEN.28.6
+  - bible-bwl23:GEN.28.7
+  - bible-bwl23:GEN.31.18
+  - bible-bwl23:GEN.33.18
+  - bible-bwl23:GEN.35.9
+  - bible-bwl23:GEN.35.26
+  - bible-bwl23:GEN.46.15
+  confidence: 0.8
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: alami
+    verses: 19
+    candidates_fr:
+    - aram (0.83, 15)
+    - paddan (0.69, 10)
+    - bethuel (0.21, 3)
+    candidates_en:
+    - aram (0.83, 17)
+    - padan (0.67, 10)
+    - bethuel (0.21, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

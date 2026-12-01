@@ -1,0 +1,74 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-ahosi-001
+headword: ahɔsi
+headword_ascii: ahosi
+pos: nom
+senses:
+- id: 1
+  definition_fr: reine
+  definition_en: queen
+  domain: culture
+  examples:
+  - goun: Ahọsi kandeko wẹ tin, yọnnu họ́ntọn kanwe, Awhli madohihia.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:SNG.6.8
+    en: There are threescore queens, and fourscore concubines, and virgins without number.
+  - goun: … tọn ẹn nọviyọnnu Tahpenẹsi ahọsi lọ tọn hlan asi.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1KI.11.19
+  - goun: … mẹ, to abọ̀ Natani-melẹki ahọsi lọ tọn dali, he …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2KI.23.11
+  translations:
+    fr: reine
+    en: queen
+attested_forms:
+- form: ahọsi
+  source: bible-bwl23
+  count: 51
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:1KI.11.19
+  - bible-bwl23:2KI.23.11
+  - bible-bwl23:2CH.9.1
+  - bible-bwl23:2CH.9.3
+  - bible-bwl23:2CH.9.9
+  - bible-bwl23:2CH.9.12
+  - bible-bwl23:2CH.15.16
+  - bible-bwl23:NEH.2.6
+  - bible-bwl23:EST.1.9
+  - bible-bwl23:EST.1.11
+  confidence: 0.83
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: ahọsi
+    verses: 49
+    candidates_fr:
+    - reine (0.88, 43)
+    - esther (0.37, 17)
+    - vasthi (0.25, 7)
+    candidates_en:
+    - queen (0.87, 44)
+    - esther (0.36, 17)
+    - vashti (0.24, 7)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

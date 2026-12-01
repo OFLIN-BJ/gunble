@@ -1,0 +1,81 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-fonsonku-001
+headword: fɔ́nsɔnku
+headword_ascii: fonsonku
+pos: nom
+senses:
+- id: 1
+  definition_fr: résurrection (litt. « se lever d'entre les morts »)
+  definition_en: resurrection
+  domain: religion
+  examples:
+  - goun: T'afonn 'fonsonku gbe ton lo
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_305#6.1
+  - goun: Mi jihàn fonsonku ton Halleluyah
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_411#1.1
+  - goun: Fonsonkü zan dindon sẹpo
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_296#1.5
+  translations:
+    fr: résurrection
+    en: resurrection
+attested_forms:
+- form: fonsonku
+  source: ecc-cantiques
+  count: 5
+- form: fonsonkü
+  source: ecc-cantiques
+  count: 3
+- form: fọ́nsọnku
+  source: bible-bwl23
+  count: 27
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_305#6.1
+  - ecc-cantiques:goun_411#1.1
+  - ecc-cantiques:goun_296#1.5
+  - ecc-cantiques:goun_305#1.1
+  - ecc-cantiques:goun_305#3.4
+  - ecc-cantiques:goun_305#4.4
+  - ecc-cantiques:goun_207#5.1
+  - ecc-cantiques:goun_279#4.2
+  - bible-bwl23:MAT.22.28
+  - bible-bwl23:MAT.22.30
+  confidence: 0.73
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: fọ́nsọnku
+    verses: 26
+    candidates_fr:
+    - résurrection (0.72, 24)
+    - sadducéens (0.15, 3)
+    - question (0.08, 2)
+    candidates_en:
+    - resurrection (0.76, 25)
+    - sadducees (0.15, 3)
+    - obtain (0.10, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- cantique
+- bible

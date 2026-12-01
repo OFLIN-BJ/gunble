@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-oyinvu-001
+headword: oyìnvú
+headword_ascii: oyinvu
+pos: nom
+senses:
+- id: 1
+  definition_fr: veau
+  definition_en: calf
+  domain: animaux
+  examples:
+  - goun: '… yí i do basi oyìnvú kinkòn de: yé sọ …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.32.4
+  - goun: … ylando de tọn; po oyìnvú de po po lẹngbọvú …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.9.3
+  - goun: '… go; mì ko basi oyìnvú kinkọ̀n de na mìde: …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:DEU.9.16
+  translations:
+    fr: veau
+    en: calf
+attested_forms:
+- form: oyìnvú
+  source: bible-bwl23
+  count: 29
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:EXO.32.4
+  - bible-bwl23:EXO.32.8
+  - bible-bwl23:EXO.32.19
+  - bible-bwl23:EXO.32.20
+  - bible-bwl23:EXO.32.24
+  - bible-bwl23:LEV.9.3
+  - bible-bwl23:LEV.9.8
+  - bible-bwl23:LEV.16.6
+  - bible-bwl23:LEV.16.14
+  - bible-bwl23:LEV.16.15
+  confidence: 0.65
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: oyìnvú
+    verses: 29
+    candidates_fr:
+    - veau (0.58, 18)
+    - veaux (0.24, 6)
+    - fonte (0.20, 6)
+    candidates_en:
+    - calf (0.58, 17)
+    - calves (0.21, 5)
+    - molten (0.18, 6)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

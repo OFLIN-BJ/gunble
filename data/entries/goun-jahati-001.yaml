@@ -1,0 +1,70 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-jahati-001
+headword: Jahati
+headword_ascii: jahati
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Jachath (nom propre biblique)
+  definition_en: Jahath
+  domain: noms_propres
+  examples:
+  - goun: visunnu Jahati tọn, visunnu Gẹlṣọmi tọn, visunnu Levi tọn
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.6.43
+    fr: fils de Jachath, fils de Guerschom, fils de Lévi.
+    en: The son of Jahath, the son of Gershom, the son of Levi.
+    translation_status: proposed
+  - goun: '… ogbè yetọn kaka jẹ Jahati: enẹwutu wẹ awhànpa Moab …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:ISA.15.4
+  translations:
+    fr: Jachath
+    en: Jahath
+attested_forms:
+- form: jahati
+  source: bible-bwl23
+  count: 8
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:1CH.4.2
+  - bible-bwl23:1CH.6.20
+  - bible-bwl23:1CH.6.43
+  - bible-bwl23:1CH.23.10
+  - bible-bwl23:1CH.23.11
+  - bible-bwl23:1CH.24.22
+  - bible-bwl23:ISA.15.4
+  confidence: 0.82
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: jahati
+    verses: 7
+    candidates_fr:
+    - jachath (0.86, 6)
+    - zina (0.44, 2)
+    - jeusch (0.31, 2)
+    candidates_en:
+    - jahath (0.86, 6)
+    - jeush (0.27, 2)
+    - beriah (0.24, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

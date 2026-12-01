@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-fibetado-001
+headword: fibɛ̀tado
+headword_ascii: fibetado
+pos: nom
+senses:
+- id: 1
+  definition_fr: refuge, cachette
+  definition_en: refuge
+  domain: habitat
+  examples:
+  - goun: … na yín tòdaho ṣidopo fibẹ̀tado tọn, he mì na …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.35.6
+  - goun: … ehe mẹ yé yí fibẹ̀tado te;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:DEU.32.37
+  - goun: … lọ, dọmọ, Dèdẹ̀ tòdaho fibẹ̀tado tọn lẹ na mì, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOS.20.2
+  translations:
+    fr: refuge, cachette
+    en: refuge
+attested_forms:
+- form: fibẹ̀tado
+  source: bible-bwl23
+  count: 60
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:NUM.35.6
+  - bible-bwl23:NUM.35.11
+  - bible-bwl23:NUM.35.12
+  - bible-bwl23:NUM.35.13
+  - bible-bwl23:NUM.35.14
+  - bible-bwl23:NUM.35.15
+  - bible-bwl23:NUM.35.25
+  - bible-bwl23:NUM.35.26
+  - bible-bwl23:NUM.35.27
+  - bible-bwl23:NUM.35.28
+  confidence: 0.75
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: fibẹ̀tado
+    verses: 59
+    candidates_fr:
+    - refuge (0.75, 40)
+    - meurtrier (0.22, 8)
+    - enfuir (0.19, 5)
+    candidates_en:
+    - refuge (0.65, 34)
+    - trust (0.21, 20)
+    - slayer (0.21, 8)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

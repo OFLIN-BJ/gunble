@@ -101,7 +101,7 @@ def _extra_validations(data: dict, filepath: Path) -> list[str]:
         if not sense.get("examples"):
             msg = (f"Le sens #{sense.get('id')} n'a pas d'exemples. "
                    "Au moins un exemple est fortement recommandé.")
-            if data.get("status") == "proposed":
+            if data.get("status") in ("proposed", "review"):
                 WARNINGS.append(f"{filepath.name} : {msg}")
             else:
                 errors.append(msg)

@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-asilia-001
+headword: Asilia
+headword_ascii: asilia
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Assyrie (nom propre biblique)
+  definition_en: Assyria
+  domain: noms_propres
+  examples:
+  - goun: Puli ahọlu Asilia tọn wá aigba lọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2KI.15.19
+  - goun: … etọn, mẹhe Tilgati-pilnẹseli ahọlu Asilia tọn do hẹn mẹglọnọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.5.6
+  - goun: … Ahazi ahọlu domẹhlan ahọlu Asilia tọn de nado gọalọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2CH.28.16
+  translations:
+    fr: Assyrie
+    en: Assyria
+attested_forms:
+- form: asilia
+  source: bible-bwl23
+  count: 80
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:2KI.15.19
+  - bible-bwl23:2KI.15.20
+  - bible-bwl23:2KI.15.29
+  - bible-bwl23:2KI.16.7
+  - bible-bwl23:2KI.16.9
+  - bible-bwl23:2KI.16.10
+  - bible-bwl23:2KI.16.18
+  - bible-bwl23:2KI.17.3
+  - bible-bwl23:2KI.17.4
+  - bible-bwl23:2KI.17.5
+  confidence: 0.75
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: asilia
+    verses: 71
+    candidates_fr:
+    - assyrie (0.75, 68)
+    - sanchérib (0.16, 7)
+    - ézéchias (0.15, 14)
+    candidates_en:
+    - assyria (0.77, 69)
+    - sennacherib (0.17, 7)
+    - hezekiah (0.14, 13)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

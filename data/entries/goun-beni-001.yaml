@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-beni-001
+headword: Bɛni
+headword_ascii: beni
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Ben (nom propre biblique)
+  definition_en: Ben
+  domain: noms_propres
+  examples:
+  - goun: Bẹni-dẹkeli, to Makazi mẹ, podọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1KI.4.9
+  - goun: … mẹ, podọ do alọ Bẹni-hadadi visunnu Hazaẹli tọn tọn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2KI.13.3
+  - goun: … oha awetọ mẹ, Zekalia, Bẹni, po Jaazieli po, po …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.15.18
+  translations:
+    fr: Ben
+    en: Ben
+attested_forms:
+- form: bẹni
+  source: bible-bwl23
+  count: 22
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:1KI.4.9
+  - bible-bwl23:1KI.4.11
+  - bible-bwl23:1KI.20.1
+  - bible-bwl23:1KI.20.2
+  - bible-bwl23:1KI.20.5
+  - bible-bwl23:1KI.20.9
+  - bible-bwl23:1KI.20.17
+  - bible-bwl23:1KI.20.20
+  - bible-bwl23:1KI.20.26
+  - bible-bwl23:1KI.20.30
+  confidence: 0.66
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: bẹni
+    verses: 22
+    candidates_fr:
+    - ben (0.60, 18)
+    - hadad (0.52, 16)
+    - hazaël (0.13, 3)
+    candidates_en:
+    - ben (0.72, 19)
+    - hadad (0.57, 17)
+    - hazael (0.14, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

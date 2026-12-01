@@ -1,0 +1,70 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-pasihuli-001
+headword: Pasihuli
+headword_ascii: pasihuli
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Paschhur (nom propre biblique)
+  definition_en: Pashur
+  domain: noms_propres
+  examples:
+  - goun: Ovi Pasihuli tọn lẹ, fọtọ́n dopo po fọdekàndesinawe po.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NEH.7.41
+    fr: les fils de Paschhur, mille deux cent quarante-sept;
+    en: The children of Pashur, a thousand two hundred forty and seven.
+    translation_status: proposed
+  - goun: DINVIE Pasihuli visunnu Imẹli yẹwhenọ lọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JER.20.1
+  translations:
+    fr: Paschhur
+    en: Pashur
+attested_forms:
+- form: pasihuli
+  source: bible-bwl23
+  count: 9
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:NEH.7.41
+  - bible-bwl23:JER.20.1
+  - bible-bwl23:JER.20.2
+  - bible-bwl23:JER.20.3
+  - bible-bwl23:JER.20.6
+  - bible-bwl23:JER.21.1
+  - bible-bwl23:JER.38.1
+  confidence: 0.74
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: pasihuli
+    verses: 7
+    candidates_fr:
+    - paschhur (0.74, 7)
+    - malkija (0.18, 2)
+    - jérémie (0.07, 5)
+    candidates_en:
+    - pashur (0.74, 7)
+    - stocks (0.25, 2)
+    - prophesied (0.07, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-silianu-001
+headword: Silianu
+headword_ascii: silianu
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Syriens (nom propre biblique)
+  definition_en: Syrians
+  domain: noms_propres
+  examples:
+  - goun: … yí Lebeka viyọnnu Bẹtueli Silianu Padan-alami tọn, nọviyọnnu Labani …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.25.20
+  - goun: … Jiwheyẹwhe towe nukọn dọ, Silianu búbútọ de wẹ otọ́ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:DEU.26.5
+  - goun: Whenuena Silianu Damasku tọn lẹ wá …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2SA.8.5
+  translations:
+    fr: Syriens
+    en: Syrians
+attested_forms:
+- form: silianu
+  source: bible-bwl23
+  count: 70
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.25.20
+  - bible-bwl23:GEN.28.5
+  - bible-bwl23:GEN.31.20
+  - bible-bwl23:GEN.31.24
+  - bible-bwl23:DEU.26.5
+  - bible-bwl23:2SA.8.5
+  - bible-bwl23:2SA.8.6
+  - bible-bwl23:2SA.8.13
+  - bible-bwl23:2SA.10.6
+  - bible-bwl23:2SA.10.8
+  confidence: 0.8
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: silianu
+    verses: 61
+    candidates_fr:
+    - syriens (0.83, 50)
+    - araméen (0.18, 6)
+    - hadarézer (0.14, 5)
+    candidates_en:
+    - syrians (0.88, 51)
+    - syrian (0.20, 7)
+    - syria (0.16, 11)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-whesla-001
+headword: whèsla
+headword_ascii: whesla
+pos: verbe
+senses:
+- id: 1
+  definition_fr: camper, dresser le camp
+  definition_en: to pitch (camp)
+  domain: habitat
+  examples:
+  - goun: … sọn Lamesesi mẹ, bo whèsla do Sokoti mẹ.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.33.5
+  - goun: Sauli sọ whèsla do okọta Hakila tọn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1SA.26.3
+  - goun: Eyín awhànfùntọ lẹ tlẹ whèsla lédo mi, Ayiha ṣie …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:PSA.27.3
+  translations:
+    fr: camper, dresser le camp
+    en: to pitch
+attested_forms:
+- form: whèsla
+  source: bible-bwl23
+  count: 49
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:NUM.33.5
+  - bible-bwl23:NUM.33.6
+  - bible-bwl23:NUM.33.7
+  - bible-bwl23:NUM.33.8
+  - bible-bwl23:NUM.33.9
+  - bible-bwl23:NUM.33.10
+  - bible-bwl23:NUM.33.11
+  - bible-bwl23:NUM.33.12
+  - bible-bwl23:NUM.33.13
+  - bible-bwl23:NUM.33.14
+  confidence: 0.74
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: whèsla
+    verses: 47
+    candidates_fr:
+    - campèrent (0.74, 43)
+    - partirent (0.55, 41)
+    - abarim (0.15, 4)
+    candidates_en:
+    - pitched (0.53, 33)
+    - encamped (0.33, 13)
+    - removed (0.26, 18)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

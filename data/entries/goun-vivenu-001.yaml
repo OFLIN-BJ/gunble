@@ -1,0 +1,81 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-vivenu-001
+headword: vivɛnu
+headword_ascii: vivenu
+pos: nom
+senses:
+- id: 1
+  definition_fr: zèle
+  definition_en: zeal
+  domain: culture
+  examples:
+  - goun: Do vivènu na tin
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_21#3.1
+  - goun: Vivẹnu dido-akon pinpan
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_318#5.3
+  - goun: … nado hù yé to vivẹnu etọn mẹ na ovi …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2SA.21.2
+  translations:
+    fr: zèle
+    en: zeal
+attested_forms:
+- form: vivènu
+  source: ecc-cantiques
+  count: 1
+- form: vivẹnu
+  source: ecc-cantiques
+  count: 1
+- form: vivẹnu
+  source: bible-bwl23
+  count: 32
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_21#3.1
+  - ecc-cantiques:goun_318#5.3
+  - bible-bwl23:2SA.21.2
+  - bible-bwl23:2KI.10.16
+  - bible-bwl23:2KI.19.31
+  - bible-bwl23:PSA.69.9
+  - bible-bwl23:PSA.119.139
+  - bible-bwl23:PRO.22.29
+  - bible-bwl23:PRO.24.27
+  - bible-bwl23:ISA.9.7
+  confidence: 0.56
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: vivẹnu
+    verses: 32
+    candidates_fr:
+    - zèle (0.43, 13)
+    - empressement (0.15, 3)
+    - ardent (0.10, 2)
+    candidates_en:
+    - zeal (0.58, 14)
+    - zealously (0.12, 2)
+    - earnest (0.10, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- cantique
+- bible

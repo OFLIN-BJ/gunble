@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-ziklagi-001
+headword: Ziklagi
+headword_ascii: ziklagi
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Tsiklag (nom propre biblique)
+  definition_en: Ziklag
+  domain: noms_propres
+  examples:
+  - goun: to Bẹtuẹli, podọ to Họlma, podọ to Ziklagi;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.4.30
+    fr: à Bethuel, à Horma, à Tsiklag,
+    en: And at Bethuel, and at Hormah, and at Ziklag,
+    translation_status: proposed
+  - goun: po Ziklagi po, po Bẹti-malkabọti po, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOS.19.5
+  - goun: '… wẹ Akisi na ẹn Ziklagi to azán nẹ gbè: …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1SA.27.6
+  translations:
+    fr: Tsiklag
+    en: Ziklag
+attested_forms:
+- form: ziklagi
+  source: bible-bwl23
+  count: 14
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:JOS.19.5
+  - bible-bwl23:1SA.27.6
+  - bible-bwl23:1SA.30.1
+  - bible-bwl23:1SA.30.14
+  - bible-bwl23:1SA.30.26
+  - bible-bwl23:2SA.1.1
+  - bible-bwl23:2SA.4.10
+  - bible-bwl23:1CH.4.30
+  - bible-bwl23:1CH.12.1
+  - bible-bwl23:1CH.12.20
+  confidence: 0.88
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: ziklagi
+    verses: 11
+    candidates_fr:
+    - tsiklag (0.96, 11)
+    - invasion (0.24, 2)
+    - amalécites (0.15, 2)
+    candidates_en:
+    - ziklag (0.96, 11)
+    - amalekites (0.12, 2)
+    - burned (0.04, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

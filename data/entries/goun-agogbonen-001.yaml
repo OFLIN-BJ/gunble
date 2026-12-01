@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-agogbonen-001
+headword: agɔ̀gbɔnɛn
+headword_ascii: agogbonen
+pos: nom
+senses:
+- id: 1
+  definition_fr: le plus jeune, cadet
+  definition_en: youngest
+  domain: famille
+  examples:
+  - goun: 'Davidi wẹ agọ̀gbọnẹn: atọ̀n whinwhén lẹ ko hodo Sauli'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1SA.17.14
+    fr: David était le plus jeune. Et lorsque les trois aînés eurent suivi Saül,
+    en: 'And David was the youngest: and the three eldest followed Saul.'
+    translation_status: proposed
+  - goun: … bo, dayi e go, agọ̀gbọnẹn tin to egbó he …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.42.13
+  - goun: '… do godo, bọ jikun agọ̀gbọnẹn ma ko do tin: …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JER.3.3
+  translations:
+    fr: le plus jeune, cadet
+    en: youngest
+attested_forms:
+- form: agọ̀gbọnẹn
+  source: bible-bwl23
+  count: 26
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.42.13
+  - bible-bwl23:GEN.42.15
+  - bible-bwl23:GEN.42.20
+  - bible-bwl23:GEN.42.32
+  - bible-bwl23:GEN.42.34
+  - bible-bwl23:GEN.43.29
+  - bible-bwl23:GEN.43.33
+  - bible-bwl23:GEN.44.2
+  - bible-bwl23:GEN.44.12
+  - bible-bwl23:GEN.44.23
+  confidence: 0.43
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: agọ̀gbọnẹn
+    verses: 24
+    candidates_fr:
+    - printemps (0.21, 3)
+    - jeune (0.11, 12)
+    - intendant (0.10, 2)
+    candidates_en:
+    - youngest (0.59, 12)
+    - latter (0.28, 9)
+    - showers (0.12, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

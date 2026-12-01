@@ -1,0 +1,69 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-tola-001
+headword: Tola
+headword_ascii: tola
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Thola (nom propre biblique)
+  definition_en: Tola
+  domain: noms_propres
+  examples:
+  - goun: … Issakali tọn lẹ po; Tola, po Puva po, Iobi …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.46.13
+  - goun: '… whédo yetọn lẹ: sọn Tola mẹ, whédo Tolanu lẹ …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.26.23
+  - goun: TO Abimelẹki godo Tola visunnu Puahi tọn, visunnu …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JDG.10.1
+  translations:
+    fr: Thola
+    en: Tola
+attested_forms:
+- form: tola
+  source: bible-bwl23
+  count: 7
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.46.13
+  - bible-bwl23:NUM.26.23
+  - bible-bwl23:JDG.10.1
+  - bible-bwl23:1CH.7.1
+  - bible-bwl23:1CH.7.2
+  - bible-bwl23:MAT.17.1
+  confidence: 0.85
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: tola
+    verses: 6
+    candidates_fr:
+    - thola (0.91, 5)
+    - puva (0.50, 2)
+    - pua (0.44, 2)
+    candidates_en:
+    - tola (0.91, 5)
+    - puah (0.44, 2)
+    - shimron (0.33, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

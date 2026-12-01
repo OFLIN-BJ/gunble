@@ -1,0 +1,79 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-joasi-001
+headword: Joaṣi
+headword_ascii: joasi
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Joas (nom propre biblique)
+  definition_en: Joash
+  domain: noms_propres
+  examples:
+  - goun: Jolami visunnu etọn, Ahazia visunnu etọn, Joaṣi visunnu etọn;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.3.11
+    fr: Joram, son fils; Achazia, son fils; Joas, son fils;
+    en: Joram his son, Ahaziah his son, Joash his son,
+    translation_status: proposed
+  - goun: … yé dọmọ, Gideoni visunnu Joaṣi tọn wẹ ko wà …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JDG.6.29
+  - goun: … de, bo dọ hlan Joaṣi visunnu ahọlu tọn;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1KI.22.26
+  translations:
+    fr: Joas
+    en: Joash
+attested_forms:
+- form: joaṣi
+  source: bible-bwl23
+  count: 48
+- form: jehoaṣi
+  source: bible-bwl23
+  count: 11
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:JDG.6.29
+  - bible-bwl23:JDG.6.30
+  - bible-bwl23:JDG.6.31
+  - bible-bwl23:JDG.7.14
+  - bible-bwl23:JDG.8.29
+  - bible-bwl23:JDG.8.32
+  - bible-bwl23:1KI.22.26
+  - bible-bwl23:2KI.11.2
+  - bible-bwl23:2KI.12.18
+  - bible-bwl23:2KI.12.19
+  confidence: 0.78
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: joaṣi
+    verses: 42
+    candidates_fr:
+    - joas (0.80, 38)
+    - joachaz (0.30, 9)
+    - amatsia (0.23, 9)
+    candidates_en:
+    - joash (0.96, 41)
+    - jehoahaz (0.30, 9)
+    - amaziah (0.22, 9)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

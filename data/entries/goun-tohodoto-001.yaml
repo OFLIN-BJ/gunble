@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-tohodoto-001
+headword: tòhódɔtɔ
+headword_ascii: tohodoto
+pos: nom
+senses:
+- id: 1
+  definition_fr: conseil, sanhédrin (assemblée qui juge)
+  definition_en: council
+  domain: culture
+  examples:
+  - goun: … bọ yè yí do tòhódọtọ towe lẹ mẹ, bo …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1SA.22.14
+  - goun: Omẹ tòhódọtọ ṣie lẹ tọn gbẹwanna …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOB.19.19
+  - goun: … do si talala to tòhódọtọ mẹwiwe lẹ tọn me, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:PSA.89.7
+  translations:
+    fr: conseil, sanhédrin
+    en: council
+attested_forms:
+- form: tòhódọtọ
+  source: bible-bwl23
+  count: 19
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:1SA.22.14
+  - bible-bwl23:JOB.19.19
+  - bible-bwl23:PSA.89.7
+  - bible-bwl23:PRO.11.14
+  - bible-bwl23:PRO.24.6
+  - bible-bwl23:ISA.1.26
+  - bible-bwl23:MAT.26.59
+  - bible-bwl23:ACT.5.27
+  - bible-bwl23:ACT.5.34
+  - bible-bwl23:ACT.5.41
+  confidence: 0.68
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: tòhódọtọ
+    verses: 19
+    candidates_fr:
+    - sanhédrin (0.63, 12)
+    - accusaient (0.18, 2)
+    - conseillers (0.16, 3)
+    candidates_en:
+    - council (0.62, 13)
+    - perfectly (0.15, 2)
+    - counsellors (0.15, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

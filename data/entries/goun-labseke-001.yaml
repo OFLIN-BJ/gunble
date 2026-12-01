@@ -1,0 +1,65 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-labseke-001
+headword: Labseke
+headword_ascii: labseke
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Rabschaké (nom propre biblique)
+  definition_en: Rabshakeh
+  domain: noms_propres
+  examples:
+  - goun: … Assylia tọn sọ do Labseke sọn Lakis hlan Jelusalẹm …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:ISA.36.2
+  translations:
+    fr: Rabschaké
+    en: Rabshakeh
+attested_forms:
+- form: labseke
+  source: bible-bwl23
+  count: 8
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:ISA.36.2
+  - bible-bwl23:ISA.36.4
+  - bible-bwl23:ISA.36.11
+  - bible-bwl23:ISA.36.12
+  - bible-bwl23:ISA.36.13
+  - bible-bwl23:ISA.36.22
+  - bible-bwl23:ISA.37.4
+  - bible-bwl23:ISA.37.8
+  confidence: 0.68
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: labseke
+    verses: 8
+    candidates_fr:
+    - rabschaké (0.64, 8)
+    - judaïque (0.31, 2)
+    - schebna (0.24, 2)
+    candidates_en:
+    - rabshakeh (1.00, 8)
+    - shebna (0.24, 2)
+    - joah (0.22, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

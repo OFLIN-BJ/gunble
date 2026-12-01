@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-titu-001
+headword: Titu
+headword_ascii: titu
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Tite (nom propre biblique)
+  definition_en: Titus
+  domain: noms_propres
+  examples:
+  - goun: '… na yẹn ma mọ Titu mẹmẹsunnu ṣie wutu: ṣigba …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2CO.2.13
+  - goun: … po, bo sọ hẹn Titu dogó mi ga.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GAL.2.1
+  - goun: … Tẹsalonika; Klẹskẹni yì Galatia, Titu sọ yì Dalmatia.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2TI.4.10
+  translations:
+    fr: Tite
+    en: Titus
+attested_forms:
+- form: titu
+  source: bible-bwl23
+  count: 13
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:2CO.2.13
+  - bible-bwl23:2CO.7.6
+  - bible-bwl23:2CO.7.13
+  - bible-bwl23:2CO.7.14
+  - bible-bwl23:2CO.8.6
+  - bible-bwl23:2CO.8.16
+  - bible-bwl23:2CO.8.23
+  - bible-bwl23:2CO.12.18
+  - bible-bwl23:GAL.2.1
+  - bible-bwl23:GAL.2.3
+  confidence: 0.83
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: titu
+    verses: 12
+    candidates_fr:
+    - tite (0.88, 11)
+    - engagé (0.22, 2)
+    - consolés (0.21, 2)
+    candidates_en:
+    - titus (1.00, 12)
+    - comforted (0.08, 2)
+    - desired (0.06, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

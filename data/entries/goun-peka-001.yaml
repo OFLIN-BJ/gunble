@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-peka-001
+headword: Pɛka
+headword_ascii: peka
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Pékach (nom propre biblique)
+  definition_en: Pekah
+  domain: noms_propres
+  examples:
+  - goun: Pẹka visunnu Lẹmalia tọn, awhàngàn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2KI.15.25
+  - goun: Na Pẹka visunnti Lẹmalia tọn hù …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2CH.28.6
+  translations:
+    fr: Pékach
+    en: Pekah
+attested_forms:
+- form: pẹka
+  source: bible-bwl23
+  count: 10
+- form: lẹmalia
+  source: bible-bwl23
+  count: 8
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:2KI.15.25
+  - bible-bwl23:2KI.15.27
+  - bible-bwl23:2KI.15.29
+  - bible-bwl23:2KI.15.30
+  - bible-bwl23:2KI.15.31
+  - bible-bwl23:2KI.15.32
+  - bible-bwl23:2KI.15.37
+  - bible-bwl23:2KI.16.1
+  - bible-bwl23:2KI.16.5
+  - bible-bwl23:2CH.28.6
+  confidence: 0.87
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: pẹka
+    verses: 10
+    candidates_fr:
+    - pékach (0.95, 10)
+    - remalia (0.73, 8)
+    - retsin (0.21, 2)
+    candidates_en:
+    - pekah (0.95, 10)
+    - remaliah (0.70, 8)
+    - rezin (0.19, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

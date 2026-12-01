@@ -1,0 +1,79 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-paulu-001
+headword: Paulu
+headword_ascii: paulu
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Paul (nom propre biblique)
+  definition_en: Paul
+  domain: noms_propres
+  examples:
+  - goun: Le wẹ Paulu tónyì sọn yé ṣẹnṣẹn do.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:ACT.17.33
+    fr: Ainsi Paul se retira du milieu d’eux.
+    en: So Paul departed from among them.
+    translation_status: proposed
+  - goun: Núdọdomẹ yẹn Paulu tọn sọn alọ ṣie titi mẹ.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CO.16.21
+    fr: Je vous salue, moi Paul, de ma propre main.
+    en: The salutation of me Paul with mine own hand.
+    translation_status: proposed
+  - goun: PAULU, mẹmẹglọ Jesu Klisti tọn, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:ROM.1.1
+  translations:
+    fr: Paul
+    en: Paul
+attested_forms:
+- form: paulu
+  source: bible-bwl23
+  count: 164
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:ACT.13.7
+  - bible-bwl23:ACT.13.9
+  - bible-bwl23:ACT.13.13
+  - bible-bwl23:ACT.13.16
+  - bible-bwl23:ACT.13.43
+  - bible-bwl23:ACT.13.45
+  - bible-bwl23:ACT.13.46
+  - bible-bwl23:ACT.13.50
+  - bible-bwl23:ACT.14.9
+  - bible-bwl23:ACT.14.11
+  confidence: 0.83
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: paulu
+    verses: 160
+    candidates_fr:
+    - paul (0.89, 143)
+    - barnabas (0.13, 12)
+    - silas (0.12, 10)
+    candidates_en:
+    - paul (0.98, 156)
+    - barnabas (0.13, 12)
+    - silas (0.12, 10)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

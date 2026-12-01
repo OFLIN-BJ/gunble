@@ -1,0 +1,79 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-abija-001
+headword: Abija
+headword_ascii: abija
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Abija (nom propre biblique)
+  definition_en: Abijah
+  domain: noms_propres
+  examples:
+  - goun: Mẹṣulami, Abija, Mijamini;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NEH.10.7
+    fr: Meschullam, Abija, Mijamin,
+    en: Meshullam, Abijah, Mijamin,
+    translation_status: proposed
+  - goun: ṣinawetọ jẹ Hakọzi de, sinatòntọ jẹ Abija de;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.24.10
+    fr: le septième, à Hakkots; le huitième, à Abija;
+    en: The seventh to Hakkoz, the eighth to Abijah,
+    translation_status: proposed
+  - goun: '… oyín awetọ etọn tọn Abija: yé wẹ yín whẹ̀datọ …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1SA.8.2
+  translations:
+    fr: Abija
+    en: Abijah
+attested_forms:
+- form: abija
+  source: bible-bwl23
+  count: 25
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:1SA.8.2
+  - bible-bwl23:1KI.14.1
+  - bible-bwl23:1KI.14.31
+  - bible-bwl23:1CH.3.10
+  - bible-bwl23:1CH.6.28
+  - bible-bwl23:1CH.7.8
+  - bible-bwl23:1CH.24.10
+  - bible-bwl23:2CH.11.20
+  - bible-bwl23:2CH.11.22
+  - bible-bwl23:2CH.12.16
+  confidence: 0.86
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: abija
+    verses: 25
+    candidates_fr:
+    - abija (0.93, 13)
+    - roboam (0.14, 4)
+    - maaca (0.10, 2)
+    candidates_en:
+    - abijah (0.89, 20)
+    - abiah (0.21, 3)
+    - jeroboam (0.13, 8)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

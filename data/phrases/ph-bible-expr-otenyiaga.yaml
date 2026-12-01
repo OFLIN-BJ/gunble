@@ -1,0 +1,42 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: ph-bible-expr-otenyiaga
+type: expression
+goun: otẹn yìaga
+goun_normalized: otɛn yìaga
+segmentation:
+- form: otẹn
+  gloss_fr: place
+- form: yìaga
+  gloss_fr: hauts
+fr: hauts lieux (lieux de culte en hauteur)
+en: high places
+examples:
+- goun: '… de to egbé to otẹn yìaga lẹ mẹ:'
+  ref: bible-bwl23:1SA.9.12
+- goun: Whenẹnu wẹ Sọlọmọni dó otẹn yìaga de na Ṣimosi osùnú …
+  ref: bible-bwl23:1KI.11.7
+- goun: Ṣogàn yè ma bẹ́ otẹn yìaga lẹ sẹ̀ gba; gbẹtọ …
+  ref: bible-bwl23:2KI.12.3
+source:
+  corpus: bible-bwl23
+  ref: 1SA.9.12
+domain: religion
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.62
+  open_questions:
+  - 'Alignement biblique : « hauts » 0.54 pour l''expression, contre 0.35 au mieux pour un mot seul (51 versets).'
+  - Sens et découpage à confirmer par des locuteurs.
+status: proposed
+tags:
+- bible-lot-03
+- expression
+metadata:
+  contributor: Jules TODJINOU
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'

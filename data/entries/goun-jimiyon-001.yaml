@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-jimiyon-001
+headword: jimiyɔn
+headword_ascii: jimiyon
+pos: verbe
+senses:
+- id: 1
+  definition_fr: s'enflammer, brûler
+  definition_en: to be kindled
+  domain: nature
+  examples:
+  - goun: … sọ dike adi towe jimiyọn do devi towe ji …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.44.18
+  - goun: … yè hẹn homegble etọn jimiyọn; miyọn OKLUNỌ lọ tọn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.11.1
+  - goun: … adi OKLUNỌ lọ tọn jimiyọn do mì jì, ewọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:DEU.7.4
+  translations:
+    fr: s'enflammer, brûler
+    en: to be kindled
+attested_forms:
+- form: jimiyọn
+  source: bible-bwl23
+  count: 45
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.44.18
+  - bible-bwl23:NUM.11.1
+  - bible-bwl23:NUM.11.10
+  - bible-bwl23:NUM.11.33
+  - bible-bwl23:NUM.12.9
+  - bible-bwl23:NUM.22.22
+  - bible-bwl23:NUM.22.27
+  - bible-bwl23:NUM.25.3
+  - bible-bwl23:NUM.32.10
+  - bible-bwl23:NUM.32.13
+  confidence: 0.69
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: jimiyọn
+    verses: 44
+    candidates_fr:
+    - enflamma (0.65, 25)
+    - colère (0.22, 39)
+    - enflammée (0.15, 4)
+    candidates_en:
+    - kindled (0.64, 35)
+    - anger (0.24, 33)
+    - hot (0.14, 5)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

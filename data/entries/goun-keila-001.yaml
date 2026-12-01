@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-keila-001
+headword: Keila
+headword_ascii: keila
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Keïla (nom propre biblique)
+  definition_en: Keilah
+  domain: noms_propres
+  examples:
+  - goun: Po Keila po, pó Akizibi po, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOS.15.44
+  - goun: … lẹ to avùnhò hẹ Keila, yé sọ yí vẹ̃nlitẹn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1SA.23.1
+  - goun: … Nahami tọn, wẹ otọ́ Keila Galminu lọ tọn, po …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.4.19
+  translations:
+    fr: Keïla
+    en: Keilah
+attested_forms:
+- form: keila
+  source: bible-bwl23
+  count: 17
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:JOS.15.44
+  - bible-bwl23:1SA.23.1
+  - bible-bwl23:1SA.23.2
+  - bible-bwl23:1SA.23.3
+  - bible-bwl23:1SA.23.4
+  - bible-bwl23:1SA.23.5
+  - bible-bwl23:1SA.23.6
+  - bible-bwl23:1SA.23.7
+  - bible-bwl23:1SA.23.8
+  - bible-bwl23:1SA.23.10
+  confidence: 0.82
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: keila
+    verses: 16
+    candidates_fr:
+    - keïla (0.86, 3)
+    - district (0.31, 2)
+    - travaillèrent (0.27, 2)
+    candidates_en:
+    - keilah (1.00, 16)
+    - enquired (0.08, 2)
+    - repaired (0.08, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

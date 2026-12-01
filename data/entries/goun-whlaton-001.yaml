@@ -1,0 +1,67 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/locuteur-01.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-whlaton-001
+headword: whlatón
+headword_ascii: whlaton
+pos: adverbe
+senses:
+- id: 1
+  definition_fr: cinq fois
+  definition_en: five times
+  domain: nombres
+  examples:
+  - goun: … tọn yín gégé susu whlatón di depope yéwlẹ tọn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.43.34
+  - goun: Sọn Ju lẹ si whlatón wẹ yen yi obá …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2CO.11.24
+  translations:
+    fr: cinq fois
+    en: five times
+etymology:
+  notes: whla (fois) + atɔ́n (cinq).
+attested_forms:
+- form: whlatón
+  source: bible-bwl23
+  count: 2
+provenance:
+  origin: contributeur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.43.34
+  - bible-bwl23:2CO.11.24
+  confidence: 0.9
+  open_questions:
+  - 'Ton haut (whlatón = cinq fois) contre ton bas (whlatòn = trois fois), comme atɔ́n (cinq) / atɔ̀n (trois) : à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: whlatón
+    verses: 2
+    candidates_fr:
+    - fois (0.02, 2)
+    - cinq (0.02, 2)
+    - des (0.00, 2)
+    candidates_en:
+    - times (0.03, 2)
+    - five (0.01, 2)
+    - of (0.00, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+  reviewers:
+  - Jules TODJINOU
+  notes: 'Sens donné par Jules TODJINOU (locuteur) le 2026-12-01. Confirmé par la Bible : GEN.43.34 « cinq fois plus », 2CO.11.24 « cinq fois ».'
+status: review
+tags:
+- locuteur-01
+- bible

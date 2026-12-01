@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-tile-001
+headword: Tile
+headword_ascii: tile
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Tyr (nom propre biblique)
+  definition_en: Tyre
+  domain: noms_propres
+  examples:
+  - goun: Hilami ahọlu Tile tọn do mẹdagun lẹ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2SA.5.11
+  - goun: HILAMI ahọlu Tile tọn sọ do mẹdagun …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1KI.5.1
+  - goun: HILAMI ahọlu Tile tọn sọ do mẹdagun …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.14.1
+  translations:
+    fr: Tyr
+    en: Tyre
+attested_forms:
+- form: tile
+  source: bible-bwl23
+  count: 52
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:2SA.5.11
+  - bible-bwl23:2SA.24.7
+  - bible-bwl23:1KI.5.1
+  - bible-bwl23:1KI.7.13
+  - bible-bwl23:1KI.7.14
+  - bible-bwl23:1KI.9.11
+  - bible-bwl23:1KI.9.12
+  - bible-bwl23:1CH.14.1
+  - bible-bwl23:1CH.22.4
+  - bible-bwl23:2CH.2.3
+  confidence: 0.82
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: tile
+    verses: 50
+    candidates_fr:
+    - tyr (0.86, 42)
+    - sidon (0.37, 15)
+    - hiram (0.21, 7)
+    candidates_en:
+    - tyre (0.67, 28)
+    - tyrus (0.58, 20)
+    - sidon (0.32, 10)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

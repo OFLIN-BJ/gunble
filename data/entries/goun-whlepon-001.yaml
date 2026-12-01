@@ -1,0 +1,81 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-whlepon-001
+headword: whlepón
+headword_ascii: whlepon
+pos: nom
+senses:
+- id: 1
+  definition_fr: tentation, épreuve
+  definition_en: temptation
+  domain: religion
+  examples:
+  - goun: Bo d'akon na whlepon lo
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_234#2.4
+  - goun: Na bẹ whlépon ton lẹ wa
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_271#2.6
+  - goun: Yin whlépon na hẹn mi bu
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_376#3.3
+  translations:
+    fr: tentation, épreuve
+    en: temptation
+attested_forms:
+- form: whlepon
+  source: ecc-cantiques
+  count: 5
+- form: whlépon
+  source: ecc-cantiques
+  count: 3
+- form: whlepón
+  source: bible-bwl23
+  count: 26
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_234#2.4
+  - ecc-cantiques:goun_271#2.6
+  - ecc-cantiques:goun_376#3.3
+  - ecc-cantiques:goun_157#4.3
+  - ecc-cantiques:goun_229#3.5
+  - ecc-cantiques:goun_316#3.3
+  - ecc-cantiques:goun_410#3.1
+  - ecc-cantiques:goun_410#5.5
+  - bible-bwl23:DEU.4.34
+  - bible-bwl23:PSA.7.9
+  confidence: 0.58
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: whlepón
+    verses: 25
+    candidates_fr:
+    - tentation (0.46, 8)
+    - épreuves (0.26, 4)
+    - tombiez (0.21, 3)
+    candidates_en:
+    - temptation (0.45, 9)
+    - temptations (0.24, 4)
+    - tried (0.14, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- cantique
+- bible

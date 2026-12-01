@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-wekanto-001
+headword: wekantɔ
+headword_ascii: wekanto
+pos: nom
+senses:
+- id: 1
+  definition_fr: scribe, secrétaire
+  definition_en: scribe
+  domain: communication
+  examples:
+  - goun: … yẹwhenọ le; Selaia yin wekantọ;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2SA.8.17
+  - goun: … visunnu Ọasa tọn lẹ, wékantọ lẹ; Jehọṣafati visunnu Ahiludi …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1KI.4.3
+  - goun: … apotinban lọ mẹ, wẹ wekantọ ahọlu tọn lọ po …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2KI.12.10
+  translations:
+    fr: scribe, secrétaire
+    en: scribe
+attested_forms:
+- form: wekantọ
+  source: bible-bwl23
+  count: 65
+- form: wékantọ
+  source: bible-bwl23
+  count: 59
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:2SA.8.17
+  - bible-bwl23:2KI.12.10
+  - bible-bwl23:MAT.2.4
+  - bible-bwl23:MAT.5.20
+  - bible-bwl23:MAT.7.29
+  - bible-bwl23:MAT.8.19
+  - bible-bwl23:MAT.9.3
+  - bible-bwl23:MAT.12.38
+  - bible-bwl23:MAT.13.52
+  - bible-bwl23:MAT.16.21
+  confidence: 0.84
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: wekantọ
+    verses: 65
+    candidates_fr:
+    - scribes (0.90, 54)
+    - principaux (0.28, 20)
+    - pharisiens (0.28, 20)
+    candidates_en:
+    - scribes (0.89, 59)
+    - pharisees (0.28, 21)
+    - hypocrites (0.19, 8)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

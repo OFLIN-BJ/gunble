@@ -1,0 +1,82 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-ela-001
+headword: Ela
+headword_ascii: ela
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Éla (nom propre biblique)
+  definition_en: Elah
+  domain: noms_propres
+  examples:
+  - goun: ahọvitògán Oholibama, ahọvitògán Ela, ahọvitògán Pinọni;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.1.52
+    fr: le chef Oholibama, le chef Éla, le chef Pinon,
+    en: Duke Aholibamah, duke Elah, duke Pinon,
+    translation_status: proposed
+  - goun: Ṣimei visunnu Ela tọn, to Bẹnjamini mẹ
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1KI.4.18
+    fr: Schimeï, fils d’Éla, en Benjamin.
+    en: 'Shimei the son of Elah, in Benjamin:'
+    translation_status: proposed
+  - goun: Aholibama ogán daho, Ela ogán daho, Pinoni ogán daho;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.36.41
+    fr: le chef Oholibama, le chef Éla, le chef Pinon,
+    en: Duke Aholibamah, duke Elah, duke Pinon,
+    translation_status: proposed
+  translations:
+    fr: Éla
+    en: Elah
+attested_forms:
+- form: ela
+  source: bible-bwl23
+  count: 20
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.36.41
+  - bible-bwl23:1SA.17.2
+  - bible-bwl23:1SA.17.19
+  - bible-bwl23:1SA.21.9
+  - bible-bwl23:1KI.4.18
+  - bible-bwl23:1KI.16.6
+  - bible-bwl23:1KI.16.8
+  - bible-bwl23:1KI.16.13
+  - bible-bwl23:1KI.16.14
+  - bible-bwl23:2KI.15.30
+  confidence: 0.8
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: ela
+    verses: 17
+    candidates_fr:
+    - éla (0.84, 13)
+    - osée (0.31, 4)
+    - térébinthes (0.25, 3)
+    candidates_en:
+    - elah (0.97, 16)
+    - hoshea (0.29, 4)
+    - pinon (0.21, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

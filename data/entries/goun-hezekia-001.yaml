@@ -1,0 +1,82 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-hezekia-001
+headword: Hɛzekia
+headword_ascii: hezekia
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Ézéchias (nom propre biblique)
+  definition_en: Hezekiah
+  domain: noms_propres
+  examples:
+  - goun: Ateli, Hẹzekia, Azuli;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NEH.10.17
+    fr: Ather, Ézéchias, Azzur,
+    en: Ater, Hizkijah, Azzur,
+    translation_status: proposed
+  - goun: Hẹzekia sọ hodẹ́ hlan OKLUNỌ, dọmọ,
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:ISA.37.15
+    fr: 'à qui il adressa cette prière:'
+    en: And Hezekiah prayed unto the LORD, saying,
+    translation_status: proposed
+  - goun: Ovi Ateli tọn lẹ, sọn Hẹzekia mẹ, kànwefọtọ̀nnukunatọ̀n.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EZR.2.16
+    fr: les fils d’Ather, de la famille d’Ézéchias, quatre-vingt-dix-huit;
+    en: The children of Ater of Hezekiah, ninety and eight.
+    translation_status: proposed
+  translations:
+    fr: Ézéchias
+    en: Hezekiah
+attested_forms:
+- form: hẹzekia
+  source: bible-bwl23
+  count: 115
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:2KI.18.1
+  - bible-bwl23:2KI.18.9
+  - bible-bwl23:2KI.18.10
+  - bible-bwl23:2KI.18.13
+  - bible-bwl23:2KI.18.14
+  - bible-bwl23:2KI.18.15
+  - bible-bwl23:2KI.18.16
+  - bible-bwl23:2KI.18.17
+  - bible-bwl23:2KI.18.19
+  - bible-bwl23:2KI.18.29
+  confidence: 0.83
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: hẹzekia
+    verses: 104
+    candidates_fr:
+    - ézéchias (0.89, 101)
+    - ésaïe (0.20, 17)
+    - assyrie (0.19, 21)
+    candidates_en:
+    - hezekiah (0.92, 102)
+    - isaiah (0.22, 15)
+    - assyria (0.18, 19)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

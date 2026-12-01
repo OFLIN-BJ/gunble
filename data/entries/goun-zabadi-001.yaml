@@ -1,0 +1,69 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-zabadi-001
+headword: Zabadi
+headword_ascii: zabadi
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Zabad (nom propre biblique)
+  definition_en: Zabad
+  domain: noms_propres
+  examples:
+  - goun: Ulia fíitinu lọ, Zabadi visunnu Ahlai tọn;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.11.41
+    fr: Urie, le Héthien. Zabad, fils d’Achlaï.
+    en: Uriah the Hittite, Zabad the son of Ahlai,
+    translation_status: proposed
+  - goun: … po Jelemoti po, po Zabadi po, po Aziza po.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EZR.10.27
+  translations:
+    fr: Zabad
+    en: Zabad
+attested_forms:
+- form: zabadi
+  source: bible-bwl23
+  count: 6
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:1CH.2.36
+  - bible-bwl23:1CH.2.37
+  - bible-bwl23:1CH.7.21
+  - bible-bwl23:1CH.11.41
+  - bible-bwl23:EZR.10.27
+  - bible-bwl23:EZR.10.43
+  confidence: 0.82
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: zabadi
+    verses: 6
+    candidates_fr:
+    - zabad (0.86, 6)
+    - engendra (0.03, 2)
+    - fils (0.00, 4)
+    candidates_en:
+    - zabad (0.86, 6)
+    - begat (0.03, 2)
+    - sons (0.00, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

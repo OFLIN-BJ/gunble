@@ -1,0 +1,42 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: ph-bible-expr-onuohi
+type: expression
+goun: onù ohi
+goun_normalized: onù ohi
+segmentation:
+- form: onù
+  gloss_fr: bouche
+- form: ohi
+  gloss_fr: épée
+fr: le tranchant de l'épée (litt. « la bouche de l'épée »)
+en: the edge of the sword
+examples:
+- goun: Jọsua sọ yí onù ohi tọn do yàn Amalẹki …
+  ref: bible-bwl23:EXO.17.13
+- goun: Islaeli sọ yí onù ohi lọ tọn do hò …
+  ref: bible-bwl23:NUM.21.24
+- goun: Hiẹ nugbonugbo na, yí onù ohi tọn do hò tòmẹnu …
+  ref: bible-bwl23:DEU.13.15
+source:
+  corpus: bible-bwl23
+  ref: EXO.17.13
+domain: culture
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.78
+  open_questions:
+  - 'Alignement biblique : « tranchant » 0.80 pour l''expression, contre 0.14 au mieux pour un mot seul (29 versets).'
+  - Sens et découpage à confirmer par des locuteurs.
+status: proposed
+tags:
+- bible-lot-03
+- expression
+metadata:
+  contributor: Jules TODJINOU
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'

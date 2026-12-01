@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-enoku-001
+headword: Enɔku
+headword_ascii: enoku
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Hénoc (nom propre biblique)
+  definition_en: Enoch
+  domain: noms_propres
+  examples:
+  - goun: azán Enọku tọn sọ yín fọdekẹ̀nnẹatọ́n.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.5.23
+    fr: Tous les jours d’Hénoc furent de trois cent soixante-cinq ans.
+    en: 'And all the days of Enoch were three hundred sixty and five years:'
+    translation_status: proposed
+  - goun: … tọn, he basi ovi Enọku tọn, he basi ovi …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LUK.3.37
+  - goun: … yise dali yè diọtẹnna Enọku, bọ é ma nado …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:HEB.11.5
+  translations:
+    fr: Hénoc
+    en: Enoch
+attested_forms:
+- form: enọku
+  source: bible-bwl23
+  count: 12
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.4.17
+  - bible-bwl23:GEN.5.18
+  - bible-bwl23:GEN.5.19
+  - bible-bwl23:GEN.5.21
+  - bible-bwl23:GEN.5.22
+  - bible-bwl23:GEN.5.23
+  - bible-bwl23:GEN.5.24
+  - bible-bwl23:LUK.3.37
+  - bible-bwl23:HEB.11.5
+  - bible-bwl23:JUD.1.14
+  confidence: 0.64
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: enọku
+    verses: 10
+    candidates_fr:
+    - hénoc (0.56, 7)
+    - énoch (0.46, 3)
+    - metuschélah (0.25, 2)
+    candidates_en:
+    - enoch (0.95, 10)
+    - jared (0.38, 3)
+    - sixty (0.26, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

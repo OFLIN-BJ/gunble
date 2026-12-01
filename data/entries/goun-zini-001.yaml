@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-zini-001
+headword: Zini
+headword_ascii: zini
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Tsin (nom propre biblique)
+  definition_en: Zin
+  domain: noms_propres
+  examples:
+  - goun: … lọ pọ́n sọn zùngbo Zini tọn mẹ jẹ Lehobi, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.13.21
+  - goun: … lọ kòn to zùngbo Zini tọn lọ mẹ wutu; …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:DEU.32.51
+  - goun: … tọn, yèdọ jẹ zùngbo Zini tọn mẹ hlan hùwaji …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOS.15.1
+  translations:
+    fr: Tsin
+    en: Zin
+attested_forms:
+- form: zini
+  source: bible-bwl23
+  count: 11
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:NUM.13.21
+  - bible-bwl23:NUM.19.22
+  - bible-bwl23:NUM.20.1
+  - bible-bwl23:NUM.27.14
+  - bible-bwl23:NUM.33.36
+  - bible-bwl23:NUM.34.3
+  - bible-bwl23:NUM.34.4
+  - bible-bwl23:DEU.32.51
+  - bible-bwl23:JOS.15.1
+  - bible-bwl23:JOS.15.3
+  confidence: 0.87
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: zini
+    verses: 10
+    candidates_fr:
+    - tsin (0.95, 9)
+    - kadès (0.32, 6)
+    - akrabbim (0.31, 2)
+    candidates_en:
+    - zin (0.95, 9)
+    - kadesh (0.32, 6)
+    - meribah (0.24, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

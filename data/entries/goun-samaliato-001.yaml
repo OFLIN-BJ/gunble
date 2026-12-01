@@ -1,0 +1,70 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-samaliato-001
+headword: Samaliatɔ
+headword_ascii: samaliato
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Samaritains (nom propre biblique)
+  definition_en: Samaritans
+  domain: noms_propres
+  examples:
+  - goun: … bo to pédo nẹ; Samaliatọ wẹ ewọ.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LUK.17.16
+  - goun: … ma nọ wànúdopọ hẹ Samaliatọ le gba.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JHN.4.9
+  - goun: … he ko nọ dowọnna Samaliatọ le dai, bo nọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:ACT.8.9
+  translations:
+    fr: Samaritains
+    en: Samaritans
+attested_forms:
+- form: samaliatọ
+  source: bible-bwl23
+  count: 7
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:LUK.17.16
+  - bible-bwl23:JHN.4.9
+  - bible-bwl23:JHN.4.39
+  - bible-bwl23:JHN.4.40
+  - bible-bwl23:ACT.8.9
+  - bible-bwl23:ACT.8.14
+  - bible-bwl23:ACT.8.25
+  confidence: 0.62
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: samaliatọ
+    verses: 7
+    candidates_fr:
+    - samaritains (0.53, 4)
+    - samarie (0.03, 2)
+    - plusieurs (0.03, 2)
+    candidates_en:
+    - samaritans (0.57, 4)
+    - testified (0.14, 2)
+    - giving (0.11, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-oli-001
+headword: oli
+headword_ascii: oli
+pos: nom
+senses:
+- id: 1
+  definition_fr: froment, blé
+  definition_en: wheat
+  domain: alimentation
+  examples:
+  - goun: '… winyanwinyan lọ wá ogohọ̀ oli tọn lọ nukọn: Aalọn …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.29.10
+  - goun: aigba oli tọn de po bale …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:DEU.8.8
+  - goun: … de godo, to ojlẹ oli bẹ́whenu tọn, Samsọni yí …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JDG.15.1
+  translations:
+    fr: froment, blé
+    en: wheat
+attested_forms:
+- form: oli
+  source: bible-bwl23
+  count: 31
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:EXO.29.10
+  - bible-bwl23:DEU.8.8
+  - bible-bwl23:JDG.15.1
+  - bible-bwl23:JDG.19.19
+  - bible-bwl23:RUT.2.23
+  - bible-bwl23:1SA.6.13
+  - bible-bwl23:1SA.12.17
+  - bible-bwl23:2SA.4.6
+  - bible-bwl23:2SA.17.28
+  - bible-bwl23:1KI.5.11
+  confidence: 0.67
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: oli
+    verses: 31
+    candidates_fr:
+    - froment (0.61, 19)
+    - orge (0.35, 11)
+    - cors (0.22, 4)
+    candidates_en:
+    - wheat (0.63, 26)
+    - barley (0.36, 12)
+    - harvest (0.12, 5)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

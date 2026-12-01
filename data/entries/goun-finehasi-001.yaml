@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-finehasi-001
+headword: Finehasi
+headword_ascii: finehasi
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Phinées (nom propre biblique)
+  definition_en: Phinehas
+  domain: noms_propres
+  examples:
+  - goun: Eleazali sọ ji Finehasi, Finehasi ji Abisua;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.6.4
+    fr: Éléazar engendra Phinées; Phinées engendra Abischua;
+    en: ¶ Eleazar begat Phinehas, Phinehas begat Abishua,
+    translation_status: proposed
+  - goun: Finehasi, visunnu Eleazali tọn lọ, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.25.11
+  - goun: Whenuena Finehasi yẹwhenọ, po ahọvi agùn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOS.22.30
+  translations:
+    fr: Phinées
+    en: Phinehas
+attested_forms:
+- form: finehasi
+  source: bible-bwl23
+  count: 21
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:NUM.25.11
+  - bible-bwl23:NUM.31.6
+  - bible-bwl23:JOS.22.30
+  - bible-bwl23:JOS.22.31
+  - bible-bwl23:JOS.22.32
+  - bible-bwl23:JOS.24.33
+  - bible-bwl23:JDG.20.28
+  - bible-bwl23:1SA.1.3
+  - bible-bwl23:1SA.2.34
+  - bible-bwl23:1SA.4.4
+  confidence: 0.85
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: finehasi
+    verses: 20
+    candidates_fr:
+    - phinées (0.91, 20)
+    - hophni (0.40, 5)
+    - abischua (0.24, 3)
+    candidates_en:
+    - phinehas (0.91, 20)
+    - hophni (0.40, 5)
+    - eleazar (0.24, 11)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

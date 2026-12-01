@@ -1,0 +1,70 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-nabali-001
+headword: Nabali
+headword_ascii: nabali
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Nabal (nom propre biblique)
+  definition_en: Nabal
+  domain: noms_propres
+  examples:
+  - goun: … lọ tọn nọ yín Nabali; podọ oyín asi etọn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1SA.25.3
+  - goun: … Jẹzleẹlinu-yọnnu, po Abigaili asi Nabali Kalmẹlinu tọn po.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2SA.2.2
+  translations:
+    fr: Nabal
+    en: Nabal
+attested_forms:
+- form: nabali
+  source: bible-bwl23
+  count: 22
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:1SA.25.3
+  - bible-bwl23:1SA.25.4
+  - bible-bwl23:1SA.25.5
+  - bible-bwl23:1SA.25.9
+  - bible-bwl23:1SA.25.10
+  - bible-bwl23:1SA.25.14
+  - bible-bwl23:1SA.25.19
+  - bible-bwl23:1SA.25.25
+  - bible-bwl23:1SA.25.26
+  - bible-bwl23:1SA.25.34
+  confidence: 0.88
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: nabali
+    verses: 18
+    candidates_fr:
+    - nabal (0.97, 18)
+    - abigaïl (0.46, 8)
+    - achinoam (0.24, 3)
+    candidates_en:
+    - nabal (1.00, 18)
+    - abigail (0.46, 8)
+    - carmelite (0.26, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

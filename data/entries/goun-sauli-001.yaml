@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-sauli-001
+headword: Sauli
+headword_ascii: sauli
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Saül (nom propre biblique)
+  definition_en: Saul
+  domain: noms_propres
+  examples:
+  - goun: 'Davidi wẹ agọ̀gbọnẹn: atọ̀n whinwhén lẹ ko hodo Sauli'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1SA.17.14
+    fr: David était le plus jeune. Et lorsque les trois aînés eurent suivi Saül,
+    en: 'And David was the youngest: and the three eldest followed Saul.'
+    translation_status: proposed
+  - goun: … Jakini po, Zohali po Sauli visunnu yọnnu Kenaninu de …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.46.10
+  - goun: '… lẹ lọ tọn: sọn Sauli mẹ, whédo Saulinu lẹ …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.26.13
+  translations:
+    fr: Saül
+    en: Saul
+attested_forms:
+- form: sauli
+  source: bible-bwl23
+  count: 394
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.46.10
+  - bible-bwl23:NUM.26.13
+  - bible-bwl23:1SA.9.2
+  - bible-bwl23:1SA.9.3
+  - bible-bwl23:1SA.9.5
+  - bible-bwl23:1SA.9.7
+  - bible-bwl23:1SA.9.8
+  - bible-bwl23:1SA.9.10
+  - bible-bwl23:1SA.9.15
+  - bible-bwl23:1SA.9.17
+  confidence: 0.87
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: sauli
+    verses: 324
+    candidates_fr:
+    - saül (0.95, 283)
+    - jonathan (0.21, 38)
+    - samuel (0.19, 39)
+    candidates_en:
+    - saul (0.95, 319)
+    - jonathan (0.21, 46)
+    - david (0.20, 132)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

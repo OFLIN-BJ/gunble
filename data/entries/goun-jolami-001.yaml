@@ -1,0 +1,82 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-jolami-001
+headword: Jolami
+headword_ascii: jolami
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Joram (nom propre biblique)
+  definition_en: Joram
+  domain: noms_propres
+  examples:
+  - goun: Jolami visunnu etọn, Ahazia visunnu etọn, Joaṣi visunnu etọn;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.3.11
+    fr: Joram, son fils; Achazia, son fils; Joas, son fils;
+    en: Joram his son, Ahaziah his son, Joash his son,
+    translation_status: proposed
+  - goun: Asa ji Josatati; Josafati ji Jolami; Jolami ji Họsia;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:MAT.1.8
+    fr: Asa engendra Josaphat; Josaphat engendra Joram; Joram engendra Ozias;
+    en: And Asa begat Josaphat; and Josaphat begat Joram; and Joram begat Ozias;
+    translation_status: proposed
+  - goun: whenẹnu wẹ Tọi do Jolami visunnu etọn hlan Davidi …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2SA.8.10
+  translations:
+    fr: Joram
+    en: Joram
+attested_forms:
+- form: jolami
+  source: bible-bwl23
+  count: 31
+- form: jeholami
+  source: bible-bwl23
+  count: 20
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:2SA.8.10
+  - bible-bwl23:1KI.22.50
+  - bible-bwl23:2KI.8.21
+  - bible-bwl23:2KI.8.23
+  - bible-bwl23:2KI.8.24
+  - bible-bwl23:2KI.8.25
+  - bible-bwl23:2KI.8.28
+  - bible-bwl23:2KI.8.29
+  - bible-bwl23:2KI.9.14
+  - bible-bwl23:2KI.9.15
+  confidence: 0.73
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: jolami
+    verses: 24
+    candidates_fr:
+    - joram (0.71, 23)
+    - achazia (0.39, 11)
+    - hazaël (0.26, 6)
+    candidates_en:
+    - joram (0.91, 21)
+    - ahaziah (0.41, 11)
+    - jehoram (0.31, 7)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

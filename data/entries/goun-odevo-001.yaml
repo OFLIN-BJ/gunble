@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-odevo-001
+headword: odɛ́vɔ̀
+headword_ascii: odevo
+pos: nom
+senses:
+- id: 1
+  definition_fr: sac (toile de sac, signe de deuil)
+  definition_en: sackcloth
+  domain: vetements
+  examples:
+  - goun: … mìtọn lẹ, bo yí odẹ́vọ̀ do blagbajana mì, bo …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2SA.3.31
+  - goun: … gbọ mi ni yí odẹ́vọ̀ do adaja míton lẹ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1KI.20.31
+  - goun: … e go, é tindo odẹ́vọ̀ to agbasalan etọn go …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2KI.6.30
+  translations:
+    fr: sac
+    en: sackcloth
+attested_forms:
+- form: odẹ́vọ̀
+  source: bible-bwl23
+  count: 25
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:2SA.3.31
+  - bible-bwl23:1KI.20.31
+  - bible-bwl23:1KI.20.32
+  - bible-bwl23:1KI.21.27
+  - bible-bwl23:2KI.6.30
+  - bible-bwl23:2KI.19.1
+  - bible-bwl23:2KI.19.2
+  - bible-bwl23:1CH.21.16
+  - bible-bwl23:EST.4.1
+  - bible-bwl23:EST.4.2
+  confidence: 0.54
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: odẹ́vọ̀
+    verses: 24
+    candidates_fr:
+    - sacs (0.40, 11)
+    - sac (0.32, 11)
+    - ceignez (0.22, 3)
+    candidates_en:
+    - sackcloth (0.70, 24)
+    - gird (0.20, 5)
+    - ropes (0.13, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

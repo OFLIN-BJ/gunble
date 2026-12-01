@@ -1,0 +1,70 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-luzi-001
+headword: Luzi
+headword_ascii: luzi
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Luz (nom propre biblique)
+  definition_en: Luz
+  domain: noms_propres
+  examples:
+  - goun: … lọ tọn daì wẹ Luzi.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.28.19
+  - goun: … yì sọn Bẹteli jẹ Luzi, bo gbọn mọ jẹ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOS.16.2
+  - goun: … lọ tọn daidai wẹ Luzi.)
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JDG.1.23
+  translations:
+    fr: Luz
+    en: Luz
+attested_forms:
+- form: luzi
+  source: bible-bwl23
+  count: 8
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.28.19
+  - bible-bwl23:GEN.35.6
+  - bible-bwl23:GEN.48.3
+  - bible-bwl23:JOS.16.2
+  - bible-bwl23:JOS.18.13
+  - bible-bwl23:JDG.1.23
+  - bible-bwl23:JDG.1.26
+  confidence: 0.9
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: luzi
+    verses: 7
+    candidates_fr:
+    - luz (1.00, 7)
+    - atharoth (0.31, 2)
+    - béthel (0.14, 5)
+    candidates_en:
+    - luz (1.00, 7)
+    - ataroth (0.29, 2)
+    - el (0.14, 5)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

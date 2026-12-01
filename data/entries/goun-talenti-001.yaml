@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-talenti-001
+headword: talɛnti
+headword_ascii: talenti
+pos: nom
+senses:
+- id: 1
+  definition_fr: talent (poids, monnaie)
+  definition_en: talent
+  domain: economie
+  examples:
+  - goun: Hilami sọ do talẹnti kandeko sika tọn hlan ahọlu.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1KI.9.14
+    fr: Hiram avait envoyé au roi cent vingt talents d’or.
+    en: And Hiram sent to the king sixscore talents of gold.
+    translation_status: proposed
+  - goun: Talẹnti sika akú tọn de …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.37.24
+  - goun: … etọn; pinpẹ̀n etọn yín talẹnti dopo sika tọn, zannu …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2SA.12.30
+  translations:
+    fr: talent
+    en: talent
+attested_forms:
+- form: talẹnti
+  source: bible-bwl23
+  count: 62
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:EXO.37.24
+  - bible-bwl23:EXO.38.24
+  - bible-bwl23:EXO.38.25
+  - bible-bwl23:EXO.38.27
+  - bible-bwl23:EXO.38.29
+  - bible-bwl23:2SA.12.30
+  - bible-bwl23:1KI.9.14
+  - bible-bwl23:1KI.9.28
+  - bible-bwl23:1KI.10.10
+  - bible-bwl23:1KI.10.14
+  confidence: 0.82
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: talẹnti
+    verses: 42
+    candidates_fr:
+    - talents (0.87, 33)
+    - talent (0.42, 11)
+    - rechange (0.12, 3)
+    candidates_en:
+    - talents (0.88, 33)
+    - talent (0.41, 11)
+    - changes (0.13, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

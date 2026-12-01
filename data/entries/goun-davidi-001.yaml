@@ -1,0 +1,82 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-davidi-001
+headword: Davidi
+headword_ascii: davidi
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: David (nom propre biblique)
+  definition_en: David
+  domain: noms_propres
+  examples:
+  - goun: Obẹdi ji Jẹse, Jẹse sọ ji Davidi.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:RUT.4.22
+    fr: Obed engendra Isaï; et Isaï engendra David.
+    en: And Obed begat Jesse, and Jesse begat David.
+    translation_status: proposed
+  - goun: 'Ozemi ṣidopo tọ, po Davidi sinawetọ po:'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.2.15
+    fr: Otsem le sixième, David le septième.
+    en: 'Ozem the sixth, David the seventh:'
+    translation_status: proposed
+  - goun: Odẹ̀ Davidi ovi Jessé tọn lẹ jẹpòdo.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:PSA.72.20
+    fr: Fin des prières de David, fils d’Isaï.
+    en: The prayers of David the son of Jesse are ended.
+    translation_status: proposed
+  translations:
+    fr: David
+    en: David
+attested_forms:
+- form: davidi
+  source: bible-bwl23
+  count: 1056
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:RUT.4.17
+  - bible-bwl23:RUT.4.22
+  - bible-bwl23:1SA.16.13
+  - bible-bwl23:1SA.16.19
+  - bible-bwl23:1SA.16.20
+  - bible-bwl23:1SA.16.21
+  - bible-bwl23:1SA.16.22
+  - bible-bwl23:1SA.16.23
+  - bible-bwl23:1SA.17.12
+  - bible-bwl23:1SA.17.14
+  confidence: 0.88
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: davidi
+    verses: 887
+    candidates_fr:
+    - david (0.96, 806)
+    - saül (0.19, 105)
+    - roi (0.12, 166)
+    candidates_en:
+    - david (0.96, 887)
+    - saul (0.21, 131)
+    - son (0.12, 166)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-akaia-001
+headword: Akaia
+headword_ascii: akaia
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Achaïe (nom propre biblique)
+  definition_en: Achaia
+  domain: noms_propres
+  examples:
+  - goun: Whenuena Galio du otògán Akaia tọn, Ju lẹ yí …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:ACT.18.12
+  - goun: … mẹhe yín sinsẹ́n tintan Akaia I tọn lẹ hlan …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:ROM.16.5
+  - goun: … yé wẹ Sinsén tintan Akaia tọn, podọ yé jo …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CO.16.15
+  translations:
+    fr: Achaïe
+    en: Achaia
+attested_forms:
+- form: akaia
+  source: bible-bwl23
+  count: 10
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:ACT.18.12
+  - bible-bwl23:ACT.18.27
+  - bible-bwl23:ACT.19.21
+  - bible-bwl23:ROM.16.5
+  - bible-bwl23:1CO.16.15
+  - bible-bwl23:2CO.1.1
+  - bible-bwl23:2CO.9.2
+  - bible-bwl23:2CO.11.10
+  - bible-bwl23:1TH.1.7
+  - bible-bwl23:1TH.1.8
+  confidence: 0.83
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: akaia
+    verses: 10
+    candidates_fr:
+    - achaïe (0.89, 8)
+    - macédoine (0.15, 2)
+    - prémices (0.07, 2)
+    candidates_en:
+    - achaia (0.95, 10)
+    - macedonia (0.24, 4)
+    - firstfruits (0.10, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

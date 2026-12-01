@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-tugbigbo-001
+headword: tugbigbo
+headword_ascii: tugbigbo
+pos: nom
+senses:
+- id: 1
+  definition_fr: assurance, hardiesse
+  definition_en: boldness
+  domain: culture
+  examples:
+  - goun: … godo, mẹdevo sọ yí tugbigbo do dọmọ, Nugbo, dawe …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LUK.22.59
+  - goun: Whenuena yé mọ tugbigbo Pita po Johanu po …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:ACT.4.13
+  - goun: … emi, yẹn ko yí tugbigbo he húgan do wlanwe …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:ROM.15.15
+  translations:
+    fr: assurance, hardiesse
+    en: boldness
+attested_forms:
+- form: tugbigbo
+  source: bible-bwl23
+  count: 27
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:LUK.22.59
+  - bible-bwl23:ACT.4.13
+  - bible-bwl23:ACT.4.29
+  - bible-bwl23:ACT.4.31
+  - bible-bwl23:ROM.15.15
+  - bible-bwl23:2CO.5.6
+  - bible-bwl23:2CO.5.8
+  - bible-bwl23:2CO.7.4
+  - bible-bwl23:2CO.7.16
+  - bible-bwl23:2CO.8.22
+  confidence: 0.55
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: tugbigbo
+    verses: 26
+    candidates_fr:
+    - assurance (0.42, 13)
+    - hardiesse (0.13, 2)
+    - confiance (0.13, 6)
+    candidates_en:
+    - boldness (0.50, 9)
+    - confident (0.29, 5)
+    - boldly (0.26, 5)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

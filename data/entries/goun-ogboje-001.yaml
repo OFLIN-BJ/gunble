@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-ogboje-001
+headword: ogbɔjɛ
+headword_ascii: ogboje
+pos: nom
+senses:
+- id: 1
+  definition_fr: repos
+  definition_en: rest
+  domain: vie_quotidienne
+  examples:
+  - goun: Ṣigba apoe ma mọ ogbọjẹ tẹnmẹ de na afọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.8.9
+  - goun: … ehe OKLUNỌ ko na ogbọjẹ lọ mì, enẹwutu wẹ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.16.29
+  - goun: Gbọjẹzán ogbọjẹ ayidego tọn de wẹ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.16.31
+  translations:
+    fr: repos
+    en: rest
+attested_forms:
+- form: ogbọjẹ
+  source: bible-bwl23
+  count: 52
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.8.9
+  - bible-bwl23:EXO.16.29
+  - bible-bwl23:EXO.31.15
+  - bible-bwl23:EXO.33.14
+  - bible-bwl23:EXO.35.2
+  - bible-bwl23:LEV.16.31
+  - bible-bwl23:LEV.23.3
+  - bible-bwl23:LEV.23.24
+  - bible-bwl23:LEV.23.39
+  - bible-bwl23:LEV.26.35
+  confidence: 0.57
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: ogbọjẹ
+    verses: 49
+    candidates_fr:
+    - repos (0.45, 36)
+    - travaillera (0.12, 3)
+    - délivrant (0.11, 3)
+    candidates_en:
+    - rest (0.26, 41)
+    - sabbath (0.11, 9)
+    - seventh (0.09, 7)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

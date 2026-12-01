@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-nebati-001
+headword: Nebati
+headword_ascii: nebati
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Nebath (nom propre biblique)
+  definition_en: Nebat
+  domain: noms_propres
+  examples:
+  - goun: Jeloboami visunnu Nebati tọn, Eflaiminu de sọn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1KI.11.26
+  - goun: … hlan ylando Jeloboami visunnu Nebati tọn tọn lẹ, ehe …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2KI.3.3
+  - goun: … mẹ gbọn Jeloboami visunnu Nebati tọn lọ tọn dali?
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2CH.9.29
+  translations:
+    fr: Nebath
+    en: Nebat
+attested_forms:
+- form: nebati
+  source: bible-bwl23
+  count: 25
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:1KI.11.26
+  - bible-bwl23:1KI.12.2
+  - bible-bwl23:1KI.12.15
+  - bible-bwl23:1KI.15.1
+  - bible-bwl23:1KI.16.3
+  - bible-bwl23:1KI.16.26
+  - bible-bwl23:1KI.16.31
+  - bible-bwl23:1KI.21.22
+  - bible-bwl23:1KI.22.52
+  - bible-bwl23:2KI.3.3
+  confidence: 0.9
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: nebati
+    verses: 25
+    candidates_fr:
+    - nebath (1.00, 23)
+    - jéroboam (0.43, 23)
+    - pécher (0.39, 11)
+    candidates_en:
+    - nebat (1.00, 25)
+    - jeroboam (0.42, 25)
+    - ahijah (0.23, 5)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

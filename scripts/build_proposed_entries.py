@@ -111,7 +111,7 @@ class BibleTexts:
             sizes[ch] = sizes.get(ch, 0) + 1
         return sizes
 
-    def examples(self, forms: set, refs: list, n: int, used: set) -> list:
+    def examples(self, forms: set, refs: list, n: int, used: set, ngram=None) -> list:
         if not self.ok or n <= 0:
             return []
         short, longer = [], []
@@ -127,7 +127,7 @@ class BibleTexts:
             book = ref.split(".")[0]
             if book in books:
                 continue
-            ex = self._example(ref, forms, full=ref in short)
+            ex = self._example(ref, forms, full=ref in short, ngram=ngram)
             if ex:
                 out.append(ex)
                 books.add(book)
@@ -136,7 +136,35 @@ class BibleTexts:
                 break
         return out
 
-    def _example(self, ref: str, forms: set, full: bool):
+    def ngram_examples(self, ngram: list, n: int, used: set) -> list:
+        """Exemples pour une expression : versets contenant la suite de mots `ngram`."""
+        if not self.ok or n <= 0:
+            return []
+        if getattr(self, "_toks", None) is None:
+            self._toks = {r: [t["form"] for t in tokenize(txt)] for r, txt in self.gun.items()}
+        k = len(ngram)
+        refs = [r for r, toks in self._toks.items()
+                if any(toks[i:i + k] == ngram for i in range(len(toks) - k + 1))]
+        return self.examples(set(), refs, n, used, ngram=ngram)
+
+    def _window(self, text: str, forms: set, ngram):
+        """Indices (début, fin) de la fenêtre de mots autour du mot ou de l'expression."""
+        words = text.split()
+        flat = []  # (forme, indice du mot)
+        for i, w in enumerate(words):
+            flat += [(t["form"], i) for t in tokenize(w)]
+        if ngram:
+            k = len(ngram)
+            for j in range(len(flat) - k + 1):
+                if [f for f, _ in flat[j:j + k]] == ngram:
+                    return words, flat[j][1], flat[j + k - 1][1]
+        else:
+            for f, i in flat:
+                if f in forms:
+                    return words, i, i
+        return words, None, None
+
+    def _example(self, ref: str, forms: set, full: bool, ngram=None):
         text = self.gun[ref]
         ex = {"goun": text, "source": "Bible gun 1923 (extrait)", "ref": f"bible-bwl23:{ref}"}
         if full:
@@ -148,13 +176,12 @@ class BibleTexts:
             if "fr" in ex:
                 ex["translation_status"] = "proposed"
             return ex
-        words = text.split()
-        for i, w in enumerate(words):
-            if {t["form"] for t in tokenize(w)} & forms:
-                a, b = max(0, i - self.WINDOW), min(len(words), i + self.WINDOW + 1)
-                ex["goun"] = ("… " if a > 0 else "") + " ".join(words[a:b]) + (" …" if b < len(words) else "")
-                return ex
-        return None
+        words, start, end = self._window(text, forms, ngram)
+        if start is None:
+            return None
+        a, b = max(0, start - self.WINDOW), min(len(words), end + self.WINDOW + 1)
+        ex["goun"] = ("… " if a > 0 else "") + " ".join(words[a:b]) + (" …" if b < len(words) else "")
+        return ex
 
 
 def pick_examples(verses, forms=None, pattern=None, n=MAX_EXAMPLES):
@@ -239,11 +266,19 @@ def main():
         ev_corpus = ev.get("corpus", "bible")
         print(f"[INFO] Preuves chargées : {ev_path.relative_to(ROOT).as_posix()} ({len(evidence)} entrées)")
 
-    # IDs réservés : entrées humaines (non proposed) et entrées des AUTRES lots
-    reserved = set()
+    # Propriété des fichiers :
+    #  - le générateur peut réécrire les entrées de SON lot en statut `proposed` ou `review`
+    #    (le statut `review` est posé par le lot lui-même, après relecture par un locuteur) ;
+    #  - il ne touche jamais aux entrées des autres lots ni aux entrées retouchées à la main
+    #    (`draft`, `validated`, `deprecated`) : leur ID est réservé, ou l'élément du lot est sauté.
+    GENERATOR_STATUSES = {"proposed", "review"}
+    reserved, protected = set(), set()
     for p in ENTRIES_DIR.glob("*.yaml"):
         m = existing_meta(p)
-        if m.get("status") != "proposed" or lot_name not in (m.get("tags") or []):
+        own = lot_name in (m.get("tags") or [])
+        if own and m.get("status") not in GENERATOR_STATUSES:
+            protected.add(p.stem)
+        elif not own:
             reserved.add(p.stem)
 
     header = (f"# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.\n"
@@ -283,7 +318,7 @@ def main():
             s_bible = s.get("bible") if s.get("bible") is not None else (
                 item.get("bible") if len(raw_senses) == 1 else [])
             s_bible = [b for b in (s_bible or []) if b in b_freq]
-            b_refs = [r for b in sorted(s_bible, key=lambda x: -b_freq[x]) for r in b_conc.get(b, [])]
+            b_refs = [r for b in sorted(s_bible, key=lambda x: (-b_freq[x], x)) for r in b_conc.get(b, [])]
             bex = bible_texts.examples(set(s_bible), b_refs, MAX_EXAMPLES - len(exs), used_bible_refs)
             if not exs and not bex:
                 warnings.append(f"{hw} sens {i} : aucun exemple trouvé")
@@ -302,7 +337,7 @@ def main():
             senses.append(sense)
 
         # références corpus supplémentaires
-        for f in sorted(forms, key=lambda x: -freq[x]):
+        for f in sorted(forms, key=lambda x: (-freq[x], x)):
             for r in concordance.get(f, []):
                 if len(all_refs) >= MAX_REFS:
                     break
@@ -312,7 +347,7 @@ def main():
 
         # formes bibliques (clé `bible`) : attestations + références de versets (sans texte)
         b_forms = [b for b in item.get("bible", []) if b in b_freq]
-        for b in sorted(b_forms, key=lambda x: -b_freq[x]):
+        for b in sorted(b_forms, key=lambda x: (-b_freq[x], x)):
             for r in b_conc.get(b, [])[:max(0, MAX_REFS - len(refs))]:
                 refs.append(f"bible-bwl23:{r}")
 
@@ -326,6 +361,12 @@ def main():
             n += 1
         entry_id = f"goun-{base}-{n:03d}"
         assigned.add(entry_id)
+        if entry_id in protected:
+            print(f"  [PROTÉGÉE] {entry_id} a été retouchée à la main : laissée telle quelle.")
+            skipped += 1
+            continue
+        status = item.get("status", "proposed")
+        reviewers = item.get("reviewers") or []
 
         entry = {
             "id": entry_id,
@@ -344,7 +385,7 @@ def main():
             for b in sorted(b_forms, key=lambda x: (-b_freq[x], x))
         ]
         entry["provenance"] = {
-            "origin": "generateur",
+            "origin": item.get("origin") or lot.get("origin", "generateur"),
             "generator": generator,
             **({"assistant": assistant} if assistant else {}),
             "corpus_refs": refs,
@@ -377,10 +418,14 @@ def main():
             "contributor": author,
             "source": " ; ".join(sources) or "inconnue",
             "created_at": today,
-            "updated_at": today,
+            "updated_at": item.get("updated") or today,
             "version": 1,
         }
-        entry["status"] = "proposed"
+        if reviewers:
+            entry["metadata"]["reviewers"] = reviewers
+        if item.get("note"):
+            entry["metadata"]["notes"] = item["note"]
+        entry["status"] = status
         entry["tags"] = [lot_name] + (["cantique"] if forms else []) + (["bible"] if b_forms else [])
 
         path = ENTRIES_DIR / f"{entry_id}.yaml"
@@ -392,11 +437,14 @@ def main():
 
     # --- Expressions -> data/phrases ----------------------------------------------
     PHRASES_DIR.mkdir(parents=True, exist_ok=True)
+    from_bible = str(lot.get("source", "")).startswith("bible")
     for item in lot.get("expressions", []):
-        exs, _ = pick_examples(verses, None, item["match"])
-        if not exs:
-            warnings.append(f"expression « {item['goun']} » : aucun vers trouvé")
-        pid = f"ph-ecc-expr-{ascii_of(item['hw'])}"
+        exs = pick_examples(verses, None, item["match"])[0] if item.get("match") else []
+        bex = bible_texts.ngram_examples(item["bible_ngram"], MAX_EXAMPLES - len(exs), set()) \
+            if item.get("bible_ngram") else []
+        if not exs and not bex:
+            warnings.append(f"expression « {item['goun']} » : aucun exemple trouvé")
+        pid = f"ph-{'bible' if from_bible else 'ecc'}-expr-{ascii_of(item['hw'])}"
         phrase = {
             "id": pid,
             "type": "expression",
@@ -407,12 +455,16 @@ def main():
         }
         if item.get("en"):
             phrase["en"] = item["en"]
+        examples = [{"goun": v["text"], "ref": f"ecc-cantiques:{v['ref']}"} for v in exs]
+        examples += [{k: b[k] for k in ("goun", "fr", "en", "ref") if k in b} for b in bex]
+        if examples:
+            phrase["examples"] = examples
         if exs:
-            phrase["examples"] = [{"goun": v["text"], "ref": f"ecc-cantiques:{v['ref']}"} for v in exs]
-        phrase["source"] = {"corpus": "ecc-cantiques"}
-        if exs:
-            phrase["source"]["ref"] = exs[0]["ref"]
-            phrase["source"]["file"] = exs[0]["file"]
+            phrase["source"] = {"corpus": "ecc-cantiques", "ref": exs[0]["ref"], "file": exs[0]["file"]}
+        elif bex:
+            phrase["source"] = {"corpus": "bible-bwl23", "ref": bex[0]["ref"].split(":", 1)[1]}
+        else:
+            phrase["source"] = {"corpus": "bible-bwl23" if from_bible else "ecc-cantiques"}
         phrase["domain"] = item.get("d", "religion")
         phrase["provenance"] = {
             "origin": "generateur",

@@ -1,0 +1,46 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: ph-bible-expr-yesodi
+type: expression
+goun: yè sọ di
+goun_normalized: yè sɔ di
+segmentation:
+- form: yè
+  gloss_fr: '?'
+- form: sọ
+  gloss_fr: '?'
+- form: di
+  gloss_fr: '?'
+fr: 'et on l''enterra (di : enterrer)'
+en: and they buried him
+examples:
+- goun: Ibzani sọ kú yè sọ di i to Betlehẹm.
+  fr: puis Ibtsan mourut, et fut enterré à Bethléhem.
+  en: Then died Ibzan, and was buried at Beth-lehem.
+  ref: bible-bwl23:JDG.12.10
+- goun: Laheli kú, yè sọ di i to aliho Ẹflati …
+  ref: bible-bwl23:GEN.35.19
+- goun: … kú te, finẹ wẹ yè sọ di i do; Eleazali visunnu …
+  ref: bible-bwl23:DEU.10.6
+source:
+  corpus: bible-bwl23
+  ref: JDG.12.10
+domain: ceremonies
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.73
+  open_questions:
+  - 'Alignement biblique : « enterré » 0.71 pour l''expression, contre 0.04 au mieux pour un mot seul (29 versets).'
+  - Sens et découpage à confirmer par des locuteurs.
+status: proposed
+tags:
+- bible-lot-03
+- expression
+metadata:
+  contributor: Jules TODJINOU
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'

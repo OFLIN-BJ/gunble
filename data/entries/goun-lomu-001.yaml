@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-lomu-001
+headword: Lomu
+headword_ascii: lomu
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Rome (nom propre biblique)
+  definition_en: Rome
+  domain: noms_propres
+  examples:
+  - goun: … Silene po dali, wásinu Lomu tọn lẹ, Ju lẹ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:ACT.2.10
+  - goun: … omẹ he tin to Lomu lẹpo, mẹyiwanna Jiwheyẹwhe tọn, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:ROM.1.7
+  - goun: … whenuena é tin to Lomu, é whèsọ din mi …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2TI.1.17
+  translations:
+    fr: Rome
+    en: Rome
+attested_forms:
+- form: lomu
+  source: bible-bwl23
+  count: 10
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:ACT.2.10
+  - bible-bwl23:ACT.16.12
+  - bible-bwl23:ACT.18.2
+  - bible-bwl23:ACT.19.21
+  - bible-bwl23:ACT.23.11
+  - bible-bwl23:ACT.28.14
+  - bible-bwl23:ACT.28.16
+  - bible-bwl23:ROM.1.7
+  - bible-bwl23:ROM.1.15
+  - bible-bwl23:2TI.1.17
+  confidence: 0.83
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: lomu
+    verses: 10
+    candidates_fr:
+    - rome (0.89, 8)
+    - allâmes (0.29, 2)
+    - paul (0.02, 2)
+    candidates_en:
+    - rome (0.95, 9)
+    - macedonia (0.12, 2)
+    - paul (0.04, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

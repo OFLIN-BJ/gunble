@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-miyongban-001
+headword: miyɔngbán
+headword_ascii: miyongban
+pos: nom
+senses:
+- id: 1
+  definition_fr: lampe
+  definition_en: lamp
+  domain: habitat
+  examples:
+  - goun: 'Podọ hiẹ nasọ basi miyọngbán etọn lẹ, ṣinawe: yé …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.25.37
+  - goun: … hinhọ́n lọ, nado hẹn miyọngbán de to jiji zònmí.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.24.2
+  - goun: … hinhọ́n lọ tọn, po miyọngbán etọn lẹ po, po …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.4.9
+  translations:
+    fr: lampe
+    en: lamp
+attested_forms:
+- form: miyọngbán
+  source: bible-bwl23
+  count: 36
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:EXO.25.37
+  - bible-bwl23:EXO.27.20
+  - bible-bwl23:EXO.30.8
+  - bible-bwl23:EXO.35.14
+  - bible-bwl23:EXO.37.23
+  - bible-bwl23:EXO.39.37
+  - bible-bwl23:EXO.40.25
+  - bible-bwl23:LEV.24.2
+  - bible-bwl23:LEV.24.4
+  - bible-bwl23:NUM.4.9
+  confidence: 0.65
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: miyọngbán
+    verses: 32
+    candidates_fr:
+    - lampes (0.58, 18)
+    - lampe (0.39, 12)
+    - chandelier (0.29, 11)
+    candidates_en:
+    - lamps (0.51, 16)
+    - candlestick (0.30, 10)
+    - candle (0.21, 5)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

@@ -1,0 +1,74 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-kenazi-001
+headword: Kenazi
+headword_ascii: kenazi
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Kenaz (nom propre biblique)
+  definition_en: Kenaz
+  domain: noms_propres
+  examples:
+  - goun: Kenazi ogán daho, Temani ogán daho; Mibzali ogán daho;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.36.42
+    fr: le chef Kenaz, le chef Théman, le chef Mibtsar,
+    en: Duke Kenaz, duke Teman, duke Mibzar,
+    translation_status: proposed
+  - goun: Otnieli visunnu Kenazi tọn, nọvisunnu Kalẹbi tọn, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOS.15.17
+  - goun: Otnieli visunnu Kenazi tọn, nọvisunnu pẹvi Kalẹbi …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JDG.1.13
+  translations:
+    fr: Kenaz
+    en: Kenaz
+attested_forms:
+- form: kenazi
+  source: bible-bwl23
+  count: 8
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.36.42
+  - bible-bwl23:JOS.15.17
+  - bible-bwl23:JDG.1.13
+  - bible-bwl23:JDG.3.9
+  - bible-bwl23:JDG.3.11
+  - bible-bwl23:1CH.1.36
+  - bible-bwl23:1CH.4.13
+  - bible-bwl23:1CH.4.15
+  confidence: 0.8
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: kenazi
+    verses: 8
+    candidates_fr:
+    - kenaz (0.84, 8)
+    - othniel (0.62, 5)
+    - acsa (0.31, 2)
+    candidates_en:
+    - kenaz (0.84, 8)
+    - othniel (0.71, 5)
+    - achsah (0.31, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

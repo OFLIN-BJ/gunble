@@ -1,0 +1,78 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-kue-001
+headword: kuɛ
+headword_ascii: kue
+pos: nom
+senses:
+- id: 1
+  definition_fr: denier (pièce de monnaie)
+  definition_en: penny, denarius
+  domain: economie
+  examples:
+  - goun: Mijo 'kuẹ wiwé 'lon ton
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_185#2.1
+  - goun: … hẹ pakanọ lẹ na abọgan-kuẹ dopo egbesọ, é do …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:MAT.20.2
+  - goun: … na yì hò akla abọgan-kuẹ fọdenu tọn bo na …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:MRK.6.37
+  translations:
+    fr: denier
+    en: penny, denarius
+attested_forms:
+- form: kuẹ
+  source: ecc-cantiques
+  count: 3
+- form: kuẹ
+  source: bible-bwl23
+  count: 21
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_185#2.1
+  - ecc-cantiques:goun_185#4.1
+  - ecc-cantiques:goun_185#6.1
+  - bible-bwl23:MAT.20.2
+  - bible-bwl23:MAT.20.8
+  - bible-bwl23:MAT.20.9
+  - bible-bwl23:MAT.20.10
+  - bible-bwl23:MAT.20.13
+  - bible-bwl23:MAT.22.19
+  - bible-bwl23:MAT.26.15
+  confidence: 0.56
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: kuẹ
+    verses: 20
+    candidates_fr:
+    - denier (0.43, 6)
+    - deniers (0.30, 4)
+    - pièces (0.21, 5)
+    candidates_en:
+    - penny (0.50, 7)
+    - mites (0.18, 2)
+    - pennyworth (0.18, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- cantique
+- bible

@@ -1,0 +1,42 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: ph-bible-expr-owewiwe
+type: expression
+goun: owé wiwe
+goun_normalized: owé wiwe
+segmentation:
+- form: owé
+  gloss_fr: livre
+- form: wiwe
+  gloss_fr: saint
+fr: les Écritures (litt. « le livre saint »)
+en: the Scriptures
+examples:
+- goun: … ma ko hia to Owé wiwe lẹ mẹ gbède, dọ, …
+  ref: bible-bwl23:MAT.21.42
+- goun: … mì ma ko hia Owé wiwe he, Zannu he didótọ …
+  ref: bible-bwl23:MRK.12.10
+- goun: … yé, dọ, Egbé wẹ Owé wiwe he di to otọ́ …
+  ref: bible-bwl23:LUK.4.21
+source:
+  corpus: bible-bwl23
+  ref: MAT.21.42
+domain: religion
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.61
+  open_questions:
+  - 'Alignement biblique : « écritures » 0.51 pour l''expression, contre 0.13 au mieux pour un mot seul (40 versets).'
+  - Sens et découpage à confirmer par des locuteurs.
+status: proposed
+tags:
+- bible-lot-03
+- expression
+metadata:
+  contributor: Jules TODJINOU
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'

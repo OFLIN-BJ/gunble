@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-jebusinu-001
+headword: Jɛbusinu
+headword_ascii: jebusinu
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Jébusiens (nom propre biblique)
+  definition_en: Jebusites
+  domain: noms_propres
+  examples:
+  - goun: … Gilgasinu lẹ po, po Jẹbusinu lẹ po.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.15.21
+  - goun: … lẹ, Hivinu lẹ, po Jẹbusinu lẹ po tọn mẹ.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.3.8
+  - goun: … podọ Hitinu lọ, po Jẹbusinu lọ po, po Amolinu …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.13.29
+  translations:
+    fr: Jébusiens
+    en: Jebusites
+attested_forms:
+- form: jẹbusinu
+  source: bible-bwl23
+  count: 25
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.15.21
+  - bible-bwl23:EXO.3.8
+  - bible-bwl23:EXO.3.17
+  - bible-bwl23:EXO.13.5
+  - bible-bwl23:EXO.23.23
+  - bible-bwl23:EXO.33.2
+  - bible-bwl23:EXO.34.11
+  - bible-bwl23:NUM.13.29
+  - bible-bwl23:DEU.7.1
+  - bible-bwl23:JOS.3.10
+  confidence: 0.75
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: jẹbusinu
+    verses: 25
+    candidates_fr:
+    - jébusiens (0.75, 21)
+    - héthiens (0.63, 16)
+    - phéréziens (0.61, 14)
+    candidates_en:
+    - jebusites (0.67, 16)
+    - hittites (0.51, 12)
+    - hivites (0.49, 10)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

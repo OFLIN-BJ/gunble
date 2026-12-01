@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-edomi-001
+headword: Edɔmi
+headword_ascii: edomi
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Édom (nom propre biblique)
+  definition_en: Edom
+  domain: noms_propres
+  examples:
+  - goun: … Kadẹsi mẹ jẹ ahọlu Edọmi tọn de dọmọ, Le …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.20.14
+  - goun: … lẹ tin jẹ dògboji Edọmi tọn, yèdọ jẹ zùngbo …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOS.15.1
+  - goun: … gó jẹgbonu sọn danji Edọmi tọn, Aigba sisọ, olọn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JDG.5.4
+  translations:
+    fr: Édom
+    en: Edom
+attested_forms:
+- form: edọmi
+  source: bible-bwl23
+  count: 93
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:NUM.20.14
+  - bible-bwl23:NUM.20.18
+  - bible-bwl23:NUM.20.20
+  - bible-bwl23:NUM.20.21
+  - bible-bwl23:NUM.20.23
+  - bible-bwl23:NUM.21.4
+  - bible-bwl23:JOS.15.1
+  - bible-bwl23:JOS.15.21
+  - bible-bwl23:JDG.5.4
+  - bible-bwl23:JDG.11.17
+  confidence: 0.82
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: edọmi
+    verses: 84
+    candidates_fr:
+    - édom (0.86, 75)
+    - obed (0.26, 14)
+    - moab (0.09, 11)
+    candidates_en:
+    - edom (0.87, 78)
+    - obed (0.25, 14)
+    - moab (0.12, 14)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

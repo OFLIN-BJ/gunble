@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-timoti-001
+headword: Timoti
+headword_ascii: timoti
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Timothée (nom propre biblique)
+  definition_en: Timotheus
+  domain: noms_propres
+  examples:
+  - goun: … yè nọ ylọ dọ Timoti, ovi nawe he yin …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:ACT.16.1
+  - goun: Timoti azóngbé Lukiu po Jasoni …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:ROM.16.21
+  - goun: … wutu wẹ yẹn do Timoti hlan mì, mẹhe yín …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CO.4.17
+  translations:
+    fr: Timothée
+    en: Timotheus
+attested_forms:
+- form: timoti
+  source: bible-bwl23
+  count: 24
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:ACT.16.1
+  - bible-bwl23:ACT.17.14
+  - bible-bwl23:ACT.17.15
+  - bible-bwl23:ACT.18.5
+  - bible-bwl23:ACT.19.22
+  - bible-bwl23:ACT.20.4
+  - bible-bwl23:ROM.16.21
+  - bible-bwl23:1CO.4.17
+  - bible-bwl23:1CO.16.10
+  - bible-bwl23:2CO.1.1
+  confidence: 0.9
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: timoti
+    verses: 24
+    candidates_fr:
+    - timothée (1.00, 23)
+    - silvain (0.22, 3)
+    - thessaloniciens (0.16, 2)
+    candidates_en:
+    - timotheus (0.83, 17)
+    - timothy (0.45, 7)
+    - thessalonians (0.22, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

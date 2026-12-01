@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-dokono-001
+headword: dòkɔnɔ
+headword_ascii: dokono
+pos: adjectif
+senses:
+- id: 1
+  definition_fr: fortifié (ville)
+  definition_en: fenced, fortified
+  domain: habitat
+  examples:
+  - goun: … tọn de to tòdaho dòkọnọ de mẹ, whenẹnu é …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.25.29
+  - goun: … bo na nọnó tòdaho dòkọnọ lẹ mẹ na tòmẹnu …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.32.17
+  - goun: Ehelẹ pó wẹ tòdaho dòkọnọ lẹ po adó yìaga …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:DEU.3.5
+  translations:
+    fr: fortifié
+    en: fenced, fortified
+attested_forms:
+- form: dòkọnọ
+  source: bible-bwl23
+  count: 28
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:LEV.25.29
+  - bible-bwl23:LEV.25.30
+  - bible-bwl23:NUM.32.17
+  - bible-bwl23:DEU.3.5
+  - bible-bwl23:JOS.10.20
+  - bible-bwl23:1SA.6.18
+  - bible-bwl23:2KI.10.2
+  - bible-bwl23:2KI.17.9
+  - bible-bwl23:2KI.18.13
+  - bible-bwl23:2CH.11.10
+  confidence: 0.55
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: dòkọnọ
+    verses: 28
+    candidates_fr:
+    - fortes (0.42, 15)
+    - fortifiées (0.16, 3)
+    - entourée (0.15, 2)
+    candidates_en:
+    - fenced (0.52, 17)
+    - defenced (0.22, 4)
+    - walled (0.12, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

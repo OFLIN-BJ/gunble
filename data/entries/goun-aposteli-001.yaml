@@ -1,0 +1,78 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-aposteli-001
+headword: apɔsteli
+headword_ascii: aposteli
+pos: nom
+senses:
+- id: 1
+  definition_fr: apôtre
+  definition_en: apostle
+  domain: religion
+  examples:
+  - goun: Pô Aposteli wiawe lẹ po
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_281#3.3
+  - goun: Oyín apọsteli wiawe lẹ tọn wẹ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:MAT.10.2
+  - goun: Apọsteli lẹ sọ bé yéde …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:MRK.6.30
+  translations:
+    fr: apôtre
+    en: apostle
+attested_forms:
+- form: aposteli
+  source: ecc-cantiques
+  count: 1
+- form: apọsteli
+  source: bible-bwl23
+  count: 72
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_281#3.3
+  - bible-bwl23:MAT.10.2
+  - bible-bwl23:MRK.6.30
+  - bible-bwl23:LUK.6.13
+  - bible-bwl23:LUK.9.10
+  - bible-bwl23:LUK.17.5
+  - bible-bwl23:LUK.22.14
+  - bible-bwl23:LUK.24.10
+  - bible-bwl23:ACT.1.25
+  - bible-bwl23:ACT.1.26
+  confidence: 0.77
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: apọsteli
+    verses: 69
+    candidates_fr:
+    - apôtres (0.79, 52)
+    - apôtre (0.33, 15)
+    - barnabas (0.10, 5)
+    candidates_en:
+    - apostles (0.83, 53)
+    - apostle (0.36, 16)
+    - barnabas (0.10, 5)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- cantique
+- bible

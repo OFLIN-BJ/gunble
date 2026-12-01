@@ -1,0 +1,79 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-hanjito-001
+headword: hànjitɔ
+headword_ascii: hanjito
+pos: nom
+senses:
+- id: 1
+  definition_fr: chantre, chanteur
+  definition_en: singer
+  domain: musique
+  examples:
+  - goun: 'Hànjitọ lẹ: ovi Asafi tọn lẹ, kantọ̀nsinatọ̀n.'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EZR.2.41
+    fr: 'Chantres: les fils d’Asaph, cent vingt-huit.'
+    en: '¶ The singers: the children of Asaph, an hundred twenty and eight.'
+    translation_status: proposed
+  - goun: 'Hànjitọ lẹ: ovi Asafi tọn lẹ, kantọ̀nkòatọ̀nnukunatọ̀n.'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NEH.7.44
+    fr: 'Chantres: les fils d’Asaph, cent quarante-huit.'
+    en: '¶ The singers: the children of Asaph, an hundred forty and eight.'
+    translation_status: proposed
+  - goun: … sọgan sè ogbè sunnu hànjitọ lẹ po yọnnu hànjitọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2SA.19.35
+  translations:
+    fr: chantre, chanteur
+    en: singer
+attested_forms:
+- form: hànjitọ
+  source: bible-bwl23
+  count: 42
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:2SA.19.35
+  - bible-bwl23:1KI.10.12
+  - bible-bwl23:1CH.6.33
+  - bible-bwl23:1CH.9.33
+  - bible-bwl23:1CH.15.16
+  - bible-bwl23:1CH.15.19
+  - bible-bwl23:1CH.15.27
+  - bible-bwl23:2CH.5.12
+  - bible-bwl23:2CH.5.13
+  - bible-bwl23:2CH.9.11
+  confidence: 0.77
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: hànjitọ
+    verses: 37
+    candidates_fr:
+    - chantres (0.79, 29)
+    - portiers (0.33, 11)
+    - chanteuses (0.21, 4)
+    candidates_en:
+    - singers (0.87, 30)
+    - porters (0.33, 11)
+    - nethinims (0.20, 5)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

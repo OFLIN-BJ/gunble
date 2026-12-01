@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-mawadodono-001
+headword: mawàdódónɔ
+headword_ascii: mawadodono
+pos: adjectif
+senses:
+- id: 1
+  definition_fr: injuste
+  definition_en: unrighteous
+  domain: religion
+  examples:
+  - goun: … mẹylankan po nado yín mawàdódónọ de blo.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.23.1
+  - goun: Eyín kunnudetọ mawàdódónọ de fọ́n tite do …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:DEU.19.16
+  - goun: … e ni tin di mawàdódónọ lọ.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOB.27.7
+  translations:
+    fr: injuste
+    en: unrighteous
+attested_forms:
+- form: mawàdódónọ
+  source: bible-bwl23
+  count: 18
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:EXO.23.1
+  - bible-bwl23:DEU.19.16
+  - bible-bwl23:JOB.27.7
+  - bible-bwl23:JOB.29.17
+  - bible-bwl23:JOB.31.3
+  - bible-bwl23:PSA.71.4
+  - bible-bwl23:PRO.11.7
+  - bible-bwl23:ISA.55.7
+  - bible-bwl23:LUK.16.10
+  - bible-bwl23:LUK.16.11
+  confidence: 0.56
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: mawàdódónọ
+    verses: 17
+    candidates_fr:
+    - injustes (0.43, 6)
+    - injuste (0.32, 4)
+    - méchant (0.09, 6)
+    candidates_en:
+    - unrighteous (0.62, 8)
+    - unjust (0.38, 6)
+    - false (0.05, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

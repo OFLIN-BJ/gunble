@@ -1,0 +1,42 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: ph-bible-expr-onuwiwe
+type: expression
+goun: onú wiwe
+goun_normalized: onú wiwe
+segmentation:
+- form: onú
+  gloss_fr: choses
+- form: wiwe
+  gloss_fr: saint
+fr: les choses saintes
+en: holy things
+examples:
+- goun: … nasọ nọ zé oylanwà onú wiwe lẹ lọ tọn hẹn, …
+  ref: bible-bwl23:EXO.28.38
+- goun: '… visunnu etọn lẹ tọn: onú wiwe talala de wẹ sọn …'
+  ref: bible-bwl23:LEV.2.3
+- goun: … tọn lọ mẹ, gbọn onú wiwe talala lẹ lọ tọn …
+  ref: bible-bwl23:NUM.4.4
+source:
+  corpus: bible-bwl23
+  ref: EXO.28.38
+domain: religion
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.57
+  open_questions:
+  - 'Alignement biblique : « saintes » 0.45 pour l''expression, contre 0.10 au mieux pour un mot seul (40 versets).'
+  - Sens et découpage à confirmer par des locuteurs.
+status: proposed
+tags:
+- bible-lot-03
+- expression
+metadata:
+  contributor: Jules TODJINOU
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'

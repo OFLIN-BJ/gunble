@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-ofan-001
+headword: ofán
+headword_ascii: ofan
+pos: nom
+senses:
+- id: 1
+  definition_fr: roseau, canne
+  definition_en: reed
+  domain: plantes
+  examples:
+  - goun: '… tọn lẹ po, po ofán otọ̀pa tọn lẹ po: …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.23.40
+  - goun: … dile yè nọ whàn ofán to osìn mẹ do; …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1KI.14.15
+  - goun: … hiẹ to didodo opò ofán gbigbà he tọn go, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2KI.18.21
+  translations:
+    fr: roseau, canne
+    en: reed
+attested_forms:
+- form: ofán
+  source: bible-bwl23
+  count: 41
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:LEV.23.40
+  - bible-bwl23:1KI.14.15
+  - bible-bwl23:2KI.18.21
+  - bible-bwl23:JOB.40.21
+  - bible-bwl23:ISA.9.14
+  - bible-bwl23:ISA.19.6
+  - bible-bwl23:ISA.19.7
+  - bible-bwl23:ISA.36.6
+  - bible-bwl23:ISA.42.3
+  - bible-bwl23:EZK.29.6
+  confidence: 0.6
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: ofán
+    verses: 32
+    candidates_fr:
+    - canne (0.50, 10)
+    - cannes (0.46, 12)
+    - roseau (0.35, 9)
+    candidates_en:
+    - reed (0.68, 20)
+    - reeds (0.37, 8)
+    - measuring (0.29, 6)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

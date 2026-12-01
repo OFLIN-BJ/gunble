@@ -1,0 +1,82 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-sela-001
+headword: Ṣela
+headword_ascii: sela
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Schéla (nom propre biblique)
+  definition_en: Shelah
+  domain: noms_propres
+  examples:
+  - goun: Sẹmi, Alpakṣadi, Ṣela;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.1.24
+    fr: Sem, Arpacschad, Schélach,
+    en: ¶ Shem, Arphaxad, Shelah,
+    translation_status: proposed
+  - goun: Alpaksadi ji Ṣela, Ṣela sọ ji Ebeli
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.10.24
+    fr: Arpacschad engendra Schélach; et Schélach engendra Héber.
+    en: And Arphaxad begat Salah; and Salah begat Eber.
+    translation_status: proposed
+  - goun: Podọ oyín viyọnnu Aṣeli tọn lọ tọn wẹ Ṣela.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.26.46
+    fr: Le nom de la fille d’Aser était Sérach.
+    en: And the name of the daughter of Asher was Sarah.
+    translation_status: proposed
+  translations:
+    fr: Schéla
+    en: Shelah
+attested_forms:
+- form: ṣela
+  source: bible-bwl23
+  count: 18
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.10.24
+  - bible-bwl23:GEN.11.12
+  - bible-bwl23:GEN.11.14
+  - bible-bwl23:GEN.11.15
+  - bible-bwl23:GEN.38.5
+  - bible-bwl23:GEN.38.11
+  - bible-bwl23:GEN.38.14
+  - bible-bwl23:GEN.38.26
+  - bible-bwl23:GEN.46.12
+  - bible-bwl23:NUM.26.20
+  confidence: 0.65
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: ṣela
+    verses: 16
+    candidates_fr:
+    - schéla (0.58, 7)
+    - schélach (0.52, 6)
+    - arpacschad (0.32, 4)
+    candidates_en:
+    - shelah (0.69, 9)
+    - salah (0.38, 4)
+    - arphaxad (0.31, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

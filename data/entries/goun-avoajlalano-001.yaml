@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-avoajlalano-001
+headword: avɔ̀ajlalanɔ
+headword_ascii: avoajlalano
+pos: nom
+senses:
+- id: 1
+  definition_fr: voile
+  definition_en: veil
+  domain: vetements
+  examples:
+  - goun: Hiẹ nasọ basi avọ̀ajlalanọ avọ̀ ahóvẹ̃ tọn de, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.26.31
+  - goun: … OKLUNỌ lọ nukọn, to avọ̀ajlalanọ fìwiwe lọ tọn lọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.4.6
+  - goun: … yé bo na dè avọ̀ajlalanọ basẹ lọ tọn do …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.4.5
+  translations:
+    fr: voile
+    en: veil
+attested_forms:
+- form: avọ̀ajlalanọ
+  source: bible-bwl23
+  count: 26
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:EXO.26.31
+  - bible-bwl23:EXO.26.33
+  - bible-bwl23:EXO.26.35
+  - bible-bwl23:EXO.27.21
+  - bible-bwl23:EXO.30.6
+  - bible-bwl23:EXO.34.33
+  - bible-bwl23:EXO.34.34
+  - bible-bwl23:EXO.34.35
+  - bible-bwl23:EXO.35.12
+  - bible-bwl23:EXO.36.35
+  confidence: 0.66
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: avọ̀ajlalanọ
+    verses: 24
+    candidates_fr:
+    - voile (0.60, 24)
+    - séparation (0.20, 3)
+    - trempera (0.13, 2)
+    candidates_en:
+    - vail (0.81, 24)
+    - testimony (0.14, 7)
+    - covering (0.12, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

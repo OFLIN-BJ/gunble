@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-apajle-001
+headword: apajlɛ
+headword_ascii: apajle
+pos: nom
+senses:
+- id: 1
+  definition_fr: image, ressemblance
+  definition_en: likeness
+  domain: culture
+  examples:
+  - goun: '… bosiọ mitọn mẹ, to apajlẹ mítọn mẹ: bo gbọ …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.1.26
+  - goun: … de hlan dewe, kavi apajlẹ ojlẹmọ depope tọn he …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.20.4
+  - goun: … ohiamọ depope tọn mẹ, apajlẹ asú tọn kavi asi,
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:DEU.4.16
+  translations:
+    fr: image, ressemblance
+    en: likeness
+attested_forms:
+- form: apajlẹ
+  source: bible-bwl23
+  count: 41
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.1.26
+  - bible-bwl23:GEN.5.3
+  - bible-bwl23:EXO.20.4
+  - bible-bwl23:DEU.4.16
+  - bible-bwl23:DEU.4.17
+  - bible-bwl23:DEU.4.18
+  - bible-bwl23:DEU.5.8
+  - bible-bwl23:2CH.4.3
+  - bible-bwl23:PSA.106.20
+  - bible-bwl23:PSA.144.12
+  confidence: 0.47
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: apajlẹ
+    verses: 38
+    candidates_fr:
+    - image (0.29, 12)
+    - figure (0.19, 7)
+    - aspect (0.18, 6)
+    candidates_en:
+    - likeness (0.64, 21)
+    - similitude (0.29, 7)
+    - appearance (0.19, 6)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

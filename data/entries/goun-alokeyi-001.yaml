@@ -1,0 +1,84 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-alokeyi-001
+headword: alɔkɛyi
+headword_ascii: alokeyi
+pos: adjectif
+senses:
+- id: 1
+  definition_fr: agréable, acceptable
+  definition_en: acceptable
+  domain: culture
+  examples:
+  - goun: Na enẹ we yin-alokẹyi
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_353#5.3
+  - goun: Nado lá owhè alọkẹyi Oklunọ tọn.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LUK.4.19
+    fr: Pour publier une année de grâce du Seigneur.
+    en: To preach the acceptable year of the Lord.
+    translation_status: proposed
+  - goun: mì nọ dindona onú he yín alọkẹyi hlan Oklunọ
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EPH.5.10
+    fr: Examinez ce qui est agréable au Seigneur;
+    en: Proving what is acceptable unto the Lord.
+    translation_status: proposed
+  translations:
+    fr: agréable, acceptable
+    en: acceptable
+attested_forms:
+- form: alokẹyi
+  source: ecc-cantiques
+  count: 1
+- form: alọkẹyi
+  source: bible-bwl23
+  count: 25
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_353#5.3
+  - bible-bwl23:EXO.28.38
+  - bible-bwl23:LEV.1.4
+  - bible-bwl23:LEV.19.7
+  - bible-bwl23:DEU.33.24
+  - bible-bwl23:JOB.22.8
+  - bible-bwl23:PSA.19.14
+  - bible-bwl23:PSA.69.13
+  - bible-bwl23:PRO.21.3
+  - bible-bwl23:ISA.49.8
+  confidence: 0.4
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: alọkẹyi
+    verses: 25
+    candidates_fr:
+    - agréable (0.16, 8)
+    - agréé (0.12, 2)
+    - reçue (0.12, 2)
+    candidates_en:
+    - acceptable (0.62, 15)
+    - accepted (0.15, 4)
+    - acceptation (0.15, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- cantique
+- bible

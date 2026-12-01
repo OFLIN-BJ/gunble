@@ -1,0 +1,49 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: ph-bible-expr-sodohohlan
+type: expression
+goun: sọ dọhó hlan
+goun_normalized: sɔ dɔhó hlan
+segmentation:
+- form: sọ
+  gloss_fr: '?'
+- form: dọhó
+  gloss_fr: parla
+- form: hlan
+  gloss_fr: '?'
+fr: 'et parla à (dọhó hlan : adresser la parole à)'
+en: and spake unto
+examples:
+- goun: OKLUNỌ sọ dọhó hlan Moṣe, dọmọ,
+  fr: 'L’Éternel parla à Moïse, et dit:'
+  en: And the LORD spake unto Moses, saying,
+  ref: bible-bwl23:EXO.6.10
+- goun: OKLUNỌ sọ dọhó hlan Moṣe, dọmọ,
+  en: ¶ And the LORD spake unto Moses, saying,
+  ref: bible-bwl23:LEV.6.8
+- goun: OKLUNỌ sọ dọhó hlan mi, dọmọ,
+  fr: 'L’Éternel me dit:'
+  en: And the LORD spake unto me, saying,
+  ref: bible-bwl23:DEU.2.2
+source:
+  corpus: bible-bwl23
+  ref: EXO.6.10
+domain: communication
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.61
+  open_questions:
+  - 'Alignement biblique : « parla » 0.52 pour l''expression, contre 0.26 au mieux pour un mot seul (141 versets).'
+  - Sens et découpage à confirmer par des locuteurs.
+status: proposed
+tags:
+- bible-lot-03
+- expression
+metadata:
+  contributor: Jules TODJINOU
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'

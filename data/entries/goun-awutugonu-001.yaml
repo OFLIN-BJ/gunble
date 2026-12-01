@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-awutugonu-001
+headword: awutugonu
+headword_ascii: awutugonu
+pos: nom
+senses:
+- id: 1
+  definition_fr: membre (du corps)
+  definition_en: member, limb
+  domain: corps_humain
+  examples:
+  - goun: Dinvie agbasa Klisti tọn wẹ mì, awutugonu etọnetọn.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CO.12.27
+    fr: Vous êtes le corps de Christ, et vous êtes ses membres, chacun pour sa part.
+    en: Now ye are the body of Christ, and members in particular.
+    translation_status: proposed
+  - goun: … lọ mẹ, kavi tindo awutugonu oglọ tọn etọn lẹ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:DEU.23.1
+  - goun: … gbọn awubla tọn dali, Awutugonu ṣie lẹpo wẹ di …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOB.17.7
+  translations:
+    fr: membre
+    en: member, limb
+attested_forms:
+- form: awutugonu
+  source: bible-bwl23
+  count: 38
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:DEU.23.1
+  - bible-bwl23:JOB.17.7
+  - bible-bwl23:PSA.139.16
+  - bible-bwl23:MAT.5.29
+  - bible-bwl23:MAT.5.30
+  - bible-bwl23:ROM.6.13
+  - bible-bwl23:ROM.6.19
+  - bible-bwl23:ROM.7.5
+  - bible-bwl23:ROM.7.23
+  - bible-bwl23:ROM.12.4
+  confidence: 0.79
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: awutugonu
+    verses: 28
+    candidates_fr:
+    - membres (0.81, 24)
+    - membre (0.21, 4)
+    - passions (0.17, 3)
+    candidates_en:
+    - members (0.92, 24)
+    - member (0.30, 5)
+    - body (0.17, 15)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

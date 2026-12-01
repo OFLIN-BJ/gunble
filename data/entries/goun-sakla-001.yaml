@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-sakla-001
+headword: sakla
+headword_ascii: sakla
+pos: nom
+senses:
+- id: 1
+  definition_fr: orgueil
+  definition_en: pride
+  domain: culture
+  examples:
+  - goun: … he mẹ yé yí sakla do zán hẹ mì …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.18.11
+  - goun: Yẹn na wẹ́n sakla huhlọn mìtọn tọn; Yẹn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.26.19
+  - goun: A sọ yí sakla do dọhó lankan mọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1SA.2.3
+  translations:
+    fr: orgueil
+    en: pride
+attested_forms:
+- form: sakla
+  source: bible-bwl23
+  count: 46
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:EXO.18.11
+  - bible-bwl23:LEV.26.19
+  - bible-bwl23:1SA.2.3
+  - bible-bwl23:2KI.19.28
+  - bible-bwl23:2CH.32.26
+  - bible-bwl23:NEH.9.10
+  - bible-bwl23:NEH.9.16
+  - bible-bwl23:NEH.9.29
+  - bible-bwl23:JOB.33.17
+  - bible-bwl23:JOB.35.12
+  confidence: 0.59
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: sakla
+    verses: 44
+    candidates_fr:
+    - orgueil (0.49, 25)
+    - arrogance (0.31, 9)
+    - superbe (0.19, 4)
+    candidates_en:
+    - pride (0.56, 25)
+    - proudly (0.26, 7)
+    - haughtiness (0.20, 5)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

@@ -1,0 +1,81 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-ahun-001
+headword: ahún
+headword_ascii: ahun
+pos: nom
+senses:
+- id: 1
+  definition_fr: rosée
+  definition_en: dew
+  domain: meteo
+  examples:
+  - goun: Ahun miton kü t'egbé
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_405#5.2
+  - goun: Wa di ahün Wiwe ja do mi mẹ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_90#2.1
+  - goun: Gbemu ton to sise Bo-ahün t'amaji
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_372#1.2
+  translations:
+    fr: rosée
+    en: dew
+attested_forms:
+- form: ahun
+  source: ecc-cantiques
+  count: 2
+- form: ahün
+  source: ecc-cantiques
+  count: 2
+- form: ahún
+  source: bible-bwl23
+  count: 53
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_405#5.2
+  - ecc-cantiques:goun_90#2.1
+  - ecc-cantiques:goun_372#1.2
+  - ecc-cantiques:goun_380#1.6
+  - bible-bwl23:GEN.27.28
+  - bible-bwl23:GEN.27.39
+  - bible-bwl23:EXO.16.13
+  - bible-bwl23:EXO.16.14
+  - bible-bwl23:EXO.29.22
+  - bible-bwl23:LEV.3.4
+  confidence: 0.8
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: ahún
+    verses: 48
+    candidates_fr:
+    - rosée (0.84, 33)
+    - rognons (0.36, 10)
+    - foie (0.35, 10)
+    candidates_en:
+    - dew (0.84, 35)
+    - kidneys (0.36, 11)
+    - liver (0.35, 11)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- cantique
+- bible

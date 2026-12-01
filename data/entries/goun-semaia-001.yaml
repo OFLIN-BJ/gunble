@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-semaia-001
+headword: Ṣemaia
+headword_ascii: semaia
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Schemaeja (nom propre biblique)
+  definition_en: Shemaiah
+  domain: noms_propres
+  examples:
+  - goun: Ṣemaia, po Jọialibi po, Jedaia;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NEH.12.6
+    fr: Schemaeja, Jojarib, Jedaeja,
+    en: Shemaiah, and Joiarib, Jedaiah,
+    translation_status: proposed
+  - goun: … visunnu Ṣimli tọn, visunnu Ṣemaia tọn;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.4.37
+  - goun: … OKLUNỌ tọn wá jẹ Ṣemaia omẹ Jiwheyẹwhe tọn de, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2CH.11.2
+  translations:
+    fr: Schemaeja
+    en: Shemaiah
+attested_forms:
+- form: ṣemaia
+  source: bible-bwl23
+  count: 34
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:1CH.4.37
+  - bible-bwl23:1CH.9.14
+  - bible-bwl23:1CH.9.16
+  - bible-bwl23:1CH.15.11
+  - bible-bwl23:1CH.24.6
+  - bible-bwl23:1CH.26.4
+  - bible-bwl23:1CH.26.6
+  - bible-bwl23:1CH.26.7
+  - bible-bwl23:2CH.11.2
+  - bible-bwl23:2CH.12.5
+  confidence: 0.85
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: ṣemaia
+    verses: 33
+    candidates_fr:
+    - schemaeja (0.92, 33)
+    - nethaneel (0.13, 3)
+    - haschabia (0.12, 3)
+    candidates_en:
+    - shemaiah (0.92, 33)
+    - nethaneel (0.13, 3)
+    - hashabiah (0.12, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

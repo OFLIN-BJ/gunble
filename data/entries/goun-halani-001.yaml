@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-halani-001
+headword: Halani
+headword_ascii: halani
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Charan (nom propre biblique)
+  definition_en: Haran
+  domain: noms_propres
+  examples:
+  - goun: … po Nahọli po, po Halani po.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.11.26
+  - goun: po Beti-nimla po, po Beti-halani po, tòdaho odòkọnọ lẹ, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.32.36
+  - goun: … ko súdo, Gozanì, po Halani po, po Lẹzefi po, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2KI.19.12
+  translations:
+    fr: Charan
+    en: Haran
+attested_forms:
+- form: halani
+  source: bible-bwl23
+  count: 19
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.11.26
+  - bible-bwl23:GEN.11.27
+  - bible-bwl23:GEN.11.28
+  - bible-bwl23:GEN.11.29
+  - bible-bwl23:GEN.11.31
+  - bible-bwl23:GEN.11.32
+  - bible-bwl23:GEN.12.4
+  - bible-bwl23:GEN.12.5
+  - bible-bwl23:GEN.27.43
+  - bible-bwl23:GEN.28.10
+  confidence: 0.71
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: halani
+    verses: 16
+    candidates_fr:
+    - charan (0.69, 9)
+    - haran (0.67, 8)
+    - térach (0.40, 5)
+    candidates_en:
+    - haran (0.97, 16)
+    - terah (0.38, 5)
+    - sarai (0.21, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

@@ -1,0 +1,79 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-isaia-001
+headword: Isaia
+headword_ascii: isaia
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Ésaïe (nom propre biblique)
+  definition_en: Isaiah
+  domain: noms_propres
+  examples:
+  - goun: Mọwẹ mẹmẹsi ahọlu Hẹzekia tọn lẹ wá Isaia de.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2KI.19.5
+    fr: Les serviteurs du roi Ézéchias allèrent donc auprès d’Ésaïe.
+    en: So the servants of king Hezekiah came to Isaiah.
+    translation_status: proposed
+  - goun: AGBAN Babylọni tọn, he Isaia ovi Amọsi tọn mọ.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:ISA.13.1
+    fr: Oracle sur Babylone, révélé à Ésaïe, fils d’Amots.
+    en: The burden of Babylon, which Isaiah the son of Amoz did see.
+    translation_status: proposed
+  - goun: … po godotọn po, wẹ Isaia yẹwhegán lọ, visunnu Amọzi …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2CH.26.22
+  translations:
+    fr: Ésaïe
+    en: Isaiah
+attested_forms:
+- form: isaia
+  source: bible-bwl23
+  count: 46
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:2KI.19.2
+  - bible-bwl23:2KI.19.5
+  - bible-bwl23:2KI.19.6
+  - bible-bwl23:2KI.19.20
+  - bible-bwl23:2KI.20.1
+  - bible-bwl23:2KI.20.4
+  - bible-bwl23:2KI.20.7
+  - bible-bwl23:2KI.20.8
+  - bible-bwl23:2KI.20.9
+  - bible-bwl23:2KI.20.11
+  confidence: 0.8
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: isaia
+    verses: 46
+    candidates_fr:
+    - ésaïe (0.84, 46)
+    - amots (0.44, 13)
+    - ézéchias (0.21, 18)
+    candidates_en:
+    - isaiah (0.82, 32)
+    - amoz (0.44, 13)
+    - esaias (0.42, 14)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

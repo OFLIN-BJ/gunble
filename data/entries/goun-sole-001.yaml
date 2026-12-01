@@ -1,0 +1,78 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-sole-001
+headword: sɔle
+headword_ascii: sole
+pos: conjonction
+senses:
+- id: 1
+  definition_fr: puisque
+  definition_en: forasmuch as
+  domain: grammaire
+  examples:
+  - goun: Yẹn wẹ solé ma no jẹ finẹ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_426#5.3
+  - goun: '… to alọ ṣie mẹ: sọle yẹn mọ nukun towe …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.33.10
+  - goun: … jẹ afọ etọn lẹ, sọle é sọawúhia hlan yẹwhenọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.13.12
+  translations:
+    fr: puisque
+    en: forasmuch as
+attested_forms:
+- form: solé
+  source: ecc-cantiques
+  count: 1
+- form: sọle
+  source: bible-bwl23
+  count: 67
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_426#5.3
+  - bible-bwl23:GEN.33.10
+  - bible-bwl23:GEN.38.26
+  - bible-bwl23:GEN.41.39
+  - bible-bwl23:GEN.44.1
+  - bible-bwl23:LEV.13.12
+  - bible-bwl23:LEV.26.34
+  - bible-bwl23:LEV.26.35
+  - bible-bwl23:NUM.9.18
+  - bible-bwl23:DEU.12.19
+  confidence: 0.35
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: sọle
+    verses: 67
+    candidates_fr:
+    - puisque (0.09, 7)
+    - puisqu (0.06, 3)
+    - explication (0.06, 3)
+    candidates_en:
+    - forasmuch (0.50, 27)
+    - inasmuch (0.11, 4)
+    - long (0.09, 12)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- cantique
+- bible

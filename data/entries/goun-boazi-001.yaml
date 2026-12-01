@@ -1,0 +1,79 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-boazi-001
+headword: Boazi
+headword_ascii: boazi
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Boaz (nom propre biblique)
+  definition_en: Boaz
+  domain: noms_propres
+  examples:
+  - goun: Boazi ji Obẹdi, Obẹdi ji Jẹsse;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.2.12
+    fr: Boaz engendra Obed. Obed engendra Isaï.
+    en: And Boaz begat Obed, and Obed begat Jesse,
+    translation_status: proposed
+  - goun: Salmọni sọ ji Boazi, Boazi sọ ji Obẹdi,
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:RUT.4.21
+    fr: Salmon engendra Boaz; Boaz engendra Obed;
+    en: And Salmon begat Boaz, and Boaz begat Obed,
+    translation_status: proposed
+  - goun: … bo ylọ oyín etọn Boazi.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1KI.7.21
+  translations:
+    fr: Boaz
+    en: Boaz
+attested_forms:
+- form: boazi
+  source: bible-bwl23
+  count: 24
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:RUT.2.1
+  - bible-bwl23:RUT.2.3
+  - bible-bwl23:RUT.2.4
+  - bible-bwl23:RUT.2.5
+  - bible-bwl23:RUT.2.8
+  - bible-bwl23:RUT.2.11
+  - bible-bwl23:RUT.2.14
+  - bible-bwl23:RUT.2.15
+  - bible-bwl23:RUT.2.19
+  - bible-bwl23:RUT.2.23
+  confidence: 0.86
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: boazi
+    verses: 22
+    candidates_fr:
+    - boaz (0.94, 22)
+    - ruth (0.30, 6)
+    - glaner (0.26, 4)
+    candidates_en:
+    - boaz (1.00, 22)
+    - reapers (0.26, 4)
+    - elimelech (0.21, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

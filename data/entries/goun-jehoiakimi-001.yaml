@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-jehoiakimi-001
+headword: Jehɔiakimi
+headword_ascii: jehoiakimi
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Jojakim (nom propre biblique)
+  definition_en: Jehoiakim
+  domain: noms_propres
+  examples:
+  - goun: '… diọ oyín etọn do Jehọiakimi: ṣigba é dè Jehoahazi …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2KI.23.34
+  - goun: … lẹ; oplọnji Johanani, awetọ Jehọiakimi, atọntọ Zẹdekia, ẹnẹtọ Ọalumi.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.3.15
+  - goun: … diọ oyín etọn do Jehọiakimi. Neko sọ yí Joahazì …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2CH.36.4
+  translations:
+    fr: Jojakim
+    en: Jehoiakim
+attested_forms:
+- form: jehọiakimi
+  source: bible-bwl23
+  count: 35
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:2KI.23.34
+  - bible-bwl23:2KI.23.35
+  - bible-bwl23:2KI.23.36
+  - bible-bwl23:2KI.24.1
+  - bible-bwl23:2KI.24.5
+  - bible-bwl23:2KI.24.6
+  - bible-bwl23:2KI.24.19
+  - bible-bwl23:1CH.3.15
+  - bible-bwl23:1CH.3.16
+  - bible-bwl23:2CH.36.4
+  confidence: 0.82
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: jehọiakimi
+    verses: 34
+    candidates_fr:
+    - jojakim (0.87, 30)
+    - jeconia (0.26, 5)
+    - josias (0.24, 10)
+    candidates_en:
+    - jehoiakim (0.92, 30)
+    - josiah (0.26, 10)
+    - jeconiah (0.21, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

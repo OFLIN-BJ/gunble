@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-kananinu-001
+headword: Kananinu
+headword_ascii: kananinu
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Cananéens (nom propre biblique)
+  definition_en: Canaanites
+  domain: noms_propres
+  examples:
+  - goun: … Pẹlizinu lẹ po, po Kananinu lẹ po, Hivinu lẹ, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.23.23
+  - goun: … wá, nado na aigba Kananinu tọn lọ mì, nado …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.25.38
+  - goun: '… lẹ lọ mẹ: podọ Kananinu lọ nọnọ̀ ohù lọ …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.13.29
+  translations:
+    fr: Cananéens
+    en: Canaanites
+attested_forms:
+- form: kananinu
+  source: bible-bwl23
+  count: 54
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:EXO.23.23
+  - bible-bwl23:EXO.23.28
+  - bible-bwl23:EXO.34.11
+  - bible-bwl23:LEV.25.38
+  - bible-bwl23:NUM.13.29
+  - bible-bwl23:NUM.14.25
+  - bible-bwl23:NUM.14.43
+  - bible-bwl23:NUM.14.45
+  - bible-bwl23:NUM.21.1
+  - bible-bwl23:NUM.21.3
+  confidence: 0.78
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: kananinu
+    verses: 52
+    candidates_fr:
+    - cananéens (0.80, 45)
+    - phéréziens (0.38, 14)
+    - héthiens (0.36, 14)
+    candidates_en:
+    - canaanites (0.78, 41)
+    - perizzites (0.31, 11)
+    - hittites (0.27, 10)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

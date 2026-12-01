@@ -1,0 +1,78 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-odan-001
+headword: odàn
+headword_ascii: odan
+pos: nom
+senses:
+- id: 1
+  definition_fr: serpent
+  definition_en: serpent
+  domain: animaux
+  examples:
+  - goun: T'ogbejizonlin m'ton mẹ odan kinikini
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_320#2.8
+  - goun: Odàn lọ sọ dọ hlan …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.3.4
+  - goun: … aigba, é sọ lẹzùn odàn de; Moṣe sọ họ̀nyì …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.4.3
+  translations:
+    fr: serpent
+    en: serpent
+attested_forms:
+- form: odan
+  source: ecc-cantiques
+  count: 1
+- form: odàn
+  source: bible-bwl23
+  count: 60
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_320#2.8
+  - bible-bwl23:GEN.3.4
+  - bible-bwl23:GEN.3.13
+  - bible-bwl23:GEN.3.14
+  - bible-bwl23:GEN.25.9
+  - bible-bwl23:GEN.49.17
+  - bible-bwl23:EXO.4.3
+  - bible-bwl23:EXO.7.9
+  - bible-bwl23:EXO.7.10
+  - bible-bwl23:EXO.7.12
+  confidence: 0.7
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: odàn
+    verses: 56
+    candidates_fr:
+    - serpent (0.66, 25)
+    - serpents (0.29, 9)
+    - mordu (0.12, 3)
+    candidates_en:
+    - serpent (0.72, 33)
+    - serpents (0.32, 11)
+    - bite (0.13, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- cantique
+- bible

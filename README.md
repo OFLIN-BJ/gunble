@@ -63,8 +63,13 @@ Les exemples bibliques sont de **courts extraits** : un verset de 9 mots au plus
 du domaine public), ou une fenêtre de quelques mots autour du mot, toujours avec sa référence.
 
 - `data/proposals/` : les hypothèses, en format compact (sens, catégorie, confiance, questions).
-- Les entrées générées ne touchent jamais une entrée humaine (statut autre que `proposed`).
-- **Vous corrigez une entrée proposée ? Passez son statut à `draft` ou `review`**, sinon `--update` l'écrasera.
+- Le générateur ne réécrit que les entrées de son lot en statut `proposed` ou `review`. Il ne touche jamais une entrée
+  `draft`, `validated` ou `deprecated`.
+- **Un locuteur corrige un sens ?** La bonne méthode est de l'écrire dans le lot (ou dans le fichier `*-relecture.yaml`)
+  avec `status: review`, `reviewers: [...]` et une `note`, puis de régénérer. Les nouveaux mots apportés par un locuteur
+  vont dans un lot de contributions (ex : `data/proposals/locuteur-01.yaml`, avec `origin: contributeur`).
+- **Vous corrigez une entrée directement dans son fichier ?** Passez son statut à `draft` : elle sera alors protégée.
+- **Où en est le dictionnaire ?** `python scripts/stats.py` met à jour [STATS.md](STATS.md).
 
 ## 🛠️ Contribuer
 
@@ -104,6 +109,7 @@ Projet initié et mené par **Jules TODJINOU** — julestodjinou1@gmail.com
 | **GunbleAligner** | `scripts/align_bible.py` | Aligne la Bible gun avec le français et l'anglais, et vérifie les propositions |
 | **GunbleHarvester** | `scripts/harvest_bible.py` | Récolte dans la Bible alignée les mots absents du dictionnaire et prépare un brouillon de lot |
 | **GunbleGenerator** | `scripts/build_proposed_entries.py` | Génère les entrées `proposed` à partir des lots d'hypothèses et des preuves |
+| **GunbleStats** | `scripts/stats.py` | Fait le point : volume, statuts, domaines, preuves, couverture des corpus ([STATS.md](STATS.md)) |
 
 Chaque entrée proposée indique l'outil qui l'a produite (`provenance.generator`) et l'assistant
 qui a aidé à la rédiger (`provenance.assistant`).

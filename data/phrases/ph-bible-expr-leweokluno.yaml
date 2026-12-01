@@ -1,0 +1,44 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: ph-bible-expr-leweokluno
+type: expression
+goun: le wẹ oklunọ
+goun_normalized: le wɛ oklunɔ
+segmentation:
+- form: le
+  gloss_fr: parle
+- form: wẹ
+  gloss_fr: '?'
+- form: oklunọ
+  gloss_fr: éternel
+fr: ainsi (parle) l'Éternel
+en: thus saith the LORD
+examples:
+- goun: … dọ hlan Falo, dọmọ, Le wẹ OKLUNỌ dọ, Islaeli wẹ visunnu …
+  ref: bible-bwl23:EXO.4.22
+- goun: '… wiwe hlan osè: na le wẹ OKLUNỌ dọ, Jiwheyẹwhe Islaeli tọn, …'
+  ref: bible-bwl23:JOS.7.13
+- goun: … dọ hlan yé dọ, Le wẹ OKLUNỌ Jiwheyẹwhe Islaeli tọn dọ, …
+  ref: bible-bwl23:JDG.6.8
+source:
+  corpus: bible-bwl23
+  ref: EXO.4.22
+domain: religion
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.76
+  open_questions:
+  - 'Alignement biblique : « parle » 0.77 pour l''expression, contre 0.29 au mieux pour un mot seul (397 versets).'
+  - Sens et découpage à confirmer par des locuteurs.
+status: proposed
+tags:
+- bible-lot-03
+- expression
+metadata:
+  contributor: Jules TODJINOU
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'

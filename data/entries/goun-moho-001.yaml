@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-moho-001
+headword: mɔhò
+headword_ascii: moho
+pos: verbe
+senses:
+- id: 1
+  definition_fr: concevoir (un enfant), être enceinte
+  definition_en: to conceive
+  domain: famille
+  examples:
+  - goun: Bilha mọhò, bo ji visunnu de na Jakobu.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.30.5
+    fr: Bilha devint enceinte, et enfanta un fils à Jacob.
+    en: And Bilhah conceived, and bare Jacob a son.
+    translation_status: proposed
+  - goun: … yín gingan, bo na mọhò.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.5.28
+  - goun: '… jívi: ṣigba hiẹ na mọhò, bo ji visunnu de.'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JDG.13.3
+  translations:
+    fr: concevoir
+    en: to conceive
+attested_forms:
+- form: mọhò
+  source: bible-bwl23
+  count: 58
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.4.1
+  - bible-bwl23:GEN.4.17
+  - bible-bwl23:GEN.16.4
+  - bible-bwl23:GEN.21.2
+  - bible-bwl23:GEN.25.21
+  - bible-bwl23:GEN.29.32
+  - bible-bwl23:GEN.29.33
+  - bible-bwl23:GEN.29.34
+  - bible-bwl23:GEN.29.35
+  - bible-bwl23:GEN.30.5
+  confidence: 0.61
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: mọhò
+    verses: 56
+    candidates_fr:
+    - enceinte (0.51, 26)
+    - enfanta (0.29, 18)
+    - devint (0.23, 18)
+    candidates_en:
+    - conceived (0.69, 35)
+    - conceive (0.32, 11)
+    - bare (0.18, 21)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

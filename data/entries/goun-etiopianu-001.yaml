@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-etiopianu-001
+headword: Etiopianu
+headword_ascii: etiopianu
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Éthiopiens (nom propre biblique)
+  definition_en: Ethiopians
+  domain: noms_propres
+  examples:
+  - goun: Zela Etiopianu lọ sọ tón wá …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2CH.14.9
+  - goun: Bé Etiopianu sọgan diọ agbasayú etọn, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JER.13.23
+  - goun: … lẹ mẹ nado hẹn Etiopianu mayínawuvivinọ lẹ savo; apò …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EZK.30.9
+  translations:
+    fr: Éthiopiens
+    en: Ethiopians
+attested_forms:
+- form: etiopianu
+  source: bible-bwl23
+  count: 13
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:2CH.14.9
+  - bible-bwl23:2CH.14.12
+  - bible-bwl23:2CH.14.13
+  - bible-bwl23:2CH.16.8
+  - bible-bwl23:2CH.21.16
+  - bible-bwl23:JER.13.23
+  - bible-bwl23:JER.38.7
+  - bible-bwl23:JER.38.10
+  - bible-bwl23:JER.38.12
+  - bible-bwl23:EZK.30.9
+  confidence: 0.62
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: etiopianu
+    verses: 12
+    candidates_fr:
+    - éthiopiens (0.53, 4)
+    - éthiopien (0.50, 4)
+    - mélec (0.32, 3)
+    candidates_en:
+    - ethiopians (0.58, 7)
+    - ethiopian (0.53, 5)
+    - melech (0.27, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

@@ -1,0 +1,71 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-alkinu-001
+headword: Alkinu
+headword_ascii: alkinu
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Arkien (nom propre biblique)
+  definition_en: Archite
+  domain: noms_propres
+  examples:
+  - goun: Hivitinu lẹ, po Alkinu lẹ po, po Sininu …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.10.17
+  - goun: … gbọn mọ jẹ dògboji Alkinu lẹ tọn jẹ Atalọti;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOS.16.2
+  - goun: … dayi e go, Huṣai Alkinu lọ wá nado pé …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2SA.15.32
+  translations:
+    fr: Arkien
+    en: Archite
+attested_forms:
+- form: alkinu
+  source: bible-bwl23
+  count: 8
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.10.17
+  - bible-bwl23:JOS.16.2
+  - bible-bwl23:2SA.15.32
+  - bible-bwl23:2SA.16.16
+  - bible-bwl23:2SA.17.5
+  - bible-bwl23:2SA.17.14
+  - bible-bwl23:1CH.1.15
+  - bible-bwl23:1CH.27.33
+  confidence: 0.76
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: alkinu
+    verses: 8
+    candidates_fr:
+    - arkien (0.77, 5)
+    - arkiens (0.55, 3)
+    - huschaï (0.48, 5)
+    candidates_en:
+    - archite (0.77, 5)
+    - hushai (0.48, 5)
+    - arkite (0.40, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

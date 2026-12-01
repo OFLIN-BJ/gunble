@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-eya-001
+headword: eya
+headword_ascii: eya
+pos: adverbe
+senses:
+- id: 1
+  definition_fr: peut-être
+  definition_en: peradventure, perhaps
+  domain: grammaire
+  examples:
+  - goun: … viyọnnu ṣie de lò; eya yen na mọ ovi …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.16.2
+  - goun: … sọ; na Jiwheyẹwhe dọmọ, Eya gbẹtọ ewlẹ nikã diọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.13.17
+  - goun: '… hlọnhlọnno gbahu na mi: eya yẹn na tinhuhlọn, na …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.22.6
+  translations:
+    fr: peut-être
+    en: peradventure, perhaps
+attested_forms:
+- form: eya
+  source: bible-bwl23
+  count: 35
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.16.2
+  - bible-bwl23:GEN.18.24
+  - bible-bwl23:GEN.18.28
+  - bible-bwl23:GEN.18.29
+  - bible-bwl23:GEN.18.30
+  - bible-bwl23:GEN.18.31
+  - bible-bwl23:GEN.18.32
+  - bible-bwl23:GEN.24.5
+  - bible-bwl23:GEN.24.39
+  - bible-bwl23:GEN.27.12
+  confidence: 0.42
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: eya
+    verses: 34
+    candidates_fr:
+    - peut (0.20, 26)
+    - trouvera (0.17, 6)
+    - être (0.10, 26)
+    candidates_en:
+    - peradventure (0.78, 25)
+    - perhaps (0.11, 2)
+    - prevail (0.06, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

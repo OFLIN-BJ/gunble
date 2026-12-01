@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-widopo-001
+headword: widopo
+headword_ascii: widopo
+pos: numéral
+senses:
+- id: 1
+  definition_fr: onze
+  definition_en: eleven
+  domain: nombres
+  examples:
+  - goun: … lẹpo, po visunnu etọn widopo lẹ po, bo dasa …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.32.22
+  - goun: … na basi yé avọ̀dido widopo.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.26.7
+  - goun: … atọ̀ntọ lọ gbè oyìnsú widopo, agbò awe, lẹngbọvú asú …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.29.20
+  translations:
+    fr: onze
+    en: eleven
+attested_forms:
+- form: widopo
+  source: bible-bwl23
+  count: 21
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.32.22
+  - bible-bwl23:GEN.37.9
+  - bible-bwl23:EXO.26.7
+  - bible-bwl23:EXO.26.8
+  - bible-bwl23:EXO.36.14
+  - bible-bwl23:EXO.36.15
+  - bible-bwl23:NUM.29.20
+  - bible-bwl23:DEU.1.2
+  - bible-bwl23:JOS.15.51
+  - bible-bwl23:2KI.23.36
+  confidence: 0.85
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: widopo
+    verses: 21
+    candidates_fr:
+    - onze (0.97, 17)
+    - hamuthal (0.20, 2)
+    - tapis (0.18, 4)
+    candidates_en:
+    - eleven (0.92, 18)
+    - hamutal (0.19, 2)
+    - curtains (0.19, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

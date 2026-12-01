@@ -1,0 +1,60 @@
+# Lot de contributions de locuteur n°1 — Jules TODJINOU
+# =============================================================================
+# Sens apportés ou corrigés par un locuteur natif en relisant le dictionnaire,
+# complétés par les formes attestées (cantiques, Bible 1923) et leurs preuves.
+#   origin: contributeur  -> sens donné par le locuteur
+#   origin: generateur    -> entrée voisine déduite du corpus (à confirmer)
+# Les corrections d'entrées existantes sont dans le fichier de relecture de leur lot
+# (ex : bible-lot-03-relecture.yaml pour whladopo, tùntùn, titli).
+#
+# Génération :
+#     python scripts/align_bible.py --lot data/proposals/locuteur-01.yaml
+#     python scripts/build_proposed_entries.py data/proposals/locuteur-01.yaml
+
+source: contributeur
+author: "Jules TODJINOU"
+generator: "GunbleGenerator"
+assistant: "Claude Opus 5.5 (assistant pilote)"
+date: "2026-12-01"
+
+entries:
+
+  # --- se préparer / compatissant -----------------------------------------------------------
+  - {hw: "wleawu", pos: verbe, fr: "se préparer, se tenir prêt", en: "to get ready, to prepare oneself",
+     d: culture, c: 0.85, origin: contributeur,
+     f: [wléawu, wleawu, whleawu, whléawu], bible: [wleawu],
+     status: review, reviewers: ["Jules TODJINOU"],
+     note: "Sens donné par Jules TODJINOU (locuteur) le 2026-12-01 : « se préparer ». Bible 1923 : wleawu = ready / prepare (0.39).",
+     q: ["Les cantiques écrivent aussi whleawu / whléawu dans ce sens (« Yẹn whleawu nu dûgbe ton na we »), alors que la Bible réserve whleawu au sens « compatissant, lent à la colère » : deux mots distincts ?"]}
+  - {hw: "whleawu", pos: adjectif, fr: "compatissant, patient (« lent à la colère »)", en: "compassionate; slow (to anger)",
+     d: culture, c: 0.75, origin: contributeur, bible: [whleawu],
+     status: review, reviewers: ["Jules TODJINOU"],
+     note: "Jules TODJINOU (locuteur), 2026-12-01 : « whleawu sonne plutôt compatissant ». Bible 1923 : lent (0.64), compatissant (0.31), miséricordieux (0.24), dans la formule « compatissant et miséricordieux, lent à la colère ».",
+     q: ["Sens exact : compatissant, ou patient (lent à la colère) ? Les deux idées se rejoignent dans la formule biblique."]}
+
+  # --- la série « whla » (fois) -------------------------------------------------------
+  - {hw: "whla", pos: nom, fr: "fois (se combine avec un nombre : whladopo, whlawe, whlatón…)", en: "time(s) (with a number)",
+     d: nombres, c: 0.8, origin: contributeur, f: [whla], bible: [whla, whlá],
+     status: review, reviewers: ["Jules TODJINOU"],
+     note: "Jules TODJINOU (locuteur), 2026-12-01 : « whla pour fois, dopo pour un »."}
+  - {hw: "whlatón", pos: adverbe, fr: "cinq fois", en: "five times", d: nombres, c: 0.9, origin: contributeur,
+     bible: [whlatón], et: "whla (fois) + atɔ́n (cinq).",
+     status: review, reviewers: ["Jules TODJINOU"],
+     note: "Sens donné par Jules TODJINOU (locuteur) le 2026-12-01. Confirmé par la Bible : GEN.43.34 « cinq fois plus », 2CO.11.24 « cinq fois ».",
+     q: ["Ton haut (whlatón = cinq fois) contre ton bas (whlatòn = trois fois), comme atɔ́n (cinq) / atɔ̀n (trois) : à confirmer."]}
+  - {hw: "whlatòn", pos: adverbe, fr: "trois fois", en: "three times", d: nombres, c: 0.7,
+     bible: [whlatòn, whlatọ̀n, whlatọn], et: "whla (fois) + atɔ̀n (trois).",
+     q: ["Déduit de la Bible (« tu me renieras trois fois », ACT.11.10 « jusqu'à trois fois »).",
+         "Ton bas (trois fois) contre ton haut (whlatón = cinq fois) : à confirmer."]}
+  - {hw: "whlawe", pos: adverbe, fr: "deux fois", en: "twice", d: nombres, c: 0.7,
+     bible: [whlawe], et: "whla (fois) + awe (deux).",
+     q: ["Déduit de la Bible (« avant que le coq chante deux fois »)."]}
+  - {hw: "whlaṣinawe", pos: adverbe, fr: "sept fois", en: "seven times", d: nombres, c: 0.6,
+     bible: [whlaṣinawe], et: "whla (fois) + ṣinawe (sept).",
+     q: ["Déduit de la série whla + nombre ; seulement 2 versets dans la Bible."]}
+  - {hw: "whlawetɔ", pos: adverbe, fr: "la deuxième fois, une seconde fois", en: "the second time", d: nombres, c: 0.7,
+     bible: [whlawetọ], et: "whla (fois) + awetɔ (deuxième).",
+     q: ["Déduit de la Bible (seconde : 0.33)."]}
+  - {hw: "whlatòntɔ", pos: adverbe, fr: "la troisième fois", en: "the third time", d: nombres, c: 0.6,
+     bible: [whlatòntọ, whlatọntọ], et: "whla (fois) + atɔ̀ntɔ (troisième).",
+     q: ["Déduit de la série whla + ordinal."]}

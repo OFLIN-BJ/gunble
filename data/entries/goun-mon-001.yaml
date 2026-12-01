@@ -1,0 +1,78 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-mon-001
+headword: món
+headword_ascii: mon
+pos: verbe
+senses:
+- id: 1
+  definition_fr: renier
+  definition_en: to deny
+  domain: communication
+  examples:
+  - goun: To when 'mi na mon Klist?
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_317#7.2
+  - goun: Whenẹnu wẹ Sala món, dọmọ, yẹn ma konu …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.18.15
+  - goun: … mì kọ̀, mì mkà món Jiwheyẹwhe mìtọn.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOS.24.27
+  translations:
+    fr: renier
+    en: to deny
+attested_forms:
+- form: mon
+  source: ecc-cantiques
+  count: 1
+- form: món
+  source: bible-bwl23
+  count: 24
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_317#7.2
+  - bible-bwl23:GEN.18.15
+  - bible-bwl23:JOS.24.27
+  - bible-bwl23:MAT.10.33
+  - bible-bwl23:MAT.26.34
+  - bible-bwl23:MAT.26.35
+  - bible-bwl23:MAT.26.70
+  - bible-bwl23:MAT.26.72
+  - bible-bwl23:MRK.14.30
+  - bible-bwl23:MRK.14.31
+  confidence: 0.47
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: món
+    verses: 23
+    candidates_fr:
+    - coq (0.29, 5)
+    - renieras (0.29, 4)
+    - nia (0.26, 4)
+    candidates_en:
+    - deny (0.58, 13)
+    - denied (0.38, 8)
+    - cock (0.29, 5)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- cantique
+- bible

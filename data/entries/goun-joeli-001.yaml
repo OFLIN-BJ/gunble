@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-joeli-001
+headword: Joɛli
+headword_ascii: joeli
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Joël (nom propre biblique)
+  definition_en: Joel
+  domain: noms_propres
+  examples:
+  - goun: Joẹli nọvisunnu Natani tọn, Mabhali visunnu Hagli tọn;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.11.38
+    fr: Joël, frère de Nathan. Mibchar, fils d’Hagri.
+    en: Joel the brother of Nathan, Mibhar the son of Haggeri,
+    translation_status: proposed
+  - goun: … etọn tọn nọ yín Joẹli; oyín awetọ etọn tọn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1SA.8.2
+  - goun: … Ámasai tọn lọ, po Joẹli visunnu Azalia tọn lọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2CH.29.12
+  translations:
+    fr: Joël
+    en: Joel
+attested_forms:
+- form: joẹli
+  source: bible-bwl23
+  count: 21
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:1SA.8.2
+  - bible-bwl23:1CH.4.35
+  - bible-bwl23:1CH.5.4
+  - bible-bwl23:1CH.5.8
+  - bible-bwl23:1CH.5.12
+  - bible-bwl23:1CH.6.28
+  - bible-bwl23:1CH.6.33
+  - bible-bwl23:1CH.6.36
+  - bible-bwl23:1CH.7.3
+  - bible-bwl23:1CH.11.38
+  confidence: 0.89
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: joẹli
+    verses: 21
+    candidates_fr:
+    - joël (0.98, 20)
+    - zétham (0.17, 2)
+    - nebo (0.12, 2)
+    candidates_en:
+    - joel (0.98, 20)
+    - zetham (0.17, 2)
+    - abiah (0.16, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

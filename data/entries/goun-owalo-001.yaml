@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-owalo-001
+headword: Owàlɔ
+headword_ascii: owalo
+pos: nom
+senses:
+- id: 1
+  definition_fr: actions, faits (récit, chroniques)
+  definition_en: acts, chronicles
+  domain: culture
+  examples:
+  - goun: … dọ hlan yé, dọ, Owàlọ tẹwẹ ehe mì ko …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.44.15
+  - goun: … agbà lọ go, kedẹdi owàlọ avọ́nunina OKLUNỌ lọ tọn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.4.35
+  - goun: … sọ yín wìwle to owàlọ lọ mẹ gba;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.5.13
+  translations:
+    fr: actions, faits
+    en: acts, chronicles
+attested_forms:
+- form: owàlọ
+  source: bible-bwl23
+  count: 85
+- form: otànnugbo
+  source: bible-bwl23
+  count: 37
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.44.15
+  - bible-bwl23:LEV.4.35
+  - bible-bwl23:LEV.5.12
+  - bible-bwl23:LEV.18.30
+  - bible-bwl23:NUM.5.13
+  - bible-bwl23:JDG.5.11
+  - bible-bwl23:JDG.19.30
+  - bible-bwl23:1SA.2.3
+  - bible-bwl23:1SA.8.9
+  - bible-bwl23:1SA.8.11
+  confidence: 0.62
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: owàlọ
+    verses: 82
+    candidates_fr:
+    - chroniques (0.54, 30)
+    - actions (0.25, 35)
+    - écrit (0.21, 30)
+    candidates_en:
+    - chronicles (0.54, 32)
+    - acts (0.53, 38)
+    - book (0.28, 35)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

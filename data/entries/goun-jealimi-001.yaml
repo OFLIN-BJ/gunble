@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-jealimi-001
+headword: Jealimi
+headword_ascii: jealimi
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Jearim (nom propre biblique)
+  definition_en: Jearim
+  domain: noms_propres
+  examples:
+  - goun: … po Beeloti po, po Kiliati-jealimi po.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOS.9.17
+  - goun: '… yì, bo dosla do Kiliati-jealimi mẹ, to Juda mẹ: …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JDG.18.12
+  - goun: … mẹdagun lẹ hlan tòmẹnu Kiliati-jealimi tọn lẹ, dọmọ, Filistini …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1SA.6.21
+  translations:
+    fr: Jearim
+    en: Jearim
+attested_forms:
+- form: jealimi
+  source: bible-bwl23
+  count: 12
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:JOS.9.17
+  - bible-bwl23:JOS.15.9
+  - bible-bwl23:JOS.15.10
+  - bible-bwl23:JOS.18.14
+  - bible-bwl23:JOS.18.15
+  - bible-bwl23:JDG.18.12
+  - bible-bwl23:1SA.6.21
+  - bible-bwl23:1SA.7.1
+  - bible-bwl23:1SA.7.2
+  - bible-bwl23:1CH.2.50
+  confidence: 0.76
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: jealimi
+    verses: 11
+    candidates_fr:
+    - jearim (0.76, 11)
+    - kirjath (0.44, 10)
+    - nephthoach (0.31, 2)
+    candidates_en:
+    - jearim (0.76, 11)
+    - kirjath (0.48, 10)
+    - nephtoah (0.31, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

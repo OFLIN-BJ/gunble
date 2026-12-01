@@ -1,0 +1,82 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-olo-001
+headword: oló
+headword_ascii: olo
+pos: nom
+senses:
+- id: 1
+  definition_fr: parabole
+  definition_en: parable
+  domain: communication
+  examples:
+  - goun: Enewutu mì sè oló núdotọ tọn.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:MAT.13.18
+    fr: Vous donc, écoutez ce que signifie la parabole du semeur.
+    en: ¶ Hear ye therefore the parable of the sower.
+    translation_status: proposed
+  - goun: E sọ dọ oló he hlan yé, dọmọ,
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LUK.15.3
+    fr: 'Mais il leur dit cette parabole:'
+    en: ¶ And he spake this parable unto them, saying,
+    translation_status: proposed
+  - goun: JOB sọ vó oló etọn zé daga, bo dọmọ,
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOB.27.1
+    fr: 'Job prit de nouveau la parole sous forme sentencieuse et dit:'
+    en: Moreover Job continued his parable, and said,
+    translation_status: proposed
+  translations:
+    fr: parabole
+    en: parable
+attested_forms:
+- form: oló
+  source: bible-bwl23
+  count: 64
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:NUM.23.18
+  - bible-bwl23:NUM.24.3
+  - bible-bwl23:NUM.24.15
+  - bible-bwl23:NUM.24.20
+  - bible-bwl23:NUM.24.21
+  - bible-bwl23:NUM.24.23
+  - bible-bwl23:JOB.27.1
+  - bible-bwl23:JOB.29.1
+  - bible-bwl23:PSA.49.4
+  - bible-bwl23:PSA.78.2
+  confidence: 0.68
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: oló
+    verses: 62
+    candidates_fr:
+    - parabole (0.63, 29)
+    - paraboles (0.42, 16)
+    - prononça (0.15, 6)
+    candidates_en:
+    - parable (0.81, 45)
+    - parables (0.38, 15)
+    - planted (0.08, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

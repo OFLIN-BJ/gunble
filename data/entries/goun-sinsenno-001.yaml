@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-sinsenno-001
+headword: sinsɛ́nnɔ
+headword_ascii: sinsenno
+pos: adjectif
+senses:
+- id: 1
+  definition_fr: fécond, qui porte du fruit
+  definition_en: fruitful
+  domain: plantes
+  examples:
+  - goun: … sén okún, podọ atin sinsẹ́nnọ he nọ sẹ́n sinsẹ́n …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.1.11
+  - goun: … Islaeli ton lẹ yín sinsẹ́nnọ, bo to sisawẹ̃n, bo …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.1.7
+  - goun: … sọ hẹn mi yín sinsẹ́nnọ, bo hẹn mì sudeji; …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.26.9
+  translations:
+    fr: fécond, qui porte du fruit
+    en: fruitful
+attested_forms:
+- form: sinsẹ́nnọ
+  source: bible-bwl23
+  count: 28
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.1.11
+  - bible-bwl23:GEN.1.22
+  - bible-bwl23:GEN.1.28
+  - bible-bwl23:GEN.1.29
+  - bible-bwl23:GEN.8.17
+  - bible-bwl23:GEN.9.1
+  - bible-bwl23:GEN.9.7
+  - bible-bwl23:GEN.17.6
+  - bible-bwl23:GEN.17.20
+  - bible-bwl23:GEN.26.22
+  confidence: 0.56
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: sinsẹ́nnọ
+    verses: 27
+    candidates_fr:
+    - féconds (0.43, 8)
+    - fécond (0.29, 5)
+    - multipliez (0.23, 4)
+    candidates_en:
+    - fruitful (0.68, 20)
+    - multiply (0.29, 10)
+    - replenish (0.14, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

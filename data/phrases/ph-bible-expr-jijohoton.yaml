@@ -1,0 +1,44 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: ph-bible-expr-jijohoton
+type: expression
+goun: jijọho tọn
+goun_normalized: jijɔho tɔn
+segmentation:
+- form: jijọho
+  gloss_fr: paix
+- form: tọn
+  gloss_fr: '?'
+fr: (sacrifice) de paix, d'actions de grâces
+en: (offering) of peace
+examples:
+- goun: 'Yé ma sọ yón aliho jijọho tọn:'
+  fr: Ils ne connaissent pas le chemin de la paix;
+  en: 'And the way of peace have they not known:'
+  ref: bible-bwl23:ROM.3.17
+- goun: … Jiwheyẹwhe na na ogbègblọn jijọho tọn Falo.
+  ref: bible-bwl23:GEN.41.16
+- goun: … mimẹ̀ towe, po avọ́nunina jijọho tọn towe lẹ po, lẹngbọ …
+  ref: bible-bwl23:EXO.20.24
+source:
+  corpus: bible-bwl23
+  ref: ROM.3.17
+domain: religion
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.62
+  open_questions:
+  - 'Alignement biblique : « grâces » 0.53 pour l''expression, contre 0.30 au mieux pour un mot seul (113 versets).'
+  - Sens et découpage à confirmer par des locuteurs.
+status: proposed
+tags:
+- bible-lot-03
+- expression
+metadata:
+  contributor: Jules TODJINOU
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'

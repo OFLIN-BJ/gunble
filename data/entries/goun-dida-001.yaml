@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-dida-001
+headword: dida
+headword_ascii: dida
+pos: adjectif
+senses:
+- id: 1
+  definition_fr: aigu, tranchant
+  definition_en: sharp
+  domain: grammaire
+  examples:
+  - goun: … awe po, po lẹngbọ dida atọ́n po, po ojlẹ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1SA.25.18
+  - goun: Dida wẹ ogá towe; Gbẹtọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:PSA.45.5
+  - goun: … ahuzù, ohi, po ogá dida po.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:PRO.25.18
+  translations:
+    fr: aigu, tranchant
+    en: sharp
+attested_forms:
+- form: dida
+  source: bible-bwl23
+  count: 25
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:1SA.25.18
+  - bible-bwl23:PSA.45.5
+  - bible-bwl23:PSA.52.2
+  - bible-bwl23:PSA.57.4
+  - bible-bwl23:PSA.64.3
+  - bible-bwl23:PSA.103.14
+  - bible-bwl23:PSA.120.4
+  - bible-bwl23:PSA.139.16
+  - bible-bwl23:PRO.25.18
+  - bible-bwl23:ISA.22.17
+  confidence: 0.53
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: dida
+    verses: 24
+    candidates_fr:
+    - aiguë (0.38, 5)
+    - tranchante (0.26, 3)
+    - faucille (0.20, 3)
+    candidates_en:
+    - sharp (0.61, 14)
+    - sickle (0.17, 3)
+    - creation (0.13, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-lefaimi-001
+headword: Lefaimi
+headword_ascii: lefaimi
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Rephaïm (nom propre biblique)
+  definition_en: Rephaim
+  domain: noms_propres
+  examples:
+  - goun: … ga wẹ vè hiana Lefaimi, di Anakimi lẹ lọ; …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:DEU.2.11
+  - goun: … tọn tọn, sọn pipotọ Lefaimi tọn mẹ, mẹhe nọnọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOS.12.4
+  - goun: … tó yéde do agbadò Lefaimi tọn mẹ.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2SA.5.18
+  translations:
+    fr: Rephaïm
+    en: Rephaim
+attested_forms:
+- form: lefaimi
+  source: bible-bwl23
+  count: 14
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:DEU.2.11
+  - bible-bwl23:DEU.2.20
+  - bible-bwl23:DEU.3.11
+  - bible-bwl23:DEU.3.13
+  - bible-bwl23:JOS.12.4
+  - bible-bwl23:JOS.13.12
+  - bible-bwl23:JOS.17.15
+  - bible-bwl23:2SA.5.18
+  - bible-bwl23:2SA.5.22
+  - bible-bwl23:2SA.23.13
+  confidence: 0.82
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: lefaimi
+    verses: 13
+    candidates_fr:
+    - rephaïm (0.87, 13)
+    - og (0.23, 4)
+    - appelaient (0.21, 2)
+    candidates_en:
+    - rephaim (0.63, 6)
+    - giants (0.58, 7)
+    - og (0.23, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

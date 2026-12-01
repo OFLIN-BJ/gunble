@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-honameto-001
+headword: hónamɛtɔ
+headword_ascii: honameto
+pos: nom
+senses:
+- id: 1
+  definition_fr: conseiller
+  definition_en: counsellor
+  domain: communication
+  examples:
+  - goun: … na Ahitofẹli Gilọninu lọ, hónamẹtọ Davidi tọn, sọn tòdaho …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2SA.15.12
+  - goun: … na Zekalia visunnu etọn, hónamẹtọ hóyọnẹntọ de, é dèvò …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.26.14
+  - goun: … na onọ etọn wẹ hónamẹtọ etọn nado nọ yí …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2CH.22.3
+  translations:
+    fr: conseiller
+    en: counsellor
+attested_forms:
+- form: hónamẹtọ
+  source: bible-bwl23
+  count: 24
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:2SA.15.12
+  - bible-bwl23:1CH.26.14
+  - bible-bwl23:1CH.27.32
+  - bible-bwl23:1CH.27.33
+  - bible-bwl23:2CH.22.3
+  - bible-bwl23:2CH.22.4
+  - bible-bwl23:EZR.4.5
+  - bible-bwl23:EZR.7.14
+  - bible-bwl23:EZR.7.15
+  - bible-bwl23:EZR.7.28
+  confidence: 0.62
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: hónamẹtọ
+    verses: 24
+    candidates_fr:
+    - conseillers (0.54, 11)
+    - intendants (0.27, 4)
+    - conseiller (0.26, 4)
+    candidates_en:
+    - counsellors (0.62, 14)
+    - counsellor (0.53, 10)
+    - governors (0.18, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

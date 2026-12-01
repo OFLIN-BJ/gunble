@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-eleazali-001
+headword: Eleazali
+headword_ascii: eleazali
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Éléazar (nom propre biblique)
+  definition_en: Eleazar
+  domain: noms_propres
+  examples:
+  - goun: Eleazali sọ ji Finehasi, Finehasi ji Abisua;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.6.4
+    fr: Éléazar engendra Phinées; Phinées engendra Abischua;
+    en: ¶ Eleazar begat Phinehas, Phinehas begat Abishua,
+    translation_status: proposed
+  - goun: … hlan Aalọn, podọ hlan Eleazali podọ hlan Itamali, visunnu …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.10.6
+  - goun: … lọ, po Abihu po, Eleazali, po Itamali po.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.3.2
+  translations:
+    fr: Éléazar
+    en: Eleazar
+attested_forms:
+- form: eleazali
+  source: bible-bwl23
+  count: 67
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:LEV.10.6
+  - bible-bwl23:LEV.10.12
+  - bible-bwl23:LEV.10.16
+  - bible-bwl23:NUM.3.2
+  - bible-bwl23:NUM.3.4
+  - bible-bwl23:NUM.3.32
+  - bible-bwl23:NUM.4.16
+  - bible-bwl23:NUM.16.37
+  - bible-bwl23:NUM.16.39
+  - bible-bwl23:NUM.19.3
+  confidence: 0.87
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: eleazali
+    verses: 65
+    candidates_fr:
+    - éléazar (0.95, 65)
+    - phinées (0.29, 13)
+    - ithamar (0.28, 12)
+    candidates_en:
+    - eleazar (0.96, 65)
+    - phinehas (0.29, 13)
+    - ithamar (0.28, 12)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

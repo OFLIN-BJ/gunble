@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-aisinten-001
+headword: aisintɛn
+headword_ascii: aisinten
+pos: nom
+senses:
+- id: 1
+  definition_fr: siège ; propitiatoire
+  definition_en: seat; mercy seat
+  domain: habitat
+  examples:
+  - goun: Sọn aisintẹn etọn é bọnukun Do okémẹnu lẹpo go.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:PSA.33.14
+    fr: Du lieu de sa demeure il observe Tous les habitants de la terre,
+    en: From the place of his habitation he looketh upon all the inhabitants of the earth.
+    translation_status: proposed
+  - goun: '… awetọ lọ dali: sọn aisintẹn-lẹblanu tọn lọ mẹ wẹ …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.25.19
+  - goun: … lẹpo mẹ blo, to aisintẹn lẹblanu tọn lọ nukọn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:LEV.16.2
+  translations:
+    fr: siège
+    en: seat
+attested_forms:
+- form: aisintẹn
+  source: bible-bwl23
+  count: 53
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:EXO.25.19
+  - bible-bwl23:EXO.25.20
+  - bible-bwl23:EXO.25.22
+  - bible-bwl23:EXO.26.34
+  - bible-bwl23:EXO.30.6
+  - bible-bwl23:EXO.31.7
+  - bible-bwl23:EXO.35.12
+  - bible-bwl23:EXO.37.7
+  - bible-bwl23:EXO.37.8
+  - bible-bwl23:EXO.37.9
+  confidence: 0.61
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: aisintẹn
+    verses: 50
+    candidates_fr:
+    - propitiatoire (0.52, 18)
+    - chérubins (0.15, 8)
+    - sièges (0.15, 4)
+    candidates_en:
+    - seat (0.39, 20)
+    - habitation (0.21, 11)
+    - seats (0.17, 5)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

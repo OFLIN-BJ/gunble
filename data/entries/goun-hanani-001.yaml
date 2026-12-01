@@ -1,0 +1,79 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-hanani-001
+headword: Hanani
+headword_ascii: hanani
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Hanan (nom propre biblique)
+  definition_en: Hanan
+  domain: noms_propres
+  examples:
+  - goun: Pẹlalia, Hanani, Anaia;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NEH.10.22
+    fr: Pelathia, Hanan, Anaja,
+    en: Pelatiah, Hanan, Anaiah,
+    translation_status: proposed
+  - goun: po Abdọni po, po Zikli po, po Hanani po;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.8.23
+    fr: Abdon, Zicri, Hanan,
+    en: And Abdon, and Zichri, and Hanan,
+    translation_status: proposed
+  - goun: Saulu kú, Baal-hanani, visunnu Akboli tọn, sọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.36.38
+  translations:
+    fr: Hanan
+    en: Hanan
+attested_forms:
+- form: hanani
+  source: bible-bwl23
+  count: 29
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.36.38
+  - bible-bwl23:GEN.36.39
+  - bible-bwl23:1KI.4.9
+  - bible-bwl23:1KI.16.1
+  - bible-bwl23:1KI.16.7
+  - bible-bwl23:1CH.1.49
+  - bible-bwl23:1CH.1.50
+  - bible-bwl23:1CH.4.20
+  - bible-bwl23:1CH.8.23
+  - bible-bwl23:1CH.8.38
+  confidence: 0.74
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: hanani
+    verses: 29
+    candidates_fr:
+    - hanan (0.74, 17)
+    - hanani (0.56, 11)
+    - acbor (0.17, 3)
+    candidates_en:
+    - hanan (0.74, 17)
+    - hanani (0.56, 11)
+    - achbor (0.17, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

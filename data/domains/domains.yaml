@@ -169,3 +169,10 @@ domaines:
     label_fr: "Grammaire et éléments fonctionnels"
     label_en: "Grammar"
     parent: "communication"
+
+  # --- NOMS PROPRES ---
+  - id: "noms_propres"
+    label_fr: "Noms propres (personnes, peuples, lieux)"
+    label_en: "Proper names"
+    description: "Noms propres, notamment bibliques, et leur transcription en goun"
+    parent: null

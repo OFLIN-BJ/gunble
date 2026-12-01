@@ -1,0 +1,78 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-devisunnu-001
+headword: devisunnu
+headword_ascii: devisunnu
+pos: nom
+senses:
+- id: 1
+  definition_fr: serviteur
+  definition_en: manservant
+  domain: famille
+  examples:
+  - goun: Po devisunnu-Aaloni po
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_99#5.4
+  - goun: … po kẹtẹkẹtẹ asú po, devisunnu po devìyọnnu po, kẹtẹkẹtẹ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.12.16
+  - goun: … towe, kavi viyọnnu towe, devisunnu towe, kavi deviyọnnu towe, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.20.10
+  translations:
+    fr: serviteur
+    en: manservant
+attested_forms:
+- form: devisunnu
+  source: ecc-cantiques
+  count: 1
+- form: devisunnu
+  source: bible-bwl23
+  count: 35
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_99#5.4
+  - bible-bwl23:GEN.12.16
+  - bible-bwl23:GEN.19.19
+  - bible-bwl23:GEN.20.14
+  - bible-bwl23:GEN.22.3
+  - bible-bwl23:GEN.22.5
+  - bible-bwl23:GEN.22.19
+  - bible-bwl23:GEN.24.35
+  - bible-bwl23:GEN.30.43
+  - bible-bwl23:GEN.32.5
+  confidence: 0.47
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: devisunnu
+    verses: 34
+    candidates_fr:
+    - servantes (0.28, 10)
+    - servante (0.21, 12)
+    - lévite (0.13, 4)
+    candidates_en:
+    - manservant (0.53, 12)
+    - maidservant (0.53, 13)
+    - menservants (0.38, 8)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- cantique
+- bible

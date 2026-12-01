@@ -1,0 +1,81 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-avun-002
+headword: avún
+headword_ascii: avun
+pos: nom
+senses:
+- id: 1
+  definition_fr: chien
+  definition_en: dog
+  domain: animaux
+  examples:
+  - goun: Mẹde ma gan pé-avùn hẹ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_175#1.9
+  - goun: Nado ho avùn h'asuka nẹ
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_392#1.2
+  - goun: Avùn lo din ko sẹpo
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_327#2.6
+  translations:
+    fr: chien
+    en: dog
+attested_forms:
+- form: avùn
+  source: ecc-cantiques
+  count: 5
+- form: avun
+  source: ecc-cantiques
+  count: 3
+- form: avún
+  source: bible-bwl23
+  count: 43
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_175#1.9
+  - ecc-cantiques:goun_392#1.2
+  - ecc-cantiques:goun_327#2.6
+  - ecc-cantiques:goun_175#1.11
+  - ecc-cantiques:goun_352#1.1
+  - ecc-cantiques:goun_392#1.6
+  - ecc-cantiques:goun_392#4.2
+  - ecc-cantiques:goun_425#3.4
+  - bible-bwl23:EXO.11.7
+  - bible-bwl23:EXO.22.31
+  confidence: 0.68
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: avún
+    verses: 42
+    candidates_fr:
+    - chiens (0.63, 18)
+    - chien (0.54, 13)
+    - jézabel (0.11, 3)
+    candidates_en:
+    - dogs (0.62, 20)
+    - dog (0.58, 17)
+    - strife (0.10, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- cantique
+- bible

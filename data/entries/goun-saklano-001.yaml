@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-saklano-001
+headword: saklanɔ
+headword_ascii: saklano
+pos: adjectif
+senses:
+- id: 1
+  definition_fr: orgueilleux
+  definition_en: proud
+  domain: culture
+  examples:
+  - goun: … towe lẹ tin to saklanọ lẹ go, na hiẹ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2SA.22.28
+  - goun: … Podọ ofi wẹ agbowhẹ̀n saklanọ towe lẹ na yín …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOB.38.11
+  - goun: A dike afọ saklanọ tọn wá dẽ blo, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:PSA.36.11
+  translations:
+    fr: orgueilleux
+    en: proud
+attested_forms:
+- form: saklanọ
+  source: bible-bwl23
+  count: 31
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:2SA.22.28
+  - bible-bwl23:JOB.38.11
+  - bible-bwl23:JOB.40.11
+  - bible-bwl23:JOB.40.12
+  - bible-bwl23:PSA.36.11
+  - bible-bwl23:PSA.40.4
+  - bible-bwl23:PSA.94.2
+  - bible-bwl23:PSA.119.21
+  - bible-bwl23:PSA.119.51
+  - bible-bwl23:PSA.119.69
+  confidence: 0.67
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: saklanọ
+    verses: 31
+    candidates_fr:
+    - orgueilleux (0.61, 15)
+    - hautain (0.19, 3)
+    - hautains (0.15, 3)
+    candidates_en:
+    - proud (0.74, 29)
+    - boasters (0.12, 2)
+    - lowly (0.11, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-balaki-001
+headword: Balaki
+headword_ascii: balaki
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Balak (nom propre biblique)
+  definition_en: Balak
+  domain: noms_propres
+  examples:
+  - goun: Balaki visunnu Zipọli tọn lọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.22.2
+  - goun: Whenẹnu wẹ Balaki visunnu Zipọli tọn, ahọlu …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOS.24.9
+  - goun: … omẹ hlan bo ylọ Balaki visunnu Abinoami tọn sọn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JDG.4.6
+  translations:
+    fr: Balak
+    en: Balak
+attested_forms:
+- form: balaki
+  source: bible-bwl23
+  count: 58
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:NUM.22.2
+  - bible-bwl23:NUM.22.4
+  - bible-bwl23:NUM.22.7
+  - bible-bwl23:NUM.22.10
+  - bible-bwl23:NUM.22.13
+  - bible-bwl23:NUM.22.14
+  - bible-bwl23:NUM.22.15
+  - bible-bwl23:NUM.22.16
+  - bible-bwl23:NUM.22.18
+  - bible-bwl23:NUM.22.35
+  confidence: 0.8
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: balaki
+    verses: 55
+    candidates_fr:
+    - balak (0.84, 41)
+    - balaam (0.57, 34)
+    - barak (0.38, 13)
+    candidates_en:
+    - balak (0.84, 40)
+    - balaam (0.55, 31)
+    - barak (0.38, 13)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

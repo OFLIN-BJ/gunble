@@ -1,0 +1,67 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-akani-001
+headword: Akani
+headword_ascii: akani
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Acan (nom propre biblique)
+  definition_en: Achan
+  domain: noms_propres
+  examples:
+  - goun: '… ehelẹ; Bilhaní, Zaavani po: Akani po'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.36.27
+  - goun: '… dodèpa lọ mẹ: na Akani, visunnu Kalmi tọn, vìsunnu …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOS.7.1
+  translations:
+    fr: Acan
+    en: Achan
+attested_forms:
+- form: akani
+  source: bible-bwl23
+  count: 7
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.36.27
+  - bible-bwl23:JOS.7.1
+  - bible-bwl23:JOS.7.18
+  - bible-bwl23:JOS.7.19
+  - bible-bwl23:JOS.7.20
+  - bible-bwl23:JOS.7.24
+  - bible-bwl23:JOS.22.20
+  confidence: 0.78
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: akani
+    verses: 7
+    candidates_fr:
+    - acan (0.80, 6)
+    - dévouées (0.36, 2)
+    - zabdi (0.31, 2)
+    candidates_en:
+    - achan (0.92, 6)
+    - zabdi (0.31, 2)
+    - zerah (0.30, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

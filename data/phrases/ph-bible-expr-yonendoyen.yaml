@@ -1,0 +1,44 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: ph-bible-expr-yonendoyen
+type: expression
+goun: yọnẹn dọ yẹn
+goun_normalized: yɔnɛn dɔ yɛn
+segmentation:
+- form: yọnẹn
+  gloss_fr: sais
+- form: dọ
+  gloss_fr: '?'
+- form: yẹn
+  gloss_fr: '?'
+fr: savoir que je (suis l'Éternel) — formule prophétique
+en: know that I (am the LORD)
+examples:
+- goun: Yé nasọ yọnẹn dọ yẹn wẹ OKLUNỌ Jiwheyẹwhe yetọn, …
+  ref: bible-bwl23:EXO.29.46
+- goun: … whẹndo mìtọn lẹ nido yọnẹn dọ yẹn hẹn ovi Islaeli tọn …
+  ref: bible-bwl23:LEV.23.43
+- goun: '… gba: na mì nido yọnẹn dọ yẹn wẹ OKLUNỌ lọ Jiwheyẹwhe …'
+  ref: bible-bwl23:DEU.29.6
+source:
+  corpus: bible-bwl23
+  ref: EXO.29.46
+domain: religion
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.6
+  open_questions:
+  - 'Alignement biblique : « sauront » 0.50 pour l''expression, contre 0.15 au mieux pour un mot seul (83 versets).'
+  - Sens et découpage à confirmer par des locuteurs.
+status: proposed
+tags:
+- bible-lot-03
+- expression
+metadata:
+  contributor: Jules TODJINOU
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'

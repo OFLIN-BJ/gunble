@@ -1,0 +1,84 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-kun-001
+headword: kún
+headword_ascii: kun
+pos: verbe
+senses:
+- id: 1
+  definition_fr: sonner (de la trompette)
+  definition_en: to blow (a trumpet)
+  domain: musique
+  examples:
+  - goun: Nado bè n'kun y'aga
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_35#1.2
+  - goun: Fi dasin ma n'kun te,
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_304#5.4
+  - goun: Whenu angel' lẹ na kun opẹn
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_309#3.3
+  translations:
+    fr: sonner
+    en: to blow
+attested_forms:
+- form: kun
+  source: ecc-cantiques
+  count: 17
+- form: kûn
+  source: ecc-cantiques
+  count: 6
+- form: kün
+  source: ecc-cantiques
+  count: 1
+- form: kún
+  source: bible-bwl23
+  count: 61
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_35#1.2
+  - ecc-cantiques:goun_304#5.4
+  - ecc-cantiques:goun_309#3.3
+  - ecc-cantiques:goun_21#2.2
+  - ecc-cantiques:goun_254#1.3
+  - ecc-cantiques:goun_296#3.7
+  - ecc-cantiques:goun_299#2.2
+  - ecc-cantiques:goun_314#3.2
+  - ecc-cantiques:goun_318#3.4
+  - ecc-cantiques:goun_323#1.2
+  confidence: 0.62
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: kún
+    verses: 55
+    candidates_fr:
+    - trompette (0.54, 34)
+    - sonna (0.40, 13)
+    - trompettes (0.31, 14)
+    candidates_en:
+    - blew (0.44, 17)
+    - trumpet (0.42, 24)
+    - blow (0.41, 19)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- cantique
+- bible

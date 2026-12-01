@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-amazia-001
+headword: Amazia
+headword_ascii: amazia
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Amatsia (nom propre biblique)
+  definition_en: Amaziah
+  domain: noms_propres
+  examples:
+  - goun: Amazia visunnu etọn, Azalia visunnu etọn, Jotani visunnu etọn;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.3.12
+    fr: Amatsia, son fils; Azaria, son fils; Jotham, son fils;
+    en: Amaziah his son, Azariah his son, Jotham his son,
+    translation_status: proposed
+  - goun: … tòdaho Davidi tọn mẹ. Amazia visunnu etọn sọ dùahọlu …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2KI.12.21
+  - goun: … lẹ tọn tọn mẹ. Amazia visunnu etọn sọ dùahọlu …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2CH.24.27
+  translations:
+    fr: Amatsia
+    en: Amaziah
+attested_forms:
+- form: amazia
+  source: bible-bwl23
+  count: 39
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:2KI.12.21
+  - bible-bwl23:2KI.13.12
+  - bible-bwl23:2KI.14.1
+  - bible-bwl23:2KI.14.8
+  - bible-bwl23:2KI.14.9
+  - bible-bwl23:2KI.14.11
+  - bible-bwl23:2KI.14.13
+  - bible-bwl23:2KI.14.15
+  - bible-bwl23:2KI.14.17
+  - bible-bwl23:2KI.14.18
+  confidence: 0.87
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: amazia
+    verses: 38
+    candidates_fr:
+    - amatsia (0.95, 37)
+    - joas (0.30, 14)
+    - joachaz (0.21, 6)
+    candidates_en:
+    - amaziah (0.96, 37)
+    - joash (0.22, 9)
+    - jehoash (0.22, 6)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-kola-001
+headword: Kola
+headword_ascii: kola
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Koré (nom propre biblique)
+  definition_en: Korah
+  domain: noms_propres
+  examples:
+  - goun: Ṣigba visunnu Kola tọn lẹ lọ ma kú gba.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.26.11
+    fr: Les fils de Koré ne moururent pas.
+    en: Notwithstanding the children of Korah died not.
+    translation_status: proposed
+  - goun: '… po Jalami po, po Kola po: ehelẹ wẹ visunnu …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.36.5
+  - goun: … po Jalami po, po Kola po.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.1.35
+  translations:
+    fr: Koré
+    en: Korah
+attested_forms:
+- form: kola
+  source: bible-bwl23
+  count: 25
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.36.5
+  - bible-bwl23:GEN.36.14
+  - bible-bwl23:GEN.36.16
+  - bible-bwl23:GEN.36.18
+  - bible-bwl23:NUM.16.1
+  - bible-bwl23:NUM.16.5
+  - bible-bwl23:NUM.16.6
+  - bible-bwl23:NUM.16.8
+  - bible-bwl23:NUM.16.16
+  - bible-bwl23:NUM.16.19
+  confidence: 0.83
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: kola
+    verses: 25
+    candidates_fr:
+    - koré (0.89, 24)
+    - jaelam (0.28, 4)
+    - dathan (0.24, 4)
+    candidates_en:
+    - korah (0.77, 24)
+    - jaalam (0.28, 4)
+    - dathan (0.24, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

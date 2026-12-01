@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-midiani-001
+headword: Midiani
+headword_ascii: midiani
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Madian (nom propre biblique)
+  definition_en: Midian
+  domain: noms_propres
+  examples:
+  - goun: … po Mẹdani po, po Midiani po, po Iṣbaki po, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.25.2
+  - goun: '… nukunmẹ, bo nò aigba Midiani tọn ji: é sọ …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.2.15
+  - goun: … sọ dọ hlan mẹho Midiani tọn lẹ domọ, Dinvie …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.22.4
+  translations:
+    fr: Madian
+    en: Midian
+attested_forms:
+- form: midiani
+  source: bible-bwl23
+  count: 49
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.25.2
+  - bible-bwl23:GEN.25.4
+  - bible-bwl23:GEN.36.35
+  - bible-bwl23:EXO.2.15
+  - bible-bwl23:EXO.2.16
+  - bible-bwl23:EXO.3.1
+  - bible-bwl23:EXO.4.19
+  - bible-bwl23:EXO.18.1
+  - bible-bwl23:NUM.22.4
+  - bible-bwl23:NUM.22.7
+  confidence: 0.83
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: midiani
+    verses: 45
+    candidates_fr:
+    - madian (0.89, 43)
+    - gédéon (0.28, 13)
+    - oreb (0.13, 3)
+    candidates_en:
+    - midian (0.87, 36)
+    - midianites (0.35, 12)
+    - gideon (0.22, 9)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

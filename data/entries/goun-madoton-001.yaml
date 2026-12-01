@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-madoton-001
+headword: madotón
+headword_ascii: madoton
+pos: adjectif
+senses:
+- id: 1
+  definition_fr: sans levain
+  definition_en: unleavened
+  domain: alimentation
+  examples:
+  - goun: … do mẹ́, po akla madotón po; omá vivẹ yé …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.12.8
+  - goun: … do hò, po aklawadawada madotón tọn lẹ po he …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.6.15
+  - goun: … tọn po akla hihi madotón efa jinùlìli tọn tọn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JDG.6.19
+  translations:
+    fr: sans levain
+    en: unleavened
+attested_forms:
+- form: madotón
+  source: bible-bwl23
+  count: 28
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:EXO.12.8
+  - bible-bwl23:EXO.12.15
+  - bible-bwl23:EXO.12.18
+  - bible-bwl23:EXO.12.39
+  - bible-bwl23:EXO.13.7
+  - bible-bwl23:EXO.23.15
+  - bible-bwl23:EXO.23.18
+  - bible-bwl23:EXO.29.2
+  - bible-bwl23:EXO.29.23
+  - bible-bwl23:EXO.34.18
+  confidence: 0.61
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: madotón
+    verses: 25
+    candidates_fr:
+    - levain (0.52, 23)
+    - pains (0.32, 21)
+    - levé (0.15, 4)
+    candidates_en:
+    - unleavened (0.61, 23)
+    - cakes (0.26, 6)
+    - leavened (0.21, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

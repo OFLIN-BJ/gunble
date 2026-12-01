@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-wunvino-001
+headword: wunvinɔ
+headword_ascii: wunvino
+pos: adjectif
+senses:
+- id: 1
+  definition_fr: simple, ignorant
+  definition_en: simple
+  domain: culture
+  examples:
+  - goun: Bo sọ mọ to wunvinọ lẹ mẹ, Yẹn dayi …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:PRO.7.7
+  - goun: … eyín yé tlẹ yín wunvinọ, yé ma to na …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:ISA.35.8
+  - goun: … bo sọ yín gbẹtọ wunvinọ, awuji yé; yé sọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:ACT.4.13
+  translations:
+    fr: simple, ignorant
+    en: simple
+attested_forms:
+- form: wunvinọ
+  source: bible-bwl23
+  count: 21
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:PRO.7.7
+  - bible-bwl23:PRO.8.5
+  - bible-bwl23:PRO.9.4
+  - bible-bwl23:PRO.9.13
+  - bible-bwl23:PRO.9.16
+  - bible-bwl23:PRO.14.15
+  - bible-bwl23:PRO.14.18
+  - bible-bwl23:PRO.19.25
+  - bible-bwl23:PRO.21.11
+  - bible-bwl23:PRO.22.3
+  confidence: 0.44
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: wunvinọ
+    verses: 21
+    candidates_fr:
+    - ignorants (0.23, 3)
+    - simples (0.21, 3)
+    - stupide (0.19, 3)
+    candidates_en:
+    - simple (0.54, 11)
+    - wanteth (0.21, 3)
+    - prudent (0.18, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

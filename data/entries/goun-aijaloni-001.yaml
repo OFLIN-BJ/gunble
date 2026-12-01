@@ -1,0 +1,75 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-aijaloni-001
+headword: Aijalɔni
+headword_ascii: aijaloni
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Ajalon (nom propre biblique)
+  definition_en: Aijalon
+  domain: noms_propres
+  examples:
+  - goun: po Saalabbini po, po Aijalọni po, po Itlahi po;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOS.19.42
+    fr: Schaalabbin, Ajalon, Jithla,
+    en: And Shaalabbin, and Ajalon, and Jethlah,
+    translation_status: proposed
+  - goun: … osé Helẹsi mẹ, to Aijalọni mẹ, podọ to Ẹaalbimì …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JDG.1.35
+  - goun: '… gbenẹgbe sọn Mikmaṣi jẹ Aijalọni: gbẹtọ lẹ sọ yín …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1SA.14.31
+  translations:
+    fr: Ajalon
+    en: Aijalon
+attested_forms:
+- form: aijalọni
+  source: bible-bwl23
+  count: 9
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:JOS.10.12
+  - bible-bwl23:JOS.19.42
+  - bible-bwl23:JOS.21.24
+  - bible-bwl23:JDG.1.35
+  - bible-bwl23:JDG.12.12
+  - bible-bwl23:1SA.14.31
+  - bible-bwl23:1CH.6.69
+  - bible-bwl23:1CH.8.13
+  - bible-bwl23:2CH.28.18
+  confidence: 0.87
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: aijalọni
+    verses: 9
+    candidates_fr:
+    - ajalon (0.95, 9)
+    - rimmon (0.14, 2)
+    - gath (0.11, 3)
+    candidates_en:
+    - aijalon (0.75, 6)
+    - ajalon (0.50, 3)
+    - rimmon (0.15, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

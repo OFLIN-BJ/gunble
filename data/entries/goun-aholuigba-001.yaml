@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-aholuigba-001
+headword: ahɔluigba
+headword_ascii: aholuigba
+pos: nom
+senses:
+- id: 1
+  definition_fr: domination, pouvoir royal
+  definition_en: dominion
+  domain: culture
+  examples:
+  - goun: 'Mọwẹ ahọluigba Jehọsafati tọn tin abọẹ: …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2CH.20.30
+  - goun: … lẹ? Hiẹ sọgan hẹn ahọluigba etọn lòdo to aigba …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOB.38.33
+  - goun: … po he tin to ahọluigba etọn glọ, po akọta …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JER.34.1
+  translations:
+    fr: domination, pouvoir royal
+    en: dominion
+attested_forms:
+- form: ahọluigba
+  source: bible-bwl23
+  count: 23
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:2CH.20.30
+  - bible-bwl23:JOB.38.33
+  - bible-bwl23:JER.34.1
+  - bible-bwl23:DAN.1.20
+  - bible-bwl23:DAN.4.3
+  - bible-bwl23:DAN.4.22
+  - bible-bwl23:DAN.4.34
+  - bible-bwl23:DAN.6.3
+  - bible-bwl23:DAN.6.26
+  - bible-bwl23:DAN.7.6
+  confidence: 0.59
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: ahọluigba
+    verses: 18
+    candidates_fr:
+    - domination (0.48, 10)
+    - dominera (0.21, 3)
+    - subsiste (0.12, 3)
+    candidates_en:
+    - dominion (0.41, 15)
+    - realm (0.24, 3)
+    - greatness (0.08, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

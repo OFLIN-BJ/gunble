@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-hadadi-001
+headword: Hadadi
+headword_ascii: hadadi
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Hadad (nom propre biblique)
+  definition_en: Hadad
+  domain: noms_propres
+  examples:
+  - goun: Misina, po Duma po, Masa; Hadadi, po Tema po,
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.1.30
+    fr: Mischma, Duma, Massa, Hadad, Téma,
+    en: Mishma, and Dumah, Massa, Hadad, and Tema,
+    translation_status: proposed
+  - goun: po Hadadi po, po Tema po, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.25.15
+  - goun: '… de daga hlan Sọlọmọni, Hadadi Edọminu: ewọ tin sọn …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1KI.11.14
+  translations:
+    fr: Hadad
+    en: Hadad
+attested_forms:
+- form: hadadi
+  source: bible-bwl23
+  count: 37
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.25.15
+  - bible-bwl23:GEN.36.35
+  - bible-bwl23:GEN.36.36
+  - bible-bwl23:1KI.11.14
+  - bible-bwl23:1KI.11.17
+  - bible-bwl23:1KI.11.19
+  - bible-bwl23:1KI.11.21
+  - bible-bwl23:1KI.11.25
+  - bible-bwl23:1KI.20.1
+  - bible-bwl23:1KI.20.2
+  confidence: 0.83
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: hadadi
+    verses: 35
+    candidates_fr:
+    - hadad (0.88, 33)
+    - ben (0.55, 20)
+    - syrie (0.14, 7)
+    candidates_en:
+    - hadad (0.90, 33)
+    - ben (0.64, 21)
+    - hazael (0.14, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

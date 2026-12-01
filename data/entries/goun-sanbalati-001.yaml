@@ -1,0 +1,65 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-sanbalati-001
+headword: Sanbalati
+headword_ascii: sanbalati
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Sanballat (nom propre biblique)
+  definition_en: Sanballat
+  domain: noms_propres
+  examples:
+  - goun: Whenuena Sanbalati Holoninu lọ, po Tobia …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NEH.2.10
+  translations:
+    fr: Sanballat
+    en: Sanballat
+attested_forms:
+- form: sanbalati
+  source: bible-bwl23
+  count: 8
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:NEH.2.10
+  - bible-bwl23:NEH.2.19
+  - bible-bwl23:NEH.4.7
+  - bible-bwl23:NEH.6.1
+  - bible-bwl23:NEH.6.2
+  - bible-bwl23:NEH.6.12
+  - bible-bwl23:NEH.6.14
+  - bible-bwl23:NEH.13.28
+  confidence: 0.79
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: sanbalati
+    verses: 8
+    candidates_fr:
+    - sanballat (0.82, 7)
+    - guéschem (0.60, 3)
+    - tobija (0.57, 6)
+    candidates_en:
+    - sanballat (0.88, 7)
+    - tobiah (0.67, 6)
+    - geshem (0.60, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

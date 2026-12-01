@@ -1,0 +1,72 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-taanaki-001
+headword: Taanaki
+headword_ascii: taanaki
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Thaanac (nom propre biblique)
+  definition_en: Taanach
+  domain: noms_propres
+  examples:
+  - goun: Ahọlu Taanaki tọn, dopo; ahọlu Mẹgido tọn, dopo;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOS.12.21
+    fr: le roi de Taanac, un; le roi de Meguiddo, un;
+    en: The king of Taanach, one; the king of Megiddo, one;
+    translation_status: proposed
+  - goun: … po jẹgbonu gba, kavi Taanaki tọn po otò etọn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JDG.1.27
+  - goun: … visunnu Àhiludi tọn, to Taanaki po Mẹgiddo po mẹ, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1KI.4.12
+  translations:
+    fr: Thaanac
+    en: Taanach
+attested_forms:
+- form: taanaki
+  source: bible-bwl23
+  count: 6
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:JOS.12.21
+  - bible-bwl23:JOS.21.25
+  - bible-bwl23:JDG.1.27
+  - bible-bwl23:JDG.5.19
+  - bible-bwl23:1KI.4.12
+  - bible-bwl23:1CH.7.29
+  confidence: 0.8
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: taanaki
+    verses: 6
+    candidates_fr:
+    - thaanac (0.83, 5)
+    - meguiddo (0.59, 5)
+    - schean (0.55, 3)
+    candidates_en:
+    - taanach (0.83, 5)
+    - megiddo (0.59, 5)
+    - shean (0.55, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

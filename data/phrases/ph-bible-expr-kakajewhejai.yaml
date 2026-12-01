@@ -1,0 +1,42 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: ph-bible-expr-kakajewhejai
+type: expression
+goun: kakajẹ whèjai
+goun_normalized: kakajɛ whèjai
+segmentation:
+- form: kakajẹ
+  gloss_fr: soir
+- form: whèjai
+  gloss_fr: soir
+fr: jusqu'au soir
+en: until the evening
+examples:
+- goun: … lédo Moṣe sọn afọnnu kakajẹ whèjai.
+  ref: bible-bwl23:EXO.18.13
+- goun: '… go na yín mawé kakajẹ whèjai lọ:'
+  ref: bible-bwl23:LEV.11.24
+- goun: … bo na yín mawe kakajẹ whèjai lọ
+  ref: bible-bwl23:NUM.19.7
+source:
+  corpus: bible-bwl23
+  ref: EXO.18.13
+domain: temps
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.63
+  open_questions:
+  - 'Alignement biblique : « lavera » 0.55 pour l''expression, contre 0.29 au mieux pour un mot seul (34 versets).'
+  - Sens et découpage à confirmer par des locuteurs.
+status: proposed
+tags:
+- bible-lot-03
+- expression
+metadata:
+  contributor: Jules TODJINOU
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'

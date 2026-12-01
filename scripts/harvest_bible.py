@@ -81,9 +81,11 @@ def best_content(cands, stop):
 
 
 # --- Noms propres ----------------------------------------------------------------------
-def capital_ratio(verses_path: Path) -> dict:
-    """Pour chaque mot (minuscule) : part des occurrences avec majuscule hors début de phrase."""
+def capital_ratio(verses_path: Path):
+    """Pour chaque mot (minuscule) : part des occurrences avec majuscule hors début de phrase,
+    et l'écriture avec majuscule la plus fréquente (« Joseph », « Jelusalẹm »)."""
     cap, tot = Counter(), Counter()
+    surfaces = defaultdict(Counter)
     with open(verses_path, encoding="utf-8") as f:
         for line in f:
             text = unicodedata.normalize("NFC", json.loads(line)["text"])
@@ -95,14 +97,21 @@ def capital_ratio(verses_path: Path) -> dict:
                     tot[key] += 1
                     if w[:1].isupper():
                         cap[key] += 1
-    return {k: cap[k] / tot[k] for k in tot if tot[k] >= 3}
+                        surfaces[key][w] += 1
+    ratios = {k: cap[k] / tot[k] for k in tot if tot[k] >= 3}
+    display = {k: c.most_common(1)[0][0] for k, c in surfaces.items()}
+    return ratios, display
 
 
 # --- Couverture existante ----------------------------------------------------------------
-def covered_bases() -> set:
+def covered_bases(own_lot: str) -> set:
+    """Formes déjà couvertes par le dictionnaire, SANS les entrées du lot en cours
+    (sinon relancer la récolte d'un lot ferait sauter ses propres mots)."""
     bases = set()
     for p in ENTRIES.glob("*.yaml"):
         d = yaml.safe_load(p.read_text(encoding="utf-8")) or {}
+        if own_lot in (d.get("tags") or []):
+            continue
         bases.add(base_form(str(d.get("headword", "")).lower()))
         for a in d.get("attested_forms") or []:
             bases.add(base_form(str(a.get("form", "")).lower()))
@@ -110,6 +119,82 @@ def covered_bases() -> set:
             if e.get("form"):
                 bases.add(base_form(e["form"]))
     return {b for b in bases if b}
+
+
+def harvest_expressions(bible_dir: Path, lex_rows: list, max_n: int, min_verses: int = 12,
+                        min_score: float = 0.45, min_gain: float = 0.15) -> list:
+    """Suites de 2-3 mots gun dont le sens naît de la combinaison.
+
+    On garde une suite si elle s'aligne sur un mot français porteur de sens avec un score
+    de Dice supérieur d'au moins `min_gain` à celui du meilleur de ses mots pris seul
+    (ex : « dù ahọlu » s'aligne sur « régna » bien mieux que « dù » ou « ahọlu » seuls).
+    """
+    from align_bible import aligned_refs, load_version, tokens_gun, tokens_target
+    gun, fr = load_version(bible_dir / "BWL23"), load_version(bible_dir / "LSG")
+    refs, _bad = aligned_refs(gun, fr)
+    g_tok = {r: tokens_gun(gun[r]["text"]) for r in refs}
+    f_sets = {r: set(tokens_target(fr[r]["text"])) for r in refs}
+    w_vs, f_vs, ng_vs = defaultdict(set), defaultdict(set), defaultdict(set)
+    for r in refs:
+        for t in g_tok[r]:
+            w_vs[t].add(r)
+        for t in f_sets[r]:
+            f_vs[t].add(r)
+        toks = g_tok[r]
+        for n in (2, 3):
+            for i in range(len(toks) - n + 1):
+                ng_vs[tuple(toks[i:i + n])].add(r)
+    function_words = {w for w, _ in sorted(w_vs.items(), key=lambda kv: -len(kv[1]))[:40]}
+    gloss = {}
+    for r in lex_rows:
+        c = best_content(parse_cands(r["candidats_fr"]), STOP_FR)
+        if c:
+            gloss[r["forme"]] = c[0][0]
+
+    found = []
+    for ng, vs in ng_vs.items():
+        if len(vs) < min_verses or all(t in function_words for t in ng):
+            continue
+        co = Counter()
+        for r in vs:
+            co.update(f_sets[r])
+        best = None
+        for t, c in co.items():
+            if t in STOP_FR or len(t) < 3 or len(f_vs[t]) < min_verses:
+                continue
+            d = 2 * c / (len(vs) + len(f_vs[t]))
+            if best is None or d > best[1]:
+                best = (t, d)
+        if best is None or best[1] < min_score:
+            continue
+        t, d = best
+        comp = max(2 * len(w_vs[w] & f_vs[t]) / (len(w_vs[w]) + len(f_vs[t])) for w in ng)
+        if d - comp >= min_gain:
+            found.append((ng, t, d, comp, len(vs)))
+
+    # une seule expression par paire (mots, sens) : on écarte les suites contenues dans une autre retenue
+    found.sort(key=lambda x: (-x[2], -x[4]))
+    kept = []
+    for ng, t, d, comp, n in found:
+        s = " ".join(ng)
+        if any(t == kt and (s in " ".join(kng) or " ".join(kng) in s) for kng, kt, *_ in kept):
+            continue
+        kept.append((ng, t, d, comp, n))
+    kept.sort(key=lambda x: -(x[2] * x[4]))
+    out = []
+    for ng, t, d, comp, n in kept[:max_n]:
+        out.append({
+            "goun": " ".join(ng),
+            "hw": " ".join(normalize_form(w) for w in ng),
+            "fr": t,
+            "seg": [[w, gloss.get(w, "?")] for w in ng],
+            "bible_ngram": list(ng),
+            "d": "a_classer",
+            "c": round(min(0.85, 0.3 + 0.6 * d), 2),
+            "q": [f"Alignement biblique : « {t} » {d:.2f} pour l'expression, contre {comp:.2f} au mieux "
+                  f"pour un mot seul ({n} versets)."],
+        })
+    return out
 
 
 def guess_pos(fr: str, en: str) -> str:
@@ -129,6 +214,9 @@ def main():
     ap.add_argument("--min-score", type=float, default=0.45)
     ap.add_argument("--max", type=int, default=250, help="Nombre maximal d'entrées proposées")
     ap.add_argument("--force", action="store_true", help="Écraser un brouillon existant")
+    ap.add_argument("--names", action="store_true", help="Ajouter les noms propres au lot (catégorie nom_propre)")
+    ap.add_argument("--expressions", action="store_true", help="Récolter aussi les expressions de 2-3 mots")
+    ap.add_argument("--expr-max", type=int, default=80, help="Nombre maximal d'expressions (défaut 80)")
     args = ap.parse_args()
 
     out_yaml = PROPOSALS / f"{args.lot}.yaml"
@@ -138,9 +226,10 @@ def main():
         sys.exit(1)
 
     rows = list(csv.DictReader(open(BIBLE_DERIVED / "lexique-aligne.tsv", encoding="utf-8"), delimiter="\t"))
-    cap_gun = capital_ratio(args.bible_dir / "BWL23" / "verses.jsonl")
-    cap_fr = capital_ratio(args.bible_dir / "LSG" / "verses.jsonl")
-    covered = covered_bases()
+    cap_gun, disp_gun = capital_ratio(args.bible_dir / "BWL23" / "verses.jsonl")
+    cap_fr, disp_fr = capital_ratio(args.bible_dir / "LSG" / "verses.jsonl")
+    _cap_en, disp_en = capital_ratio(args.bible_dir / "KJV" / "verses.jsonl")
+    covered = covered_bases(args.lot)
     for lot_file in PROPOSALS.glob("*.yaml"):
         if lot_file.stem == args.lot:
             continue
@@ -170,7 +259,8 @@ def main():
             continue
         top_fr = fr[0][0] if fr else ""
         if cap_gun.get(form, 0) >= 0.7 or (top_fr and cap_fr.get(top_fr, 0) >= 0.7):
-            proper.append((form, int(r["frequence"]), top_fr, en[0][0] if en else ""))
+            proper.append((form, int(r["frequence"]), top_fr, en[0][0] if en else "",
+                           fr[0][1] if fr else (en[0][1] if en else 0)))
             continue
         if base in covered:
             skipped["deja_couvert"] += 1
@@ -209,22 +299,55 @@ def main():
     items.sort(key=lambda x: -x[0])
     items = items[:args.max]
 
+    # --- Noms propres (option --names) : variantes regroupées par nom français ----------------
+    name_items = []
+    if args.names:
+        rows_by_form = {r["forme"]: r for r in rows}
+        ngroups = defaultdict(list)
+        for form, n, frw, enw, d in proper:
+            key = (frw or enw).lower()
+            if key and base_form(form) not in covered:
+                ngroups[key].append((form, n, frw, enw, d))
+        for mem in ngroups.values():
+            mem.sort(key=lambda m: -m[1])
+            form, _n, frw, enw, d = mem[0]
+            fr_name = disp_fr.get(frw, frw.capitalize()) if frw else ""
+            en_name = disp_en.get(enw, enw.capitalize()) if enw else ""
+            it = {
+                "hw": normalize_form(disp_gun.get(form, form.capitalize())),
+                "pos": "nom_propre",
+                "fr": f"{fr_name or en_name} (nom propre biblique)",
+                "en": en_name or fr_name,
+                "bible": [m[0] for m in mem],
+                "d": "noms_propres",
+                "c": round(min(0.9, 0.3 + 0.6 * d), 2),
+                "q": ["Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer."],
+            }
+            name_items.append((sum(m[1] for m in mem), it, rows_by_form[form], [], []))
+        name_items.sort(key=lambda x: -x[0])
+
+    # --- Expressions (option --expressions) ---------------------------------------------------
+    expr_items = harvest_expressions(args.bible_dir, rows, args.expr_max) if args.expressions else []
+
     # --- Relecture humaine (fichier séparé, jamais écrasé) ------------------------------------
     review_path = PROPOSALS / f"{args.lot}-relecture.yaml"
     n_reviewed = n_dropped = 0
     if review_path.exists():
         raw = (yaml.safe_load(review_path.read_text(encoding="utf-8")) or {}).get("relecture", {})
         review = {unicodedata.normalize("NFC", k): v for k, v in raw.items()}
-        by_hw = {it["hw"]: it for _t, it, *_ in items}
+        by_hw = {it["hw"]: it for _t, it, *_ in items + name_items}
+        by_hw.update({e["hw"]: e for e in expr_items})
         unknown = [k for k in review if k not in by_hw]
         drop = {k for k, v in review.items() if v == "drop"}
         for k, v in review.items():
             if k not in by_hw or v == "drop":
                 continue
             it = by_hw[k]
-            for key in ("pos", "fr", "en", "d", "c"):
+            for key in ("pos", "fr", "en", "d", "c", "senses", "status", "reviewers", "note", "et", "origin"):
                 if key in v:
                     it[key] = v[key]
+            if "goun" in v and "goun" in it:
+                it["goun"] = v["goun"]
             if "pos" in v:
                 it["q"] = [q for q in it["q"] if q != "Catégorie grammaticale à vérifier."]
             it["q"] += v.get("q", [])
@@ -234,9 +357,11 @@ def main():
                     it["bible"] += [b for b in by_hw[other]["bible"] if b not in it["bible"]]
                     drop.add(other)
             n_reviewed += 1
-        before = len(items)
+        before = len(items) + len(name_items) + len(expr_items)
         items = [x for x in items if x[1]["hw"] not in drop]
-        n_dropped = before - len(items)
+        name_items = [x for x in name_items if x[1]["hw"] not in drop]
+        expr_items = [e for e in expr_items if e["hw"] not in drop]
+        n_dropped = before - len(items) - len(name_items) - len(expr_items)
         if unknown:
             print(f"[ATTENTION] Relecture : {len(unknown)} mot(s) introuvable(s) : {' '.join(unknown)}")
         print(f"[INFO] Relecture appliquée : {n_reviewed} entrées corrigées, {n_dropped} écartées/fusionnées")
@@ -273,19 +398,28 @@ entries:
         f.write(header)
         for _t, it, *_ in items:
             f.write(f"  - {flow(it)}\n")
+        if name_items:
+            f.write("\n  # ---------------------------------------------------------------- noms propres\n")
+            for _t, it, *_ in name_items:
+                f.write(f"  - {flow(it)}\n")
+        if expr_items:
+            f.write("\nexpressions:\n")
+            for e in expr_items:
+                f.write(f"  - {flow(e)}\n")
 
     with open(PROPOSALS / f"{args.lot}-candidats.tsv", "w", encoding="utf-8", newline="\n") as f:
         f.write("hw\tpos_devine\tfr\ten\tfrequence\tformes_bible\tcandidats_fr\tcandidats_en\n")
-        for total, it, r0, fr, en in items:
+        for total, it, r0, fr, en in items + name_items:
             f.write(f"{it['hw']}\t{it['pos']}\t{it['fr']}\t{it['en']}\t{total}\t{' | '.join(it['bible'])}\t"
                     f"{r0['candidats_fr']}\t{r0['candidats_en']}\n")
 
     with open(BIBLE_DERIVED / "noms-propres.tsv", "w", encoding="utf-8", newline="\n") as f:
         f.write("forme_gun\tfrequence\tfr\ten\n")
-        for form, n, frw, enw in sorted(proper, key=lambda x: -x[1]):
+        for form, n, frw, enw, _d in sorted(proper, key=lambda x: -x[1]):
             f.write(f"{form}\t{n}\t{frw}\t{enw}\n")
 
-    print(f"[OK] {len(items)} propositions -> {out_yaml.relative_to(ROOT)}")
+    print(f"[OK] {len(items)} mots + {len(name_items)} noms propres + {len(expr_items)} expressions "
+          f"-> {out_yaml.relative_to(ROOT)}")
     print(f"     {len(proper)} noms propres mis de côté -> data/corpus/bible-bwl23/noms-propres.tsv")
     print(f"     écartés : " + ", ".join(f"{k} = {v}" for k, v in skipped.most_common()))
     print(f"     à relire : data/proposals/{args.lot}-candidats.tsv")

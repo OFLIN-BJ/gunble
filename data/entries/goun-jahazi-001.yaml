@@ -1,0 +1,72 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-jahazi-001
+headword: Jahazi
+headword_ascii: jahazi
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Jahats (nom propre biblique)
+  definition_en: Jahaz
+  domain: noms_propres
+  examples:
+  - goun: Po Jahazi po, po Kedemọti po, po Mẹfaati po;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOS.13.18
+    fr: Jahats, Kedémoth, Méphaath,
+    en: And Jahazah, and Kedemoth, and Mephaath,
+    translation_status: proposed
+  - goun: '… mẹ, bo wá jẹ Jahazi: é sọ hoavùn hẹ …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.21.23
+  - goun: … jẹ awhànfùntẹn mẹ to Jahazi.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:DEU.2.32
+  translations:
+    fr: Jahats
+    en: Jahaz
+attested_forms:
+- form: jahazi
+  source: bible-bwl23
+  count: 6
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:NUM.21.23
+  - bible-bwl23:DEU.2.32
+  - bible-bwl23:JOS.13.18
+  - bible-bwl23:JOS.21.36
+  - bible-bwl23:JDG.11.20
+  - bible-bwl23:JER.48.34
+  confidence: 0.76
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: jahazi
+    verses: 6
+    candidates_fr:
+    - jahats (0.77, 5)
+    - combattit (0.36, 2)
+    - rassembla (0.15, 2)
+    candidates_en:
+    - jahaz (0.73, 4)
+    - jahazah (0.44, 2)
+    - sihon (0.15, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

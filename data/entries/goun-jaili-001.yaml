@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-jaili-001
+headword: Jaili
+headword_ascii: jaili
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Jaïr (nom propre biblique)
+  definition_en: Jair
+  domain: noms_propres
+  examples:
+  - goun: Podọ Jaili visunnu Manasse tọn lọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.32.41
+  - goun: Jaili visunnu Manasse tọn lọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:DEU.3.14
+  - goun: … tọn lẹpo, po tòpẹvi Jaili tọn lẹpo po, he …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOS.13.30
+  translations:
+    fr: Jaïr
+    en: Jair
+attested_forms:
+- form: jaili
+  source: bible-bwl23
+  count: 12
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:NUM.32.41
+  - bible-bwl23:DEU.3.14
+  - bible-bwl23:JOS.13.30
+  - bible-bwl23:JDG.5.6
+  - bible-bwl23:JDG.10.3
+  - bible-bwl23:JDG.10.5
+  - bible-bwl23:1KI.4.13
+  - bible-bwl23:1CH.2.22
+  - bible-bwl23:1CH.2.23
+  - bible-bwl23:1CH.20.5
+  confidence: 0.82
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: jaili
+    verses: 11
+    candidates_fr:
+    - jaïr (0.87, 10)
+    - bourgs (0.59, 5)
+    - argob (0.25, 2)
+    candidates_en:
+    - jair (0.91, 10)
+    - havoth (0.29, 2)
+    - argob (0.25, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

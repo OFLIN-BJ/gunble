@@ -1,0 +1,70 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-lea-001
+headword: Lea
+headword_ascii: lea
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Léa (nom propre biblique)
+  definition_en: Leah
+  domain: noms_propres
+  examples:
+  - goun: … mẹho tọn nọ yín Lea, oyín pẹvi tọn sọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.29.16
+  - goun: … di Laheli podọ di Lea, omẹ awe he do …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:RUT.4.11
+  translations:
+    fr: Léa
+    en: Leah
+attested_forms:
+- form: lea
+  source: bible-bwl23
+  count: 34
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.29.16
+  - bible-bwl23:GEN.29.17
+  - bible-bwl23:GEN.29.23
+  - bible-bwl23:GEN.29.24
+  - bible-bwl23:GEN.29.25
+  - bible-bwl23:GEN.29.30
+  - bible-bwl23:GEN.29.31
+  - bible-bwl23:GEN.29.32
+  - bible-bwl23:GEN.30.9
+  - bible-bwl23:GEN.30.10
+  confidence: 0.89
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: lea
+    verses: 32
+    candidates_fr:
+    - léa (0.98, 32)
+    - rachel (0.34, 13)
+    - zilpa (0.31, 6)
+    candidates_en:
+    - leah (1.00, 32)
+    - rachel (0.34, 13)
+    - zilpah (0.31, 6)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

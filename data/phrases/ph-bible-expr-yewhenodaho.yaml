@@ -1,0 +1,42 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: ph-bible-expr-yewhenodaho
+type: expression
+goun: yẹwhenọ daho
+goun_normalized: yɛwhenɔ daho
+segmentation:
+- form: yẹwhenọ
+  gloss_fr: sacrificateur
+- form: daho
+  gloss_fr: grande
+fr: souverain sacrificateur, grand prêtre
+en: high priest
+examples:
+- goun: Podọ ewọ he yin yẹwhenọ daho lọ to mẹmẹsunnu etọn …
+  ref: bible-bwl23:LEV.21.10
+- goun: … nọnọ̀ finẹmẹ kakajẹ okú yẹwhenọ daho lọ tọn whenu, he …
+  ref: bible-bwl23:NUM.35.25
+- goun: … na whẹ̀dida, kakajẹ okú yẹwhenọ daho he na tin to …
+  ref: bible-bwl23:JOS.20.6
+source:
+  corpus: bible-bwl23
+  ref: LEV.21.10
+domain: religion
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.77
+  open_questions:
+  - 'Alignement biblique : « souverain » 0.78 pour l''expression, contre 0.17 au mieux pour un mot seul (67 versets).'
+  - Sens et découpage à confirmer par des locuteurs.
+status: proposed
+tags:
+- bible-lot-03
+- expression
+metadata:
+  contributor: Jules TODJINOU
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'

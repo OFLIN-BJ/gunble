@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-lekabi-001
+headword: Lekabi
+headword_ascii: lekabi
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Récab (nom propre biblique)
+  definition_en: Rechab
+  domain: noms_propres
+  examples:
+  - goun: … Baana, oyín awetọ tọn Lekabi, visunnu Limmọni Beẹlotinu tọn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2SA.4.2
+  - goun: … é dùkosọna Jehonadabì visunnu Lekabi tọn ja nado pó …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2KI.10.15
+  - goun: … wá lẹ, otọ́ owhé Lekabi tọn tọn lẹ.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.2.55
+  translations:
+    fr: Récab
+    en: Rechab
+attested_forms:
+- form: lekabi
+  source: bible-bwl23
+  count: 13
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:2SA.4.2
+  - bible-bwl23:2SA.4.5
+  - bible-bwl23:2SA.4.6
+  - bible-bwl23:2SA.4.9
+  - bible-bwl23:2KI.10.15
+  - bible-bwl23:2KI.10.23
+  - bible-bwl23:1CH.2.55
+  - bible-bwl23:NEH.3.14
+  - bible-bwl23:JER.35.6
+  - bible-bwl23:JER.35.8
+  confidence: 0.9
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: lekabi
+    verses: 13
+    candidates_fr:
+    - récab (1.00, 13)
+    - jonadab (0.54, 7)
+    - baana (0.32, 4)
+    candidates_en:
+    - rechab (1.00, 13)
+    - jonadab (0.42, 5)
+    - beerothite (0.35, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

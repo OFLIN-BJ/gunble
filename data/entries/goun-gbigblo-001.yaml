@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-gbigblo-001
+headword: gbigblo
+headword_ascii: gbigblo
+pos: adjectif
+senses:
+- id: 1
+  definition_fr: large
+  definition_en: broad
+  domain: grammaire
+  examples:
+  - goun: … na yín awagba fọdekanwèko, gbigblo etọn awàgba kandeao, podọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.6.15
+  - goun: … hiẹ na basi otónu alọpahomẹ-gbigblo de tọn de hlan …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EXO.25.25
+  - goun: … Otenmẹ wiwe lọ na gbigblo, atọ̀ntọ sọ yín awàgbà …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1KI.6.6
+  translations:
+    fr: large
+    en: broad
+attested_forms:
+- form: gbigblo
+  source: bible-bwl23
+  count: 55
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.6.15
+  - bible-bwl23:EXO.25.25
+  - bible-bwl23:1KI.6.6
+  - bible-bwl23:1KI.6.20
+  - bible-bwl23:1KI.7.6
+  - bible-bwl23:1KI.7.27
+  - bible-bwl23:1CH.4.40
+  - bible-bwl23:2CH.6.13
+  - bible-bwl23:2CH.29.4
+  - bible-bwl23:2CH.32.6
+  confidence: 0.47
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: gbigblo
+    verses: 50
+    candidates_fr:
+    - large (0.28, 10)
+    - largeur (0.27, 17)
+    - longueur (0.23, 14)
+    candidates_en:
+    - broad (0.59, 24)
+    - cubits (0.19, 17)
+    - breadth (0.17, 11)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-topevi-001
+headword: tòpɛvi
+headword_ascii: topevi
+pos: nom
+senses:
+- id: 1
+  definition_fr: bourg, petite ville
+  definition_en: town
+  domain: habitat
+  examples:
+  - goun: … sọ yì bo yí tòpẹvi etọn lẹ, bo nọ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NUM.32.41
+  - goun: … tọn tọn lẹpo, po tòpẹvi Jaili tọn lẹpo po, …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOS.13.30
+  - goun: … mẹ; e tọn wẹ tòpẹvi Jaili visunmí Manassẹ tọn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1KI.4.13
+  translations:
+    fr: bourg, petite ville
+    en: town
+attested_forms:
+- form: tòpẹvi
+  source: bible-bwl23
+  count: 30
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:NUM.32.41
+  - bible-bwl23:JOS.13.30
+  - bible-bwl23:JOS.15.45
+  - bible-bwl23:JOS.15.47
+  - bible-bwl23:JOS.17.11
+  - bible-bwl23:JOS.17.16
+  - bible-bwl23:1KI.4.13
+  - bible-bwl23:1CH.2.23
+  - bible-bwl23:1CH.5.16
+  - bible-bwl23:1CH.7.28
+  confidence: 0.59
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: tòpẹvi
+    verses: 17
+    candidates_fr:
+    - ressort (0.49, 9)
+    - bourgs (0.38, 4)
+    - schean (0.30, 3)
+    candidates_en:
+    - towns (0.67, 14)
+    - jair (0.29, 4)
+    - shean (0.27, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

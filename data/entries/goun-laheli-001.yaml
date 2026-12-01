@@ -1,0 +1,76 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-laheli-001
+headword: Laheli
+headword_ascii: laheli
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Rachel (nom propre biblique)
+  definition_en: Rachel
+  domain: noms_propres
+  examples:
+  - goun: 'visunnu Laheli tọn lẹ; Josefu po Bẹnjamini po:'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:GEN.35.24
+    fr: 'Fils de Rachel: Joseph et Benjamin.'
+    en: 'The sons of Rachel; Joseph, and Benjamin:'
+    translation_status: proposed
+  - goun: … owhé towe gbè di Laheli podọ di Lea, omẹ …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:RUT.4.11
+  - goun: … po awúbla daho po, Laheli to avi ovi etọn …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:MAT.2.18
+  translations:
+    fr: Rachel
+    en: Rachel
+attested_forms:
+- form: laheli
+  source: bible-bwl23
+  count: 45
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.29.6
+  - bible-bwl23:GEN.29.9
+  - bible-bwl23:GEN.29.10
+  - bible-bwl23:GEN.29.11
+  - bible-bwl23:GEN.29.12
+  - bible-bwl23:GEN.29.16
+  - bible-bwl23:GEN.29.17
+  - bible-bwl23:GEN.29.18
+  - bible-bwl23:GEN.29.20
+  - bible-bwl23:GEN.29.25
+  confidence: 0.88
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: laheli
+    verses: 42
+    candidates_fr:
+    - rachel (0.97, 42)
+    - léa (0.37, 14)
+    - laban (0.21, 10)
+    candidates_en:
+    - rachel (0.98, 42)
+    - leah (0.35, 13)
+    - laban (0.18, 8)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

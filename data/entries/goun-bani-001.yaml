@@ -1,0 +1,82 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-bani-001
+headword: Bani
+headword_ascii: bani
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Bani (nom propre biblique)
+  definition_en: Bani
+  domain: noms_propres
+  examples:
+  - goun: Hodia, Bani, Bẹnnu.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NEH.10.13
+    fr: Hodija, Bani, Beninu.
+    en: Hodijah, Bani, Beninu.
+    translation_status: proposed
+  - goun: Ovi Bani tọn lẹ, nuọntọ̀nkandenukunawe.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EZR.2.10
+    fr: les fils de Bani, six cent quarante-deux;
+    en: The children of Bani, six hundred forty and two.
+    translation_status: proposed
+  - goun: Igali visunnu Natani Zoba tọn tọn, Bani Gadinu lọ;
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:2SA.23.36
+    fr: Jigueal, fils de Nathan, de Tsoba. Bani, de Gad.
+    en: Igal the son of Nathan of Zobah, Bani the Gadite,
+    translation_status: proposed
+  translations:
+    fr: Bani
+    en: Bani
+attested_forms:
+- form: bani
+  source: bible-bwl23
+  count: 15
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:2SA.23.36
+  - bible-bwl23:1CH.6.46
+  - bible-bwl23:1CH.9.4
+  - bible-bwl23:EZR.2.10
+  - bible-bwl23:EZR.10.29
+  - bible-bwl23:EZR.10.34
+  - bible-bwl23:EZR.10.38
+  - bible-bwl23:NEH.3.17
+  - bible-bwl23:NEH.8.7
+  - bible-bwl23:NEH.9.4
+  confidence: 0.9
+  open_questions:
+  - 'Nom propre biblique (personne, peuple ou lieu) : transcription gun à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: bani
+    verses: 14
+    candidates_fr:
+    - bani (1.00, 14)
+    - hodija (0.30, 3)
+    - schérébia (0.27, 3)
+    candidates_en:
+    - bani (1.00, 14)
+    - hodijah (0.32, 3)
+    - sherebiah (0.27, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible

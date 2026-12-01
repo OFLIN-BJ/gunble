@@ -1,0 +1,82 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/locuteur-01.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-whla-001
+headword: whla
+headword_ascii: whla
+pos: nom
+senses:
+- id: 1
+  definition_fr: 'fois (se combine avec un nombre : whladopo, whlawe, whlatón…)'
+  definition_en: time(s) (with a number)
+  domain: nombres
+  examples:
+  - goun: He kü whla dopo na mi
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_315#3.2
+  - goun: Na Kluno ni whla mi mẹpo
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_391#2.6
+  - goun: Mẹh' whla mi kakajẹ 'gbe
+    source: ECC-Cantiques
+    ref: ecc-cantiques:goun_46#1.4
+  translations:
+    fr: fois
+    en: time(s)
+attested_forms:
+- form: whla
+  source: ecc-cantiques
+  count: 5
+- form: whla
+  source: bible-bwl23
+  count: 231
+- form: whlá
+  source: bible-bwl23
+  count: 186
+provenance:
+  origin: contributeur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - ecc-cantiques:goun_315#3.2
+  - ecc-cantiques:goun_391#2.6
+  - ecc-cantiques:goun_46#1.4
+  - ecc-cantiques:goun_184#1.8
+  - ecc-cantiques:goun_212#2.1
+  - bible-bwl23:GEN.4.15
+  - bible-bwl23:GEN.4.24
+  - bible-bwl23:GEN.31.7
+  - bible-bwl23:GEN.31.41
+  - bible-bwl23:GEN.33.3
+  confidence: 0.8
+  open_questions:
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: whla
+    verses: 223
+    candidates_fr:
+    - fois (0.33, 71)
+    - caché (0.12, 15)
+    - sept (0.10, 30)
+    candidates_en:
+    - hide (0.30, 45)
+    - hid (0.29, 51)
+    - times (0.29, 52)
+metadata:
+  contributor: Jules TODJINOU
+  source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+  reviewers:
+  - Jules TODJINOU
+  notes: 'Jules TODJINOU (locuteur), 2026-12-01 : « whla pour fois, dopo pour un ».'
+status: review
+tags:
+- locuteur-01
+- cantique
+- bible

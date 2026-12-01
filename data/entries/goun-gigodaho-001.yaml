@@ -1,0 +1,73 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-gigodaho-001
+headword: gigodaho
+headword_ascii: gigodaho
+pos: nom
+senses:
+- id: 1
+  definition_fr: majesté
+  definition_en: majesty
+  domain: religion
+  examples:
+  - goun: Oyìnsú etọn plọnji lọ, gigodaho wẹ ẹtọn; Podọ azò …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:DEU.33.17
+  - goun: '… po awhàngbà po, po gigodaho po: na ehe tin …'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:1CH.29.11
+  - goun: Bé yè ma sẹtẹnna gigodaho yetọn he tin to …
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOB.4.21
+  translations:
+    fr: majesté
+    en: majesty
+attested_forms:
+- form: gigodaho
+  source: bible-bwl23
+  count: 31
+provenance:
+  origin: generateur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:DEU.33.17
+  - bible-bwl23:DEU.33.26
+  - bible-bwl23:DEU.33.29
+  - bible-bwl23:1CH.29.11
+  - bible-bwl23:1CH.29.25
+  - bible-bwl23:JOB.4.21
+  - bible-bwl23:JOB.20.6
+  - bible-bwl23:JOB.37.4
+  - bible-bwl23:JOB.37.22
+  - bible-bwl23:JOB.40.10
+  confidence: 0.49
+  open_questions:
+  - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: gigodaho
+    verses: 30
+    candidates_fr:
+    - majesté (0.31, 8)
+    - magnificence (0.22, 5)
+    - splendeur (0.17, 3)
+    candidates_en:
+    - majesty (0.54, 16)
+    - excellency (0.26, 7)
+    - beauty (0.10, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-01'
+  updated_at: '2026-12-01'
+  version: 1
+status: proposed
+tags:
+- bible-lot-03
+- bible
