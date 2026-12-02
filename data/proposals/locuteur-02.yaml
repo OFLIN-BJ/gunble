@@ -1,0 +1,23 @@
+# Lot de contributions de locuteur n°2 — Jules TODJINOU (page Relecture Gunble, 2026-12-02)
+# =============================================================================
+# Mots signalés en corrigeant une autre entrée de même graphie (le ton les distingue).
+# Les autres réponses (juste / corrigé) sont dans data/avis/.
+
+source: contributeur
+author: "Jules TODJINOU"
+generator: "GunbleGenerator"
+assistant: "Claude Opus 5.5 (assistant pilote)"
+date: "2026-12-02"
+
+entries:
+  - {hw: "osó", pos: nom, fr: "montagne, colline", en: "mountain, hill", d: nature, c: 0.85, origin: contributeur,
+     bible: [osó], status: review, reviewers: ["Jules TODJINOU"],
+     note: "Jules TODJINOU (locuteur), 2026-12-02 : « oso lẹ lo ji (sur les montagnes) ».",
+     q: ["osé (goun-ose-001, montagne) et osó : même mot, deux formes ?"]}
+  - {hw: "onù", pos: nom, fr: "bouche", en: "mouth", d: corps_humain, c: 0.9, origin: contributeur,
+     bible: [onù], status: review, reviewers: ["Jules TODJINOU"],
+     note: "Jules TODJINOU (locuteur), 2026-12-02 : « boire, bouche » donné pour nù."}
+  - {hw: "omɛ", pos: nom, fr: "personne, gens (« mi ome sé lɛ » : mes bien-aimés)", en: "person, people", d: vie_quotidienne,
+     c: 0.75, origin: contributeur, bible: ["omẹ"], status: review, reviewers: ["Jules TODJINOU"],
+     note: "Jules TODJINOU (locuteur), 2026-12-02 : « mi ome sé lɛ (mes bien aimés) ».",
+     q: ["Rapport avec mɛ (goun-me-001, sens 2 « personne »)."]}

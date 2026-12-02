@@ -1,0 +1,109 @@
+# Décisions d'intégration des corrections de locuteurs
+# =====================================================
+# Auteur : Jules TODJINOU (réponses du 2026-12-02) — intégration assistée (Claude Opus, assistant pilote).
+# Clé = id d'entrée. Les réponses d'origine, mot pour mot, sont dans <locuteur>.yaml et recopiées
+# dans les notes de chaque entrée.
+#   fr      nouvelle définition du sens 1        ex      exemples ajoutés au sens 1
+#   ajouts  nouveaux sens [{fr, ex, d}]          q       questions ouvertes ajoutées
+#   attente true = ne pas appliquer : l'entrée reste `proposed` jusqu'à confirmation
+
+decisions:
+  # --- sens complétés (synonymes, nuances) ------------------------------------------------------
+  goun-oylan-001: {fr: "mal, malheur ; péché"}
+  goun-nuyonen-001: {fr: "sagesse, intelligence"}
+  goun-site-001: {fr: "se tenir debout ; se lever"}
+  goun-oylanwa-001: {fr: "iniquité, mauvaise action, péché"}
+  goun-tomenu-001: {fr: "habitant, citoyen"}
+  goun-wamono-001: {fr: "pauvre (personne), malheureux"}
+  goun-tukla-001: {fr: "détresse, trouble, soucis"}
+  goun-awhanfunto-001: {fr: "guerrier, combattant ; armée, troupe"}
+  goun-azonylankan-001: {fr: "peste, épidémie ; maladie"}
+  goun-kanlinyinyin-001: {fr: "bétail, troupeaux ; élevage"}
+  goun-yigbejizonlin-001: {fr: "se mettre en route, partir ; exode"}
+  goun-adaja-001: {fr: "reins ; côtes, thorax"}
+  goun-ajiji-001: {fr: "soudain, tout à coup, subitement"}
+  goun-buali-001: {fr: "s'égarer, se perdre"}
+  goun-madoganno-001: {fr: "faible ; le faible"}
+  goun-vivenu-001: {fr: "zèle, ferveur"}
+  goun-donano-001: {fr: "celui qui bénit, le bienfaiteur"}
+  goun-gigodaho-001: {fr: "majesté, gloire"}
+  goun-nudabla-001: {fr: "mystère, énigme"}
+  goun-mehuto-001: {fr: "meurtrier, assassin"}
+  goun-homeken-001: {fr: "persécution ; rancœur"}
+  goun-dohomeken-001: {fr: "persécuter ; énerver"}
+  goun-bokono-001: {fr: "médecin traditionnel, guérisseur"}
+  goun-apotinbau-001: {fr: "coffre, caisse ; buffet"}
+  goun-otoken-001: {fr: "sable ; sable mouvant"}
+  goun-owalo-001: {fr: "actions, faits (récit, chroniques) ; habitude, comportement"}
+  goun-gbofufu-001: {fr: "souffle, respiration"}
+  goun-ogbedai-001: {fr: "ordonnance, précepte ; prophétie, prédiction"}
+  goun-mawe-001:
+    fr: "impur ; impureté"
+    q: ["Jules TODJINOU a ajouté « monstrue » : menstrues ? À préciser."]
+
+  # --- nouveaux sens ------------------------------------------------------------------------------
+  goun-dayi-001: {ajouts: [{fr: "prendre conscience"}]}
+  goun-keke-001: {ajouts: [{fr: "moto, engin (usage actuel)", d: vie_quotidienne}]}
+  goun-su-001:
+    ajouts: [{fr: "augmenter, élever"}]
+    q: ["Bible 1923 : sú = fermer (shut 0.51), sù = suffire, être nombreux (enough 0.18). « Augmenter, élever » : sú ou sù ?"]
+  goun-ogoho-001: {ajouts: [{fr: "temple", d: religion}]}
+  goun-no-001: {ajouts: [{fr: "rester"}]}
+  goun-satin-001: {ajouts: [{fr: "la croix (nom)"}]}
+  goun-sepo-001: {ajouts: [{fr: "approcher, s'approcher"}]}
+  goun-dla-001: {ajouts: [{fr: "conduire"}]}
+  goun-blawu-001: {ajouts: [{fr: "malheureux ; découragement"}]}
+  goun-owen-001:
+    ajouts: [{fr: "nouvelle, message", d: communication, ex: [{goun: "whenuena Labani sè owẹ́n", fr: "quand Laban entendit la nouvelle"}]}]
+    q: ["Bible 1923 : owẹ́n s'aligne sur « locusts » (0.37) ET « tidings » (0.22) : deux mots de même graphie, ou tons différents ?"]
+  goun-sisa-001:
+    ex: [{goun: "ami sisa", fr: "onction"}]
+    ajouts: [{fr: "courant (d'eau)", d: eau, ex: [{goun: "a sisa osin ton", fr: "courant d'eau"}]}]
+  goun-dokono-001:
+    ajouts: [{fr: "habitacle"}]
+    q: ["« habitacle » : lieu d'habitation ? Sens à préciser."]
+  goun-madoton-001: {ajouts: [{fr: "sans saveur"}]}
+  goun-opotin-001:
+    ajouts: [{fr: "buffet", d: habitat}]
+  goun-kinkon-001: {ajouts: [{fr: "brillant"}]}
+  goun-gbowhena-001: {ajouts: [{fr: "scarifier"}]}
+  goun-hiadonu-001:
+    ajouts: [{fr: "baguette"}]
+  goun-whleawu-001:
+    ajouts: [{fr: "se préparer"}]
+    q: ["Jules TODJINOU donne les deux sens à whleawu ; la Bible 1923 écrit wleawu pour « se préparer » (prepare 0.35)."]
+  goun-bibio-001:
+    ajouts: [{fr: "demander", d: communication, ex: [{goun: "mi bibio we", fr: "nous te demandons"}]}]
+    q: ["« entrer » et « demander » : même graphie biɔ, tons différents ?"]
+  goun-ku-001:
+    ex: [{goun: "oku", fr: "la mort"}, {goun: "e ku", fr: "il mourut"}]
+  goun-ogbe-001:
+    ajouts: [{fr: "vie", ex: [{goun: "ogbè sie", fr: "ma vie"}]}]
+    q: ["Jules TODJINOU : ogbè = vie, ogbé = voix. Bible 1923 : ogbè = voix (0.61), ogbẹ̀ = vie (0.23). Graphies à départager."]
+
+  # --- sens qui appartiennent à un AUTRE mot (ton différent) : entrée confirmée, renvoi en question ----
+  goun-ohu-002:
+    ex: [{goun: "ohu tché", fr: "mon os"}]
+    q: ["« la mer » (ajouté par Jules TODJINOU) est l'entrée goun-ohu-001 : ohù = mer (0.89), ohú = os (0.80) dans la Bible 1923."]
+  goun-ohu-001:
+    ex: [{goun: "ohu ji", fr: "sur la mer"}]
+  goun-oso-002:
+    ex: [{goun: "to oso", fr: "demain"}]
+    q: ["« montagne » (ajouté par Jules TODJINOU, « la différence doit se faire au niveau de l'écriture ») : entrée séparée osó (locuteur-02) ; osò = demain (0.45) dans la Bible 1923."]
+  goun-nu-002:
+    q: ["« bouche » (ajouté par Jules TODJINOU) : entrée séparée onù (locuteur-02) ; onù = bouche (0.78), nù = boire (0.45) dans la Bible 1923."]
+  goun-ome-001:
+    ex: [{goun: "ome sé", fr: "ma nudité"}]
+    q: ["« mi ome sé lɛ » (mes bien-aimés) : entrée séparée omɛ, personne (locuteur-02)."]
+  goun-jo-002:
+    q: ["« pardonner, abandonner » (ajouté par Jules TODJINOU) est l'entrée goun-jo-001 : jo = laisser, jɔ = arriver (pass 0.76) dans la Bible 1923."]
+  goun-kede-001:
+    q: ["« comme » (« Kẹdẹ di yin » : comme moi) : kɛdɛ + di, voir goun-kededi-001."]
+  goun-kededi-001:
+    fr: "selon, conformément à ; comme"
+    ex: [{goun: "Kẹdẹ di yin", fr: "comme moi"}]
+
+  # --- en attente de confirmation ---------------------------------------------------------------------
+  goun-mon-001:
+    attente: true
+    q: ["Jules TODJINOU : « voir ». Mais la Bible 1923 emploie món pour « renier » (deny 0.58 : le reniement de Pierre) et mɔ pour « voir » (goun-mo-001). Mot distinct de mɔ ?"]

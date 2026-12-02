@@ -24,6 +24,11 @@ senses:
   translations:
     fr: porter le deuil
     en: to mourn
+- id: 2
+  definition_fr: malheureux ; découragement
+  domain: ceremonies
+  translations:
+    fr: malheureux
 attested_forms:
 - form: blawu
   source: bible-bwl23
@@ -65,9 +70,12 @@ metadata:
   contributor: Jules TODJINOU
   source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
   created_at: '2026-12-01'
-  updated_at: '2026-12-01'
+  updated_at: '2026-12-02'
   version: 1
-status: proposed
+  notes: 'Réponse de Jules TODJINOU (locuteur) le 2026-12-02 [corrige] sens : porter le deuil, malhereux, découragement'
+  reviewers:
+  - Jules TODJINOU
+status: review
 tags:
 - bible-lot-03
 - bible

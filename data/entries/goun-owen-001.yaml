@@ -24,6 +24,16 @@ senses:
   translations:
     fr: sauterelle, criquet
     en: locust
+- id: 2
+  definition_fr: nouvelle, message
+  domain: communication
+  examples:
+  - goun: whenuena Labani sè owẹ́n
+    fr: quand Laban entendit la nouvelle
+    source: Jules TODJINOU (locuteur)
+    translation_status: reviewed
+  translations:
+    fr: nouvelle
 attested_forms:
 - form: owẹ́n
   source: bible-bwl23
@@ -50,6 +60,7 @@ provenance:
   open_questions:
   - 'Trouvé par GunbleFinder (liste « Vie courante au Bénin ») : score 0.41 (français 0.41, anglais 0.41).'
   - Tons et transcription phonétique à établir par des locuteurs.
+  - 'Bible 1923 : owẹ́n s''aligne sur « locusts » (0.37) ET « tidings » (0.22) : deux mots de même graphie, ou tons différents ?'
   evidence:
   - corpus: bible-bwl23
     sense: 1
@@ -68,9 +79,12 @@ metadata:
   contributor: Jules TODJINOU
   source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
   created_at: '2026-12-01'
-  updated_at: '2026-12-01'
+  updated_at: '2026-12-02'
   version: 1
-status: proposed
+  notes: 'Réponse de Jules TODJINOU (locuteur) le 2026-12-02 [corrige] sens : sauterelle, criquet (owẹ́n - Nouvelle) | exemple : whenuena Labani sè owẹ́n ( quand Laban ecouta la nouvelle)'
+  reviewers:
+  - Jules TODJINOU
+status: review
 tags:
 - vie-courante-lot-04
 - bible

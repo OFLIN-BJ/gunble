@@ -30,6 +30,11 @@ senses:
   translations:
     fr: près, proche
     en: near
+- id: 2
+  definition_fr: approcher, s'approcher
+  domain: espace
+  translations:
+    fr: approcher
 attested_forms:
 - form: sẹpọ́
   source: bible-bwl23
@@ -72,9 +77,12 @@ metadata:
   contributor: Jules TODJINOU
   source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
   created_at: '2026-12-01'
-  updated_at: '2026-12-01'
+  updated_at: '2026-12-02'
   version: 1
-status: proposed
+  notes: 'Réponse de Jules TODJINOU (locuteur) le 2026-12-02 [corrige] sens : près, proche, approcher | exemple : sɛpɔ́ mi'
+  reviewers:
+  - Jules TODJINOU
+status: review
 tags:
 - vie-courante-lot-04
 - bible

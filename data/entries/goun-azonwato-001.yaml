@@ -66,9 +66,12 @@ metadata:
   contributor: Jules TODJINOU
   source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
   created_at: '2026-12-01'
-  updated_at: '2026-12-01'
+  updated_at: '2026-12-02'
   version: 1
-status: proposed
+  notes: Sens confirmé par Jules TODJINOU (locuteur) le 2026-12-02.
+  reviewers:
+  - Jules TODJINOU
+status: review
 tags:
 - vie-courante-lot-04
 - bible

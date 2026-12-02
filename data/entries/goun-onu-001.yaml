@@ -1,0 +1,84 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/locuteur-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-onu-001
+headword: onù
+headword_ascii: onu
+pos: nom
+senses:
+- id: 1
+  definition_fr: bouche
+  definition_en: mouth
+  domain: corps_humain
+  examples:
+  - goun: é kẹ̀ onù etọn bo plón yé, domọ,
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:MAT.5.2
+    fr: 'Puis, ayant ouvert la bouche, il les enseigna, et dit:'
+    en: And he opened his mouth, and taught them, saying,
+    translation_status: proposed
+  - goun: Yín kanyinylan tlẹ yín vivi to onù etọn mẹ,
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOB.20.12
+    fr: Le mal était doux à sa bouche, Il le cachait sous sa langue,
+    en: Though wickedness be sweet in his mouth, though he hide it under his tongue;
+    translation_status: proposed
+  - goun: 'Onù mehetọn gọ na jeho do po vivé po:'
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:ROM.3.14
+    fr: Leur bouche est pleine de malédiction et d’amertume;
+    en: 'Whose mouth is full of cursing and bitterness:'
+    translation_status: proposed
+  translations:
+    fr: bouche
+    en: mouth
+attested_forms:
+- form: onù
+  source: bible-bwl23
+  count: 495
+provenance:
+  origin: contributeur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.24.57
+  - bible-bwl23:GEN.42.27
+  - bible-bwl23:GEN.43.12
+  - bible-bwl23:GEN.43.21
+  - bible-bwl23:GEN.44.1
+  - bible-bwl23:GEN.44.2
+  - bible-bwl23:GEN.44.8
+  - bible-bwl23:GEN.45.12
+  - bible-bwl23:EXO.4.11
+  - bible-bwl23:EXO.4.12
+  confidence: 0.9
+  open_questions:
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: onù
+    verses: 466
+    candidates_fr:
+    - bouche (0.78, 280)
+    - tranchant (0.12, 26)
+    - lèvres (0.11, 27)
+    candidates_en:
+    - mouth (0.84, 359)
+    - edge (0.12, 30)
+    - lips (0.11, 32)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-02'
+  updated_at: '2026-12-02'
+  version: 1
+  reviewers:
+  - Jules TODJINOU
+  notes: 'Jules TODJINOU (locuteur), 2026-12-02 : « boire, bouche » donné pour nù.'
+status: review
+tags:
+- locuteur-02
+- bible

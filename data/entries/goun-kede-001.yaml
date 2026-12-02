@@ -54,6 +54,7 @@ provenance:
   - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
   - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
   - Tons et transcription phonétique à établir par des locuteurs.
+  - '« comme » (« Kẹdẹ di yin » : comme moi) : kɛdɛ + di, voir goun-kededi-001.'
   evidence:
   - corpus: bible-bwl23
     sense: 1
@@ -72,9 +73,12 @@ metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
   created_at: '2026-12-01'
-  updated_at: '2026-12-01'
+  updated_at: '2026-12-02'
   version: 1
-status: proposed
+  notes: 'Réponse de Jules TODJINOU (locuteur) le 2026-12-02 [corrige] sens : seulement, comme | exemple : Kẹdẹ di yin( comme moi )'
+  reviewers:
+  - Jules TODJINOU
+status: review
 tags:
 - bible-lot-02
 - cantique

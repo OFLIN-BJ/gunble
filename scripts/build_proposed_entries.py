@@ -37,6 +37,7 @@ except ImportError:
     sys.exit(1)
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from avis import appliquer as appliquer_avis, charger as charger_avis  # noqa: E402
 from extract_ecc_corpus import skeleton, tokenize  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -251,6 +252,7 @@ def main():
     today = lot.get("date") or date.today().isoformat()
     verses, freq, concordance = load_corpus()
     b_freq, b_conc = load_bible()
+    avis_reponses, avis_decisions = charger_avis()   # réponses des locuteurs (data/avis/)
     bible_texts = BibleTexts(args.bible_dir)
     if not bible_texts.ok:
         print(f"[INFO] Bibles locales absentes ({args.bible_dir}) : pas d'extraits bibliques.")
@@ -427,6 +429,7 @@ def main():
             entry["metadata"]["notes"] = item["note"]
         entry["status"] = status
         entry["tags"] = [lot_name] + (["cantique"] if forms else []) + (["bible"] if b_forms else [])
+        appliquer_avis(entry, avis_reponses, avis_decisions, warnings)
 
         path = ENTRIES_DIR / f"{entry_id}.yaml"
         if path.exists() and not args.update:

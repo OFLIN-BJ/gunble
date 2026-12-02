@@ -12,6 +12,14 @@ senses:
   definition_en: to die; death
   domain: sante
   examples:
+  - goun: oku
+    fr: la mort
+    source: Jules TODJINOU (locuteur)
+    translation_status: reviewed
+  - goun: e ku
+    fr: il mourut
+    source: Jules TODJINOU (locuteur)
+    translation_status: reviewed
   - goun: Klisti ko kü na ylandòno lẹ
     source: ECC-Cantiques
     ref: ecc-cantiques:goun_17#3.3
@@ -73,9 +81,12 @@ metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/
   created_at: '2026-12-01'
-  updated_at: '2026-12-01'
+  updated_at: '2026-12-02'
   version: 1
-status: proposed
+  notes: 'Réponse de Jules TODJINOU (locuteur) le 2026-12-02 [corrige] sens : mourir ; la mort | exemple : oku(la mort), e ku ( il mourrut)'
+  reviewers:
+  - Jules TODJINOU
+status: review
 tags:
 - ecc-lot-01
 - cantique

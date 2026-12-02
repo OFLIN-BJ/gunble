@@ -24,6 +24,11 @@ senses:
   translations:
     fr: compatissant, patient
     en: compassionate
+- id: 2
+  definition_fr: se préparer
+  domain: culture
+  translations:
+    fr: se préparer
 attested_forms:
 - form: whleawu
   source: bible-bwl23
@@ -47,6 +52,7 @@ provenance:
   open_questions:
   - 'Sens exact : compatissant, ou patient (lent à la colère) ? Les deux idées se rejoignent dans la formule biblique.'
   - Tons et transcription phonétique à établir par des locuteurs.
+  - Jules TODJINOU donne les deux sens à whleawu ; la Bible 1923 écrit wleawu pour « se préparer » (prepare 0.35).
   evidence:
   - corpus: bible-bwl23
     sense: 1
@@ -65,11 +71,11 @@ metadata:
   contributor: Jules TODJINOU
   source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
   created_at: '2026-12-01'
-  updated_at: '2026-12-01'
+  updated_at: '2026-12-02'
   version: 1
   reviewers:
   - Jules TODJINOU
-  notes: 'Jules TODJINOU (locuteur), 2026-12-01 : « whleawu sonne plutôt compatissant ». Bible 1923 : lent (0.64), compatissant (0.31), miséricordieux (0.24), dans la formule « compatissant et miséricordieux, lent à la colère ».'
+  notes: 'Jules TODJINOU (locuteur), 2026-12-01 : « whleawu sonne plutôt compatissant ». Bible 1923 : lent (0.64), compatissant (0.31), miséricordieux (0.24), dans la formule « compatissant et miséricordieux, lent à la colère ». Réponse de Jules TODJINOU (locuteur) le 2026-12-02 [corrige] sens : compatissant, patient (« lent à la colère »), se preparer'
 status: review
 tags:
 - locuteur-01

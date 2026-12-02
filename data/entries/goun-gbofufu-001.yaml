@@ -22,7 +22,7 @@ senses:
     source: Bible gun 1923 (extrait)
     ref: bible-bwl23:1KI.17.17
   translations:
-    fr: souffle, respiration
+    fr: souffle
     en: breath
 attested_forms:
 - form: gbọfufu
@@ -65,9 +65,12 @@ metadata:
   contributor: Jules TODJINOU
   source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
   created_at: '2026-12-01'
-  updated_at: '2026-12-01'
+  updated_at: '2026-12-02'
   version: 1
-status: proposed
+  notes: 'Réponse de Jules TODJINOU (locuteur) le 2026-12-02 [corrige] sens : souffle, respiration'
+  reviewers:
+  - Jules TODJINOU
+status: review
 tags:
 - bible-lot-03
 - bible

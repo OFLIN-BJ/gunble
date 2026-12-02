@@ -70,11 +70,11 @@ metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
   created_at: '2026-12-01'
-  updated_at: '2026-12-01'
+  updated_at: '2026-12-02'
   version: 1
   reviewers:
   - Jules TODJINOU
-  notes: 'Jules TODJINOU (locuteur), 2026-12-01 : « whla pour fois, dopo pour un ».'
+  notes: 'Jules TODJINOU (locuteur), 2026-12-01 : « whla pour fois, dopo pour un ». Sens confirmé par Jules TODJINOU (locuteur) le 2026-12-02.'
 status: review
 tags:
 - locuteur-01

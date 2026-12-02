@@ -8,7 +8,7 @@ headword_ascii: oylan
 pos: nom
 senses:
 - id: 1
-  definition_fr: mal, malheur
+  definition_fr: mal, malheur ; péché
   definition_en: evil
   domain: religion
   examples:
@@ -22,7 +22,7 @@ senses:
     source: ECC-Cantiques
     ref: ecc-cantiques:goun_367#2.3
   translations:
-    fr: mal, malheur
+    fr: mal
     en: evil
 attested_forms:
 - form: oylan
@@ -69,9 +69,12 @@ metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
   created_at: '2026-12-01'
-  updated_at: '2026-12-01'
+  updated_at: '2026-12-02'
   version: 1
-status: proposed
+  notes: 'Réponse de Jules TODJINOU (locuteur) le 2026-12-02 [corrige] sens : mal, malheur, péché'
+  reviewers:
+  - Jules TODJINOU
+status: review
 tags:
 - bible-lot-02
 - cantique

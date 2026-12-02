@@ -4,7 +4,7 @@
     "fr": "LSG",
     "en": "KJV"
   },
-  "generated_at": "2026-12-01",
+  "generated_at": "2026-12-02",
   "generator": "GunbleAligner (scripts/align_bible.py)",
   "method": "Dice sur la co-occurrence au niveau du verset",
   "counts": {
@@ -135,8 +135,7 @@
     "NEH.13"
   ],
   "verification": {
-    "confirme": 101,
-    "a_verifier": 1
+    "confirme": 3
   },
   "rights": "Données dérivées uniquement (aucun texte biblique). Texte source : © Bible Society of Benin and Bible Society of Nigeria, 1923."
 }

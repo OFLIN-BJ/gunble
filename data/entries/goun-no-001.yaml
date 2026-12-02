@@ -24,6 +24,11 @@ senses:
   translations:
     fr: marque de l'habituel
     en: habitual marker
+- id: 2
+  definition_fr: rester
+  domain: grammaire
+  translations:
+    fr: rester
 attested_forms:
 - form: 'no'
   source: ecc-cantiques
@@ -71,9 +76,12 @@ metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/
   created_at: '2026-12-01'
-  updated_at: '2026-12-01'
+  updated_at: '2026-12-02'
   version: 1
-status: proposed
+  notes: 'Réponse de Jules TODJINOU (locuteur) le 2026-12-02 [corrige] sens : marque de l''habituel, rester'
+  reviewers:
+  - Jules TODJINOU
+status: review
 tags:
 - ecc-lot-01
 - cantique

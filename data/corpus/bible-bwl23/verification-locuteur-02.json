@@ -1,0 +1,73 @@
+{
+ "lot": "locuteur-02.yaml",
+ "corpus": "bible-bwl23",
+ "generated_at": "2026-12-02",
+ "entries": [
+  {
+   "index": 0,
+   "hw": "osó",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "osó",
+     "verses": 155,
+     "candidates_fr": [
+      "montagne (0.32, 80)",
+      "montagnes (0.29, 44)",
+      "collines (0.18, 17)"
+     ],
+     "candidates_en": [
+      "mountain (0.34, 49)",
+      "mountains (0.30, 49)",
+      "hills (0.21, 23)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "hw": "onù",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "onù",
+     "verses": 466,
+     "candidates_fr": [
+      "bouche (0.78, 280)",
+      "tranchant (0.12, 26)",
+      "lèvres (0.11, 27)"
+     ],
+     "candidates_en": [
+      "mouth (0.84, 359)",
+      "edge (0.12, 30)",
+      "lips (0.11, 32)"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "hw": "omɛ",
+   "senses": [
+    {
+     "sense": 1,
+     "verdict": "confirme",
+     "form": "omẹ",
+     "verses": 3298,
+     "candidates_fr": [
+      "peuple (0.31, 729)",
+      "tous (0.24, 623)",
+      "qui (0.21, 1070)"
+     ],
+     "candidates_en": [
+      "people (0.32, 827)",
+      "man (0.30, 862)",
+      "men (0.28, 680)"
+     ]
+    }
+   ]
+  }
+ ]
+}

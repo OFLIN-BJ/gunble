@@ -77,11 +77,11 @@ metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
   created_at: '2026-12-01'
-  updated_at: '2026-12-01'
+  updated_at: '2026-12-02'
   version: 1
   reviewers:
   - Jules TODJINOU
-  notes: 'Sens donné par Jules TODJINOU (locuteur) le 2026-12-01 : « se préparer ». Bible 1923 : wleawu = ready / prepare (0.39).'
+  notes: 'Sens donné par Jules TODJINOU (locuteur) le 2026-12-01 : « se préparer ». Bible 1923 : wleawu = ready / prepare (0.39). Sens confirmé par Jules TODJINOU (locuteur) le 2026-12-02.'
 status: review
 tags:
 - locuteur-01

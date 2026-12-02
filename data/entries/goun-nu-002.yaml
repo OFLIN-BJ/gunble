@@ -50,6 +50,7 @@ provenance:
   open_questions:
   - 'Bible 1923 : nù = « boire » (0.59).'
   - Tons et transcription phonétique à établir par des locuteurs.
+  - '« bouche » (ajouté par Jules TODJINOU) : entrée séparée onù (locuteur-02) ; onù = bouche (0.78), nù = boire (0.45) dans la Bible 1923.'
   evidence:
   - corpus: bible-bwl23
     sense: 1
@@ -68,9 +69,12 @@ metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
   created_at: '2026-12-01'
-  updated_at: '2026-12-01'
+  updated_at: '2026-12-02'
   version: 1
-status: proposed
+  notes: 'Réponse de Jules TODJINOU (locuteur) le 2026-12-02 [corrige] sens : boire, bouche'
+  reviewers:
+  - Jules TODJINOU
+status: review
 tags:
 - ecc-lot-01
 - cantique

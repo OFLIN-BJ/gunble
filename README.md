@@ -121,6 +121,8 @@ Projet initié et mené par **Jules TODJINOU** — julestodjinou1@gmail.com
 | **GunbleHarvester** | `scripts/harvest_bible.py` | Récolte dans la Bible alignée les mots absents du dictionnaire et prépare un brouillon de lot |
 | **GunbleGenerator** | `scripts/build_proposed_entries.py` | Génère les entrées `proposed` à partir des lots d'hypothèses et des preuves |
 | **GunbleFinder** | `scripts/find_gun.py` | Part de listes de mots français (Swadesh, vie courante) et cherche l'équivalent gun ; produit la liste des mots à collecter |
+| **GunbleAvis** | `scripts/avis.py` | Importe les réponses de la page Relecture (`data/avis/`) ; GunbleGenerator les applique à chaque génération |
+| **GunbleExport** | `scripts/export_page.py` | Prépare les données de la page Relecture |
 | **GunbleStats** | `scripts/stats.py` | Fait le point : volume, statuts, domaines, preuves, couverture des corpus ([STATS.md](STATS.md)) |
 
 Chaque entrée proposée indique l'outil qui l'a produite (`provenance.generator`) et l'assistant

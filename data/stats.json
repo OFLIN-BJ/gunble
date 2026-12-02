@@ -1,22 +1,22 @@
 {
-  "date": "2026-12-01",
-  "entrees": 1387,
-  "sens": 1397,
+  "date": "2026-12-02",
+  "entrees": 1390,
+  "sens": 1420,
   "phrases_expressions": 41,
   "statuts": {
-    "proposed": 1377,
-    "draft": 3,
-    "review": 7
+    "review": 759,
+    "proposed": 628,
+    "draft": 3
   },
   "origines": {
     "generateur": 1380,
     "saisie manuelle": 3,
-    "contributeur": 4
+    "contributeur": 7
   },
   "categories": {
     "pronom": 16,
     "nom_propre": 627,
-    "nom": 477,
+    "nom": 480,
     "adjectif": 42,
     "adverbe": 34,
     "interjection": 5,
@@ -31,53 +31,55 @@
   },
   "lots": {
     "ecc-lot-01": {
-      "proposed": 136
+      "review": 136
     },
     "bible-lot-03": {
-      "proposed": 894,
-      "review": 3
+      "proposed": 628,
+      "review": 269
     },
     "vie-courante-lot-04": {
-      "proposed": 102
+      "review": 102
     },
     "bible-lot-02": {
-      "proposed": 240
+      "review": 240
     },
     "saisie manuelle": {
       "draft": 3
     },
+    "locuteur-02": {
+      "review": 3
+    },
     "locuteur-01": {
-      "review": 4,
-      "proposed": 5
+      "review": 9
     }
   },
   "domaines": {
-    "grammaire": 112,
+    "grammaire": 113,
     "noms_propres": 627,
     "meteo": 9,
-    "habitat": 34,
-    "corps_humain": 35,
-    "culture": 96,
+    "habitat": 37,
+    "corps_humain": 36,
+    "culture": 97,
     "economie": 17,
-    "espace": 33,
-    "nature": 28,
+    "espace": 34,
+    "nature": 29,
     "temps": 20,
     "vetements": 11,
-    "religion": 106,
+    "religion": 109,
     "animaux": 40,
-    "eau": 7,
+    "eau": 8,
     "famille": 29,
-    "alimentation": 22,
+    "alimentation": 23,
     "commerce": 3,
     "musique": 7,
     "plantes": 15,
     "sante": 17,
-    "vie_quotidienne": 14,
-    "ceremonies": 3,
+    "vie_quotidienne": 17,
+    "ceremonies": 4,
     "nombres": 46,
-    "artisanat": 24,
+    "artisanat": 26,
+    "communication": 35,
     "sol_agriculture": 5,
-    "communication": 31,
     "salutations": 1,
     "espace_temps": 1,
     "peche": 2,
@@ -85,30 +87,4510 @@
   },
   "preuves_par_sens": {
     "a_verifier": 18,
-    "confirme": 1371,
+    "confirme": 1374,
     "absent_bible": 4
   },
   "confiance": {
     "faible (< 0,6)": 322,
-    "élevée (≥ 0,8)": 526,
-    "moyenne (0,6 – 0,8)": 536,
+    "élevée (≥ 0,8)": 528,
+    "moyenne (0,6 – 0,8)": 537,
     "non renseignée": 3
   },
   "sources": {
     "cantiques seulement": 131,
-    "Bible seulement": 1027,
+    "Bible seulement": 1030,
     "cantiques + Bible": 226,
     "aucun corpus (saisie manuelle)": 3
   },
   "exemples": {
-    "total": 3949,
+    "total": 3970,
     "cantiques": 934,
-    "bible": 3010,
-    "avec_traduction": 543,
+    "bible": 3019,
+    "avec_traduction": 562,
     "entrees_sans_exemple": 0
   },
-  "questions_ouvertes": 2935,
+  "questions_ouvertes": 2954,
   "relues_par_locuteur": [
+    {
+      "id": "goun-a-001",
+      "headword": "a",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-abi-001",
+      "headword": "abì",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-abo-001",
+      "headword": "abò",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-abo-002",
+      "headword": "abɔ́",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-adaja-001",
+      "headword": "adaja",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-adi-001",
+      "headword": "adi",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-adidono-001",
+      "headword": "adidɔnɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ado-001",
+      "headword": "adó",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-adokun-001",
+      "headword": "adɔkun",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-adokunno-001",
+      "headword": "adɔkunnɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-adokunnu-001",
+      "headword": "adɔkunnu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-adozan-001",
+      "headword": "adɔzan",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-adu-001",
+      "headword": "adú",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-adusi-001",
+      "headword": "adusi",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-afin-001",
+      "headword": "afín",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-afo-001",
+      "headword": "afɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-afodoponeji-001",
+      "headword": "afɔdoponɛji",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-afonnu-001",
+      "headword": "afɔnnu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-afopa-001",
+      "headword": "afɔpa",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-aga-001",
+      "headword": "aga",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-aganu-001",
+      "headword": "aganu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-agba-001",
+      "headword": "agbà",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-agbado-001",
+      "headword": "agbàdo",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-agban-001",
+      "headword": "agbàn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-agbanlin-001",
+      "headword": "agbanlin",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-agbanvla-001",
+      "headword": "agbánvla",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-agbasa-001",
+      "headword": "agbasa",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-agbasalan-001",
+      "headword": "agbasalan",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-agbatono-001",
+      "headword": "agbátɔnɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-agbegbeji-001",
+      "headword": "agbègbèji",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-agbo-001",
+      "headword": "agbò",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-agbohome-001",
+      "headword": "agbóhomɛ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-agbowhen-001",
+      "headword": "agbowhɛn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-agewaji-001",
+      "headword": "agéwaji",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-agogbonen-001",
+      "headword": "agɔ̀gbɔnɛn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-agun-001",
+      "headword": "agun",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-agundaho-001",
+      "headword": "agùndaho",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ahan-001",
+      "headword": "ahàn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ahididona-001",
+      "headword": "ahididona",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ahlinhan-001",
+      "headword": "ahlinhán",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-aho-001",
+      "headword": "ahɔ́",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ahoho-001",
+      "headword": "ahoho",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-aholu-001",
+      "headword": "ahɔlu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-aholudu-001",
+      "headword": "ahɔludu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-aholuigba-001",
+      "headword": "ahɔluigba",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ahosi-001",
+      "headword": "ahɔsi",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ahosuyi-001",
+      "headword": "ahɔsuyí",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ahovi-001",
+      "headword": "ahɔvi",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ahun-001",
+      "headword": "ahún",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-aigba-001",
+      "headword": "aigba",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-aigbaslo-001",
+      "headword": "aigbaslo",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-aihon-001",
+      "headword": "aihɔn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-aisinten-001",
+      "headword": "aisintɛn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ajaka-001",
+      "headword": "ajaka",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ajalen-001",
+      "headword": "ajalɛn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ajiji-001",
+      "headword": "ajiji",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ajlankudu-001",
+      "headword": "ajlankúdu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ajoto-001",
+      "headword": "ajotɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ajoto-002",
+      "headword": "ajɔtɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-akan-001",
+      "headword": "akán",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-akasia-001",
+      "headword": "akasia",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-akla-001",
+      "headword": "akla",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-aklahihi-001",
+      "headword": "aklahihi",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-aklekle-001",
+      "headword": "aklekle",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-akota-001",
+      "headword": "akɔta",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-akudido-001",
+      "headword": "akúdido",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-akue-001",
+      "headword": "akuɛ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-akun-001",
+      "headword": "akùn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-alaka-001",
+      "headword": "alaka",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-alan-001",
+      "headword": "alán",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-alavo-001",
+      "headword": "alavɔ̀",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-alenu-001",
+      "headword": "alɛ̀nù",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ali-001",
+      "headword": "ali",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-aliho-001",
+      "headword": "aliho",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-alihogbo-001",
+      "headword": "alihogbo",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-alindon-001",
+      "headword": "alindɔn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-alki-001",
+      "headword": "alki",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-almondi-001",
+      "headword": "almɔndi",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-alo-002",
+      "headword": "alɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-aloke-001",
+      "headword": "alɔkɛ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-alokeyi-001",
+      "headword": "alɔkɛyi",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-aloviyeye-001",
+      "headword": "alɔviyɛyɛ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-alowle-001",
+      "headword": "alɔwle",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-alunkun-001",
+      "headword": "alunkùn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ama-001",
+      "headword": "amà",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ami-001",
+      "headword": "amì",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-amiyon-001",
+      "headword": "amiyɔn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-amlon-001",
+      "headword": "amlɔn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-angeli-001",
+      "headword": "angɛli",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ano-001",
+      "headword": "anɔ́",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ao-001",
+      "headword": "ao",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-aoto-001",
+      "headword": "aotɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-aovi-001",
+      "headword": "aovi",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-apajle-001",
+      "headword": "apajlɛ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-aposteli-001",
+      "headword": "apɔsteli",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-apotinbau-001",
+      "headword": "apòtinbau",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-asapada-001",
+      "headword": "asapada",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-asedai-001",
+      "headword": "aṣɛdai",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-asi-001",
+      "headword": "asi",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-asiovi-001",
+      "headword": "asiɔvi",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-asisa-001",
+      "headword": "asisa",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-aslo-001",
+      "headword": "aslɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-asu-001",
+      "headword": "asú",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-asuno-001",
+      "headword": "asúnɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-asusiosi-001",
+      "headword": "asusiɔsi",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-atesito-001",
+      "headword": "atɛsitɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-atin-001",
+      "headword": "atin",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-atinkan-001",
+      "headword": "atinkan",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-atinpato-001",
+      "headword": "atinpatɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-aton-001",
+      "headword": "atɔ̀n",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-atonto-001",
+      "headword": "atɔ̀ntɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-atonto-002",
+      "headword": "atóntɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-avi-001",
+      "headword": "avi",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-avigbe-001",
+      "headword": "avigbè",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-avivi-001",
+      "headword": "avìvì",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-avivo-001",
+      "headword": "avivɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-avoahove-001",
+      "headword": "avɔ̀ahóvɛ̃",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-avoajlalano-001",
+      "headword": "avɔ̀ajlalanɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-avodido-001",
+      "headword": "avɔ̀dido",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-avolonto-001",
+      "headword": "avɔ̀lɔntɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-avonunina-001",
+      "headword": "avɔ́nunina",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-avosannu-001",
+      "headword": "avɔ̀sánnu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-avovesese-001",
+      "headword": "avɔ̀vɛ̃sɛsɛ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-avun-001",
+      "headword": "avùn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-avun-002",
+      "headword": "avún",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-awa-001",
+      "headword": "awà",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-awagba-001",
+      "headword": "awàgbà",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-awe-001",
+      "headword": "awe",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-awhan-001",
+      "headword": "awhàn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-awhanfunto-001",
+      "headword": "awhànfuntɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-awhangan-001",
+      "headword": "awhàngán",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-awhanpa-001",
+      "headword": "awhànpa",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-awhanvipe-001",
+      "headword": "awhanvipɛ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-awhli-001",
+      "headword": "awhli",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-awontin-001",
+      "headword": "awɔntin",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-awoyinu-001",
+      "headword": "awɔyínu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-awugble-001",
+      "headword": "awugble",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-awusohia-001",
+      "headword": "awusɔhia",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-awutugonu-001",
+      "headword": "awutugonu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-awutuno-001",
+      "headword": "awutunɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-awuwhan-001",
+      "headword": "awuwhàn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ayaje-001",
+      "headword": "ayajɛ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ayato-001",
+      "headword": "ayátɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ayiha-001",
+      "headword": "ayiha",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ayu-001",
+      "headword": "ayú",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-azan-001",
+      "headword": "azán",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-azin-001",
+      "headword": "azìn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-azo-001",
+      "headword": "azò",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-azo-002",
+      "headword": "azɔ̀",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-azon-001",
+      "headword": "azɔn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-azondeme-001",
+      "headword": "azɔ̀ndèmɛ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-azonwato-001",
+      "headword": "azɔ́nwàtɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-azonylankan-001",
+      "headword": "azònylankan",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-bale-001",
+      "headword": "bale",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-baptizi-001",
+      "headword": "baptizi",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-bati-001",
+      "headword": "bati",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-bibio-001",
+      "headword": "bibiɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-bio-001",
+      "headword": "biɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-bla-001",
+      "headword": "bla",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-blawu-001",
+      "headword": "blawu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-blo-001",
+      "headword": "blo",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-bo-001",
+      "headword": "bo",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-bokono-001",
+      "headword": "bokɔnɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-buali-001",
+      "headword": "buali",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-dagbe-001",
+      "headword": "dagbe",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-dagbeno-001",
+      "headword": "dagbenɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-dagbewanyi-001",
+      "headword": "dagbewanyi",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-daho-001",
+      "headword": "daho",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-damlon-001",
+      "headword": "damlɔn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-danji-001",
+      "headword": "danji",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-dasin-001",
+      "headword": "dasìn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-dawha-001",
+      "headword": "dawhá",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-dayi-001",
+      "headword": "dayi",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-de-001",
+      "headword": "dɛ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-degbena-001",
+      "headword": "degbèna",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-den-001",
+      "headword": "dɛn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-devisunnu-001",
+      "headword": "devisunnu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-deviyonnu-001",
+      "headword": "deviyɔnnu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-devo-001",
+      "headword": "devo",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-di-001",
+      "headword": "di",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-dibu-001",
+      "headword": "dibu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-dida-001",
+      "headword": "dida",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-din-001",
+      "headword": "din",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-dindon-001",
+      "headword": "dindɔn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-dinvie-001",
+      "headword": "dinvie",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-dla-001",
+      "headword": "dla",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-dlagoni-001",
+      "headword": "dlagɔni",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-do-001",
+      "headword": "do",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-do-002",
+      "headword": "dɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-doalo-001",
+      "headword": "doalɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-dobu-001",
+      "headword": "dobu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-dodo-001",
+      "headword": "dódó",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-dododai-001",
+      "headword": "dɔdɔdai",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-dodono-001",
+      "headword": "dódónɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-dohomeken-001",
+      "headword": "dohomɛkɛn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-dokono-001",
+      "headword": "dòkɔnɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-dona-001",
+      "headword": "dona",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-donano-001",
+      "headword": "donanɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-donudo-001",
+      "headword": "dɔnúdo",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-dopo-001",
+      "headword": "dopo",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-dopodopo-001",
+      "headword": "dopodopo",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-dowezun-001",
+      "headword": "dowezun",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-doyewheho-001",
+      "headword": "dɔyɛwheho",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-dozinvlu-001",
+      "headword": "dozinvlu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-du-001",
+      "headword": "dù",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-duaholu-001",
+      "headword": "dùahɔlu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-dugu-001",
+      "headword": "dugú",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-e-001",
+      "headword": "é",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ede-001",
+      "headword": "ede",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-efa-001",
+      "headword": "ɛfa",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-efodi-001",
+      "headword": "efɔdi",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-egbe-001",
+      "headword": "egbé",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ehe-001",
+      "headword": "ehe",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ene-001",
+      "headword": "ɛnɛ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-eneto-001",
+      "headword": "ɛnɛtɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-enewutu-001",
+      "headword": "enɛwutu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-etewutu-001",
+      "headword": "etɛwutu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-eton-001",
+      "headword": "etɔn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ewo-001",
+      "headword": "ewɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-eya-001",
+      "headword": "eya",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-eyin-001",
+      "headword": "eyín",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-fataka-001",
+      "headword": "fataka",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-fibetado-001",
+      "headword": "fibɛ̀tado",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-fidepope-001",
+      "headword": "fidepope",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-fie-001",
+      "headword": "fie",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-fiwiwe-001",
+      "headword": "fiwiwe",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-fli-001",
+      "headword": "fli",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-flin-001",
+      "headword": "flin",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-fon-001",
+      "headword": "fɔn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-fonsonku-001",
+      "headword": "fɔ́nsɔnku",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-foton-001",
+      "headword": "fɔtɔ́n",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-fotonnukunaton-001",
+      "headword": "fɔtɔ̀nnukunatɔ̀n",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-gbado-001",
+      "headword": "gbadó",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-gbahu-001",
+      "headword": "gbahu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-gbe-001",
+      "headword": "gbɛ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-gbedide-001",
+      "headword": "gbèdide",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-gbejizonlin-001",
+      "headword": "gbéjizɔnlin",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-gbekanlin-001",
+      "headword": "gbékanlin",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-gbeta-001",
+      "headword": "gbeta",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-gbeto-001",
+      "headword": "gbɛtɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-gbewanna-001",
+      "headword": "gbɛwanna",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-gbidigbidi-001",
+      "headword": "gbidigbidi",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-gbigblo-001",
+      "headword": "gbigblo",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-gbigbo-001",
+      "headword": "gbigbɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-gbigbono-001",
+      "headword": "gbigbɔnɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-gblagbla-001",
+      "headword": "gblagbla",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-gblewhedo-001",
+      "headword": "gblewhɛdo",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-gblon-001",
+      "headword": "gblɔn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-gbo-001",
+      "headword": "gbɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-gbofufu-001",
+      "headword": "gbɔfufu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-gbogboe-001",
+      "headword": "gbɔgbɔɛ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-gbon-001",
+      "headword": "gbɔn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-gbowhena-001",
+      "headword": "gbowhɛna",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-gigo-001",
+      "headword": "gigo",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-gigodaho-001",
+      "headword": "gigodaho",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-gigono-001",
+      "headword": "gigonɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-glesi-001",
+      "headword": "glesi",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-glo-001",
+      "headword": "glɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-go-001",
+      "headword": "gɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-godo-001",
+      "headword": "godo",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-godoton-001",
+      "headword": "godotɔn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-gohotuntun-001",
+      "headword": "gohɔ̀túntún",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-halleluyah-001",
+      "headword": "halleluyah",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-han-001",
+      "headword": "hàn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-hanjinu-001",
+      "headword": "hànjinu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-hanjito-001",
+      "headword": "hànjitɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-he-001",
+      "headword": "hɛ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-he-002",
+      "headword": "he",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-hen-001",
+      "headword": "hɛn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-henadu-001",
+      "headword": "hɛnadú",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-henazongbona-001",
+      "headword": "hɛnazɔ̀ngbɔna",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-hiadonu-001",
+      "headword": "hiadonu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-hie-001",
+      "headword": "hiɛ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-hinhon-001",
+      "headword": "hinhɔn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-hlan-001",
+      "headword": "hlan",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-hlonhlonno-001",
+      "headword": "hlɔnhlɔnnɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ho-001",
+      "headword": "hò",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-hoavun-001",
+      "headword": "hòavùn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-hoho-001",
+      "headword": "hóhó",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-homebla-001",
+      "headword": "homɛbla",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-homefa-001",
+      "headword": "homɛfa",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-homegble-001",
+      "headword": "homɛgble",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-homeken-001",
+      "headword": "homɛkɛn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-homemimion-001",
+      "headword": "homɛmimiɔn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-homevono-001",
+      "headword": "homɛvɔnɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-homewlu-001",
+      "headword": "homɛwlu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-honame-001",
+      "headword": "hónamɛ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-honameto-001",
+      "headword": "hónamɛtɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-honton-001",
+      "headword": "hɔ́ntɔn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-honyi-001",
+      "headword": "hɔ̀nyì",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-hosiana-001",
+      "headword": "hosiana",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-hu-001",
+      "headword": "hú",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-huhlon-001",
+      "headword": "huhlɔn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-huhu-001",
+      "headword": "húhú",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-hungan-001",
+      "headword": "húngàn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-huve-001",
+      "headword": "huvɛ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-huwaji-001",
+      "headword": "hùwaji",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-jai-001",
+      "headword": "jai",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-jaya-001",
+      "headword": "jaya",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-jegbakun-001",
+      "headword": "jɛgbakun",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-jehon-001",
+      "headword": "jɛhɔn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-jehovah-001",
+      "headword": "Jehovah",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-jesu-001",
+      "headword": "Jesu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-jete-001",
+      "headword": "jɛte",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ji-001",
+      "headword": "ji",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-jihan-001",
+      "headword": "jihàn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-jijoho-001",
+      "headword": "jijɔho",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-jijohono-001",
+      "headword": "jijɔhonɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-jikun-001",
+      "headword": "jikun",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-jimiyon-001",
+      "headword": "jimiyɔn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-jinulili-001",
+      "headword": "jinulili",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-jiwheyewhe-001",
+      "headword": "Jiwheyɛwhe",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-jlado-001",
+      "headword": "jlado",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-jle-001",
+      "headword": "jlɛ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-jlo-001",
+      "headword": "jlo",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-jo-001",
+      "headword": "jo",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-jo-002",
+      "headword": "jɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-jona-001",
+      "headword": "jona",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-jubile-001",
+      "headword": "jubile",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-kaka-001",
+      "headword": "kaka",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-kakadoi-001",
+      "headword": "kakadoi",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-kande-001",
+      "headword": "kande",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-kandeao-001",
+      "headword": "kandeao",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-kandegban-001",
+      "headword": "kandegbàn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-kanklosopoaweno-001",
+      "headword": "kanklosɔpoawenɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-kanlin-001",
+      "headword": "kanlin",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-kanlinpa-001",
+      "headword": "kanlinpá",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-kanlinyinyin-001",
+      "headword": "kanlinyìnyìn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-kedali-001",
+      "headword": "kedali",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-kede-001",
+      "headword": "kɛdɛ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-kededi-001",
+      "headword": "kɛdɛdi",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-keke-001",
+      "headword": "kɛkɛ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-kekefo-001",
+      "headword": "kɛkɛfɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-kelubi-001",
+      "headword": "kɛlubi",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-kento-001",
+      "headword": "kɛ̀ntɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ketekete-001",
+      "headword": "kɛtɛkɛtɛ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-kinkon-001",
+      "headword": "kinkɔ̀n",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-kinnikinni-001",
+      "headword": "kinnikinni",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-kligonu-001",
+      "headword": "kligonu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-klisti-001",
+      "headword": "Klisti",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ko-001",
+      "headword": "ko",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-kofo-001",
+      "headword": "kɔfo",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-kogudu-001",
+      "headword": "kɔgudu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-koklo-001",
+      "headword": "koklo",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-komenu-001",
+      "headword": "kɔmɛnu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-kon-001",
+      "headword": "kɔn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-kondopo-001",
+      "headword": "kɔndopɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-konu-001",
+      "headword": "kònu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-kosi-001",
+      "headword": "kosi",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ku-001",
+      "headword": "kú",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-kue-001",
+      "headword": "kuɛ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-kun-001",
+      "headword": "kún",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-kunnudeto-001",
+      "headword": "kunnudetɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-lala-001",
+      "headword": "lala",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-lalono-001",
+      "headword": "lalonɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-le-001",
+      "headword": "lɛ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-leblanu-001",
+      "headword": "lɛblanu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-leblanuno-001",
+      "headword": "lɛblanunɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ledo-001",
+      "headword": "lédo",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-legba-001",
+      "headword": "lɛgba",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-lego-001",
+      "headword": "lɛ́gɔ̀",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-lele-001",
+      "headword": "lélé",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-lengbo-001",
+      "headword": "lɛngbɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-lengbohoto-001",
+      "headword": "lɛngbɔhɔtɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-lengbovu-001",
+      "headword": "lɛngbɔvu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-lepo-001",
+      "headword": "lɛpo",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-lin-001",
+      "headword": "lìn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-linfin-001",
+      "headword": "linfin",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-linlen-001",
+      "headword": "linlɛn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-linsin-001",
+      "headword": "linsìn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-lo-001",
+      "headword": "lɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-lun-001",
+      "headword": "lùn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ma-001",
+      "headword": "ma",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-madao-001",
+      "headword": "madao",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-madoganno-001",
+      "headword": "madogánnɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-madopodo-001",
+      "headword": "madopodo",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-madoton-001",
+      "headword": "madotón",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-matin-001",
+      "headword": "matin",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-mawadodo-001",
+      "headword": "mawàdódó",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-mawadodono-001",
+      "headword": "mawàdódónɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-mawe-001",
+      "headword": "mawé",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-mawu-001",
+      "headword": "Mawu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-me-001",
+      "headword": "mɛ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-medagun-001",
+      "headword": "mɛdagun",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-medele-001",
+      "headword": "mɛdelɛ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-medepope-001",
+      "headword": "mɛdepope",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-mehe-001",
+      "headword": "mɛhe",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-meho-001",
+      "headword": "mɛho",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-mehuto-001",
+      "headword": "mɛhùtɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-mejito-001",
+      "headword": "mɛjitɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-memenu-001",
+      "headword": "mɛmɛnu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-memesunnu-001",
+      "headword": "mɛmɛsunnu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-meponnu-001",
+      "headword": "mɛpónnu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-mevleto-001",
+      "headword": "mɛvlɛtɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-mewiwe-001",
+      "headword": "mɛwiwe",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-meyiwanna-001",
+      "headword": "mɛyiwanna",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-meylankan-001",
+      "headword": "mɛylankan",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-mi-001",
+      "headword": "mi",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-mide-001",
+      "headword": "mìde",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-mima-001",
+      "headword": "mimá",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-mime-001",
+      "headword": "mimɛ̀",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-miton-001",
+      "headword": "mitɔn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-miwle-001",
+      "headword": "miwlɛ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-miyon-001",
+      "headword": "miyɔn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-miyongban-001",
+      "headword": "miyɔngbán",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-miyongbantin-001",
+      "headword": "miyɔngbántin",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-mo-001",
+      "headword": "mɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-moho-001",
+      "headword": "mɔhò",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-mu-001",
+      "headword": "mú",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-na-001",
+      "headword": "na",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-nado-001",
+      "headword": "nado",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-nahuhlon-001",
+      "headword": "nahuhlɔn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-nawe-001",
+      "headword": "nawɛ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-nawe-002",
+      "headword": "nawe",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ni-001",
+      "headword": "ni",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-nika-001",
+      "headword": "nikã",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-no-001",
+      "headword": "nɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-note-001",
+      "headword": "nɔte",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-novisunnu-001",
+      "headword": "nɔvisunnu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-noviyonnu-001",
+      "headword": "nɔviyɔnnu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-nu-001",
+      "headword": "nǔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-nu-002",
+      "headword": "nù",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-nubibla-001",
+      "headword": "nùbibla",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-nudabla-001",
+      "headword": "nudabla",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-nuflo-001",
+      "headword": "nuflo",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-nugbla-001",
+      "headword": "nugbla",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-nugbo-001",
+      "headword": "nugbo",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-nugbono-001",
+      "headword": "nugbonɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-nugbonugbo-001",
+      "headword": "nugbonugbo",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-nukon-001",
+      "headword": "nukɔn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-nukun-001",
+      "headword": "nukun",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-nukundagbe-001",
+      "headword": "nukundagbe",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-nukunme-001",
+      "headword": "nukunmɛ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-nukuntonno-001",
+      "headword": "nukuntɔ́nnɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-nululu-001",
+      "headword": "nululu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-nuluno-001",
+      "headword": "nulunɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-numimo-001",
+      "headword": "númimɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-nuplonto-001",
+      "headword": "nuplɔntɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-nutindo-001",
+      "headword": "nútindo",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-nuyonen-001",
+      "headword": "nuyɔnɛn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-nuyonento-001",
+      "headword": "nuyɔnɛntɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-nuyonwan-001",
+      "headword": "nuyɔnwán",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-nuzinzan-001",
+      "headword": "nuzinzán",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-obese-001",
+      "headword": "obese",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-obo-001",
+      "headword": "obó",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-oda-001",
+      "headword": "odá",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-odan-001",
+      "headword": "odàn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ode-001",
+      "headword": "odɛ́",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-odevo-001",
+      "headword": "odɛ́vɔ̀",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-odlo-001",
+      "headword": "odlɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-odo-001",
+      "headword": "odɔ̀",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-odona-001",
+      "headword": "odona",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-odotin-001",
+      "headword": "odòtin",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-odoto-001",
+      "headword": "odòtò",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ofan-001",
+      "headword": "ofán",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ofi-001",
+      "headword": "ofi",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ofin-001",
+      "headword": "ofìn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ofligo-001",
+      "headword": "ofligò",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-oflin-001",
+      "headword": "oflin",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ofun-001",
+      "headword": "ofún",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-oga-001",
+      "headword": "ogá",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ogaba-001",
+      "headword": "ogába",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-oganto-001",
+      "headword": "ogàntɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-oganve-001",
+      "headword": "ogànvɛ̃",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ogban-001",
+      "headword": "ogbàn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ogbe-001",
+      "headword": "ogbe",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ogbedai-001",
+      "headword": "ogbèdai",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ogbi-001",
+      "headword": "ogbì",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ogblannu-001",
+      "headword": "ogblannu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ogblo-001",
+      "headword": "ogblo",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ogboje-001",
+      "headword": "ogbɔjɛ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ogleponu-001",
+      "headword": "oglepònu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ogli-001",
+      "headword": "ogli",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ogoho-001",
+      "headword": "ogohò",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ogu-001",
+      "headword": "ogú",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-oha-001",
+      "headword": "oha",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ohe-001",
+      "headword": "ohè",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ohi-001",
+      "headword": "ohi",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ohla-001",
+      "headword": "ohla",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-oho-001",
+      "headword": "ohó",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ohon-001",
+      "headword": "ohòn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ohota-001",
+      "headword": "ohɔ̀ta",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ohowe-001",
+      "headword": "ohówé",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ohu-001",
+      "headword": "ohù",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ohu-002",
+      "headword": "ohú",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ohun-001",
+      "headword": "ohun",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ohuve-001",
+      "headword": "ohùvé",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-oje-001",
+      "headword": "ojɛ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ojije-001",
+      "headword": "ojijɛ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ojipa-001",
+      "headword": "ojipa",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ojle-001",
+      "headword": "ojlɛ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ojlo-001",
+      "headword": "ojlo",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ojo-001",
+      "headword": "ojó",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ojo-002",
+      "headword": "ojɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ojomion-001",
+      "headword": "ojɔmiɔn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-okan-001",
+      "headword": "okàn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-okanbio-001",
+      "headword": "okanbiɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-okiti-001",
+      "headword": "okiti",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-okle-001",
+      "headword": "okle",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-okluno-001",
+      "headword": "Oklunɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-oko-001",
+      "headword": "okò",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-okota-001",
+      "headword": "okɔta",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-okun-001",
+      "headword": "okún",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-okunnuho-001",
+      "headword": "okunnuhó",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-oli-001",
+      "headword": "oli",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-olivieli-001",
+      "headword": "olivieli",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-olo-001",
+      "headword": "oló",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-olon-001",
+      "headword": "olɔn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-oma-001",
+      "headword": "omá",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ome-001",
+      "headword": "omé",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ome-002",
+      "headword": "omɛ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ono-001",
+      "headword": "onɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-onu-001",
+      "headword": "onù",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-opagbe-001",
+      "headword": "opagbe",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-opli-001",
+      "headword": "opli",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-oplonji-001",
+      "headword": "oplɔnji",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-opo-001",
+      "headword": "opò",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-opo-002",
+      "headword": "opɔ̀",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-opodo-001",
+      "headword": "opòdo",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-opotin-001",
+      "headword": "opòtin",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ose-001",
+      "headword": "osé",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-osen-001",
+      "headword": "osén",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-osi-001",
+      "headword": "osí",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-osin-001",
+      "headword": "osìn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-osio-001",
+      "headword": "osiɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-osla-001",
+      "headword": "osla",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-oslo-001",
+      "headword": "oslò",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-oslu-001",
+      "headword": "oslu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-oso-001",
+      "headword": "osɔ́",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-oso-002",
+      "headword": "osò",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-oso-003",
+      "headword": "osó",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-osoha-001",
+      "headword": "osɔha",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-osono-001",
+      "headword": "osɔ́nɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-osun-001",
+      "headword": "osùn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-osunu-001",
+      "headword": "osùnú",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ota-001",
+      "headword": "ota",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-otadena-001",
+      "headword": "otadèna",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-oten-001",
+      "headword": "otɛn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-otewu-001",
+      "headword": "otewu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-otlan-001",
+      "headword": "otlán",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-oto-001",
+      "headword": "Otɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-otogan-001",
+      "headword": "otògán",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-otogun-001",
+      "headword": "otògùn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-otoken-001",
+      "headword": "otòkɛn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-otunudo-001",
+      "headword": "otùnudo",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ova-001",
+      "headword": "ova",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-oven-001",
+      "headword": "ovɛ̃n",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ovensinsen-001",
+      "headword": "ovɛ̃nsinsɛ́n",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ovese-001",
+      "headword": "ovɛ̀se",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ovle-001",
+      "headword": "ovlɛ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ovotin-001",
+      "headword": "ovotin",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ovovo-001",
+      "headword": "ovòvo",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-owalo-001",
+      "headword": "Owàlɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-owan-001",
+      "headword": "owán",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-owanyi-001",
+      "headword": "owanyi",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-owe-001",
+      "headword": "owé",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-owen-001",
+      "headword": "owɛ́n",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-owhan-001",
+      "headword": "owhán",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-owhe-001",
+      "headword": "owhè",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-owhe-002",
+      "headword": "owhe",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-owhegbo-001",
+      "headword": "owhɛgbo",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-owhin-001",
+      "headword": "owhín",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-owhle-001",
+      "headword": "owhlɛ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-owhle-002",
+      "headword": "owhle",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-owin-001",
+      "headword": "owín",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-owu-001",
+      "headword": "owu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-owun-001",
+      "headword": "owùn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-oye-001",
+      "headword": "oyɛ́",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-oyin-001",
+      "headword": "oyín",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-oyinsu-001",
+      "headword": "oyìnsú",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-oyinvu-001",
+      "headword": "oyìnvú",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-oylan-001",
+      "headword": "oylan",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-oylanwa-001",
+      "headword": "oylanwà",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-oyonen-001",
+      "headword": "oyɔnɛn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-oyu-001",
+      "headword": "oyù",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ozan-001",
+      "headword": "ozán",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ozanhome-001",
+      "headword": "ozánhomɛ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ozen-001",
+      "headword": "ozɛ́n",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-pa-001",
+      "headword": "pa",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-pagigona-001",
+      "headword": "pagigona",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-pete-001",
+      "headword": "pete",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-pevi-001",
+      "headword": "pɛvi",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-pipa-001",
+      "headword": "pipa",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-pipoto-001",
+      "headword": "pipòtɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-po-001",
+      "headword": "po",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-podo-001",
+      "headword": "podo",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-pomeglanate-001",
+      "headword": "pomeglanate",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-pon-001",
+      "headword": "pɔn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-sa-001",
+      "headword": "sà",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-sadi-001",
+      "headword": "sadi",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-sakla-001",
+      "headword": "sakla",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-saklano-001",
+      "headword": "saklanɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-san-001",
+      "headword": "sán",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-satin-001",
+      "headword": "satin",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-sayahe-001",
+      "headword": "sayahɛ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-se-001",
+      "headword": "sè",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-sekeli-001",
+      "headword": "ṣekɛli",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-sekuno-001",
+      "headword": "sékunɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-sen-001",
+      "headword": "sɛn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-sensen-001",
+      "headword": "ṣɛnṣɛn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-sepo-001",
+      "headword": "sɛpɔ́",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-setonuna-001",
+      "headword": "sètónuna",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-si-001",
+      "headword": "ṣi",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-siate-001",
+      "headword": "ṣiatɛ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-sidopo-001",
+      "headword": "ṣidopo",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-sidopoto-001",
+      "headword": "sidopotɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-sie-001",
+      "headword": "sie",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-sika-001",
+      "headword": "sika",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-sinagogu-001",
+      "headword": "sinagɔgu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-sinai-001",
+      "headword": "sinai",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-sinawe-001",
+      "headword": "ṣinawe",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-sinaweto-001",
+      "headword": "sinawetɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-sinsen-001",
+      "headword": "sinsɛ́n",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-sinsen-002",
+      "headword": "sinsɛ̀n",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-sinsenno-001",
+      "headword": "sinsɛ́nnɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-sisa-001",
+      "headword": "sisá",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-sislo-001",
+      "headword": "sislo",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-siso-001",
+      "headword": "sisɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-sisosiso-001",
+      "headword": "sisɔsisɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-site-001",
+      "headword": "site",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-so-001",
+      "headword": "sɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-soakusin-001",
+      "headword": "sɔakusìn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-sogan-001",
+      "headword": "sɔgan",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-sole-001",
+      "headword": "sɔle",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-son-001",
+      "headword": "sɔn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-sowhiwhe-001",
+      "headword": "sɔwhiwhe",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-su-001",
+      "headword": "sú",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-sunwhlevu-001",
+      "headword": "sunwhlɛvu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-susu-001",
+      "headword": "susu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-suwhena-001",
+      "headword": "sùwhɛna",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-tafo-001",
+      "headword": "tafo",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-taidi-001",
+      "headword": "taidi",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-talenti-001",
+      "headword": "talɛnti",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-tando-001",
+      "headword": "tándo",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-tave-001",
+      "headword": "tavɛ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-templi-001",
+      "headword": "tɛmpli",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-tenu-001",
+      "headword": "tenu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-tin-001",
+      "headword": "tin",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-tintan-001",
+      "headword": "tintan",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-titi-001",
+      "headword": "titi",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
     {
       "id": "goun-titli-001",
       "headword": "titli",
@@ -117,8 +4599,379 @@
       ]
     },
     {
+      "id": "goun-tle-001",
+      "headword": "tlɛ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-tlen-001",
+      "headword": "tlɛn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-to-001",
+      "headword": "to",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-todaho-001",
+      "headword": "tòdaho",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-todido-001",
+      "headword": "tódido",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-tohodoto-001",
+      "headword": "tòhódɔtɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-tokuno-001",
+      "headword": "tókunɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-tomenu-001",
+      "headword": "tòmɛnu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ton-001",
+      "headword": "tɔn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-topevi-001",
+      "headword": "tòpɛvi",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-tosiovi-001",
+      "headword": "tɔ́ṣiɔvi",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-towe-001",
+      "headword": "towe",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-tugbigbo-001",
+      "headword": "tugbigbo",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-tukla-001",
+      "headword": "tukla",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-tuntan-001",
+      "headword": "túntán",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-tuntoai-001",
+      "headword": "tuntóai",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
       "id": "goun-tuntun-001",
       "headword": "tùntùn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-unbopen-001",
+      "headword": "unbɔpɛn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-vatle-001",
+      "headword": "vàtlɛ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-vengle-001",
+      "headword": "vɛ̃ngle",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-vi-001",
+      "headword": "vi",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-viavi-001",
+      "headword": "viavi",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-visunnu-001",
+      "headword": "visunnu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-vivenu-001",
+      "headword": "vivɛnu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-vivi-001",
+      "headword": "vivi",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-viyonnu-001",
+      "headword": "viyɔnnu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-vo-001",
+      "headword": "vɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-vude-001",
+      "headword": "vude",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-vunvun-001",
+      "headword": "vúnvún",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-wa-001",
+      "headword": "wá",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-wa-002",
+      "headword": "wà",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-wadevizon-001",
+      "headword": "wàdevizɔ́n",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-wamono-001",
+      "headword": "wamɔnɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-wantuntun-001",
+      "headword": "wantúntún",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-wanyi-001",
+      "headword": "wanyi",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-wawasi-001",
+      "headword": "wáwási",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-waylando-001",
+      "headword": "wàylando",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-we-001",
+      "headword": "wɛ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-we-002",
+      "headword": "we",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-wekanto-001",
+      "headword": "wekantɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-wendagbe-001",
+      "headword": "Wɛndagbe",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-wewe-001",
+      "headword": "wéwé",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-whedato-001",
+      "headword": "whɛ̀datɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-whedida-001",
+      "headword": "whɛ̀dida",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-whedo-001",
+      "headword": "whédo",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-whegbledo-001",
+      "headword": "whɛgbledo",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-whejai-001",
+      "headword": "whèjai",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-whendo-001",
+      "headword": "whɛndo",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-whenu-001",
+      "headword": "whenu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-whesla-001",
+      "headword": "whèsla",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-whevi-001",
+      "headword": "whevi",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-wheyiho-001",
+      "headword": "whèyihɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-whezeten-001",
+      "headword": "whèzɛtɛn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-whiwhle-001",
+      "headword": "whiwhle",
       "par": [
         "Jules TODJINOU"
       ]
@@ -138,8 +4991,43 @@
       ]
     },
     {
+      "id": "goun-whlasinawe-001",
+      "headword": "whlaṣinawe",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
       "id": "goun-whlaton-001",
       "headword": "whlatón",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-whlaton-002",
+      "headword": "whlatòn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-whlatonto-001",
+      "headword": "whlatòntɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-whlawe-001",
+      "headword": "whlawe",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-whlaweto-001",
+      "headword": "whlawetɔ",
       "par": [
         "Jules TODJINOU"
       ]
@@ -152,18 +5040,396 @@
       ]
     },
     {
+      "id": "goun-whlen-001",
+      "headword": "whlɛn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-whlenganto-001",
+      "headword": "whlɛngantɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-whlepon-001",
+      "headword": "whlepón",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-wiawe-001",
+      "headword": "wiawe",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-wiaweto-001",
+      "headword": "wiawetɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-widopo-001",
+      "headword": "widopo",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-wiene-001",
+      "headword": "wiɛnɛ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-wieneto-001",
+      "headword": "wiɛnɛtɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-winyan-001",
+      "headword": "winyan",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-wiwe-001",
+      "headword": "wiwe",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-wlan-001",
+      "headword": "wlan",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-wlealo-001",
+      "headword": "wlealɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
       "id": "goun-wleawu-001",
       "headword": "wleawu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-wotupoe-001",
+      "headword": "wɔtupɔɛ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-wunvino-001",
+      "headword": "wunvinɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-wutu-001",
+      "headword": "wutu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-yawu-001",
+      "headword": "yawu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ye-001",
+      "headword": "yé",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-yede-001",
+      "headword": "yéde",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-yen-001",
+      "headword": "yɛn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-yenvi-001",
+      "headword": "yɛnvi",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-yewhe-001",
+      "headword": "yɛwhe",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-yewhegan-001",
+      "headword": "yɛwhegán",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-yewheno-001",
+      "headword": "yɛwhenɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-yeyi-001",
+      "headword": "yɛyi",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-yi-001",
+      "headword": "yì",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-yi-002",
+      "headword": "yí",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-yigbejizonlin-001",
+      "headword": "yígbéjizɔnlin",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-yin-001",
+      "headword": "yin",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-yinno-001",
+      "headword": "yìnnɔ̀",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-yise-001",
+      "headword": "yise",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-yiseno-001",
+      "headword": "yisenɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-yisohana-001",
+      "headword": "yísɔhana",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-yiwanna-001",
+      "headword": "yiwanna",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ylan-001",
+      "headword": "ylan",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ylando-001",
+      "headword": "ylando",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ylandono-001",
+      "headword": "ylandonɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ylo-001",
+      "headword": "ylɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-yonen-001",
+      "headword": "yɔnɛn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-yonnuyiyi-001",
+      "headword": "yɔnnuyiyi",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-yonwhen-001",
+      "headword": "yónwhɛn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-yoposunnu-001",
+      "headword": "yɔpɔsunnu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-yoyo-001",
+      "headword": "yɔ́yɔ́",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-yozo-001",
+      "headword": "yózo",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-zannu-001",
+      "headword": "zannu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-ze-001",
+      "headword": "zé",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-zedlanga-001",
+      "headword": "zédlanga",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-zendoto-001",
+      "headword": "zéndotɔ",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-zinvlu-001",
+      "headword": "zinvlu",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-zinvo-001",
+      "headword": "zínvò",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-zinzlon-001",
+      "headword": "zinzlɔn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-zinzonlin-001",
+      "headword": "zinzɔnlin",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-zon-001",
+      "headword": "zɔn",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-zungbo-001",
+      "headword": "zùngbo",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-zunkan-001",
+      "headword": "zùnkan",
       "par": [
         "Jules TODJINOU"
       ]
     }
   ],
   "relecteurs": {
-    "Jules TODJINOU": 7
+    "Jules TODJINOU": 759
   },
   "contributeurs": {
-    "Jules TODJINOU": 1386,
+    "Jules TODJINOU": 1389,
     "Jules Todjinou": 1
   },
   "couverture_cantiques": {
@@ -175,10 +5441,10 @@
   },
   "couverture_bible": {
     "tokens": 865167,
-    "tokens_couverts": 132781,
-    "pct_tokens": 15.3,
+    "tokens_couverts": 137238,
+    "pct_tokens": 15.9,
     "formes": 25329,
-    "formes_couvertes": 1343
+    "formes_couvertes": 1346
   },
   "domaines_vides": [
     "ingredients",

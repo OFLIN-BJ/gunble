@@ -12,6 +12,10 @@ senses:
   definition_en: anointing
   domain: religion
   examples:
+  - goun: ami sisa
+    fr: onction
+    source: Jules TODJINOU (locuteur)
+    translation_status: reviewed
   - goun: Na sisà ohùn T'we ton
     source: ECC-Cantiques
     ref: ecc-cantiques:goun_46#6.4
@@ -24,6 +28,16 @@ senses:
   translations:
     fr: onction
     en: anointing
+- id: 2
+  definition_fr: courant (d'eau)
+  domain: eau
+  examples:
+  - goun: a sisa osin ton
+    fr: courant d'eau
+    source: Jules TODJINOU (locuteur)
+    translation_status: reviewed
+  translations:
+    fr: courant
 attested_forms:
 - form: sisà
   source: ecc-cantiques
@@ -72,9 +86,12 @@ metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
   created_at: '2026-12-01'
-  updated_at: '2026-12-01'
+  updated_at: '2026-12-02'
   version: 1
-status: proposed
+  notes: 'Réponse de Jules TODJINOU (locuteur) le 2026-12-02 [corrige] sens : onction, courant | exemple : ami sisa (onction), a sisa osin ton (courant d''eau)'
+  reviewers:
+  - Jules TODJINOU
+status: review
 tags:
 - bible-lot-03
 - cantique

@@ -8,7 +8,7 @@ headword_ascii: tomenu
 pos: nom
 senses:
 - id: 1
-  definition_fr: habitant
+  definition_fr: habitant, citoyen
   definition_en: inhabitant
   domain: habitat
   examples:
@@ -65,9 +65,12 @@ metadata:
   contributor: Jules TODJINOU
   source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
   created_at: '2026-12-01'
-  updated_at: '2026-12-01'
+  updated_at: '2026-12-02'
   version: 1
-status: proposed
+  notes: 'Réponse de Jules TODJINOU (locuteur) le 2026-12-02 [corrige] sens : habitant, citoyens'
+  reviewers:
+  - Jules TODJINOU
+status: review
 tags:
 - bible-lot-02
 - bible

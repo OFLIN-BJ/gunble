@@ -1,0 +1,4 @@
+headword	sens	sens_propose	verdict	forme_bible	nb_versets	candidats_fr	candidats_en
+osó	1	montagne, colline	confirme	osó	155	montagne (0.32, 80) | montagnes (0.29, 44) | collines (0.18, 17)	mountain (0.34, 49) | mountains (0.30, 49) | hills (0.21, 23)
+onù	1	bouche	confirme	onù	466	bouche (0.78, 280) | tranchant (0.12, 26) | lèvres (0.11, 27)	mouth (0.84, 359) | edge (0.12, 30) | lips (0.11, 32)
+omɛ	1	personne, gens (« mi ome sé lɛ » : mes bien-aimés)	confirme	omẹ	3298	peuple (0.31, 729) | tous (0.24, 623) | qui (0.21, 1070)	people (0.32, 827) | man (0.30, 862) | men (0.28, 680)

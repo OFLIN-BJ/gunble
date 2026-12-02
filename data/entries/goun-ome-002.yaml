@@ -1,0 +1,85 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/locuteur-02.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez cette entrée, passez `status` à draft ou review.
+
+id: goun-ome-002
+headword: omɛ
+headword_ascii: ome
+pos: nom
+senses:
+- id: 1
+  definition_fr: 'personne, gens (« mi ome sé lɛ » : mes bien-aimés)'
+  definition_en: person, people
+  domain: vie_quotidienne
+  examples:
+  - goun: Omẹ Anatoli tọn lẹ, kantọ̀nsinatọ̀n.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:EZR.2.23
+    fr: les gens d’Anathoth, cent vingt-huit;
+    en: The men of Anathoth, an hundred twenty and eight.
+    translation_status: proposed
+  - goun: Omẹ Anatọti tọn lẹ, kantọ̀nṣinatọ̀n.
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:NEH.7.27
+    fr: les gens d’Anathoth, cent vingt-huit;
+    en: The men of Anathoth, an hundred twenty and eight.
+    translation_status: proposed
+  - goun: Whenẹnu wẹ Jọsua degbèna omẹ ewlẹ, dọmọ,
+    source: Bible gun 1923 (extrait)
+    ref: bible-bwl23:JOS.1.10
+    fr: 'Josué donna cet ordre aux officiers du peuple:'
+    en: ¶ Then Joshua commanded the officers of the people, saying,
+    translation_status: proposed
+  translations:
+    fr: personne, gens
+    en: person, people
+attested_forms:
+- form: omẹ
+  source: bible-bwl23
+  count: 3800
+provenance:
+  origin: contributeur
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs:
+  - bible-bwl23:GEN.2.25
+  - bible-bwl23:GEN.3.7
+  - bible-bwl23:GEN.3.20
+  - bible-bwl23:GEN.9.23
+  - bible-bwl23:GEN.10.5
+  - bible-bwl23:GEN.11.6
+  - bible-bwl23:GEN.14.13
+  - bible-bwl23:GEN.17.12
+  - bible-bwl23:GEN.17.23
+  - bible-bwl23:GEN.19.4
+  confidence: 0.75
+  open_questions:
+  - Rapport avec mɛ (goun-me-001, sens 2 « personne »).
+  - Tons et transcription phonétique à établir par des locuteurs.
+  evidence:
+  - corpus: bible-bwl23
+    sense: 1
+    verdict: confirme
+    form: omẹ
+    verses: 3298
+    candidates_fr:
+    - peuple (0.31, 729)
+    - tous (0.24, 623)
+    - qui (0.21, 1070)
+    candidates_en:
+    - people (0.32, 827)
+    - man (0.30, 862)
+    - men (0.28, 680)
+metadata:
+  contributor: Jules TODJINOU
+  source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
+  created_at: '2026-12-02'
+  updated_at: '2026-12-02'
+  version: 1
+  reviewers:
+  - Jules TODJINOU
+  notes: 'Jules TODJINOU (locuteur), 2026-12-02 : « mi ome sé lɛ (mes bien aimés) ».'
+status: review
+tags:
+- locuteur-02
+- bible
