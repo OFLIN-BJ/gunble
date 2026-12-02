@@ -1,6 +1,6 @@
-# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# ENTRÉE GÉNÉRÉE, relue par un locuteur.
 # Auteur : Jules TODJINOU  |  Lot : data/proposals/ecc-lot-01.yaml  |  Outil : GunbleGenerator
-# Si vous corrigez cette entrée, passez `status` à draft ou review.
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
 
 id: goun-ogbe-001
 headword: ogbe
@@ -71,16 +71,25 @@ provenance:
     - voice (0.67, 407)
     - life (0.24, 140)
     - heard (0.15, 107)
+  - corpus: wiktionnaire-gun
+    sense: 1
+    verdict: confirme
+    form: ogbe
+    candidates_en:
+    - language
+    - sound
+    - voice
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/
   created_at: '2026-12-01'
   updated_at: '2026-12-02'
   version: 1
-  notes: 'Réponse de Jules TODJINOU (locuteur) le 2026-12-02 [corrige] sens : voix | exemple : ogbè sie(ma vie) ogbé.e sie ( ma voix)'
+  notes: 'Prononciation : Wiktionnaire (CC BY-SA), à confirmer. Réponse de Jules TODJINOU (locuteur) le 2026-12-02 [corrige] sens : voix | exemple : ogbè sie(ma vie) ogbé.e sie ( ma voix)'
   reviewers:
   - Jules TODJINOU
 status: review
 tags:
 - ecc-lot-01
 - cantique
+phonetic: /ō.ɡ͡bè/

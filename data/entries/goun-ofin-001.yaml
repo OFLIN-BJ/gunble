@@ -1,6 +1,6 @@
-# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# ENTRÉE GÉNÉRÉE, relue par un locuteur.
 # Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
-# Si vous corrigez cette entrée, passez `status` à draft ou review.
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
 
 id: goun-ofin-001
 headword: ofìn
@@ -65,6 +65,12 @@ provenance:
     - throne (0.94, 153)
     - sit (0.20, 28)
     - sat (0.13, 22)
+  - corpus: wiktionnaire-gun
+    sense: 1
+    verdict: confirme
+    form: ofin
+    candidates_en:
+    - throne
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/

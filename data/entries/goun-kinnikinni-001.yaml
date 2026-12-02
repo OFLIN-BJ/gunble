@@ -1,6 +1,6 @@
-# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# ENTRÉE GÉNÉRÉE, relue par un locuteur.
 # Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
-# Si vous corrigez cette entrée, passez `status` à draft ou review.
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
 
 id: goun-kinnikinni-001
 headword: kinnikinni
@@ -61,6 +61,12 @@ provenance:
     - lion (0.77, 68)
     - lions (0.43, 29)
     - roaring (0.18, 10)
+  - corpus: wiktionnaire-gun
+    sense: 1
+    verdict: confirme
+    form: kinnikinni
+    candidates_en:
+    - lion
 metadata:
   contributor: Jules TODJINOU
   source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/

@@ -1,0 +1,46 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/wiktionnaire-lot-05.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: goun-wle-001
+headword: wle
+headword_ascii: wle
+pos: verbe
+senses:
+- id: 1
+  definition_fr: attraper, saisir
+  definition_en: to catch, take, grab
+  domain: vie_quotidienne
+  translations:
+    fr: attraper, saisir
+    en: to catch, take, grab
+  examples:
+  - goun: Enẹgodo É wlé Madawakin Kano.
+    source: Wikipédia en gun (CC BY-SA 4.0)
+    ref: guwwiki:1093
+  - goun: Nenkunmezon ehe no yawu wle nuvikun susu le plame .
+    source: Wikipédia en gun (CC BY-SA 4.0)
+    ref: guwwiki:182
+etymology:
+  notes: 'Wiktionnaire (en anglais) : Cognates include Fon wlǐ, Saxwe Gbe wlě, Aja (West Africa) lé, Ewe le'
+attested_forms:
+- form: wle
+  source: wiktionnaire-gun
+phonetic: /wlé/
+provenance:
+  origin: publication
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs: []
+  confidence: 0.75
+  open_questions:
+  - Tons et transcription phonétique à établir par des locuteurs.
+metadata:
+  contributor: Jules TODJINOU
+  source: Wiktionnaire (gun), CC BY-SA
+  created_at: '2026-12-02'
+  updated_at: '2026-12-02'
+  version: 1
+status: proposed
+tags:
+- wiktionnaire-lot-05

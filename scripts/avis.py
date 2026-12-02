@@ -15,6 +15,7 @@ Import des réponses enregistrées par la page (un fichier JSON par réponse) :
 Règles :
   - « juste »   : statut `review`, locuteur ajouté aux relecteurs ; le sens n'est pas modifié ;
   - « corrige » : appliqué seulement si decisions.yaml dit comment ; sinon signalé ;
+  - `remplace: true` : le sens 1 est remplacé (fr, en) ; l'ancien reste en question ouverte ;
   - `attente: true` dans une décision : l'entrée reste `proposed`, la réponse est gardée en note ;
   - si le mot vedette a changé depuis la réponse, celle-ci n'est PAS appliquée.
 """
@@ -55,12 +56,13 @@ def _exemples(items, locuteur):
 
 def appliquer(entry: dict, reponses: dict, decisions: dict, warnings: list) -> None:
     """Modifie `entry` selon les réponses des locuteurs. Sans réponse, ne change rien."""
+    dec = decisions.get(entry["id"]) or {}
+    fait = False   # la décision d'intégration ne s'applique qu'une fois, même après plusieurs réponses
     for r in reponses.get(entry["id"], []):
         if nfc(r["mot"]) != nfc(entry["headword"]):
             warnings.append(f"{entry['id']} : avis donné pour « {r['mot']} », mot vedette actuel « {entry['headword']} » — non appliqué")
             continue
         who, jour = r["locuteur"], str(r["date"])[:10]
-        dec = decisions.get(entry["id"]) or {}
         meta, prov = entry.setdefault("metadata", {}), entry.setdefault("provenance", {"origin": "generateur"})
         notes = [meta["notes"]] if meta.get("notes") else []
         if r["verdict"] == "juste":
@@ -71,11 +73,29 @@ def appliquer(entry: dict, reponses: dict, decisions: dict, warnings: list) -> N
             if not dec:
                 warnings.append(f"{entry['id']} : correction sans décision d'intégration (data/avis/decisions.yaml)")
         meta["notes"] = " ".join(notes)
-        prov.setdefault("open_questions", []).extend(dec.get("q") or [])
         meta["updated_at"] = max(jour, str(meta.get("updated_at") or ""))
         if dec.get("attente") or (r["verdict"] != "juste" and not dec):
+            if dec.get("attente") and not fait:
+                prov.setdefault("open_questions", []).extend(dec.get("q") or [])
+                fait = True
             continue
+        entry["status"] = "review"
+        if who not in meta.setdefault("reviewers", []):
+            meta["reviewers"].append(who)
+        if fait:
+            continue
+        fait = True
         s1 = entry["senses"][0]
+        if dec.get("resolu_wiktionnaire"):   # désaccord tranché par le locuteur
+            prov["open_questions"] = [q for q in prov.get("open_questions", []) if not q.startswith("Le Wiktionnaire donne un autre sens")]
+        prov.setdefault("open_questions", []).extend(dec.get("q") or [])
+        if dec.get("remplace"):              # l'ancien sens est abandonné : la preuve biblique ne le confirme plus
+            for v in prov.get("evidence", []):
+                if v["corpus"].startswith("bible") and v["sense"] == 1:
+                    v["verdict"] = "a_verifier"
+        if dec.get("en"):
+            s1["definition_en"] = dec["en"]
+            s1.setdefault("translations", {})["en"] = re.split(r" \(| ;|;|,", dec["en"])[0]
         if dec.get("fr"):
             s1["definition_fr"] = dec["fr"]
             s1.setdefault("translations", {})["fr"] = re.split(r" \(| ;|,", dec["fr"])[0]
@@ -87,9 +107,6 @@ def appliquer(entry: dict, reponses: dict, decisions: dict, warnings: list) -> N
                 s["examples"] = _exemples(a["ex"], who)
             s["translations"] = {"fr": re.split(r" \(| ;|,", a["fr"])[0]}
             entry["senses"].append(s)
-        entry["status"] = "review"
-        if who not in meta.setdefault("reviewers", []):
-            meta["reviewers"].append(who)
 
 
 def main():

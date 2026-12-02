@@ -1,0 +1,455 @@
+# Traductions françaises des définitions du Wiktionnaire gun (anglais, CC BY-SA)
+# fr = nouveau mot ; confirme = entrée existante ; compare = désaccord à soumettre ; avec = autre graphie d'un mot du lot
+
+traductions:
+  "mi|/mĩ́/|we (first-person plural person": {mot: "mi", fr: "nous", d: "grammaire"}
+  "to|/tò/|city, village, town, country": {mot: "to", fr: "ville, village, pays", d: "habitat"}
+  "to|/tò/|in, at": {mot: "to", confirme: "goun-to-001"}
+  "to|/tò/|to arrange, manage, organise": {mot: "to", fr: "arranger, organiser, gérer", d: "vie_quotidienne"}
+  "to|/tó/|ear": {mot: "to", fr: "oreille", d: "corps_humain"}
+  "ai|/ā.jí/|ground": {mot: "ai", fr: "sol, terre", d: "nature"}
+  "ajo|/à.d͡ʒò/|theft": {mot: "ajo", fr: "vol (fait de voler)", d: "culture"}
+  "sin|/sĩ̀/|water": {mot: "sin", fr: "eau", d: "eau"}
+  "sin|/sĩ̀/|comes after a noun to indicate": {mot: "sin", fr: "marque de possession (nom sin nom)", d: "grammaire"}
+  "un|/ũ̀/|I (first-person singular subje": {mot: "un", fr: "je (sujet)", d: "grammaire"}
+  "ce|/t͡ʃé/|my (first-person singular poss": {mot: "ce", fr: "mon, ma, mes", d: "grammaire"}
+  "pa|/k͡pá/|towards": {mot: "pa", fr: "vers", d: "espace"}
+  "pa|/k͡pà/|to cut, specifically hair": {mot: "pa", fr: "couper (les cheveux)", d: "corps_humain"}
+  "da|/ɖà/|to cook": {mot: "da", fr: "cuisiner", d: "cuisine"}
+  "da|/ɖà/|hair": {mot: "da", fr: "cheveux", d: "corps_humain"}
+  "ode|/ō.dé/|palm nut": {mot: "ode", fr: "noix de palme", d: "plantes"}
+  "oko|/ō.kò/|clay": {mot: "oko", fr: "argile", d: "nature"}
+  "oko|/ō.kō/|twenty": {mot: "oko", fr: "vingt", d: "nombres"}
+  "oso||gun (weapon)": {mot: "oso", fr: "fusil", d: "artisanat"}
+  "kan|/kã̀/|to inquire": {mot: "kan", fr: "se renseigner, demander", d: "communication"}
+  "kan|/kã̀/|rope, cord": {mot: "kan", fr: "corde", d: "artisanat"}
+  "kan|/kã́/|to write": {mot: "kan", fr: "écrire", d: "communication"}
+  "ho|/xɔ̀/|to buy": {mot: "hɔ", fr: "acheter", d: "commerce"}
+  "ho|/xɔ̀/|room": {mot: "hɔ", fr: "chambre ; maison, salle", d: "habitat"}
+  "awu|/ā.wù/|garment": {mot: "awu", fr: "vêtement, habit", d: "vetements"}
+  "kpe|/k͡pé/|to meet": {mot: "kpe", fr: "rencontrer ; accompagner", d: "vie_quotidienne"}
+  "kpe|/k͡pé/|to be enough": {mot: "kpe", fr: "suffire", d: "nombres"}
+  "akan|/à.kã́/|charcoal": {mot: "akan", confirme: "goun-akan-001"}
+  "hu|/xú/|to dry": {mot: "xu", fr: "sécher", d: "vie_quotidienne"}
+  "hu|/xú/|bone": {mot: "xu", confirme: "goun-ohu-002"}
+  "hu|/xù/|sea, ocean": {mot: "xu", confirme: "goun-ohu-001"}
+  "taka|/tà.ká/|skull": {mot: "taka", fr: "crâne", d: "corps_humain"}
+  "ase|/à.sé/|cat": {mot: "ase", fr: "chat", d: "animaux"}
+  "ji|/d͡ʒì/|to sing": {mot: "ji", fr: "chanter", d: "musique"}
+  "opa|/ō.k͡pà/|vow": {mot: "opa", fr: "vœu", d: "religion"}
+  "hia|/xí.á/|to read": {mot: "hia", fr: "lire ; montrer", d: "communication"}
+  "lan|/lã̀/|meat": {mot: "lan", fr: "viande", d: "alimentation"}
+  "ose|/ō.sé/|rock": {mot: "ose", confirme: "goun-ose-001"}
+  "ha|/xà/|basket": {mot: "xa", fr: "panier", d: "habitat"}
+  "ho|/xó/|word": {mot: "xo", fr: "mot, parole", d: "communication"}
+  "ho|/xò/|to hit, beat, strike": {mot: "xo", fr: "frapper, battre", d: "culture"}
+  "oto|/ò.tó/|ear": {mot: "oto", fr: "oreille", d: "corps_humain"}
+  "bato|/bā.tō/|ship": {mot: "bato", fr: "bateau", d: "eau"}
+  "godo|/ɡó.dó/|back": {mot: "godo", fr: "dos", d: "corps_humain"}
+  "aca|/à.t͡ʃà/|culture": {mot: "aca", fr: "culture", d: "culture"}
+  "bese|/bè.sé/|toad": {mot: "bese", fr: "crapaud", d: "animaux"}
+  "zan|/zã̀/|bed": {mot: "zan", fr: "lit ; natte", d: "habitat"}
+  "zan|/zã́/|night": {mot: "zan", fr: "nuit", d: "temps"}
+  "alin|/ā.lĩ̀/|hoe": {mot: "alin", fr: "houe", d: "sol_agriculture"}
+  "lopa|/lō.k͡pā/|cobra": {mot: "lopa", fr: "cobra", d: "animaux"}
+  "gbede|/ɡ͡bè.ɖé/|never": {mot: "gbeɖe", fr: "jamais", d: "temps"}
+  "vinyonu|/ví.ɲɔ̃̄.nṹ/|girl": {mot: "vinyɔnu", avec: "viyonnu|/ví.ɲɔ̃̄.nṹ/|girl"}
+  "no|/nɔ̃̀/|mother": {mot: "nɔ", confirme: "goun-ono-001"}
+  "sigan|/sì.ɡã́/|can": {mot: "sigan", fr: "pouvoir, être capable de", d: "grammaire"}
+  "olan|/ò.lã̀/|meat": {mot: "olan", fr: "viande", d: "alimentation"}
+  "klo|/kló/|to be big": {mot: "klo", fr: "être grand", d: "grammaire"}
+  "ayi|/ā.jí/|ground": {mot: "ayi", fr: "sol, terre", d: "nature"}
+  "ayi|/ā.jì/|beans": {mot: "ayi", fr: "haricot", d: "alimentation"}
+  "ayi|/ā.jī/|kidney": {mot: "ayi", fr: "rein", d: "corps_humain"}
+  "nyonu|/ɲɔ̃̄.nṹ/|woman": {mot: "nyɔnu", avec: "yonnu|/ɲɔ̃̄.nṹ/|woman"}
+  "olo|/ō.ló/|crocodile": {mot: "olo", fr: "crocodile", d: "animaux"}
+  "ojan|/ò.d͡ʒã́/|stool": {mot: "ojan", fr: "tabouret", d: "habitat"}
+  "potin||stake": {mot: "potin", fr: "poteau", d: "habitat"}
+  "so|/ò.sɔ́/|horse": {mot: "sɔ", confirme: "goun-oso-001"}
+  "so|/sɔ̀/|yesterday": {mot: "sɔ", fr: "hier ; demain", d: "temps"}
+  "so|/sɔ̀/|future": {mot: "sɔ", fr: "futur, avenir", d: "temps"}
+  "odan|/ō.dã̀/|snake": {mot: "odan", confirme: "goun-odan-001"}
+  "togan||president": {mot: "togan", fr: "président", d: "culture"}
+  "apotin|/à.k͡pò.tĩ́/|chest, trunk, box": {mot: "apotin", fr: "coffre, caisse, malle", d: "habitat"}
+  "civi|/t͡ʃí.ví/|spoon": {mot: "civi", avec: "sivi|/t͡ʃí.ví/|spoon"}
+  "adi|/ā.ɖí/|soap": {mot: "adi", fr: "savon ; poison", d: "habitat"}
+  "hoto|/xō.tō/|belly": {mot: "hoto", fr: "ventre ; grossesse", d: "corps_humain"}
+  "oyin|/ō.ɲĩ̀/|cow, cattle": {mot: "oyin", fr: "vache, bétail", d: "animaux"}
+  "ako|/a.kɔ̀/|tribe": {mot: "akɔ", fr: "tribu, clan", d: "famille"}
+  "wema|/wé.mã̀/|book": {mot: "wema", fr: "livre", d: "communication"}
+  "tavo|/tá.vò/|table": {mot: "tavo", fr: "table", d: "habitat"}
+  "akla|/à.klà/|biscuit": {mot: "akla", compare: "goun-akla-001"}
+  "sunnu|/sṹ.nũ̀/|man": {mot: "sunnu", fr: "homme", d: "famille"}
+  "jei|/d͡ʒé.jì/|to be going": {mot: "jei", fr: "être en train de partir", d: "espace"}
+  "vavo|/vá.vò/|pepper": {mot: "vavo", fr: "piment", d: "ingredients"}
+  "jipa|/d͡ʒī.k͡pā/|garden": {mot: "jipa", fr: "jardin", d: "habitat"}
+  "hwe|/ɣʷè/|sun": {mot: "hwe", fr: "soleil", d: "nature"}
+  "itan|/ī.tã̀/|story, history": {mot: "itan", fr: "histoire, récit", d: "communication"}
+  "panu||plate": {mot: "panu", fr: "assiette", d: "habitat"}
+  "afafa|/ā.fā.fā/|hand fan": {mot: "afafa", fr: "éventail", d: "habitat"}
+  "gble|/ɡ͡blé/|to spoil, ruin": {mot: "gble", fr: "gâter, abîmer", d: "vie_quotidienne"}
+  "ayu|/ā.jú/|leather": {mot: "ayu", confirme: "goun-ayu-001"}
+  "otu|/ō.tù/|liver": {mot: "otu", fr: "foie", d: "corps_humain"}
+  "tukla|/tù.klá/|problem": {mot: "tukla", confirme: "goun-tukla-001"}
+  "ogo|/ò.ɡò/|bottle": {mot: "ogo", fr: "bouteille", d: "habitat"}
+  "pakan|/k͡pá.kã̀/|fence": {mot: "pakan", fr: "clôture", d: "habitat"}
+  "we|/wɛ̀/|to be, it is": {mot: "wɛ", confirme: "goun-we-001"}
+  "ko|/kɔ́/|ground, sand": {mot: "kɔ", fr: "sol, sable", d: "nature"}
+  "viavi|/ví.à.ví/|to cry": {mot: "viavi", confirme: "goun-viavi-001"}
+  "ogan|/ò.ɡã́/|chief": {mot: "ogan", fr: "chef", d: "culture"}
+  "nududu|/nṹ.ɖù.ɖù/|food": {mot: "nuɖuɖu", fr: "nourriture", d: "alimentation"}
+  "agbasa|/ā.ɡ͡bā.sā/|skin": {mot: "agbasa", compare: "goun-agbasa-001"}
+  "wle|/wlé/|to catch, take, grab": {mot: "wle", fr: "attraper, saisir", d: "vie_quotidienne"}
+  "lo|/lɔ́/|the": {mot: "lɔ", confirme: "goun-lo-001"}
+  "hen|/hɛ̃̀/|to cause": {mot: "hɛn", fr: "causer, provoquer", d: "grammaire"}
+  "patapata|/k͡pá.tá.k͡pá.tá/|completely": {mot: "patapata", fr: "complètement", d: "grammaire"}
+  "azin|/ā.zĩ́/|peanut": {mot: "azin", fr: "arachide", d: "alimentation"}
+  "kpa|/k͡pá/|towards": {mot: "kpa", avec: "pa|/k͡pá/|towards"}
+  "kpa|/k͡pà/|to cut, specifically hair": {mot: "kpa", avec: "pa|/k͡pà/|to cut, specifically hair"}
+  "kpa|/k͡pà/|to praise": {mot: "kpa", confirme: "goun-pa-001"}
+  "jiya|/d͡ʒì.jà/|to suffer": {mot: "jiya", fr: "souffrir", d: "sante"}
+  "oko|/ō.kɔ́/|ground, sand": {mot: "okɔ", avec: "ko|/kɔ́/|ground, sand"}
+  "gle|/ɡlè/|farm": {mot: "gle", fr: "champ, ferme", d: "sol_agriculture"}
+  "ko|/kɔ̀/|neck": {mot: "kɔ", confirme: "goun-oko-001"}
+  "hwe|/xʷé/|house": {mot: "xwe", confirme: "goun-owhe-002"}
+  "hwe|/xʷè/|year": {mot: "xwe", confirme: "goun-owhe-001"}
+  "ayo|/ā.jɔ́/|vagina": {mot: "ayɔ", fr: "vagin", d: "corps_humain"}
+  "ajase|/à.d͡ʒà.t͡ʃɛ́/|Porto-Novo, capital of the Ben": {mot: "Ajaṣɛ", fr: "Porto-Novo (capitale du Bénin)", d: "noms_propres"}
+  "kutonu|/kú.tɔ̀.nṹ/|Cotonou (the de facto capital ": {mot: "Kutɔnu", fr: "Cotonou", d: "noms_propres"}
+  "amo|/à.mɔ̃́/|but": {mot: "amɔ", fr: "mais", d: "grammaire"}
+  "keke|/kɛ̀.kɛ́/|bike": {mot: "kɛkɛ", compare: "goun-keke-001"}
+  "di|/ɖì/|to resemble": {mot: "ɖi", fr: "ressembler", d: "grammaire"}
+  "agasa|/à.ɡá.sá/|crab": {mot: "agasa", fr: "crabe", d: "animaux"}
+  "asa|/à.t͡ʃà/|culture": {mot: "aṣa", avec: "aca|/à.t͡ʃà/|culture"}
+  "ogongo|/ò.ɡò.ŋ̀.ɡò/|ostrich": {mot: "ogongo", fr: "autruche", d: "animaux"}
+  "kpo|/k͡pó/|and": {mot: "kpo", confirme: "goun-po-001"}
+  "gbe|/ɡ͡bè/|language": {mot: "gbe", fr: "langue (parler)", d: "communication"}
+  "pataki|/k͡pà.tà.kì/|importance": {mot: "pataki", fr: "importance", d: "culture"}
+  "ajo|/ā.d͡ʒɔ̀/|trade": {mot: "ajɔ", fr: "commerce", d: "commerce"}
+  "gba|/ɡ͡bà/|to break": {mot: "gba", fr: "casser, briser", d: "vie_quotidienne"}
+  "gba|/ɡ͡bá/|to build": {mot: "gba", fr: "construire", d: "habitat"}
+  "agban|/ā.ɡ͡bã̀/|load, luggage, cargo": {mot: "agban", confirme: "goun-agban-001"}
+  "agban|/ā.ɡ͡bã́/|plate": {mot: "agban", fr: "assiette", d: "habitat"}
+  "alubasa|/à.lù.bá.sà/|onion": {mot: "alubasa", fr: "oignon", d: "ingredients"}
+  "yon|/ɲɔ̃́/|to be good": {mot: "yɔn", fr: "être bon", d: "grammaire"}
+  "gbo|/ɡ͡bó/|to bark": {mot: "gbo", fr: "aboyer", d: "animaux"}
+  "gbo|/ɡ͡bò/|to cut": {mot: "gbo", fr: "couper", d: "vie_quotidienne"}
+  "kpakpa|/k͡pá.k͡pá/|duck": {mot: "kpakpa", fr: "canard", d: "animaux"}
+  "ohun|/ò.hṹ/|drum": {mot: "ohun", fr: "tambour", d: "musique"}
+  "ohun|/ō.hṹ/|vehicle, car": {mot: "ohun", fr: "véhicule, voiture", d: "vie_quotidienne"}
+  "wehome|/wè.xɔ́.mɛ̃̀/|school": {mot: "wehɔmɛ", fr: "école", d: "culture"}
+  "hon|/hɔ̃̀/|door": {mot: "hɔn", confirme: "goun-ohon-001"}
+  "hon|/hɔ̃̄/|door": {mot: "hɔn", confirme: "goun-ohon-001"}
+  "hwevi|/ɣʷe.ví/|fish": {mot: "hwevi", confirme: "goun-whevi-001"}
+  "zungbo|/zũ̀.ɡbó/|forest": {mot: "zungbo", fr: "forêt", d: "nature"}
+  "akwe|/à.kʷɛ́/|money": {mot: "akwɛ", confirme: "goun-akue-001"}
+  "akwe|/à.kwɛ́/|money": {mot: "akwɛ", confirme: "goun-akue-001"}
+  "oto|/ò.tɔ̀/|river": {mot: "otɔ", fr: "fleuve, rivière", d: "eau"}
+  "dotohwe|/do.tó.χʷé/|hospital": {mot: "dotoxwe", fr: "hôpital", d: "sante"}
+  "doho|/ɖɔ̀.xó/|to talk": {mot: "dɔho", fr: "parler, causer", d: "communication"}
+  "kplon|/k͡plɔ̃́/|to teach": {mot: "kplɔn", avec: "plon|/k͡plɔ̃́/|to teach"}
+  "kpon|/k͡pɔ̃́/|to look": {mot: "kpɔn", confirme: "goun-pon-001"}
+  "kpon|/k͡pɔ̃́/|never": {mot: "kpɔn", fr: "jamais", d: "temps"}
+  "ze|/zɛ̀/|to divide": {mot: "zɛ", fr: "diviser", d: "nombres"}
+  "vovo|/vò.vó/|flower": {mot: "vovo", fr: "fleur", d: "plantes"}
+  "nye|/ɲɛ̃̄/|cassava": {mot: "nyɛ", fr: "manioc", d: "alimentation"}
+  "nye|/ɲɛ̃́/|I, me (emphatic first-person s": {mot: "nyɛ", confirme: "goun-yen-001"}
+  "yeton|/jé.tɔ̃̀/|their (third-person plural pos": {mot: "yetɔn", fr: "leur, leurs", d: "grammaire"}
+  "toju|/tɔ́.d͡ʒú/|to care for": {mot: "tɔju", fr: "prendre soin de", d: "vie_quotidienne"}
+  "lanme|/lã̀.mɛ̃̀/|body": {mot: "lanmɛ", fr: "corps", d: "corps_humain"}
+  "kpataki|/k͡pà.tà.kì/|importance": {mot: "kpataki", avec: "pataki|/k͡pà.tà.kì/|importance"}
+  "ayo|/a.jɔ̀/|Yorubaland": {mot: "Ayɔ", fr: "pays yoruba", d: "noms_propres"}
+  "ayonu|/ā.jɔ̀.nũ̀/|Yoruba person": {mot: "Ayɔnu", fr: "Yoruba (personne)", d: "noms_propres"}
+  "ahime|/à.xì.mɛ̃̀/|market": {mot: "ahimɛ", fr: "marché", d: "commerce"}
+  "yovozen|/jò.vó.zɛ̃̀/|orange": {mot: "yovozɛn", fr: "orange (fruit)", d: "alimentation"}
+  "yen|/ɲɛ̃̄/|cassava": {mot: "yɛn", avec: "nye|/ɲɛ̃̄/|cassava"}
+  "ogbe|/ō.ɡ͡bé/|grass": {mot: "ogbe", fr: "herbe", d: "plantes"}
+  "hwlako|/xʷlà.kɔ́/|salt": {mot: "xwlakɔ", fr: "sel", d: "alimentation"}
+  "hwle|/ɣʷlɛ̀/|to save": {mot: "hwlɛ", confirme: "goun-whlen-001"}
+  "kpodo|/kpó.dó/|with": {mot: "kpodo", fr: "avec", d: "grammaire"}
+  "abohusun|/ā.bɔ̀.xú.sũ̀/|November": {mot: "Abɔhusun", fr: "novembre", d: "temps"}
+  "adadoji|/ā.dà.dò.d͡ʒí/|toilet": {mot: "adadoji", fr: "toilettes", d: "habitat"}
+  "balekun|/bā.lē.kũ̄/|barley": {mot: "balekun", fr: "orge", d: "alimentation"}
+  "adovi|/ā.dɔ̀.ví/|intestine": {mot: "adɔvi", fr: "intestin", d: "corps_humain"}
+  "afanume|/ā.fā.nũ̄.mɛ̄/|slave": {mot: "afanumɛ", fr: "esclave", d: "culture"}
+  "afodaiten|/à.fɔ̀.ɖá.jì.tɛ̃̀/|toilet": {mot: "afɔdaitɛn", fr: "toilettes", d: "habitat"}
+  "aihundato|/ā.ī.ɣṹ.dá.tɔ́/|actor": {mot: "aihundatɔ", fr: "acteur ; joueur", d: "culture"}
+  "alotlo|/ā.lɔ́.tlɔ̀/|lizard": {mot: "alɔtlɔ", fr: "lézard", d: "animaux"}
+  "hagbe|/hā.ɡ͡bɛ̄/|member": {mot: "hagbɛ", fr: "membre (d'un groupe)", d: "culture"}
+  "hasinsan|/hā.ʃĩ̄.ʃã̄/|relationship": {mot: "haṣinṣan", fr: "relation, parenté", d: "famille"}
+  "hlapepe|/hlā.k͡pɛ̄.k͡pɛ̄/|cockroach": {mot: "hlapɛpɛ", fr: "cafard", d: "animaux"}
+  "hodoto|/hō.dō.tɔ̄/|follower, disciple": {mot: "hodotɔ", fr: "disciple, adepte", d: "religion"}
+  "homebibio|/xò.mɛ̃̀.bí.bí.ɔ́/|introduction": {mot: "homɛbibiɔ", fr: "introduction", d: "communication"}
+  "homedagbe|/xò.mɛ̃̀.ɖà.ɡ͡bè/|kindness": {mot: "homɛdagbe", fr: "bonté, gentillesse", d: "culture"}
+  "huhlonyidowazon|/hū.hlɔ̃̄.jī.dō.wā.ɔ̃́/|active force": {mot: "huhlɔn-yido-wazɔ́n", ignore: true}
+  "hunkunto|/hṹ.kũ̀.tɔ́/|driver": {mot: "hunkuntɔ", fr: "conducteur, chauffeur", d: "vie_quotidienne"}
+  "homesi|/hɔ̄.mɛ̄.sī/|gecko": {mot: "hɔmɛsi", fr: "gecko", d: "animaux"}
+  "jibewawhe|/d͡ʒī.bɛ̄.wā.whé/|harvest": {mot: "jibɛwawhe", fr: "moisson, récolte", d: "sol_agriculture"}
+  "jinukun|/d͡ʒī.nũ̄.kũ̄/|grain": {mot: "jinukun", fr: "grain, céréale", d: "alimentation"}
+  "jloje|/d͡ʒlɔ̄.d͡ʒɛ̄/|right": {mot: "jlɔjɛ", fr: "droit (ce à quoi on a droit)", d: "culture"}
+  "jono|/d͡ʒō.nɔ̄/|foreigner": {mot: "jonɔ", fr: "étranger ; visiteur", d: "vie_quotidienne"}
+  "jamajatle|/d͡ʒá.mā.d͡ʒá.tlɛ̄/|whale": {mot: "jamajatlɛ", fr: "baleine", d: "animaux"}
+  "jehon|/d͡ʒɛ̀.hɔ̃̀/|air": {mot: "jɛhɔn", confirme: "goun-jehon-001"}
+  "gehenna|/ɡɛ̄.hɛ̃̄.nã̄/|gehenna": {mot: "gɛhɛnna", fr: "géhenne", d: "religion"}
+  "ago|/à.ɡɔ́/|celebration": {mot: "agɔ", fr: "fête, célébration", d: "ceremonies"}
+  "alovi|/à.lɔ̀.ví/|finger": {mot: "alɔvi", fr: "doigt", d: "corps_humain"}
+  "avo|/ā.vɔ̀/|cloth": {mot: "avɔ", fr: "tissu, étoffe, pagne", d: "vetements"}
+  "glensi|/ɡlɛ̃̄.sí/|English": {mot: "Glɛnsi", fr: "Anglais", d: "noms_propres"}
+  "glensigbe|/ɡlɛ̃̄.sí.ɡ͡bè/|English language": {mot: "Glɛnsigbe", fr: "langue anglaise", d: "communication"}
+  "hwenuho|/ɣʷē.nū.xó/|history": {mot: "hwenuxo", avec: "whenuho|/ɣʷē.nū.xó/|history"}
+  "whenuho|/ɣʷē.nū.xó/|history": {mot: "whenuho", fr: "histoire (récit du passé)", d: "communication"}
+  "cigba|/t͡ʃì.ɡ͡bá/|but": {mot: "cigba", avec: "sigba|/t͡ʃì.ɡ͡bá/|but"}
+  "sigba|/t͡ʃì.ɡ͡bá/|but": {mot: "ṣigba", fr: "mais", d: "grammaire"}
+  "gungbe|/ɡṹ.ɡ͡bè/|Gun language": {mot: "Gungbe", fr: "langue gun", d: "communication"}
+  "duaho|/ɖù à.xɔ́/|to be bankrupt, to have debt": {mot: "ɖu axɔ", fr: "être endetté, en faillite", d: "economie"}
+  "dukwe|/ɖù kʷɛ́/|to spend": {mot: "ɖu kwɛ", fr: "dépenser de l'argent", d: "economie"}
+  "duhwe|/ɖù xʷè/|to celebrate": {mot: "ɖu xwe", fr: "célébrer, fêter", d: "ceremonies"}
+  "dugan|/ɖù ɡã́/|to become a chief": {mot: "ɖu gan", fr: "devenir chef", d: "culture"}
+  "dugbe|/ɖù ɡ͡bɛ̀/|to enjoy life": {mot: "ɖu gbɛ", fr: "profiter de la vie", d: "culture"}
+  "zangbeto|/zã̀.ɡ͡bè.tɔ́/|the Zangbeto masquerade": {mot: "Zangbetɔ", fr: "Zangbeto (masque, gardien de la nuit)", d: "religion"}
+  "loboto|/lò.bò.tò/|round": {mot: "loboto", fr: "rond", d: "grammaire"}
+  "anosin|/à.nɔ̃́.sĩ̀/|breast milk": {mot: "anɔsin", fr: "lait maternel", d: "alimentation"}
+  "nusonu|/nṹ.sɔ́.nṹ/|soup": {mot: "nusɔnu", fr: "sauce, soupe", d: "cuisine"}
+  "afogodo|/à.fɔ̀.ɡó.dó/|heel of foot": {mot: "afɔgodo", fr: "talon", d: "corps_humain"}
+  "kpotin|/k͡pò.tĩ́/|stick": {mot: "kpotin", fr: "bâton", d: "artisanat"}
+  "akpotin|/à.k͡pò.tĩ́/|chest, trunk, box": {mot: "akpotin", avec: "apotin|/à.k͡pò.tĩ́/|chest, trunk, box"}
+  "miongban|/mĩ́.ɔ̃́.ɡ͡bã́/|lamp": {mot: "miɔngban", confirme: "goun-miyongban-001"}
+  "akwekwe|/à.kʷé.kʷé/|banana": {mot: "akwekwe", fr: "banane", d: "alimentation"}
+  "hogbonu|/xɔ̀.ɡ͡bó.nũ̀/|Porto-Novo, capital of the Ben": {mot: "Hɔgbonu", fr: "Porto-Novo (capitale du Bénin)", d: "noms_propres"}
+  "ajace|/à.d͡ʒà.t͡ʃɛ́/|Porto-Novo, capital of the Ben": {mot: "Ajacɛ", avec: "ajase|/à.d͡ʒà.t͡ʃɛ́/|Porto-Novo, capital of the Ben"}
+  "gbagli|/ɡ͡bā.ɡlī/|Badagry, a Gun city in southwe": {mot: "Gbagli", fr: "Badagry (ville gun du Nigeria)", d: "noms_propres"}
+  "awonlin|/ā.wɔ̃̄.lĩ̀/|Lagos, largest city in Nigeria": {mot: "Awɔnlin", fr: "Lagos (ville du Nigeria)", d: "noms_propres"}
+  "duwinya|/ɖù wĩ̀.já/|to be ashamed": {mot: "ɖu winya", fr: "avoir honte", d: "culture"}
+  "winya|/wĩ̀.jã́/|shame": {mot: "winya", fr: "honte", d: "culture"}
+  "likun|/lī.kũ̄/|wheat": {mot: "likun", fr: "blé", d: "alimentation"}
+  "ada|/ā.dà/|paragraph": {mot: "adà", fr: "paragraphe", d: "communication"}
+  "afovi|/à.fɔ̀.ví/|toe": {mot: "afɔvi", fr: "orteil", d: "corps_humain"}
+  "yokpo|/jɔ̀.k͡pɔ́/|child": {mot: "yɔkpɔ", avec: "yopo|/jɔ̀.k͡pɔ́/|child"}
+  "ohan|/ō.hã̀/|pig": {mot: "ohan", fr: "porc, cochon", d: "animaux"}
+  "oso|/ò.sɔ̀/|yesterday": {mot: "osɔ", fr: "hier", d: "temps"}
+  "lesi|/lɛ́sì/|rice": {mot: "lɛsi", fr: "riz", d: "alimentation"}
+  "akogbe|/ā.kɔ̀.ɡ͡bè/|dialect": {mot: "akɔgbe", fr: "dialecte", d: "communication"}
+  "ganhiho|/ɡã̄.xī.xō/|hour": {mot: "ganhiho", fr: "heure", d: "temps"}
+  "yopo|/jɔ̀.k͡pɔ́/|child": {mot: "yɔpɔ", fr: "enfant", d: "famille"}
+  "ajowato|/à.d͡ʒɔ̀.wà.tɔ́/|merchant, trader": {mot: "ajɔwatɔ", fr: "commerçant, marchand", d: "commerce"}
+  "fenyen|/fɛ̃́.ɲɛ̃̄/|cassava": {mot: "fɛnyɛn", fr: "manioc", d: "alimentation"}
+  "fenlinyen|/fɛ̃́.lĩ́.ɲɛ̃̄/|cassava": {mot: "fɛnlinyɛn", avec: "fenyen|/fɛ̃́.ɲɛ̃̄/|cassava"}
+  "fennye|/fɛ̃́.ɲɛ̃̄/|cassava": {mot: "fɛnnyɛ", avec: "fenyen|/fɛ̃́.ɲɛ̃̄/|cassava"}
+  "sivi|/t͡ʃí.ví/|spoon": {mot: "ṣivi", fr: "cuillère", d: "habitat"}
+  "kanbio|/kã̀ bí.ɔ́/|to ask": {mot: "kan biɔ", fr: "demander, poser une question", d: "communication"}
+  "tekan|/tɛ̀ kã̀/|to call, to phone": {mot: "tɛ kan", fr: "appeler, téléphoner", d: "communication"}
+  "duwe|/ɖú wè/|to dance": {mot: "du we", fr: "danser", d: "musique"}
+  "hanjinuokanno|/ɣã̀.jì.nṹ ò.kã̀.nɔ̃̀/|stringed instrument": {mot: "hanjinu okannɔ", fr: "instrument à cordes", d: "musique"}
+  "hanjinu|/ɣã̀.jì.nṹ/|a musical instrument": {mot: "hanjinu", confirme: "goun-hanjinu-001"}
+  "hlonhlon|/ɣlɔ̃̀.ɣlɔ̃́/|power, strength": {mot: "hlɔnhlɔn", fr: "puissance, force", d: "culture"}
+  "ohwe|/ò.xʷé/|house": {mot: "oxwe", confirme: "goun-owhe-002"}
+  "ohwe|/ò.xʷè/|year": {mot: "oxwe", confirme: "goun-owhe-001"}
+  "ayihundato|/ā.jī.ɣṹ.dá.tɔ́/|actor": {mot: "ayihundatɔ", avec: "aihundato|/ā.ī.ɣṹ.dá.tɔ́/|actor"}
+  "honme|/ɣɔ̃̀.mɛ̃̀/|palace": {mot: "hɔnmɛ", fr: "palais", d: "habitat"}
+  "nuplonto|/nũ̀.k͡plɔ̃́.tɔ́/|student": {mot: "nuplɔntɔ", confirme: "goun-nuplonto-001"}
+  "nukplonto|/nũ̀.k͡plɔ̃́.tɔ́/|student": {mot: "nukplɔntɔ", confirme: "goun-nuplonto-001"}
+  "plon|/k͡plɔ̃́/|to teach": {mot: "plɔn", fr: "enseigner ; apprendre", d: "culture"}
+  "he|/xɛ̀/|bird": {mot: "xɛ", fr: "oiseau", d: "animaux"}
+  "aganma|/ā.ɡã̀.mã̄/|chameleon": {mot: "aganma", fr: "caméléon", d: "animaux"}
+  "zlon|/zlɔ̃́/|to fly": {mot: "zlɔn", fr: "voler (dans l'air)", d: "animaux"}
+  "yovotome|/jò.vó.tò.mɛ̃̀/|Europe": {mot: "Yovotomɛ", fr: "Europe", d: "noms_propres"}
+  "hadokpolo|/hà.ɖò.k͡pó.lɔ́/|immediately": {mot: "haɖokpolɔ", fr: "aussitôt, immédiatement", d: "temps"}
+  "hlan|/xlã́/|to": {mot: "xlan", confirme: "goun-hlan-001"}
+  "coci|/t͡ʃɔ́.t͡ʃì/|church": {mot: "cɔci", avec: "sosi|/t͡ʃɔ́.t͡ʃì/|church"}
+  "sosi|/t͡ʃɔ́.t͡ʃì/|church": {mot: "ṣɔṣi", fr: "église", d: "religion"}
+  "nyiko|/ɲĩ́.kɔ́/|name": {mot: "nyikɔ", avec: "yinko|/ɲĩ́.kɔ́/|name"}
+  "yonnu|/ɲɔ̃̄.nṹ/|woman": {mot: "yɔnnu", fr: "femme", d: "famille"}
+  "viyonnu|/ví.ɲɔ̃̄.nṹ/|girl": {mot: "viyɔnnu", confirme: "goun-viyonnu-001"}
+  "visunnu|/ví.sṹ.nũ̀/|boy": {mot: "visunnu", confirme: "goun-visunnu-001"}
+  "yro|/jlɔ́/|to call": {mot: "yrɔ", confirme: "goun-ylo-001"}
+  "yinko|/ɲĩ́.kɔ́/|name": {mot: "yinkɔ", fr: "nom, prénom", d: "communication"}
+  "do|/ɖó/|to plant, sow": {mot: "ɖo", fr: "planter, semer", d: "sol_agriculture"}
+  "doto|/ɖó tó/|to hear": {mot: "ɖo to", fr: "écouter, entendre", d: "communication"}
+  "tojihun|/tɔ̄.jī.hṹ/|boat": {mot: "tɔjihun", fr: "bateau", d: "eau"}
+  "meponnu|/mɛ̃̀.k͡pɔ̃́.nṹ/|mirror": {mot: "mɛpɔnnu", confirme: "goun-meponnu-001"}
+  "mekponnu|/mɛ̃̀.k͡pɔ̃́.nṹ/|mirror": {mot: "mɛkpɔnnu", confirme: "goun-meponnu-001"}
+  "jle|/d͡ʒɾɛ̀/|dispute, argument": {mot: "jlɛ", fr: "dispute, querelle", d: "culture"}
+  "jre|/d͡ʒɾɛ̀/|dispute, argument": {mot: "jrɛ", avec: "jle|/d͡ʒɾɛ̀/|dispute, argument"}
+  "akpa|/à.k͡pá/|side": {mot: "akpa", fr: "côté", d: "espace"}
+  "dojre|/ɖɔ̀ d͡ʒɾɛ̀/|to dispute, argue": {mot: "ɖɔ jrɛ", fr: "se disputer", d: "culture"}
+  "pede|/k͡pɛ̀.ɖé/|little bit, few": {mot: "pɛde", fr: "un peu, peu", d: "nombres"}
+  "kpede|/k͡pɛ̀.ɖé/|little bit, few": {mot: "kpɛɖe", avec: "pede|/k͡pɛ̀.ɖé/|little bit, few"}
+  "wheme|/ɣʷè.mɛ̃̀/|afternoon": {mot: "whemɛ", fr: "après-midi", d: "temps"}
+  "hweme|/ɣʷè.mɛ̃̀/|afternoon": {mot: "hwemɛ", avec: "wheme|/ɣʷè.mɛ̃̀/|afternoon"}
+  "hwejayi|/ɣʷè.d͡ʒà.jí/|evening": {mot: "hwejayi", confirme: "goun-whejai-001"}
+  "jayi|/d͡ʒà.jí/|to fall": {mot: "jayi", confirme: "goun-jai-001"}
+  "ayigba|/ā.jí.ɡ͡bà/|land": {mot: "ayigba", confirme: "goun-aigba-001"}
+  "ayidohwedo|/ā.jí.ɖó.ɣʷɛ̀.ɖó/|rainbow": {mot: "ayiɖohwɛɖo", avec: "aidowhedo|/ā.jí.ɖó.ɣʷɛ̀.ɖó/|rainbow"}
+  "aidowhedo|/ā.jí.ɖó.ɣʷɛ̀.ɖó/|rainbow": {mot: "aidowhɛdo", fr: "arc-en-ciel", d: "meteo"}
+  "dokpo|/ɖò.k͡pó/|one": {mot: "ɖokpo", confirme: "goun-dopo-001"}
+  "honhungan|/hɔ̃̄.hũ̀.ɡã̀/|key": {mot: "hɔnhungan", fr: "clé", d: "habitat"}
+  "gbangba|/ɡ͡bā.ŋ̄.ɡ͡bā/|outside, in the open": {mot: "gbangba", fr: "dehors, au grand jour", d: "espace"}
+  "voduto|/vò.ɖù.tɔ́/|candidate": {mot: "voɖutɔ", fr: "candidat (à une élection)", d: "culture"}
+  "vodeto|/vò.ɖè.tɔ́/|voter": {mot: "voɖetɔ", fr: "électeur", d: "culture"}
+  "alunlunsun|/ā.lṹ.lṹ.sũ̀/|January, this month happened d": {mot: "Alunlunsun", fr: "janvier", d: "temps"}
+  "tokpevi|/tò.k͡pɛ̄.ví/|village": {mot: "tokpɛvi", confirme: "goun-topevi-001"}
+  "topevi|/tò.k͡pɛ̄.ví/|village": {mot: "topɛvi", confirme: "goun-topevi-001"}
+  "zron|/zlɔ̃́/|to fly": {mot: "zrɔn", avec: "zlon|/zlɔ̃́/|to fly"}
+  "misenmawu|/mī.sɛ̃̀.mã́.wú/|a unisex given name": {mot: "Misɛnmawu", fr: "Misɛnmawu (prénom)", d: "noms_propres"}
+  "mawuyon|/mã́.wú.ɲɔ̃́/|a unisex given name meaning “G": {mot: "Mawuyɔn", fr: "Mawuyɔn (prénom : « Dieu est bon »)", d: "noms_propres"}
+  "afintin|/ā.fĩ̄.tĩ́/|locust beans": {mot: "afintin", fr: "afitin, moutarde de néré", d: "ingredients"}
+  "meplonto|/mɛ̃̀.k͡plɔ̃́.tɔ́/|teacher": {mot: "mɛplɔntɔ", fr: "enseignant, maître", d: "culture"}
+  "mekplonto|/mɛ̃̀.k͡plɔ̃́.tɔ́/|teacher": {mot: "mɛkplɔntɔ", avec: "meplonto|/mɛ̃̀.k͡plɔ̃́.tɔ́/|teacher"}
+  "ohunhoto|/ò.hṹ.xò.tɔ́/|drummer": {mot: "ohunhotɔ", fr: "tambourinaire, joueur de tambour", d: "musique"}
+  "sato|/sá.tɔ́/|a tall drum used by Gun people": {mot: "satɔ", fr: "sato, grand tambour des fêtes gun", d: "musique"}
+  "gobi|/ɡɔ̀.bì/|gobi hat": {mot: "gɔbi", fr: "gobi (bonnet traditionnel)", d: "vetements"}
+  "agbanlin|/ā.ɡ͡bã̀.lĩ́/|antelope": {mot: "agbanlin", confirme: "goun-agbanlin-001"}
+  "hwla|/xʷlà/|the Xwla ethnic group (also sp": {mot: "Xwla", fr: "Xwla (peuple)", d: "noms_propres"}
+  "ahwan|/ā.ɣʷã̀/|war": {mot: "ahwan", confirme: "goun-awhan-001"}
+  "ose|/ō.sɛ̀/|week": {mot: "osɛ", fr: "semaine", d: "temps"}
+  "ahwanfunto|/ā.ɣʷã̀.fũ̀.tɔ́/|soldier": {mot: "ahwanfuntɔ", confirme: "goun-awhanfunto-001"}
+  "jeyi|/d͡ʒé.jì/|to be going": {mot: "jeyi", avec: "jei|/d͡ʒé.jì/|to be going"}
+  "olandu|/ò.lã́.dù/|Netherlands (a country in Euro": {mot: "Olandu", fr: "Pays-Bas, Hollande", d: "noms_propres"}
+  "oso|/ō.ʃó/|nail": {mot: "oṣo", fr: "clou", d: "artisanat"}
+  "mile|/mĩ́.lɛ́/|we (first-person plural emphat": {mot: "milɛ", fr: "nous (forme forte)", d: "grammaire"}
+  "mile|/mĩ̀.lɛ́/|you (second-person plural emph": {mot: "milɛ", fr: "vous (forme forte)", d: "grammaire"}
+  "sie|/t͡ʃé/|my (first-person singular poss": {mot: "ṣie", confirme: "goun-sie-001"}
+  "yele|/jé.lɛ́/|they (third-person plural emph": {mot: "yelɛ", fr: "ils, elles (forme forte)", d: "grammaire"}
+  "sopen|/sò.k͡pɛ̃́/|bullet": {mot: "sopɛn", fr: "balle (de fusil)", d: "artisanat"}
+  "sokpen|/sò.k͡pɛ̃́/|bullet": {mot: "sokpɛn", avec: "sopen|/sò.k͡pɛ̃́/|bullet"}
+  "duya|/ɖù jà/|to suffer": {mot: "ɖu ya", fr: "souffrir", d: "sante"}
+  "onyi|/ō.ɲĩ̀/|cow, cattle": {mot: "onyi", fr: "vache, bétail", d: "animaux"}
+  "linlinhiato|/lĩ́.lĩ́.xí.á.tɔ́/|newscaster, newsreader": {mot: "linlinhiatɔ", fr: "présentateur (de journal)", d: "communication"}
+  "linlinwekanto|/lĩ́.lĩ́.wé.kã́.tɔ́/|journalist": {mot: "linlinwekantɔ", fr: "journaliste", d: "communication"}
+  "wekantin|/wé.kã́.tĩ́/|pen": {mot: "wekantin", fr: "stylo", d: "communication"}
+  "owesedoten|/ò.wé.sɛ́.dó.tɛ̃̀/|library": {mot: "owesɛdotɛn", fr: "bibliothèque", d: "culture"}
+  "ayimaten|/ā.jí.mã́.tɛ̃̀/|province, state": {mot: "ayimatɛn", fr: "province, État", d: "espace"}
+  "avoyanto|/ā.vɔ̀.ɲã̀.tɔ́/|laundrywoman, laundryman": {mot: "avɔyantɔ", fr: "blanchisseur, blanchisseuse", d: "artisanat"}
+  "avonyato|/ā.vɔ̀.ɲã̀.tɔ́/|laundrywoman, laundryman": {mot: "avɔnyatɔ", avec: "avoyanto|/ā.vɔ̀.ɲã̀.tɔ́/|laundrywoman, laundryman"}
+  "glehwe|/ɡlè.xʷé/|Ouidah, a city on the Beninese": {mot: "Glexwe", fr: "Ouidah (ville du Bénin)", d: "noms_propres"}
+  "ayimatengan|/ā.jí.mã́.tɛ̃̀.ɡã́/|governor": {mot: "ayimatɛn-gan", fr: "gouverneur", d: "culture"}
+  "amasin|/à.mã̀.sĩ̀/|medication": {mot: "amasin", fr: "médicament", d: "sante"}
+  "toho|/tò.xɔ̀/|city": {mot: "tohɔ", fr: "ville", d: "habitat"}
+  "je|/d͡ʒɛ̀/|you (emphatic second-person si": {mot: "jɛ", fr: "toi (forme forte)", d: "grammaire"}
+  "aton|/ā.tɔ̃́/|five": {mot: "atɔn", fr: "cinq", d: "nombres"}
+  "cidokpo|/t͡ʃí.ɖò.k͡pó/|six": {mot: "ciɖokpo", confirme: "goun-sidopo-001"}
+  "cinawe|/t͡ʃí.nã̀.wè/|seven": {mot: "cinawe", confirme: "goun-sinawe-001"}
+  "kpatakpata|/k͡pá.tá.k͡pá.tá/|completely": {mot: "kpatakpata", avec: "patapata|/k͡pá.tá.k͡pá.tá/|completely"}
+  "amivee|/ā.mĩ̀.vɛ̄ɛ̄/|palm oil": {mot: "amì-vɛɛ", fr: "huile de palme", d: "alimentation"}
+  "ogbo|/ō.ɡ͡bɔ́/|goat": {mot: "ogbɔ", fr: "chèvre", d: "animaux"}
+  "azon|/ā.zɔ̃̀/|disease, sickness": {mot: "azɔn", fr: "maladie", d: "sante"}
+  "oje|/ō.d͡ʒɛ́/|bead": {mot: "ojɛ", fr: "perle", d: "vetements"}
+  "adogo|/ā.dɔ̀.ɡō/|stomach": {mot: "adɔgo", fr: "estomac", d: "corps_humain"}
+  "tonudoto|/tó.nṹ.ɖɔ̀.tɔ́/|politician": {mot: "tonudɔtɔ", fr: "politicien", d: "culture"}
+  "ogbe|/ō.ɡ͡bɛ̀/|life": {mot: "ogbɛ", confirme: "goun-gbe-001"}
+  "ogaba||arrow": {mot: "ogaba", compare: "goun-ogaba-001"}
+  "gbeyanto|/ɡ͡bè.ɲã̀.tɔ́/|hunter": {mot: "gbeyantɔ", fr: "chasseur", d: "artisanat"}
+  "ajinjan|/ā.d͡ʒĩ̄.d͡ʒã́/|porcupine": {mot: "ajinjan", fr: "porc-épic", d: "animaux"}
+  "azui|/ā.zʷì/|rabbit, hare": {mot: "azui", fr: "lapin, lièvre", d: "animaux"}
+  "odetin|/ō.dé.tĩ̄/|oil palm tree": {mot: "odetin", fr: "palmier à huile", d: "plantes"}
+  "detan|/dé.tã̀/|palm wine": {mot: "detan", fr: "vin de palme", d: "alimentation"}
+  "medato|/mɛ̄.dā.tɔ̄/|creator": {mot: "mɛdatɔ", fr: "créateur", d: "religion"}
+  "pozon|/k͡pò.zɔ̃̀/|leprosy": {mot: "pozɔn", fr: "lèpre", d: "sante"}
+  "ajinnaku|/ā.d͡ʒĩ̄.nã̄.kú/|elephant": {mot: "ajinnaku", fr: "éléphant", d: "animaux"}
+  "otegboe|/ō.tɛ̄.ɡ͡bɔ̄.ɛ̄/|antelope": {mot: "otɛgbɔɛ", fr: "antilope", d: "animaux"}
+  "otlo|/ō.tlò/|mule": {mot: "otlo", fr: "mulet", d: "animaux"}
+  "kankloso|/kã̄.klō.sɔ́/|camel": {mot: "kanklosɔ", fr: "chameau", d: "animaux"}
+  "ohon|/ō.hɔ̃́/|raven": {mot: "ohɔn", fr: "corbeau", d: "animaux"}
+  "molikun|/mɔ̃́.lì.kṹ/|rice": {mot: "mɔlikun", fr: "riz", d: "alimentation"}
+  "fevi|/fē.ví/|okra": {mot: "fevi", fr: "gombo", d: "alimentation"}
+  "ozin||monkey, guenon, ape": {mot: "ozin", fr: "singe", d: "animaux"}
+  "sowhenu|/ʃó.whè.nṹ/|hammer": {mot: "ṣowhenu", fr: "marteau", d: "artisanat"}
+  "dasin|/dā.sĩ̄/|tear": {mot: "dasin", confirme: "goun-dasin-001"}
+  "flese|/flē.ʃé/|window": {mot: "fleṣe", fr: "fenêtre", d: "habitat"}
+  "owo|/ō.wɔ̀/|fox": {mot: "owɔ", fr: "renard", d: "animaux"}
+  "bosio|/bō.ʃī.ɔ̄/|statue": {mot: "boṣiɔ", fr: "statue", d: "artisanat"}
+  "bosakle|/bɔ̀.sā.klē/|cricket": {mot: "bɔsakle", fr: "grillon", d: "animaux"}
+  "ledogbedevome|/lɛ̄.dō.ɡ͡bē.dē.vō.mɛ̄/|translation": {mot: "lɛdogbedevomɛ", fr: "traduction", d: "communication"}
+  "degon|/dē.ɡɔ̃̀/|crayfish": {mot: "degɔn", fr: "écrevisse, crevette", d: "animaux"}
+  "devizonwato|/dē.vī.zɔ̃̄.wā.tɔ̄/|servant": {mot: "devizɔnwatɔ", fr: "serviteur", d: "culture"}
+  "gbetato|/ɡ͡bé.tā.tò/|village": {mot: "gbetato", fr: "village", d: "habitat"}
+  "aze|/ā.zɛ̀/|paddle": {mot: "azɛ", fr: "pagaie", d: "peche"}
+  "tosiovi|/tɔ̄.ʃī.ɔvī/|orphan": {mot: "tɔṣiɔvi", confirme: "goun-tosiovi-001"}
+  "kunkan|/kṹ.kã̀/|offspring, progeny": {mot: "kunkan", fr: "descendance, progéniture", d: "famille"}
+  "open|/ō.k͡pɛ̃́/|cough": {mot: "opɛn", fr: "toux", d: "sante"}
+  "open|/ō.k͡pɛ̃̀/|trumpet": {mot: "opɛn", fr: "trompette", d: "musique"}
+  "azonjiawu|/ā.zɔ̃́.d͡ʒī.ā.wū/|miracle": {mot: "azɔnjiawu", fr: "miracle", d: "religion"}
+  "dogbo|/dō.ɡ͡bó/|boundary, limit": {mot: "dogbo", fr: "limite, frontière", d: "espace"}
+  "medekannuje||freedom, liberty": {mot: "mɛdekannujɛ", fr: "liberté", d: "culture"}
+  "kunnudenu|/kũ̄.nũ̄.dē.nũ̄/|proof": {mot: "kunnudenu", fr: "preuve", d: "communication"}
+  "danfafa|/dã̄.fā.fā/|wilderness, bush, desert": {mot: "danfafa", fr: "désert, brousse", d: "nature"}
+  "molikun|/mɔ́lìkún/|rice": {mot: "mɔlikun", avec: "molikun|/mɔ̃́.lì.kṹ/|rice"}
+  "wheyidoto|/ɣʷɛ̀.jì.ɖɔ̀.tɔ́/|lawyer": {mot: "whɛyidɔtɔ", fr: "avocat (métier)", d: "culture"}
+  "siogba||coffin": {mot: "ṣiɔgba", fr: "cercueil", d: "ceremonies"}
+  "gbanja|/ɡ͡bã̄.d͡ʒā/|kola nut": {mot: "gbanja", fr: "noix de kola", d: "alimentation"}
+  "ayeye|/ā.jɛ̄.jɛ̄/|spider": {mot: "ayɛyɛ", fr: "araignée", d: "animaux"}
+  "aklasu|/ā.klā.sú/|vulture": {mot: "aklasu", fr: "vautour", d: "animaux"}
+  "owhin|/ō.whĩ́/|giraffe": {mot: "owhin", compare: "goun-owhin-001"}
+  "weyonento|/wé.ɲʷɛ̃́.tɔ́/|scholar, professor": {mot: "weyɔnɛntɔ", fr: "savant, professeur", d: "culture"}
+  "aboe|/ā.bɔ̄.ɛ́/|silently": {mot: "abɔɛ", fr: "silencieusement", d: "communication"}
+  "zeemegbe|/zɛ̄ɛ̄.mɛ̄.ɡ͡bē/|adjective": {mot: "zɛɛmɛgbe", fr: "adjectif", d: "communication"}
+  "zeeme|/zɛ̄ɛ̄.mɛ̄/|meaning": {mot: "zɛɛmɛ", fr: "signification, sens", d: "communication"}
+  "wezehome|/wé.zɛ̀.xó.mɛ̃̀/|dictionary": {mot: "wezɛhomɛ", fr: "dictionnaire", d: "communication"}
+  "senhengba||crime": {mot: "sɛnhɛngba", fr: "crime", d: "culture"}
+  "gbowle|/ɡ͡bò.wlē/|shark": {mot: "gbowle", fr: "requin", d: "animaux"}
+  "ope|/ō.k͡pɛ̀/|watermelon": {mot: "opɛ", fr: "pastèque", d: "alimentation"}
+  "yodo|/jɔ̀.dō/|grave, tomb": {mot: "yɔdo", fr: "tombe, tombeau", d: "ceremonies"}
+  "agahome|/ā.ɡā.hō.mɛ̄/|sky": {mot: "agahomɛ", fr: "ciel, firmament", d: "nature"}
+  "baptem|/bā.k͡ptɛ̄.m/|baptism": {mot: "baptɛm", fr: "baptême", d: "religion"}
+  "wenyweto|/wé.ɲʷɛ̃́.tɔ́/|scholar, professor": {mot: "wenywɛtɔ", avec: "weyonento|/wé.ɲʷɛ̃́.tɔ́/|scholar, professor"}
+  "vive|/vivɛ́/|pain": {mot: "vivɛ", fr: "douleur", d: "sante"}
+  "galoto|/ɡā.lɔ̄.tɔ̄/|prostitute": {mot: "galɔtɔ", fr: "prostituée", d: "culture"}
+  "gletoho|/ɡlè.tō.hō/|countryside": {mot: "gletoho", fr: "campagne (zone rurale)", d: "espace"}
+  "nuplonmewe|/nũ̄.k͡plɔ̃̄.mɛ̄.wē/|textbook": {mot: "nuplɔnmɛwe", fr: "manuel scolaire", d: "culture"}
+  "nukonto|/nũ̄.kɔ̃̄.tɔ̄/|leader": {mot: "nukɔntɔ", fr: "dirigeant, chef", d: "culture"}
+  "nukunbianameto|/nũ̄.kũ̄.bī.ā.nã̄.mɛ̄.tɔ̄/|terrorist": {mot: "nukunbianamɛtɔ", fr: "terroriste", d: "culture"}
+  "nuwagbe||verb": {mot: "nuwagbe", fr: "verbe", d: "communication"}
+  "yinkogbe|/ɲĩ́.kɔ́.ɡ͡bè/|noun": {mot: "yinkɔgbe", fr: "nom (grammaire)", d: "communication"}
+  "tepame|/tɛ́.k͡pā.mɛ̄/|cemetery": {mot: "tɛpamɛ", fr: "cimetière", d: "ceremonies"}
+  "klo||to deceive": {mot: "klɔ", fr: "tromper", d: "culture"}
+  "whendo|/whɛ̃̄.dō/|family": {mot: "whɛndo", confirme: "goun-whendo-001"}
+  "enegodo|/ē.nɛ̄.ɡō.dō/|then": {mot: "enɛgodo", fr: "ensuite, après cela", d: "temps"}
+  "wefo|/wē.fɔ̄/|verse": {mot: "wefɔ", fr: "verset", d: "religion"}
+  "azonwhe|/à.zɔ̃́.xʷé/|company": {mot: "azɔnwhe", fr: "entreprise, société", d: "economie"}
+  "azonyonento|/à.zɔ̃́.ɲʷɛ̃́.tɔ́/|expert": {mot: "azɔnyɔnɛntɔ", fr: "expert", d: "culture"}
+  "azonkue|/à.zɔ̃́.kʷɛ́/|wage, salary": {mot: "azɔnkuɛ", fr: "salaire", d: "economie"}
+  "azonwato|/à.zɔ̃́.wà.tɔ́/|worker": {mot: "azɔnwatɔ", confirme: "goun-azonwato-001"}
+  "azonwanu|/à.zɔ̃́.wà.nũ̀/|tool": {mot: "azɔnwanu", fr: "outil", d: "artisanat"}
+  "tamenuplonmeto||philosopher": {mot: "tamɛnuplɔnmɛtɔ", fr: "philosophe", d: "culture"}
+  "opli|/ō.k͡plī/|meeting": {mot: "opli", confirme: "goun-opli-001"}
+  "agonke|/ā.ɡɔ̃̀.kɛ́/|coconut": {mot: "agɔnkɛ", fr: "noix de coco", d: "alimentation"}
+  "bisopu|/bī.ʃɔ̄.k͡pū/|bishop": {mot: "biṣɔpu", fr: "évêque", d: "religion"}
+  "vego|/vɛ́.ɡō/|throat": {mot: "vɛgo", fr: "gorge", d: "corps_humain"}
+  "meho|/mɛ̄.hō/|old": {mot: "mɛho", confirme: "goun-meho-001"}
+  "gbo|/ɡ͡bɔ́/|goat": {mot: "gbɔ", avec: "ogbo|/ō.ɡ͡bɔ́/|goat"}
+  "akuemaho|/à.kʷɛ́.má.xɔ̀/|a unisex given name meaning “M": {mot: "Akuɛmahɔ", fr: "Akuɛmahɔ (prénom : « l'argent n'achète pas un enfant »)", d: "noms_propres"}
+  "gbenayon|/ɡ͡bɛ̀.nã́.ɲɔ̃́/|a unisex given name": {mot: "Gbɛnayɔn", fr: "Gbɛnayɔn (prénom)", d: "noms_propres"}
+  "selome|/sɛ́.lɔ̀.mɛ̃̀/|a unisex given name meaning “I": {mot: "Sɛlɔmɛ", fr: "Sɛlɔmɛ (prénom : « dans la main de Dieu »)", d: "noms_propres"}
+  "avunvi|/à.vṹ.ví/|puppy": {mot: "avunvi", fr: "chiot", d: "animaux"}
+  "viyon|/ví.ɲɔ̃́/|a unisex given name meaning “T": {mot: "Viyɔn", fr: "Viyɔn (prénom : « l'enfant est bon »)", d: "noms_propres"}
+  "gbenanyo|/ɡ͡bɛ̀.nã́.ɲɔ̃́/|a unisex given name meaning “L": {mot: "Gbɛnanyɔ", fr: "Gbɛnanyɔ (prénom : « la vie sera bonne »)", d: "noms_propres"}
+  "nyo|/ɲɔ̃́/|to be good": {mot: "nyɔ", avec: "yon|/ɲɔ̃́/|to be good"}
+  "sonanyo|/sɔ̀.nã́.ɲɔ̃́/|a unisex given name": {mot: "Sɔnanyɔ", avec: "sonayon|/sɔ̀.nã́.ɲɔ̃́/|a unisex given name meaning “T"}
+  "afodayiten|/à.fɔ̀.ɖá.jì.tɛ̃̀/|toilet": {mot: "afɔɖayitɛn", fr: "toilettes", d: "habitat"}
+  "sonayon|/sɔ̀.nã́.ɲɔ̃́/|a unisex given name meaning “T": {mot: "Sɔnayɔn", fr: "Sɔnayɔn (prénom : « l'avenir sera bon »)", d: "noms_propres"}
+  "supo|/sū.k͡pɔ̀/|fly": {mot: "supɔ", fr: "mouche", d: "animaux"}
+  "sukpo|/sū.k͡pɔ̀/|fly": {mot: "sukpɔ", avec: "supo|/sū.k͡pɔ̀/|fly"}
+  "alikpliten|/ā.lì.k͡plí.tɛ̃̀/|crossroads, intersection": {mot: "alikplitɛn", fr: "carrefour", d: "espace"}
+  "alipliten|/ā.lì.k͡plí.tɛ̃̀/|crossroads, intersection": {mot: "aliplitɛn", avec: "alikpliten|/ā.lì.k͡plí.tɛ̃̀/|crossroads, intersection"}
+  "aliklan|/ā.lì.klɑ̃́/|street": {mot: "aliklan", fr: "rue", d: "espace"}
+  "alikpa|/ā.lì.k͡pá/|street": {mot: "alikpa", fr: "rue", d: "espace"}
+  "vlavo|/vlā.vò/|maybe, by mistake, randomly, s": {mot: "vlavo", fr: "peut-être", d: "grammaire"}
+  "wekanhlanme|/wé.kã́.xlã́.mɛ̃̄/|letter": {mot: "wekanhlanmɛ", fr: "lettre (courrier)", d: "communication"}
+  "wekanten|/wé.kã́.tɛ̃̀/|office": {mot: "wekantɛn", fr: "bureau", d: "culture"}
+  "ten|/tɛ̃̀/|place": {mot: "tɛn", fr: "place, lieu", d: "espace"}
+  "fide|/fí.ɖé/|somewhere": {mot: "fiɖe", fr: "quelque part", d: "espace"}
+  "mede|/mɛ̃̄.ɖé/|someone, somebody": {mot: "mɛɖe", fr: "quelqu'un", d: "grammaire"}
+  "ahlinhan|/ā.ɣlí.ɣã́/|peacock": {mot: "ahlinhan", compare: "goun-ahlinhan-001"}
+  "akokoe|/à.kó.kʷé/|banana": {mot: "akokoe", fr: "banane", d: "alimentation"}
+  "akuesedoten|/à.kʷɛ́.sɛ́.dó.tɛ̃̀/|bank": {mot: "akuɛsɛdotɛn", fr: "banque", d: "economie"}
+  "aigbano|/ā.jí.ɡ͡bà.nɔ̃̀/|landowner": {mot: "aigbanɔ", fr: "propriétaire foncier", d: "economie"}
+  "agbegbe|/ā.ɡ͡bè.ɡ͡bè/|region, area": {mot: "agbegbe", fr: "région, alentours", d: "espace"}
+  "akwesedoten|/à.kʷɛ́.sɛ́.dó.tɛ̃̀/|bank": {mot: "akwɛsɛdotɛn", avec: "akuesedoten|/à.kʷɛ́.sɛ́.dó.tɛ̃̀/|bank"}
+  "ayigbano|/ā.jí.ɡ͡bà.nɔ̃̀/|landowner": {mot: "ayigbanɔ", avec: "aigbano|/ā.jí.ɡ͡bà.nɔ̃̀/|landowner"}
+  "azonnyweto|/à.zɔ̃́.ɲʷɛ̃́.tɔ́/|expert": {mot: "azɔnnywɛtɔ", avec: "azonyonento|/à.zɔ̃́.ɲʷɛ̃́.tɔ́/|expert"}
+  "azonhwe|/à.zɔ̃́.xʷé/|company": {mot: "azɔnxwe", avec: "azonwhe|/à.zɔ̃́.xʷé/|company"}
+  "eo|/é.ɔ̀/|she, he, it (emphatic third-pe": {mot: "eɔ", confirme: "goun-ewo-001"}
+  "ton|/tɔ̃̀/|of": {mot: "tɔn", confirme: "goun-ton-001"}
+  "hongbo|/hɔ̃̀.ɡ͡bó/|gate": {mot: "hɔngbo", fr: "portail", d: "habitat"}
+  "kpaca|/k͡pá.t͡ʃá/|surprise": {mot: "kpaca", fr: "surprise", d: "culture"}
+  "kpaca|/k͡pá.t͡ʃá/|to surprise, shock": {mot: "kpaca", fr: "surprendre, être surpris", d: "culture"}

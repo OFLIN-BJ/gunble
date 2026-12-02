@@ -1,0 +1,8195 @@
+[
+ {
+  "formes": [
+   "mi"
+  ],
+  "pos": "pronom",
+  "en": [
+   "we (first-person plural personal pronoun)"
+  ],
+  "ipa": "/mĩ́/",
+  "ety": "",
+  "hw": "mi",
+  "id": "mi|/mĩ́/|we (first-person plural person"
+ },
+ {
+  "formes": [
+   "mi"
+  ],
+  "pos": "pronom",
+  "en": [
+   "you (second-person plural personal pronoun)"
+  ],
+  "ipa": "/mĩ̀/",
+  "ety": "",
+  "hw": "mi",
+  "id": "mi|/mĩ̀/|you (second-person plural pers"
+ },
+ {
+  "formes": [
+   "mi"
+  ],
+  "pos": "pronom",
+  "en": [
+   "me (first-person singular personal object pronoun)"
+  ],
+  "ipa": "/mĩ/",
+  "ety": "",
+  "hw": "mi",
+  "id": "mi|/mĩ/|me (first-person singular pers"
+ },
+ {
+  "formes": [
+   "mi"
+  ],
+  "pos": "pronom",
+  "en": [
+   "us (first-person plural personal object pronoun)"
+  ],
+  "ipa": "/mĩ́/",
+  "ety": "",
+  "hw": "mi",
+  "id": "mi|/mĩ́/|us (first-person plural person"
+ },
+ {
+  "formes": [
+   "mi"
+  ],
+  "pos": "pronom",
+  "en": [
+   "you (second-person plural personal object pronoun)"
+  ],
+  "ipa": "/mĩ̀/",
+  "ety": "",
+  "hw": "mi",
+  "id": "mi|/mĩ̀/|you (second-person plural pers"
+ },
+ {
+  "formes": [
+   "vi"
+  ],
+  "pos": "nom",
+  "en": [
+   "child"
+  ],
+  "ipa": "/ví/",
+  "ety": "From Proto-Gbe *-ví. Cognates include Saxwe Gbe ovi, Fon ví, Aja (West Africa) evi, Ewe vi",
+  "hw": "vi",
+  "id": "vi|/ví/|child"
+ },
+ {
+  "formes": [
+   "to"
+  ],
+  "pos": "nom",
+  "en": [
+   "city, village, town, country"
+  ],
+  "ipa": "/tò/",
+  "ety": "Cognates include Fon tò, Saxwe Gbe otò, Aja (West Africa) eto",
+  "hw": "to",
+  "id": "to|/tò/|city, village, town, country"
+ },
+ {
+  "formes": [
+   "to"
+  ],
+  "pos": "particule",
+  "en": [
+   "a present progressive or habitual tense marker, only used before nouns"
+  ],
+  "ipa": "/tò/",
+  "ety": "Cognates include Fon tò",
+  "hw": "to",
+  "id": "to|/tò/|a present progressive or habit"
+ },
+ {
+  "formes": [
+   "to"
+  ],
+  "pos": "préposition",
+  "en": [
+   "in, at"
+  ],
+  "ipa": "/tò/",
+  "ety": "",
+  "hw": "to",
+  "id": "to|/tò/|in, at"
+ },
+ {
+  "formes": [
+   "to"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to arrange, manage, organise"
+  ],
+  "ipa": "/tò/",
+  "ety": "Cognates include Fon tò, Aja (West Africa) tò. Compare Yoruba tò, Ifè tò",
+  "hw": "to",
+  "id": "to|/tò/|to arrange, manage, organise"
+ },
+ {
+  "formes": [
+   "to"
+  ],
+  "pos": "nom",
+  "en": [
+   "ear"
+  ],
+  "ipa": "/tó/",
+  "ety": "From Proto-Gbe *-tó. Cognates include Fon tó, Saxwe Gbe otó, Aja (West Africa) eto, Ewe eto",
+  "hw": "to",
+  "id": "to|/tó/|ear"
+ },
+ {
+  "formes": [
+   "ai"
+  ],
+  "pos": "nom",
+  "en": [
+   "ground"
+  ],
+  "ipa": "/ā.jí/",
+  "ety": "From Proto-Gbe *a-yĩ́ (“earth”). Cognates include Fon ayǐ, Saxwe Gbe nyixɔ́, Aja (West Africa) anyi. Perhaps related to Yoruba ayé",
+  "hw": "ai",
+  "id": "ai|/ā.jí/|ground"
+ },
+ {
+  "formes": [
+   "ajo"
+  ],
+  "pos": "nom",
+  "en": [
+   "theft"
+  ],
+  "ipa": "/à.d͡ʒò/",
+  "ety": "Cognate with Fon àjò",
+  "hw": "ajo",
+  "id": "ajo|/à.d͡ʒò/|theft"
+ },
+ {
+  "formes": [
+   "sin"
+  ],
+  "pos": "nom",
+  "en": [
+   "water"
+  ],
+  "ipa": "/sĩ̀/",
+  "ety": "Cognates include Fon sìn, Saxwe Gbe ɛsìn, Aja (West Africa) eshi, Ewe esti. Possibly cognate with Nkonya ntsu.",
+  "hw": "sin",
+  "id": "sin|/sĩ̀/|water"
+ },
+ {
+  "formes": [
+   "sin"
+  ],
+  "pos": "particule",
+  "en": [
+   "comes after a noun to indicate that this noun possesses that which follows, much like English 's"
+  ],
+  "ipa": "/sĩ̀/",
+  "ety": "",
+  "hw": "sin",
+  "id": "sin|/sĩ̀/|comes after a noun to indicate"
+ },
+ {
+  "formes": [
+   "du",
+   "ɖu"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to eat",
+   "to bite",
+   "to win"
+  ],
+  "ipa": "/ɖù/",
+  "ety": "From Proto-Gbe *ɖu. Cognates include Fon ɖù, Saxwe Gbe ɖù, Aja (West Africa) ɖù, Ewe ɖu",
+  "hw": "du",
+  "id": "du|/ɖù/|to eat"
+ },
+ {
+  "formes": [
+   "e"
+  ],
+  "pos": "pronom",
+  "en": [
+   "she, he, it (third-person singular personal pronoun)"
+  ],
+  "ipa": "/é/",
+  "ety": "",
+  "hw": "e",
+  "id": "e|/é/|she, he, it (third-person sing"
+ },
+ {
+  "formes": [
+   "e"
+  ],
+  "pos": "pronom",
+  "en": [
+   "her, him, it (third-person singular personal object pronoun)"
+  ],
+  "ipa": "/e/",
+  "ety": "",
+  "hw": "e",
+  "id": "e|/e/|her, him, it (third-person sin"
+ },
+ {
+  "formes": [
+   "han"
+  ],
+  "pos": "nom",
+  "en": [
+   "song"
+  ],
+  "ipa": "/ɣã̀/",
+  "ety": "",
+  "hw": "han",
+  "id": "han|/ɣã̀/|song"
+ },
+ {
+  "formes": [
+   "un"
+  ],
+  "pos": "pronom",
+  "en": [
+   "I (first-person singular subject pronoun)"
+  ],
+  "ipa": "/ũ̀/",
+  "ety": "",
+  "hw": "un",
+  "id": "un|/ũ̀/|I (first-person singular subje"
+ },
+ {
+  "formes": [
+   "se"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to hear, to listen",
+   "to understand"
+  ],
+  "ipa": "/sè/",
+  "ety": "From Proto-Gbe *se (“to hear”). Cognates include Fon sè (“to understand, hear, feel”), Saxwe Gbe sè (“to hear”), Aja (West Africa) sè (“to understand, hear, feel, respond”), Ewe se (“to hear”)",
+  "hw": "se",
+  "id": "se|/sè/|to hear, to listen"
+ },
+ {
+  "formes": [
+   "ce"
+  ],
+  "pos": "déterminant",
+  "en": [
+   "my (first-person singular possessive adjective)"
+  ],
+  "ipa": "/t͡ʃé/",
+  "ety": "Cognates include Fon cé",
+  "hw": "ce",
+  "id": "ce|/t͡ʃé/|my (first-person singular poss"
+ },
+ {
+  "formes": [
+   "pa"
+  ],
+  "pos": "préposition",
+  "en": [
+   "towards"
+  ],
+  "ipa": "/k͡pá/",
+  "ety": "",
+  "hw": "pa",
+  "id": "pa|/k͡pá/|towards",
+  "autres": [
+   "kpa"
+  ]
+ },
+ {
+  "formes": [
+   "pa"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to cut, specifically hair"
+  ],
+  "ipa": "/k͡pà/",
+  "ety": "Cognates include Saxwe Gbe kpà, Aja (West Africa) kpa, Fon kpà",
+  "hw": "pa",
+  "id": "pa|/k͡pà/|to cut, specifically hair",
+  "autres": [
+   "kpa"
+  ]
+ },
+ {
+  "formes": [
+   "pa"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to praise"
+  ],
+  "ipa": "/k͡pà/",
+  "ety": "Cognates include Saxwe Gbe kpà, Aja (West Africa) kpa, Fon kpà",
+  "hw": "pa",
+  "id": "pa|/k͡pà/|to praise"
+ },
+ {
+  "formes": [
+   "awe"
+  ],
+  "pos": "numéral",
+  "en": [
+   "two"
+  ],
+  "ipa": "/à.wè/",
+  "ety": "From Proto-Gbe *-ve or Proto-Gbe *-we. Cognates include Fon àwè, Saxwe Gbe owè, Aja (West Africa) eve, Ewe eve",
+  "hw": "awe",
+  "id": "awe|/à.wè/|two"
+ },
+ {
+  "formes": [
+   "da",
+   "ɖa"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to cook"
+  ],
+  "ipa": "/ɖà/",
+  "ety": "From Proto-Gbe *ɖa. Cognates include Fon ɖa, Saxwe Gbe ɖà, Aja (West Africa) ɖà, Ewe ɖa",
+  "hw": "da",
+  "id": "da|/ɖà/|to cook"
+ },
+ {
+  "formes": [
+   "da",
+   "ɖa"
+  ],
+  "pos": "nom",
+  "en": [
+   "hair"
+  ],
+  "ipa": "/ɖà/",
+  "ety": "From Proto-Gbe *ɖa. Cognates include Fon ɖà, Saxwe Gbe oɖà, Aja (West Africa) eɖa, Ewe ɖa",
+  "hw": "da",
+  "id": "da|/ɖà/|hair"
+ },
+ {
+  "formes": [
+   "ado"
+  ],
+  "pos": "nom",
+  "en": [
+   "wall"
+  ],
+  "ipa": "/à.dó/",
+  "ety": "Cognate with Saxwe Gbe ado and Aja (West Africa) edu.",
+  "hw": "ado",
+  "id": "ado|/à.dó/|wall"
+ },
+ {
+  "formes": [
+   "ovi"
+  ],
+  "pos": "nom",
+  "en": [
+   "child"
+  ],
+  "ipa": "/ò.ví/",
+  "ety": "From Proto-Gbe *-ví. Cognates include Saxwe Gbe ovi, Fon ví, Aja (West Africa) evi, Ewe vi",
+  "hw": "ovi",
+  "id": "ovi|/ò.ví/|child"
+ },
+ {
+  "formes": [
+   "abo"
+  ],
+  "pos": "nom",
+  "en": [
+   "room"
+  ],
+  "ipa": "/ā.bò/",
+  "ety": "",
+  "hw": "abo",
+  "id": "abo|/ā.bò/|room"
+ },
+ {
+  "formes": [
+   "ali"
+  ],
+  "pos": "nom",
+  "en": [
+   "road"
+  ],
+  "ipa": "/ā.lì/",
+  "ety": "Cognates include Fon alì, Eastern Xwla Gbe alì",
+  "hw": "ali",
+  "id": "ali|/ā.lì/|road"
+ },
+ {
+  "formes": [
+   "ode"
+  ],
+  "pos": "nom",
+  "en": [
+   "palm nut"
+  ],
+  "ipa": "/ō.dé/",
+  "ety": "From Proto-Gbe *-ɖẽ́. Cognate with Fon dě vocí, Saxwe Gbe ɛde, Saxwe Gbe ade, Ayizo de, Aja (West Africa) deku. Compare with Yoruba àdín (“palm kernel oil”), Èkìtì Yoruba ùdín (“palm kernel oil”), Ìjẹ̀bú Yoruba ùdẹ́n (“palm kernel oil”), Igala ìdí (“palm kernel oil”), Edo údẹ́n (“palm oil ointment”), Igbo ùde (“ointment, palm oil ointment”), Nupe èdín (“palm kernel oil”), Nupe èdĩ, Edo ẹdi (“nut, palm nut”), Urhobo edi, with a much deeper etymology, it is proposed to be derived from a Proto-Niger-Congo root, see Usaghade útén (“oil palm”), Ibibio adan (“oil”), and Proto-Bantu *mʊ̀téndé",
+  "hw": "ode",
+  "id": "ode|/ō.dé/|palm nut"
+ },
+ {
+  "formes": [
+   "azo"
+  ],
+  "pos": "nom",
+  "en": [
+   "horn of an animal"
+  ],
+  "ipa": "/ā.zò/",
+  "ety": "Cognates include Fon zò, Saxwe Gbe azò, Aja (West Africa) ezo, Ewe edzo",
+  "hw": "azo",
+  "id": "azo|/ā.zò/|horn of an animal"
+ },
+ {
+  "formes": [
+   "oko"
+  ],
+  "pos": "nom",
+  "en": [
+   "clay"
+  ],
+  "ipa": "/ō.kò/",
+  "ety": "Cognates include Fon kò, Aja (West Africa) eko (“clay-like soil”)",
+  "hw": "oko",
+  "id": "oko|/ō.kò/|clay"
+ },
+ {
+  "formes": [
+   "oko"
+  ],
+  "pos": "numéral",
+  "en": [
+   "twenty"
+  ],
+  "ipa": "/ō.kō/",
+  "ety": "Cognates include Fon ko, Saxwe Gbe oko",
+  "hw": "oko",
+  "id": "oko|/ō.kō/|twenty"
+ },
+ {
+  "formes": [
+   "ku"
+  ],
+  "pos": "nom",
+  "en": [
+   "death"
+  ],
+  "ipa": "/kú/",
+  "ety": "From Proto-Gbe *kú (“to die”), *-kú (“death”). Cognates include Fon kú, Xwela Gbe nku, Aja (West Africa) kú (v.), Aja (West Africa) eku (n.), Saxwe Gbe kú (v.), Saxwe Gbe okú (n.), Ewe ku (v.), Ewe eku (n.), Yoruba kú (v.), Yoruba ikú (n.)",
+  "hw": "ku",
+  "id": "ku|/kú/|death"
+ },
+ {
+  "formes": [
+   "ku"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to die"
+  ],
+  "ipa": "/kú/",
+  "ety": "From Proto-Gbe *kú (“to die”), *-kú (“death”). Cognates include Fon kú, Xwela Gbe nku, Aja (West Africa) kú (v.), Aja (West Africa) eku (n.), Saxwe Gbe kú (v.), Saxwe Gbe okú (n.), Ewe ku (v.), Ewe eku (n.), Yoruba kú (v.), Yoruba ikú (n.)",
+  "hw": "ku",
+  "id": "ku|/kú/|to die"
+ },
+ {
+  "formes": [
+   "ze"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to take"
+  ],
+  "ipa": "/zé/",
+  "ety": "",
+  "hw": "ze",
+  "id": "ze|/zé/|to take"
+ },
+ {
+  "formes": [
+   "sika"
+  ],
+  "pos": "nom",
+  "en": [
+   "gold"
+  ],
+  "ipa": "/sí.ká/",
+  "ety": "Cognates include Fon síká, Saxwe Gbe sìká, Aja (West Africa) shika, Ewe sika. Compare Akan sika (“gold, money”), Kabiye sika, Gur Lama sɨka, Nkonya sika (“gold, money”), Akebu sɩka-yǝ, Ifè siká, Gikyode sika (“gold, money”), Tem siká, Nawdm sìká, Hanga suga, Abidji sìká",
+  "hw": "sika",
+  "id": "sika|/sí.ká/|gold"
+ },
+ {
+  "formes": [
+   "oso"
+  ],
+  "pos": "nom",
+  "en": [
+   "mountain"
+  ],
+  "ipa": "/ō.só/",
+  "ety": "From Proto-Gbe *-tʰó. Cognate with Fon só, Ewe eto, Aja (West Africa) eto.",
+  "hw": "oso",
+  "id": "oso|/ō.só/|mountain"
+ },
+ {
+  "formes": [
+   "oso"
+  ],
+  "pos": "nom",
+  "en": [
+   "gun (weapon)"
+  ],
+  "ipa": "",
+  "ety": "From Proto-Gbe *-so (“traditional type of gun”). Cognate with Fon sò.",
+  "hw": "oso",
+  "id": "oso||gun (weapon)"
+ },
+ {
+  "formes": [
+   "ama"
+  ],
+  "pos": "nom",
+  "en": [
+   "leaf"
+  ],
+  "ipa": "/ā.mà/",
+  "ety": "Cognate with Saxwe Gbe ama, Aja (West Africa) ama, Fon ama.",
+  "hw": "ama",
+  "id": "ama|/ā.mà/|leaf"
+ },
+ {
+  "formes": [
+   "kan"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to inquire"
+  ],
+  "ipa": "/kã̀/",
+  "ety": "",
+  "hw": "kan",
+  "id": "kan|/kã̀/|to inquire"
+ },
+ {
+  "formes": [
+   "kan"
+  ],
+  "pos": "nom",
+  "en": [
+   "rope, cord"
+  ],
+  "ipa": "/kã̀/",
+  "ety": "Compare Fon kán, Aja (West Africa) eka, Ewe ɛka, Saxwe Gbe okàn",
+  "hw": "kan",
+  "id": "kan|/kã̀/|rope, cord"
+ },
+ {
+  "formes": [
+   "kan"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to write"
+  ],
+  "ipa": "/kã́/",
+  "ety": "",
+  "hw": "kan",
+  "id": "kan|/kã́/|to write"
+ },
+ {
+  "formes": [
+   "xɔ",
+   "họ"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to buy"
+  ],
+  "ipa": "/xɔ̀/",
+  "ety": "Possibly derived from Proto-Gbe *χʷle. Cognates with Fon xɔ̀, Saxwe Gbe xɔ̀, Aja (West Africa) xwlè, Ewe ƒle",
+  "hw": "hɔ",
+  "id": "ho|/xɔ̀/|to buy"
+ },
+ {
+  "formes": [
+   "xɔ",
+   "họ"
+  ],
+  "pos": "nom",
+  "en": [
+   "room",
+   "house, hall"
+  ],
+  "ipa": "/xɔ̀/",
+  "ety": "Cognates with Fon xɔ̀, Saxwe Gbe xɔmɛ̀, Aja (West Africa) exɔ, Ewe xɔ",
+  "hw": "hɔ",
+  "id": "ho|/xɔ̀/|room"
+ },
+ {
+  "formes": [
+   "awu"
+  ],
+  "pos": "nom",
+  "en": [
+   "garment",
+   "coat"
+  ],
+  "ipa": "/ā.wù/",
+  "ety": "Most likely stemming from Proto-Gbe *awu or possibly from Yoruba ẹ̀wù, cognates include Fon awù, Ewe awu, Nupe èwò, Edo ẹ́wù, Owé Yoruba àwù, Èkìtì Yoruba èù, Ifè àwù, Urhobo ewun (“shirt”) and Isoko ewu.",
+  "hw": "awu",
+  "id": "awu|/ā.wù/|garment"
+ },
+ {
+  "formes": [
+   "kpe"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to meet",
+   "to accompany"
+  ],
+  "ipa": "/k͡pé/",
+  "ety": "From Proto-Gbe *kpé (“to meet”). Cognates include Fon kpé, Saxwe Gbe kpé, Aja (West Africa) kpé, Ewe kpe. Compare Yoruba pé (“to assemble, congregate”)",
+  "hw": "kpe",
+  "id": "kpe|/k͡pé/|to meet"
+ },
+ {
+  "formes": [
+   "kpe"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to be enough",
+   "to suffice"
+  ],
+  "ipa": "/k͡pé/",
+  "ety": "Possibly from Yoruba pé (“to be enough”), cognates include Fon kpé, Saxwe Gbe kpé",
+  "hw": "kpe",
+  "id": "kpe|/k͡pé/|to be enough"
+ },
+ {
+  "formes": [
+   "akɔta",
+   "akọta"
+  ],
+  "pos": "nom",
+  "en": [
+   "nation, race, clan"
+  ],
+  "ipa": "/ā.kɔ̄.tā/",
+  "ety": "Likely from akɔ̀ (“tribe”) + ta. Cognates include Fon akɔta (“nation, race, clan, people, lastname, tribe”), Saxwe Gbe akɔta (“clan”), Aja (West Africa) akɔta (“clan, tribe”)",
+  "hw": "akɔta",
+  "id": "akota|/ā.kɔ̄.tā/|nation, race, clan"
+ },
+ {
+  "formes": [
+   "egbe"
+  ],
+  "pos": "adverbe",
+  "en": [
+   "today"
+  ],
+  "ipa": "/é.ɡ͡bè/",
+  "ety": "Compare Fon égbé, Aja (West Africa) egbɛ, Saxwe Gbe égbé, Ewe egbe",
+  "hw": "egbe",
+  "id": "egbe|/é.ɡ͡bè/|today"
+ },
+ {
+  "formes": [
+   "a"
+  ],
+  "pos": "pronom",
+  "en": [
+   "you (second-person singular subject pronoun)"
+  ],
+  "ipa": "/à/",
+  "ety": "Cognates include Fon à.",
+  "hw": "a",
+  "id": "a|/à/|you (second-person singular su"
+ },
+ {
+  "formes": [
+   "akan"
+  ],
+  "pos": "nom",
+  "en": [
+   "charcoal"
+  ],
+  "ipa": "/à.kã́/",
+  "ety": "From Proto-Gbe *akã́. Cognates include Fon akán, Saxwe Gbe akán, Aja (West Africa) akan, Ewe aka",
+  "hw": "akan",
+  "id": "akan|/à.kã́/|charcoal"
+ },
+ {
+  "formes": [
+   "xu"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to dry"
+  ],
+  "ipa": "/xú/",
+  "ety": "From Proto-Gbe *χʷú. Cognates include Fon xú, Saxwe Gbe xwyá, Aja (West Africa) xú, Ayizo xu",
+  "hw": "xu",
+  "id": "hu|/xú/|to dry"
+ },
+ {
+  "formes": [
+   "xu"
+  ],
+  "pos": "nom",
+  "en": [
+   "bone"
+  ],
+  "ipa": "/xú/",
+  "ety": "From Proto-Gbe *-χʷú. Cognates include Fon xú, Saxwe Gbe oxú, Aja (West Africa) exu, Ewe eƒu",
+  "hw": "xu",
+  "id": "hu|/xú/|bone"
+ },
+ {
+  "formes": [
+   "xu"
+  ],
+  "pos": "nom",
+  "en": [
+   "sea, ocean"
+  ],
+  "ipa": "/xù/",
+  "ety": "From Proto-Gbe *-χʷu. Cognates include Fon xù, Saxwe Gbe axù, Saxwe Gbe ɛxù, Aja (West Africa) axu, Ewe ƒu",
+  "hw": "xu",
+  "id": "hu|/xù/|sea, ocean"
+ },
+ {
+  "formes": [
+   "onu"
+  ],
+  "pos": "nom",
+  "en": [
+   "mouth"
+  ],
+  "ipa": "/ò.nũ̀/",
+  "ety": "Likely from Proto-Gbe *-ɖũ. Cognates include Fon nu, Saxwe Gbe onu, Aja (West Africa) enù, Ayizo nuu and Ewe nu. Possibly related to Yoruba ẹnu, Igbo ọnụ and Igala álu.",
+  "hw": "onu",
+  "id": "onu|/ò.nũ̀/|mouth"
+ },
+ {
+  "formes": [
+   "jai"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to fall"
+  ],
+  "ipa": "/d͡ʒà.jí/",
+  "ety": "From jẹ̀ (“to fall”) + aí (“ground”), literally “to fall on the ground”. Cognates include Fon jàyǐ, Saxwe Gbe jɛ̀ nyì, Aja (West Africa) jè anyi, Ewe dze anyí",
+  "hw": "jai",
+  "id": "jai|/d͡ʒà.jí/|to fall"
+ },
+ {
+  "formes": [
+   "taka"
+  ],
+  "pos": "nom",
+  "en": [
+   "skull"
+  ],
+  "ipa": "/tà.ká/",
+  "ety": "From tà (“head”) + ká (“calabash”).",
+  "hw": "taka",
+  "id": "taka|/tà.ká/|skull"
+ },
+ {
+  "formes": [
+   "ase"
+  ],
+  "pos": "nom",
+  "en": [
+   "cat"
+  ],
+  "ipa": "/à.sé/",
+  "ety": "Cognates include Fon asé, Aja (West Africa) asi, Ewe asike",
+  "hw": "ase",
+  "id": "ase|/à.sé/|cat"
+ },
+ {
+  "formes": [
+   "awa"
+  ],
+  "pos": "nom",
+  "en": [
+   "wing",
+   "arm"
+  ],
+  "ipa": "/ā.wà/",
+  "ety": "From Proto-Gbe *-bá, *-bɔ́, from the older Proto-Volta-Niger *ɔ́-bɔ́. Cognate with Fon awà (“arm”), Fon abǎ (“arm”), Saxwe Gbe abɔ́ (“arm”), Aja (West Africa) abɔ (“arm”), Aja (West Africa) aba (“arm”), Ayizo awa (“forearm”), Ayizo aba (“arm”), Ewe abɔ (“arm”).",
+  "hw": "awa",
+  "id": "awa|/ā.wà/|wing"
+ },
+ {
+  "formes": [
+   "ji"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to sing"
+  ],
+  "ipa": "/d͡ʒì/",
+  "ety": "",
+  "hw": "ji",
+  "id": "ji|/d͡ʒì/|to sing"
+ },
+ {
+  "formes": [
+   "opa"
+  ],
+  "pos": "nom",
+  "en": [
+   "vow"
+  ],
+  "ipa": "/ō.k͡pà/",
+  "ety": "",
+  "hw": "opa",
+  "id": "opa|/ō.k͡pà/|vow"
+ },
+ {
+  "formes": [
+   "hia",
+   "xia"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to read",
+   "to show"
+  ],
+  "ipa": "/xí.á/",
+  "ety": "",
+  "hw": "hia",
+  "id": "hia|/xí.á/|to read"
+ },
+ {
+  "formes": [
+   "wewe"
+  ],
+  "pos": "adjectif",
+  "en": [
+   "white"
+  ],
+  "ipa": "/wé.wé/",
+  "ety": "Cognates include Fon wèwé, Saxwe Gbe wě",
+  "hw": "wewe",
+  "id": "wewe|/wé.wé/|white"
+ },
+ {
+  "formes": [
+   "wa"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to come"
+  ],
+  "ipa": "/wá/",
+  "ety": "Stemming from the possible Proto-Gbe *bá, *vá, *wá or *ɓá. Cognates include Fon wá, Saxwe Gbe va, Aja (West Africa) va, Ewe va. Possibly also cognates with Yoruba wá, Itsekiri wá, Olukumi wá",
+  "hw": "wa",
+  "id": "wa|/wá/|to come"
+ },
+ {
+  "formes": [
+   "lan"
+  ],
+  "pos": "nom",
+  "en": [
+   "meat"
+  ],
+  "ipa": "/lã̀/",
+  "ety": "Cognates include Fon làn, Saxwe Gbe olàn, Aja (West Africa) elan, Ewe lã.",
+  "hw": "lan",
+  "id": "lan|/lã̀/|meat"
+ },
+ {
+  "formes": [
+   "ose"
+  ],
+  "pos": "nom",
+  "en": [
+   "rock"
+  ],
+  "ipa": "/ō.sé/",
+  "ety": "Cognate with Fon sé, Saxwe Gbe osé (“grinding stone”).",
+  "hw": "ose",
+  "id": "ose|/ō.sé/|rock"
+ },
+ {
+  "formes": [
+   "xa"
+  ],
+  "pos": "nom",
+  "en": [
+   "basket"
+  ],
+  "ipa": "/xà/",
+  "ety": "",
+  "hw": "xa",
+  "id": "ha|/xà/|basket"
+ },
+ {
+  "formes": [
+   "xo"
+  ],
+  "pos": "nom",
+  "en": [
+   "word"
+  ],
+  "ipa": "/xó/",
+  "ety": "From Proto-Gbe *-χó (“sacred word”). Cognates include Fon xó, Saxwe Gbe xógbè",
+  "hw": "xo",
+  "id": "ho|/xó/|word"
+ },
+ {
+  "formes": [
+   "xo"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to hit, beat, strike"
+  ],
+  "ipa": "/xò/",
+  "ety": "From Proto-Gbe *χʷo (“to beeat”). Cognates include Fon xò, Saxwe Gbe xò, Aja (West Africa) xò, Ewe ƒo",
+  "hw": "xo",
+  "id": "ho|/xò/|to hit, beat, strike"
+ },
+ {
+  "formes": [
+   "oga"
+  ],
+  "pos": "nom",
+  "en": [
+   "bow (weapon)"
+  ],
+  "ipa": "",
+  "ety": "",
+  "hw": "oga",
+  "id": "oga||bow (weapon)"
+ },
+ {
+  "formes": [
+   "oto"
+  ],
+  "pos": "nom",
+  "en": [
+   "ear"
+  ],
+  "ipa": "/ò.tó/",
+  "ety": "From Proto-Gbe *-tó. Cognates include Fon tó, Saxwe Gbe otó, Aja (West Africa) eto, Ewe eto",
+  "hw": "oto",
+  "id": "oto|/ò.tó/|ear"
+ },
+ {
+  "formes": [
+   "bato"
+  ],
+  "pos": "nom",
+  "en": [
+   "ship"
+  ],
+  "ipa": "/bā.tō/",
+  "ety": "Likely from French bateau.",
+  "hw": "bato",
+  "id": "bato|/bā.tō/|ship"
+ },
+ {
+  "formes": [
+   "ota"
+  ],
+  "pos": "nom",
+  "en": [
+   "head"
+  ],
+  "ipa": "",
+  "ety": "From Proto-Gbe *-ta. Cognate with Fon tà, Saxwe Gbe ota, Aja (West Africa) eta, Ewe ta, Ayizo taa.",
+  "hw": "ota",
+  "id": "ota||head"
+ },
+ {
+  "formes": [
+   "godo"
+  ],
+  "pos": "nom",
+  "en": [
+   "back"
+  ],
+  "ipa": "/ɡó.dó/",
+  "ety": "",
+  "hw": "godo",
+  "id": "godo|/ɡó.dó/|back"
+ },
+ {
+  "formes": [
+   "aca"
+  ],
+  "pos": "nom",
+  "en": [
+   "culture"
+  ],
+  "ipa": "/à.t͡ʃà/",
+  "ety": "From Yoruba àṣà.",
+  "hw": "aca",
+  "id": "aca|/à.t͡ʃà/|culture",
+  "autres": [
+   "aṣa"
+  ]
+ },
+ {
+  "formes": [
+   "bese"
+  ],
+  "pos": "nom",
+  "en": [
+   "toad"
+  ],
+  "ipa": "/bè.sé/",
+  "ety": "Cognates include Fon bèsé",
+  "hw": "bese",
+  "id": "bese|/bè.sé/|toad"
+ },
+ {
+  "formes": [
+   "zan"
+  ],
+  "pos": "nom",
+  "en": [
+   "bed",
+   "mat"
+  ],
+  "ipa": "/zã̀/",
+  "ety": "Cognates include Fon zàn, Saxwe Gbe ojàn (“mat”)",
+  "hw": "zan",
+  "id": "zan|/zã̀/|bed"
+ },
+ {
+  "formes": [
+   "zan"
+  ],
+  "pos": "nom",
+  "en": [
+   "night"
+  ],
+  "ipa": "/zã́/",
+  "ety": "From Proto-Gbe *-zã́. Cognates include Fon zǎn, Saxwe Gbe ozàn, Aja (West Africa) ezan and Ewe zã.",
+  "hw": "zan",
+  "id": "zan|/zã́/|night"
+ },
+ {
+  "formes": [
+   "alin"
+  ],
+  "pos": "nom",
+  "en": [
+   "hoe"
+  ],
+  "ipa": "/ā.lĩ̀/",
+  "ety": "Cognates include Fon alìn, Saxwe Gbe olìn, Aja (West Africa) alin",
+  "hw": "alin",
+  "id": "alin|/ā.lĩ̀/|hoe"
+ },
+ {
+  "formes": [
+   "lopa"
+  ],
+  "pos": "nom",
+  "en": [
+   "cobra"
+  ],
+  "ipa": "/lō.k͡pā/",
+  "ety": "",
+  "hw": "lopa",
+  "id": "lopa|/lō.k͡pā/|cobra"
+ },
+ {
+  "formes": [
+   "Mawu"
+  ],
+  "pos": "nom_propre",
+  "en": [
+   "the paramount genderless or female divinity amongst the Gun people and other Gbe speaking peoples of the vodun faith",
+   "the Christian God"
+  ],
+  "ipa": "/mã́.wú/",
+  "ety": "Cognates include Fon Mǎwǔ, Ewe Mawu, Aja (West Africa) Mawu, perhaps related to Yoruba Yemòwó",
+  "hw": "Mawu",
+  "id": "mawu|/mã́.wú/|the paramount genderless or fe"
+ },
+ {
+  "formes": [
+   "afɔ",
+   "afọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "foot"
+  ],
+  "ipa": "/à.fɔ̀/",
+  "ety": "From Proto-Gbe *-fɔ. Cognates include Ewe afɔ, Fon afɔ̀, Aja (East Africa) afɔ, Saxwe Gbe afɔgbà and Aja (West Africa) afɔ.",
+  "hw": "afɔ",
+  "id": "afo|/à.fɔ̀/|foot"
+ },
+ {
+  "formes": [
+   "gbeɖe"
+  ],
+  "pos": "adverbe",
+  "en": [
+   "never"
+  ],
+  "ipa": "/ɡ͡bè.ɖé/",
+  "ety": "Cognates include Fon gbeɖé, Ewe gbeɖe, Aja (West Africa) gbeɖe",
+  "hw": "gbeɖe",
+  "id": "gbede|/ɡ͡bè.ɖé/|never"
+ },
+ {
+  "formes": [
+   "vinyɔnu"
+  ],
+  "pos": "nom",
+  "en": [
+   "girl"
+  ],
+  "ipa": "/ví.ɲɔ̃̄.nṹ/",
+  "ety": "From ví (“child”) + nyɔnú (“woman”). Cognates include Fon vǐnyɔnú, Saxwe Gbe nyɔnúví, Aja (West Africa) nyɔnuvihwɛ, Ewe nyɔnuvi",
+  "hw": "vinyɔnu",
+  "id": "vinyonu|/ví.ɲɔ̃̄.nṹ/|girl"
+ },
+ {
+  "formes": [
+   "nɔ"
+  ],
+  "pos": "particule",
+  "en": [
+   "A present progressive or habitual tense marker, only used before verbs."
+  ],
+  "ipa": "/nɔ̃̀/",
+  "ety": "",
+  "hw": "nɔ",
+  "id": "no|/nɔ̃̀/|A present progressive or habit"
+ },
+ {
+  "formes": [
+   "nɔ"
+  ],
+  "pos": "nom",
+  "en": [
+   "mother"
+  ],
+  "ipa": "/nɔ̃̀/",
+  "ety": "Compare Fon nɔ̀, Ewe nɔ, Aja (West Africa) enɔ, Saxwe Gbe onɔ",
+  "hw": "nɔ",
+  "id": "no|/nɔ̃̀/|mother"
+ },
+ {
+  "formes": [
+   "sigan"
+  ],
+  "pos": "verbe",
+  "en": [
+   "can",
+   "to be able to"
+  ],
+  "ipa": "/sì.ɡã́/",
+  "ety": "",
+  "hw": "sigan",
+  "id": "sigan|/sì.ɡã́/|can"
+ },
+ {
+  "formes": [
+   "nukun"
+  ],
+  "pos": "nom",
+  "en": [
+   "eye"
+  ],
+  "ipa": "/nũ̄.kṹ/",
+  "ety": "Cognate with Saxwe Gbe ŋukunsin, Aja (West Africa) ŋkuvi, Ewe ŋku. Possibly cognate with Adele gʋnʋn, Gonja kinishi, Gikyode ginso, Nawuri kinsi.",
+  "hw": "nukun",
+  "id": "nukun|/nũ̄.kṹ/|eye"
+ },
+ {
+  "formes": [
+   "olan"
+  ],
+  "pos": "nom",
+  "en": [
+   "meat"
+  ],
+  "ipa": "/ò.lã̀/",
+  "ety": "Cognates include Fon làn, Saxwe Gbe olàn, Aja (West Africa) elan",
+  "hw": "olan",
+  "id": "olan|/ò.lã̀/|meat"
+ },
+ {
+  "formes": [
+   "klo"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to be big"
+  ],
+  "ipa": "/kló/",
+  "ety": "Cognates include Fon kló, Saxwe Gbe glò",
+  "hw": "klo",
+  "id": "klo|/kló/|to be big"
+ },
+ {
+  "formes": [
+   "avun"
+  ],
+  "pos": "nom",
+  "en": [
+   "dog"
+  ],
+  "ipa": "/à.vṹ/",
+  "ety": "From Proto-Gbe *avṹ. Cognates include Fon avǔn, Saxwe Gbe ovùn, Aja (West Africa) avu, Ewe avu",
+  "hw": "avun",
+  "id": "avun|/à.vṹ/|dog"
+ },
+ {
+  "formes": [
+   "ayi"
+  ],
+  "pos": "nom",
+  "en": [
+   "ground"
+  ],
+  "ipa": "/ā.jí/",
+  "ety": "From Proto-Gbe *ayĩ́ (“earth”). Cognates include Fon ayǐ, Saxwe Gbe nyixɔ́, Aja (West Africa) anyi",
+  "hw": "ayi",
+  "id": "ayi|/ā.jí/|ground"
+ },
+ {
+  "formes": [
+   "ayi"
+  ],
+  "pos": "nom",
+  "en": [
+   "beans"
+  ],
+  "ipa": "/ā.jì/",
+  "ety": "From Proto-Gbe *ayi, *ayu. Cognates include Fon ayì, Saxwe Gbe ayì, Aja (West Africa) ayu, Ewe ayi",
+  "hw": "ayi",
+  "id": "ayi|/ā.jì/|beans"
+ },
+ {
+  "formes": [
+   "ayi"
+  ],
+  "pos": "nom",
+  "en": [
+   "kidney"
+  ],
+  "ipa": "/ā.jī/",
+  "ety": "Cognate with Saxwe Gbe ayikwín, Aja (West Africa) yikwi, Ewe ayiku.",
+  "hw": "ayi",
+  "id": "ayi|/ā.jī/|kidney"
+ },
+ {
+  "formes": [
+   "nyɔnu"
+  ],
+  "pos": "nom",
+  "en": [
+   "woman"
+  ],
+  "ipa": "/ɲɔ̃̄.nṹ/",
+  "ety": "From either Proto-Gbe *yɔ̃́ɖũ, *yɔ̃́lũ or *yɔ̃́ɖũsi. Cognates include Fon nyɔnú, Saxwe Gbe nyɔnu, Aja (West Africa) nyɔnu, Ewe nyɔnu",
+  "hw": "nyɔnu",
+  "id": "nyonu|/ɲɔ̃̄.nṹ/|woman"
+ },
+ {
+  "formes": [
+   "olo"
+  ],
+  "pos": "nom",
+  "en": [
+   "crocodile"
+  ],
+  "ipa": "/ō.ló/",
+  "ety": "From Proto-Gbe *-ló.",
+  "hw": "olo",
+  "id": "olo|/ō.ló/|crocodile"
+ },
+ {
+  "formes": [
+   "koklo"
+  ],
+  "pos": "nom",
+  "en": [
+   "chicken, fowl"
+  ],
+  "ipa": "/kò.kló/",
+  "ety": "From Proto-Gbe *koklôm, *kokólo, likely onomatopoeic. Cognates include Ewe koklo, Fon koklóò, Aja (West Africa) koklo and Saxwe Gbe gòklò.",
+  "hw": "koklo",
+  "id": "koklo|/kò.kló/|chicken, fowl"
+ },
+ {
+  "formes": [
+   "xoxo",
+   "hoho"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to be old"
+  ],
+  "ipa": "/xó.xó/",
+  "ety": "From Proto-Gbe *χoχó. Cognates include Fon xóxó, Saxwe Gbe xíxó, Aja (West Africa) xoxu, Ewe xoxo",
+  "hw": "hoho",
+  "id": "hoho|/xó.xó/|to be old"
+ },
+ {
+  "formes": [
+   "ojan"
+  ],
+  "pos": "nom",
+  "en": [
+   "stool"
+  ],
+  "ipa": "/ò.d͡ʒã́/",
+  "ety": "Cognate with Aja (West Africa) ejan.",
+  "hw": "ojan",
+  "id": "ojan|/ò.d͡ʒã́/|stool"
+ },
+ {
+  "formes": [
+   "potin"
+  ],
+  "pos": "nom",
+  "en": [
+   "stake"
+  ],
+  "ipa": "",
+  "ety": "",
+  "hw": "potin",
+  "id": "potin||stake"
+ },
+ {
+  "formes": [
+   "sɔ"
+  ],
+  "pos": "nom",
+  "en": [
+   "horse"
+  ],
+  "ipa": "/ò.sɔ́/",
+  "ety": "Compare Saxwe Gbe òsɔ́, Fon sɔ́, Ewe sɔ, Aja (West Africa) esɔ",
+  "hw": "sɔ",
+  "id": "so|/ò.sɔ́/|horse"
+ },
+ {
+  "formes": [
+   "sɔ"
+  ],
+  "pos": "adverbe",
+  "en": [
+   "yesterday",
+   "tomorrow"
+  ],
+  "ipa": "/sɔ̀/",
+  "ety": "Compare Fon òsɔ̀, Aja (West Africa) esɔ, Ewe etsɔ",
+  "hw": "sɔ",
+  "id": "so|/sɔ̀/|yesterday"
+ },
+ {
+  "formes": [
+   "sɔ"
+  ],
+  "pos": "nom",
+  "en": [
+   "future"
+  ],
+  "ipa": "/sɔ̀/",
+  "ety": "Compare Fon òsɔ̀, Aja (West Africa) esɔ, Ewe etsɔ",
+  "hw": "sɔ",
+  "id": "so|/sɔ̀/|future"
+ },
+ {
+  "formes": [
+   "sɔ"
+  ],
+  "pos": "adverbe",
+  "en": [
+   "again"
+  ],
+  "ipa": "/sɔ́/",
+  "ety": "Compare Fon sɔ́",
+  "hw": "sɔ",
+  "id": "so|/sɔ́/|again"
+ },
+ {
+  "formes": [
+   "adu",
+   "aɖu"
+  ],
+  "pos": "nom",
+  "en": [
+   "tooth"
+  ],
+  "ipa": "/a.ɖú/",
+  "ety": "From Proto-Gbe *aɖú. Cognates include Fon aɖǔ, Saxwe Gbe aɖú and Aja (East Africa) aɖu.",
+  "hw": "adu",
+  "id": "adu|/a.ɖú/|tooth"
+ },
+ {
+  "formes": [
+   "odan"
+  ],
+  "pos": "nom",
+  "en": [
+   "snake"
+  ],
+  "ipa": "/ō.dã̀/",
+  "ety": "From Proto-Gbe *-dã. Cognates include Fon dàn, Saxwe Gbe odàn, Aja (West Africa) edan and Ewe da.",
+  "hw": "odan",
+  "id": "odan|/ō.dã̀/|snake"
+ },
+ {
+  "formes": [
+   "osin"
+  ],
+  "pos": "nom",
+  "en": [
+   "water"
+  ],
+  "ipa": "/ò.sĩ̀/",
+  "ety": "Cognates include Fon sìn, Saxwe Gbe ɛsìn, Aja (West Africa) eshi, Ewe esti. Also compare with Proto-Yoruboid *ò-sĩ̀mĩ̀lì (“a large body of water”)",
+  "hw": "osin",
+  "id": "osin|/ò.sĩ̀/|water"
+ },
+ {
+  "formes": [
+   "togan"
+  ],
+  "pos": "nom",
+  "en": [
+   "president"
+  ],
+  "ipa": "",
+  "ety": "",
+  "hw": "togan",
+  "id": "togan||president"
+ },
+ {
+  "formes": [
+   "ofan"
+  ],
+  "pos": "nom",
+  "en": [
+   "reed"
+  ],
+  "ipa": "/ō.fã́/",
+  "ety": "",
+  "hw": "ofan",
+  "id": "ofan|/ō.fã́/|reed"
+ },
+ {
+  "formes": [
+   "apotin"
+  ],
+  "pos": "nom",
+  "en": [
+   "chest, trunk, box"
+  ],
+  "ipa": "/à.k͡pò.tĩ́/",
+  "ety": "From either pòtín (“stick”) or more likely from Yoruba àpòtí which is from either Hausa àkwā̀tì or Nupe àkpàtì, cognates include Fon akpótín, Itsekiri ẹkpẹtin, Igbo akpàtì, Igala àkpàtì, Tee akpòté, Mada (Nigeria) kpàtì, Edo ẹkpẹtin, Urhobo ekpeti, Isoko ẹkpẹti.",
+  "hw": "apotin",
+  "id": "apotin|/à.k͡pò.tĩ́/|chest, trunk, box",
+  "autres": [
+   "akpotin"
+  ]
+ },
+ {
+  "formes": [
+   "civi"
+  ],
+  "pos": "nom",
+  "en": [
+   "spoon"
+  ],
+  "ipa": "/t͡ʃí.ví/",
+  "ety": "From Yoruba ṣíbí, from Hausa cibī, compare with Baatonum sibi, Fon cíví.",
+  "hw": "civi",
+  "id": "civi|/t͡ʃí.ví/|spoon"
+ },
+ {
+  "formes": [
+   "adi"
+  ],
+  "pos": "nom",
+  "en": [
+   "soap",
+   "poison"
+  ],
+  "ipa": "/ā.ɖí/",
+  "ety": "Cognate with Fon aɖǐ (“soap, poison”), Saxwe Gbe aɖí (“soap”) and Aja (West Africa) aɖyi (“soap, poison”).",
+  "hw": "adi",
+  "id": "adi|/ā.ɖí/|soap"
+ },
+ {
+  "formes": [
+   "hoto",
+   "xoto"
+  ],
+  "pos": "nom",
+  "en": [
+   "belly",
+   "pregnancy"
+  ],
+  "ipa": "/xō.tō/",
+  "ety": "Possibly from Proto-Gbe *-χʷo. Cognates include Aja (West Africa) exo, Ayizo xoto",
+  "hw": "hoto",
+  "id": "hoto|/xō.tō/|belly"
+ },
+ {
+  "formes": [
+   "kẹtẹkẹtẹ",
+   "kɛtɛkɛtɛ"
+  ],
+  "pos": "nom",
+  "en": [
+   "donkey"
+  ],
+  "ipa": "/kɛ́.tɛ́.kɛ́.tɛ́/",
+  "ety": "From Yoruba kẹ́tẹ́kẹ́tẹ́, cognates include Fon kɛ́tɛ́kɛ́tɛ́, Aja (West Africa) esɔkɛtɛ (“horse, donkey”). Compare Baatonum kɛtɛku, Edo ekẹtẹkẹtẹ.",
+  "hw": "kɛtɛkɛtɛ",
+  "id": "ketekete|/kɛ́.tɛ́.kɛ́.tɛ́/|donkey"
+ },
+ {
+  "formes": [
+   "oyin"
+  ],
+  "pos": "nom",
+  "en": [
+   "cow, cattle"
+  ],
+  "ipa": "/ō.ɲĩ̀/",
+  "ety": "From Proto-Gbe *-yĩ. Cognates include Fon nyì, Saxwe Gbe onyì, Ewe enyi",
+  "hw": "oyin",
+  "id": "oyin|/ō.ɲĩ̀/|cow, cattle"
+ },
+ {
+  "formes": [
+   "akọ",
+   "akɔ"
+  ],
+  "pos": "nom",
+  "en": [
+   "tribe"
+  ],
+  "ipa": "/a.kɔ̀/",
+  "ety": "Cognates include Fon akɔ̀, Saxwe Gbe akɔ̀ (paternal lineage), Aja (West Africa) akɔta",
+  "hw": "akɔ",
+  "id": "ako|/a.kɔ̀/|tribe"
+ },
+ {
+  "formes": [
+   "wema"
+  ],
+  "pos": "nom",
+  "en": [
+   "book"
+  ],
+  "ipa": "/wé.mã̀/",
+  "ety": "Cognate with Fon wémà, Gen wémà, Saxwe Gbe wemá (“paper”), Aja (West Africa) wema.",
+  "hw": "wema",
+  "id": "wema|/wé.mã̀/|book"
+ },
+ {
+  "formes": [
+   "tavo"
+  ],
+  "pos": "nom",
+  "en": [
+   "table"
+  ],
+  "ipa": "/tá.vò/",
+  "ety": "From French table or English table, compare Fon távò, Saxwe Gbe távò",
+  "hw": "tavo",
+  "id": "tavo|/tá.vò/|table"
+ },
+ {
+  "formes": [
+   "akla"
+  ],
+  "pos": "nom",
+  "en": [
+   "biscuit",
+   "a deep-fried ball made of beans"
+  ],
+  "ipa": "/à.klà/",
+  "ety": "Probably from Yoruba àkàrà, cognates with Fon àklà, Nupe kàrà, Gbagyi kala, Igbo àkàrà, Hausa akara, Wolof akara, Portuguese acarajé, English akara, Jamaican Creole ákra, Krio akara, Sranan Tongo akará, Saramaccan akala, Bahamian Creole akára",
+  "hw": "akla",
+  "id": "akla|/à.klà/|biscuit"
+ },
+ {
+  "formes": [
+   "sunnu"
+  ],
+  "pos": "nom",
+  "en": [
+   "man"
+  ],
+  "ipa": "/sṹ.nũ̀/",
+  "ety": "Cognates include Fon súnnù, Saxwe Gbe ŋusúnglò, Aja (West Africa) ŋsù, Ewe ŋutsu",
+  "hw": "sunnu",
+  "id": "sunnu|/sṹ.nũ̀/|man"
+ },
+ {
+  "formes": [
+   "jei"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to be going"
+  ],
+  "ipa": "/d͡ʒé.jì/",
+  "ety": "From jé + yì (“to go”)",
+  "hw": "jei",
+  "id": "jei|/d͡ʒé.jì/|to be going",
+  "autres": [
+   "jeyi"
+  ]
+ },
+ {
+  "formes": [
+   "vavo"
+  ],
+  "pos": "nom",
+  "en": [
+   "pepper"
+  ],
+  "ipa": "/vá.vò/",
+  "ety": "",
+  "hw": "vavo",
+  "id": "vavo|/vá.vò/|pepper"
+ },
+ {
+  "formes": [
+   "jipa"
+  ],
+  "pos": "nom",
+  "en": [
+   "garden"
+  ],
+  "ipa": "/d͡ʒī.k͡pā/",
+  "ety": "Cognates include Fon jìkpámɛ̀, Saxwe Gbe ɛjìkpá",
+  "hw": "jipa",
+  "id": "jipa|/d͡ʒī.k͡pā/|garden"
+ },
+ {
+  "formes": [
+   "hwe"
+  ],
+  "pos": "nom",
+  "en": [
+   "sun"
+  ],
+  "ipa": "/ɣʷè/",
+  "ety": "From Proto-Gbe *-Hʷe. Cognates include Saxwe Gbe ohwè, Aja (West Africa) ewe, Fon hwè, Ewe ɣe",
+  "hw": "hwe",
+  "id": "hwe|/ɣʷè/|sun"
+ },
+ {
+  "formes": [
+   "itan"
+  ],
+  "pos": "nom",
+  "en": [
+   "story, history"
+  ],
+  "ipa": "/ī.tã̀/",
+  "ety": "From Yoruba ìtàn, cognates include Fon itàn, Nupe ètàn, Igala ìtà, Edo ìtàn",
+  "hw": "itan",
+  "id": "itan|/ī.tã̀/|story, history"
+ },
+ {
+  "formes": [
+   "panu"
+  ],
+  "pos": "nom",
+  "en": [
+   "plate"
+  ],
+  "ipa": "",
+  "ety": "",
+  "hw": "panu",
+  "id": "panu||plate"
+ },
+ {
+  "formes": [
+   "ozan"
+  ],
+  "pos": "nom",
+  "en": [
+   "night"
+  ],
+  "ipa": "/ō.sã́/",
+  "ety": "From Proto-Gbe *-zã́. Cognates include Fon zǎn, Saxwe Gbe ozàn, Aja (West Africa) ezan, Ewe za",
+  "hw": "ozan",
+  "id": "ozan|/ō.sã́/|night"
+ },
+ {
+  "formes": [
+   "afafa"
+  ],
+  "pos": "nom",
+  "en": [
+   "hand fan"
+  ],
+  "ipa": "/ā.fā.fā/",
+  "ety": "",
+  "hw": "afafa",
+  "id": "afafa|/ā.fā.fā/|hand fan"
+ },
+ {
+  "formes": [
+   "gble"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to spoil, ruin"
+  ],
+  "ipa": "/ɡ͡blé/",
+  "ety": "From Proto-Gbe *gblẽ́, *gbẽ́lẽ́. Cognates include Fon gblě, Saxwe Gbe gble, Ewe gblẽ",
+  "hw": "gble",
+  "id": "gble|/ɡ͡blé/|to spoil, ruin"
+ },
+ {
+  "formes": [
+   "ayu"
+  ],
+  "pos": "nom",
+  "en": [
+   "leather"
+  ],
+  "ipa": "/ā.jú/",
+  "ety": "",
+  "hw": "ayu",
+  "id": "ayu|/ā.jú/|leather"
+ },
+ {
+  "formes": [
+   "otu"
+  ],
+  "pos": "nom",
+  "en": [
+   "liver"
+  ],
+  "ipa": "/ō.tù/",
+  "ety": "",
+  "hw": "otu",
+  "id": "otu|/ō.tù/|liver"
+ },
+ {
+  "formes": [
+   "ohu"
+  ],
+  "pos": "nom",
+  "en": [
+   "bone"
+  ],
+  "ipa": "/ō.xú/",
+  "ety": "From Proto-Gbe *-χʷú. Cognates include Fon xú, Saxwe Gbe oxú, Aja (West Africa) exu, Ewe eƒu",
+  "hw": "ohu",
+  "id": "ohu|/ō.xú/|bone"
+ },
+ {
+  "formes": [
+   "ohu"
+  ],
+  "pos": "nom",
+  "en": [
+   "sea, ocean"
+  ],
+  "ipa": "/ō.xù/",
+  "ety": "From Proto-Gbe *-χʷu. Cognates include Fon xù, Saxwe Gbe axù, Saxwe Gbe ɛxù, Aja (West Africa) axu, Ewe ƒu",
+  "hw": "ohu",
+  "id": "ohu|/ō.xù/|sea, ocean"
+ },
+ {
+  "formes": [
+   "tukla"
+  ],
+  "pos": "nom",
+  "en": [
+   "problem"
+  ],
+  "ipa": "/tù.klá/",
+  "ety": "",
+  "hw": "tukla",
+  "id": "tukla|/tù.klá/|problem"
+ },
+ {
+  "formes": [
+   "whenu"
+  ],
+  "pos": "nom",
+  "en": [
+   "time"
+  ],
+  "ipa": "/ɣʷē.nũ̄/",
+  "ety": "Cognates include Fon hwenu, Saxwe Gbe hwènù, Aja (West Africa) hwenu",
+  "hw": "whenu",
+  "id": "whenu|/ɣʷē.nũ̄/|time"
+ },
+ {
+  "formes": [
+   "agun"
+  ],
+  "pos": "nom",
+  "en": [
+   "audience, congregation"
+  ],
+  "ipa": "/à.ɡũ̀/",
+  "ety": "",
+  "hw": "agun",
+  "id": "agun|/à.ɡũ̀/|audience, congregation"
+ },
+ {
+  "formes": [
+   "ogo"
+  ],
+  "pos": "nom",
+  "en": [
+   "bottle"
+  ],
+  "ipa": "/ò.ɡò/",
+  "ety": "From Yoruba ìgò, cognates include Fon gò, Saxwe Gbe ogò",
+  "hw": "ogo",
+  "id": "ogo|/ò.ɡò/|bottle"
+ },
+ {
+  "formes": [
+   "pakan"
+  ],
+  "pos": "nom",
+  "en": [
+   "fence"
+  ],
+  "ipa": "/k͡pá.kã̀/",
+  "ety": "From Proto-Gbe *-kpá, *kpɔ́. Cognate with Aja (West Africa) ekpa, Saxwe Gbe okpá, Ewe ekpɔ.",
+  "hw": "pakan",
+  "id": "pakan|/k͡pá.kã̀/|fence"
+ },
+ {
+  "formes": [
+   "towe"
+  ],
+  "pos": "déterminant",
+  "en": [
+   "your (second-person singular possessive adjective)"
+  ],
+  "ipa": "/tò.wè/",
+  "ety": "Cognates include Fon tòwè, Saxwe Gbe tòwè",
+  "hw": "towe",
+  "id": "towe|/tò.wè/|your (second-person singular p"
+ },
+ {
+  "formes": [
+   "oha"
+  ],
+  "pos": "nom",
+  "en": [
+   "basket"
+  ],
+  "ipa": "/ō.hà/",
+  "ety": "",
+  "hw": "oha",
+  "id": "oha|/ō.hà/|basket"
+ },
+ {
+  "formes": [
+   "wɛ",
+   "wẹ"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to be, it is"
+  ],
+  "ipa": "/wɛ̀/",
+  "ety": "Cognates include Fon wɛ̀, Saxwe Gbe wɛ, Saxwe Gbe wɛ́",
+  "hw": "wɛ",
+  "id": "we|/wɛ̀/|to be, it is"
+ },
+ {
+  "formes": [
+   "kɔ",
+   "kọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "ground, sand"
+  ],
+  "ipa": "/kɔ́/",
+  "ety": "Cognates include Fon kɔ́, Saxwe Gbe okɔ́ (“soil, sand”), Aja (West Africa) ekɔ (“soil, sand, ground”)",
+  "hw": "kɔ",
+  "id": "ko|/kɔ́/|ground, sand",
+  "autres": [
+   "okọ"
+  ]
+ },
+ {
+  "formes": [
+   "viavi"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to cry"
+  ],
+  "ipa": "/ví.à.ví/",
+  "ety": "From ví (“to cry”) + àví (“tears”)",
+  "hw": "viavi",
+  "id": "viavi|/ví.à.ví/|to cry"
+ },
+ {
+  "formes": [
+   "atin"
+  ],
+  "pos": "nom",
+  "en": [
+   "plant",
+   "tree"
+  ],
+  "ipa": "/à.tĩ́/",
+  "ety": "From Proto-Gbe *-tĩ́. Cognates with Fon atin, Saxwe Gbe otín, Ewe ati, Ayizo atin, Aja (West Africa) aci",
+  "hw": "atin",
+  "id": "atin|/à.tĩ́/|plant"
+ },
+ {
+  "formes": [
+   "ogan"
+  ],
+  "pos": "nom",
+  "en": [
+   "chief"
+  ],
+  "ipa": "/ò.ɡã́/",
+  "ety": "From Proto-Gbe *-gã́. Cognates include Fon gǎn, Saxwe Gbe ogà, Aja (West Africa) ega",
+  "hw": "ogan",
+  "id": "ogan|/ò.ɡã́/|chief"
+ },
+ {
+  "formes": [
+   "nuɖuɖu"
+  ],
+  "pos": "nom",
+  "en": [
+   "food"
+  ],
+  "ipa": "/nṹ.ɖù.ɖù/",
+  "ety": "From nú (“thing”) + ɖùɖù (“edible / reduplication of ɖù (to eat)”). Cognates include Fon nùɖúɖú, Saxwe Gbe onúɖúɖú, Aja (West Africa) enuɖuɖu, Ewe nuɖuɖu",
+  "hw": "nuɖuɖu",
+  "id": "nududu|/nṹ.ɖù.ɖù/|food"
+ },
+ {
+  "formes": [
+   "ofun"
+  ],
+  "pos": "nom",
+  "en": [
+   "feather",
+   "hair"
+  ],
+  "ipa": "/ō.fṹ/",
+  "ety": "Cognates include Fon fún, Saxwe Gbe oxɛfún, Aja (West Africa) efu, Ewe fu",
+  "hw": "ofun",
+  "id": "ofun|/ō.fṹ/|feather"
+ },
+ {
+  "formes": [
+   "agbasa"
+  ],
+  "pos": "nom",
+  "en": [
+   "skin"
+  ],
+  "ipa": "/ā.ɡ͡bā.sā/",
+  "ety": "Cognate with Aja (West Africa) gbaza.",
+  "hw": "agbasa",
+  "id": "agbasa|/ā.ɡ͡bā.sā/|skin"
+ },
+ {
+  "formes": [
+   "wle"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to catch, take, grab"
+  ],
+  "ipa": "/wlé/",
+  "ety": "Cognates include Fon wlǐ, Saxwe Gbe wlě, Aja (West Africa) lé, Ewe le",
+  "hw": "wle",
+  "id": "wle|/wlé/|to catch, take, grab"
+ },
+ {
+  "formes": [
+   "lọ",
+   "lɔ"
+  ],
+  "pos": "déterminant",
+  "en": [
+   "the"
+  ],
+  "ipa": "/lɔ́/",
+  "ety": "From Proto-Gbe *-lá. Cognates include Fon lɔ́, Saxwe Gbe lá, Ewe la, Aja (West Africa) lɔ",
+  "hw": "lɔ",
+  "id": "lo|/lɔ́/|the"
+ },
+ {
+  "formes": [
+   "hẹn",
+   "hɛn"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to cause"
+  ],
+  "ipa": "/hɛ̃̀/",
+  "ety": "",
+  "hw": "hɛn",
+  "id": "hen|/hɛ̃̀/|to cause"
+ },
+ {
+  "formes": [
+   "patapata"
+  ],
+  "pos": "adverbe",
+  "en": [
+   "completely"
+  ],
+  "ipa": "/k͡pá.tá.k͡pá.tá/",
+  "ety": "Likely from Yoruba pátápátá, cognates include Fon kpátákpátá, Krio kpatakpata, Nigerian Pidgin kpatakpata, Basa kpátákpátá, Lukpa kpátákpátá, Akpes kpátákpátá, Olukumi kpátákpátá",
+  "hw": "patapata",
+  "id": "patapata|/k͡pá.tá.k͡pá.tá/|completely",
+  "autres": [
+   "kpatakpata"
+  ]
+ },
+ {
+  "formes": [
+   "whe"
+  ],
+  "pos": "nom",
+  "en": [
+   "sun"
+  ],
+  "ipa": "/ɣʷè/",
+  "ety": "From Proto-Gbe *-Hʷe. Cognates include Saxwe Gbe ohwè, Aja (West Africa) ewe, Fon hwè and Ewe ɣe.",
+  "hw": "whe",
+  "id": "whe|/ɣʷè/|sun"
+ },
+ {
+  "formes": [
+   "whe"
+  ],
+  "pos": "nom",
+  "en": [
+   "house"
+  ],
+  "ipa": "/xʷé/",
+  "ety": "From Proto-Gbe *-χʷé. Cognates include Saxwe Gbe oxwé, Aja (West Africa) axwe, Fon xwé and Ewe aƒe.",
+  "hw": "whe",
+  "id": "whe|/xʷé/|house"
+ },
+ {
+  "formes": [
+   "whe"
+  ],
+  "pos": "nom",
+  "en": [
+   "year"
+  ],
+  "ipa": "/xʷè/",
+  "ety": "From Proto-Gbe *-χʷe. Cognates include Saxwe Gbe oxwè, Aja (West Africa) exwe, Fon xwè and Ewe ƒe.",
+  "hw": "whe",
+  "id": "whe|/xʷè/|year"
+ },
+ {
+  "formes": [
+   "azin"
+  ],
+  "pos": "nom",
+  "en": [
+   "peanut"
+  ],
+  "ipa": "/ā.zĩ́/",
+  "ety": "From Proto-Gbe *azĩ́. Cognates include Fon aziín, Saxwe Gbe azìn, Ayizo aziin",
+  "hw": "azin",
+  "id": "azin|/ā.zĩ́/|peanut"
+ },
+ {
+  "formes": [
+   "azin"
+  ],
+  "pos": "nom",
+  "en": [
+   "egg"
+  ],
+  "ipa": "/ā.zĩ̀/",
+  "ety": "From Proto-Gbe *azĩ. Cognates include Fon azìn, Saxwe Gbe azìn, Aja (West Africa) aʒin, Ewe azi",
+  "hw": "azin",
+  "id": "azin|/ā.zĩ̀/|egg"
+ },
+ {
+  "formes": [
+   "kpa"
+  ],
+  "pos": "préposition",
+  "en": [
+   "towards"
+  ],
+  "ipa": "/k͡pá/",
+  "ety": "",
+  "hw": "kpa",
+  "id": "kpa|/k͡pá/|towards"
+ },
+ {
+  "formes": [
+   "kpa"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to cut, specifically hair"
+  ],
+  "ipa": "/k͡pà/",
+  "ety": "Cognates include Saxwe Gbe kpà, Aja (West Africa) kpa, Fon kpà",
+  "hw": "kpa",
+  "id": "kpa|/k͡pà/|to cut, specifically hair"
+ },
+ {
+  "formes": [
+   "kpa"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to praise"
+  ],
+  "ipa": "/k͡pà/",
+  "ety": "Cognates include Saxwe Gbe kpà, Aja (West Africa) kpa, Fon kpà",
+  "hw": "kpa",
+  "id": "kpa|/k͡pà/|to praise"
+ },
+ {
+  "formes": [
+   "okle"
+  ],
+  "pos": "nom",
+  "en": [
+   "day"
+  ],
+  "ipa": "/ō.klē/",
+  "ety": "Cognate with Aja (West Africa) ŋkeke, Saxwe Gbe oklo, Ewe ŋkeke.",
+  "hw": "okle",
+  "id": "okle|/ō.klē/|day"
+ },
+ {
+  "formes": [
+   "jiya"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to suffer"
+  ],
+  "ipa": "/d͡ʒì.jà/",
+  "ety": "Most likely from Proto-Gbe *-ya (“suffering”) or possibly from Yoruba jìyà (“to suffer”). Cognates include Fon jìyà, Saxwe Gbe jì àyà, Aja (West Africa) ʒì aya. Compare Yoruba jìyà, Ìjẹ̀bú Yoruba jùyà, Ifè dzìyà, Olukumi zùyà",
+  "hw": "jiya",
+  "id": "jiya|/d͡ʒì.jà/|to suffer"
+ },
+ {
+  "formes": [
+   "okọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "ground, sand"
+  ],
+  "ipa": "/ō.kɔ́/",
+  "ety": "Cognates include Fon kɔ́, Saxwe Gbe okɔ́ (“soil, sand”), Aja (West Africa) ekɔ (“soil, sand, ground”)",
+  "hw": "okɔ",
+  "id": "oko|/ō.kɔ́/|ground, sand"
+ },
+ {
+  "formes": [
+   "okọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "neck"
+  ],
+  "ipa": "",
+  "ety": "Cognates include Fon kɔ̀, Saxwe Gbe okɔ̀, Aja (West Africa) ekɔ, Ewe kɔ.",
+  "hw": "okɔ",
+  "id": "oko||neck"
+ },
+ {
+  "formes": [
+   "gle"
+  ],
+  "pos": "nom",
+  "en": [
+   "farm"
+  ],
+  "ipa": "/ɡlè/",
+  "ety": "Cognates include Fon glèta, Xwela Gbe glè, Ewe agble.",
+  "hw": "gle",
+  "id": "gle|/ɡlè/|farm"
+ },
+ {
+  "formes": [
+   "kọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "neck"
+  ],
+  "ipa": "/kɔ̀/",
+  "ety": "Cognates include Fon kɔ̀, Saxwe Gbe okɔ̀, Aja (West Africa) ekɔ, Ewe kɔ.",
+  "hw": "kɔ",
+  "id": "ko|/kɔ̀/|neck"
+ },
+ {
+  "formes": [
+   "xwe"
+  ],
+  "pos": "nom",
+  "en": [
+   "house"
+  ],
+  "ipa": "/xʷé/",
+  "ety": "From Proto-Gbe *-χʷé. Cognates include Saxwe Gbe oxwé, Aja (West Africa) axwe, Fon xwé and Ewe aƒe.",
+  "hw": "xwe",
+  "id": "hwe|/xʷé/|house"
+ },
+ {
+  "formes": [
+   "xwe"
+  ],
+  "pos": "nom",
+  "en": [
+   "year"
+  ],
+  "ipa": "/xʷè/",
+  "ety": "From Proto-Gbe *-χʷe. Cognates include Saxwe Gbe oxwè, Aja (West Africa) exwe, Fon xwè and Ewe ƒe.",
+  "hw": "xwe",
+  "id": "hwe|/xʷè/|year"
+ },
+ {
+  "formes": [
+   "ayọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "vagina"
+  ],
+  "ipa": "/ā.jɔ́/",
+  "ety": "From Proto-Gbe *ayɔ́. Cognates include Fon ayɔ̌",
+  "hw": "ayɔ",
+  "id": "ayo|/ā.jɔ́/|vagina"
+ },
+ {
+  "formes": [
+   "Ajaṣẹ"
+  ],
+  "pos": "nom_propre",
+  "en": [
+   "Porto-Novo, capital of the Benin Republic"
+  ],
+  "ipa": "/à.d͡ʒà.t͡ʃɛ́/",
+  "ety": "From Yoruba Àjàṣẹ́.",
+  "hw": "Ajaṣɛ",
+  "id": "ajase|/à.d͡ʒà.t͡ʃɛ́/|Porto-Novo, capital of the Ben",
+  "autres": [
+   "Ajacɛ"
+  ]
+ },
+ {
+  "formes": [
+   "Kutọnu",
+   "Kutɔnu"
+  ],
+  "pos": "nom_propre",
+  "en": [
+   "Cotonou (the de facto capital of Benin)"
+  ],
+  "ipa": "/kú.tɔ̀.nṹ/",
+  "ety": "From Fon Kútɔ̀nú.",
+  "hw": "Kutɔnu",
+  "id": "kutonu|/kú.tɔ̀.nṹ/|Cotonou (the de facto capital "
+ },
+ {
+  "formes": [
+   "amọ",
+   "amɔ"
+  ],
+  "pos": "conjonction",
+  "en": [
+   "but"
+  ],
+  "ipa": "/à.mɔ̃́/",
+  "ety": "Possibly from Yoruba àmọ́, from Hausa àmmā, from Arabic أَمَّا (ʔammā). Compare Fon amɔ̆, Yoruba àmọ́",
+  "hw": "amɔ",
+  "id": "amo|/à.mɔ̃́/|but"
+ },
+ {
+  "formes": [
+   "kɛkɛ",
+   "kẹkẹ"
+  ],
+  "pos": "nom",
+  "en": [
+   "bike"
+  ],
+  "ipa": "/kɛ̀.kɛ́/",
+  "ety": "Likely from Yoruba kẹ̀kẹ́. Cognates include Fon kɛkɛ́, Saxwe Gbe gɛ̀kɛ́, Aja (West Africa) keke, Nupe kyàkyá, Edo ikẹkẹ, Ifè kɛ̀kɛ́",
+  "hw": "kɛkɛ",
+  "id": "keke|/kɛ̀.kɛ́/|bike"
+ },
+ {
+  "formes": [
+   "ɖi"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to resemble"
+  ],
+  "ipa": "/ɖì/",
+  "ety": "From Proto-Gbe *ɖi. Cognates include Fon ɖì, Saxwe Gbe ɖì, Aja (West Africa) ɖyì, Ewe edi",
+  "hw": "ɖi",
+  "id": "di|/ɖì/|to resemble"
+ },
+ {
+  "formes": [
+   "ɖi"
+  ],
+  "pos": "préposition",
+  "en": [
+   "like"
+  ],
+  "ipa": "/ɖì/",
+  "ety": "From Proto-Gbe *ɖi. Cognates include Fon ɖì, Saxwe Gbe ɖì, Aja (West Africa) ɖyì, Ewe edi",
+  "hw": "ɖi",
+  "id": "di|/ɖì/|like"
+ },
+ {
+  "formes": [
+   "agasa"
+  ],
+  "pos": "nom",
+  "en": [
+   "crab"
+  ],
+  "ipa": "/à.ɡá.sá/",
+  "ety": "Cognate with Fon agàsá. Probably cognate with Akan ɔkɔtɔ, Adele ɛkɔtɔ, Nkonya ɔkɔtɔ Gonja kɔtɔkɔ, Chumburung kɔɔtɔɔ, Gikyode ɔkɔtɔɔ, Nawuri kɔtɔɔ.",
+  "hw": "agasa",
+  "id": "agasa|/à.ɡá.sá/|crab"
+ },
+ {
+  "formes": [
+   "anọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "breast"
+  ],
+  "ipa": "/ā.nɔ́/",
+  "ety": "Cognate with Aja (West Africa) anɔ, Ewe anɔ, Saxwe Gbe anɔ.",
+  "hw": "anɔ",
+  "id": "ano|/ā.nɔ́/|breast"
+ },
+ {
+  "formes": [
+   "okun"
+  ],
+  "pos": "nom",
+  "en": [
+   "seed"
+  ],
+  "ipa": "/ō.kṹ/",
+  "ety": "Cognate with Aja (West Africa) eku, Saxwe Gbe okun, Ewe núku.",
+  "hw": "okun",
+  "id": "okun|/ō.kṹ/|seed"
+ },
+ {
+  "formes": [
+   "aṣa"
+  ],
+  "pos": "nom",
+  "en": [
+   "culture"
+  ],
+  "ipa": "/à.t͡ʃà/",
+  "ety": "From Yoruba àṣà.",
+  "hw": "aṣa",
+  "id": "asa|/à.t͡ʃà/|culture"
+ },
+ {
+  "formes": [
+   "ogongo"
+  ],
+  "pos": "nom",
+  "en": [
+   "ostrich"
+  ],
+  "ipa": "/ò.ɡò.ŋ̀.ɡò/",
+  "ety": "From Yoruba ògòǹgò. Cognates include Fon gowungò.",
+  "hw": "ogongo",
+  "id": "ogongo|/ò.ɡò.ŋ̀.ɡò/|ostrich"
+ },
+ {
+  "formes": [
+   "kpo"
+  ],
+  "pos": "conjonction",
+  "en": [
+   "and",
+   "with"
+  ],
+  "ipa": "/k͡pó/",
+  "ety": "Cognates include Fon kpó, Saxwe Gbe kpó",
+  "hw": "kpo",
+  "id": "kpo|/k͡pó/|and"
+ },
+ {
+  "formes": [
+   "gbɛ",
+   "gbẹ"
+  ],
+  "pos": "nom",
+  "en": [
+   "life"
+  ],
+  "ipa": "/ɡ͡bɛ̀/",
+  "ety": "From Proto-Gbe *-gbɛ. Compare Fon gbɛ̀, Saxwe Gbe ɛgbɛ̀, Aja (West Africa) egbɛ (“universe, creation, life”) and Ewe agbe.",
+  "hw": "gbɛ",
+  "id": "gbe|/ɡ͡bɛ̀/|life"
+ },
+ {
+  "formes": [
+   "gbe"
+  ],
+  "pos": "nom",
+  "en": [
+   "language"
+  ],
+  "ipa": "/ɡ͡bè/",
+  "ety": "From Proto-Gbe *-gbe. Compare Saxwe Gbe ogbè, Fon gbè, Aja (East Africa) egbe, Ewe gbe",
+  "hw": "gbe",
+  "id": "gbe|/ɡ͡bè/|language"
+ },
+ {
+  "formes": [
+   "pataki"
+  ],
+  "pos": "nom",
+  "en": [
+   "importance"
+  ],
+  "ipa": "/k͡pà.tà.kì/",
+  "ety": "Cognates with Yoruba pàtàkì, Nupe kpàtàkì, Edo kpataki, Fon kpàtàkì.",
+  "hw": "pataki",
+  "id": "pataki|/k͡pà.tà.kì/|importance",
+  "autres": [
+   "kpataki"
+  ]
+ },
+ {
+  "formes": [
+   "pọn"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to look",
+   "to visit"
+  ],
+  "ipa": "/k͡pɔ̃́/",
+  "ety": "From Proto-Gbe *kpɔ̃́ (“to look at”). Cognates include Fon kpɔ́n, Saxwe Gbe kpɔ́n, Aja (West Africa) kpɔ́, Ewe kpɔ",
+  "hw": "pɔn",
+  "id": "pon|/k͡pɔ̃́/|to look"
+ },
+ {
+  "formes": [
+   "ajọ",
+   "ajɔ"
+  ],
+  "pos": "nom",
+  "en": [
+   "trade"
+  ],
+  "ipa": "/ā.d͡ʒɔ̀/",
+  "ety": "Cognates include Fon ajɔ̌, Aja (West Africa) ajɔ, Saxwe Gbe ajɔ̀",
+  "hw": "ajɔ",
+  "id": "ajo|/ā.d͡ʒɔ̀/|trade"
+ },
+ {
+  "formes": [
+   "gba"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to break"
+  ],
+  "ipa": "/ɡ͡bà/",
+  "ety": "Cognates include Fon gbà, Saxwe Gbe gbà, Aja (East Africa) gbàn",
+  "hw": "gba",
+  "id": "gba|/ɡ͡bà/|to break"
+ },
+ {
+  "formes": [
+   "gba"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to build"
+  ],
+  "ipa": "/ɡ͡bá/",
+  "ety": "Cognates include Fon gbă, Saxwe Gbe gba",
+  "hw": "gba",
+  "id": "gba|/ɡ͡bá/|to build"
+ },
+ {
+  "formes": [
+   "agban"
+  ],
+  "pos": "nom",
+  "en": [
+   "load, luggage, cargo"
+  ],
+  "ipa": "/ā.ɡ͡bã̀/",
+  "ety": "From Proto-Gbe *agbã. Cognates include Fon agbàn, Saxwe Gbe agbàn, Aja (West Africa) agban",
+  "hw": "agban",
+  "id": "agban|/ā.ɡ͡bã̀/|load, luggage, cargo"
+ },
+ {
+  "formes": [
+   "agban"
+  ],
+  "pos": "nom",
+  "en": [
+   "plate"
+  ],
+  "ipa": "/ā.ɡ͡bã́/",
+  "ety": "Cognates include Fon agbǎn, Saxwe Gbe àgbǎn, Ewe agba",
+  "hw": "agban",
+  "id": "agban|/ā.ɡ͡bã́/|plate"
+ },
+ {
+  "formes": [
+   "alubasa"
+  ],
+  "pos": "nom",
+  "en": [
+   "onion"
+  ],
+  "ipa": "/à.lù.bá.sà/",
+  "ety": "From Yoruba àlùbọ́sà, from Hausa albasa, from Arabic بَصَل (baṣal). Cognates include Nupe àlùbása.",
+  "hw": "alubasa",
+  "id": "alubasa|/à.lù.bá.sà/|onion"
+ },
+ {
+  "formes": [
+   "yọn"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to be good"
+  ],
+  "ipa": "/ɲɔ̃́/",
+  "ety": "From Proto-Gbe *yṍ. Cognates include Fon nyɔ́, Saxwe Gbe nyɔ́, Aja (West Africa) nyɔ́ and Ewe nyo.",
+  "hw": "yɔn",
+  "id": "yon|/ɲɔ̃́/|to be good",
+  "autres": [
+   "nyɔ"
+  ]
+ },
+ {
+  "formes": [
+   "gbo"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to bark"
+  ],
+  "ipa": "/ɡ͡bó/",
+  "ety": "Compare Yoruba gbó (“to bark”), Saxwe Gbe gbò (“to bark”).",
+  "hw": "gbo",
+  "id": "gbo|/ɡ͡bó/|to bark"
+ },
+ {
+  "formes": [
+   "gbo"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to cut"
+  ],
+  "ipa": "/ɡ͡bò/",
+  "ety": "Cognate with Fon gbò, Saxwe Gbe gbò",
+  "hw": "gbo",
+  "id": "gbo|/ɡ͡bò/|to cut"
+ },
+ {
+  "formes": [
+   "kpakpa"
+  ],
+  "pos": "nom",
+  "en": [
+   "duck"
+  ],
+  "ipa": "/k͡pá.k͡pá/",
+  "ety": "Cognates include Fon kpákpá, Saxwe Gbe kpákpá, Aja (West Africa) kpakpaxu. Possibly related to Itsekiri kpákpáyẹkẹ, Ìjẹ̀bú Yoruba pápáyẹkẹ, Yoruba pẹ́pẹ́yẹ",
+  "hw": "kpakpa",
+  "id": "kpakpa|/k͡pá.k͡pá/|duck"
+ },
+ {
+  "formes": [
+   "ohun"
+  ],
+  "pos": "nom",
+  "en": [
+   "blood"
+  ],
+  "ipa": "/ò.hũ̀/",
+  "ety": "From Proto-Gbe *-ʁʷũ. Cognates include Fon hùn, Saxwe Gbe ɛhùn, Saxwe Gbe ahùn, Aja (West Africa) ehùn and Ewe ʋu.",
+  "hw": "ohun",
+  "id": "ohun|/ò.hũ̀/|blood"
+ },
+ {
+  "formes": [
+   "ohun"
+  ],
+  "pos": "nom",
+  "en": [
+   "drum"
+  ],
+  "ipa": "/ò.hṹ/",
+  "ety": "Cognates include Fon hùn, Saxwe Gbe ohùn, Aja (West Africa) ehun and Ewe ʋu.",
+  "hw": "ohun",
+  "id": "ohun|/ò.hṹ/|drum"
+ },
+ {
+  "formes": [
+   "ohun"
+  ],
+  "pos": "nom",
+  "en": [
+   "vehicle, car"
+  ],
+  "ipa": "/ō.hṹ/",
+  "ety": "From Proto-Gbe *-ʁʷṹ. Cognates include Fon hún, Saxwe Gbe ohùn, Aja (West Africa) ehun and Ewe ʋu.",
+  "hw": "ohun",
+  "id": "ohun|/ō.hṹ/|vehicle, car"
+ },
+ {
+  "formes": [
+   "alọ",
+   "alɔ"
+  ],
+  "pos": "nom",
+  "en": [
+   "hand"
+  ],
+  "ipa": "/à.lɔ̀/",
+  "ety": "From Proto-Gbe *-lɔ. Cognates include Fon alɔ̀, Saxwe Gbe alɔ̀, Aja (West Africa) alɔ, Ayizo alɔ, Kotafon Gbe alɔ. Possibly cognate with Gonja enɔ, Adele gʋlɔ.",
+  "hw": "alɔ",
+  "id": "alo|/à.lɔ̀/|hand"
+ },
+ {
+  "formes": [
+   "whevi"
+  ],
+  "pos": "nom",
+  "en": [
+   "fish"
+  ],
+  "ipa": "/ɣʷe.ví/",
+  "ety": "Cognates include Fon hweví, Saxwe Gbe owhè",
+  "hw": "whevi",
+  "id": "whevi|/ɣʷe.ví/|fish"
+ },
+ {
+  "formes": [
+   "wexɔmɛ",
+   "wehọmẹ"
+  ],
+  "pos": "nom",
+  "en": [
+   "school"
+  ],
+  "ipa": "/wè.xɔ́.mɛ̃̀/",
+  "ety": "Cognates include Fon wèxɔ́mɛ̀",
+  "hw": "wehɔmɛ",
+  "id": "wehome|/wè.xɔ́.mɛ̃̀/|school"
+ },
+ {
+  "formes": [
+   "họn"
+  ],
+  "pos": "nom",
+  "en": [
+   "door"
+  ],
+  "ipa": "/hɔ̃̀/",
+  "ety": "Probably from Proto-Gbe *-ʁʷɔ̃. Cognates include Fon hɔn, Saxwe Gbe ohɔ̀n, Aja (West Africa) ehɔn",
+  "hw": "hɔn",
+  "id": "hon|/hɔ̃̀/|door"
+ },
+ {
+  "formes": [
+   "hɔn"
+  ],
+  "pos": "nom",
+  "en": [
+   "door"
+  ],
+  "ipa": "/hɔ̃̄/",
+  "ety": "Probably from Proto-Gbe *-ʁʷɔ̃. Cognates include Fon hɔn, Saxwe Gbe ohɔ̀n, Aja (West Africa) ehɔn",
+  "hw": "hɔn",
+  "id": "hon|/hɔ̃̄/|door"
+ },
+ {
+  "formes": [
+   "hwevi"
+  ],
+  "pos": "nom",
+  "en": [
+   "fish"
+  ],
+  "ipa": "/ɣʷe.ví/",
+  "ety": "Cognates include Fon hweví, Saxwe Gbe ohwè",
+  "hw": "hwevi",
+  "id": "hwevi|/ɣʷe.ví/|fish"
+ },
+ {
+  "formes": [
+   "gbẹtọ",
+   "gbɛtɔ"
+  ],
+  "pos": "nom",
+  "en": [
+   "human"
+  ],
+  "ipa": "/ɡ͡bɛ̀.tɔ́/",
+  "ety": "From gbẹ̀ (“life”) + -tọ́ (“agent suffix”). Cognates include Fon gbɛ̀tɔ́, Saxwe Gbe gbɛ̀tɔ́, Aja (West Africa) agbetɔ and Ewe amegbetɔ.",
+  "hw": "gbɛtɔ",
+  "id": "gbeto|/ɡ͡bɛ̀.tɔ́/|human"
+ },
+ {
+  "formes": [
+   "zungbo"
+  ],
+  "pos": "nom",
+  "en": [
+   "forest"
+  ],
+  "ipa": "/zũ̀.ɡbó/",
+  "ety": "",
+  "hw": "zungbo",
+  "id": "zungbo|/zũ̀.ɡbó/|forest"
+ },
+ {
+  "formes": [
+   "akwẹ"
+  ],
+  "pos": "nom",
+  "en": [
+   "money",
+   "shell, cowry shell"
+  ],
+  "ipa": "/à.kʷɛ́/",
+  "ety": "Cognates include Fon àkwɛ́",
+  "hw": "akwɛ",
+  "id": "akwe|/à.kʷɛ́/|money"
+ },
+ {
+  "formes": [
+   "akwɛ"
+  ],
+  "pos": "nom",
+  "en": [
+   "money",
+   "shell, cowry shell"
+  ],
+  "ipa": "/à.kwɛ́/",
+  "ety": "Cognates include Fon àkwɛ́",
+  "hw": "akwɛ",
+  "id": "akwe|/à.kwɛ́/|money"
+ },
+ {
+  "formes": [
+   "otọ",
+   "otɔ"
+  ],
+  "pos": "nom",
+  "en": [
+   "river"
+  ],
+  "ipa": "/ò.tɔ̀/",
+  "ety": "From Proto-Gbe *-tɔ (“lake”). Cognates include Fon tɔ̀, Ewe etɔ, Aja (West Africa) etɔsasa",
+  "hw": "otɔ",
+  "id": "oto|/ò.tɔ̀/|river"
+ },
+ {
+  "formes": [
+   "otọ",
+   "otɔ"
+  ],
+  "pos": "nom",
+  "en": [
+   "father"
+  ],
+  "ipa": "/ò.tɔ́/",
+  "ety": "From Proto-Gbe *-tɔ́. Cognates include Fon tɔ́, Saxwe Gbe otɔ́",
+  "hw": "otɔ",
+  "id": "oto|/ò.tɔ́/|father"
+ },
+ {
+  "formes": [
+   "dotoxwe"
+  ],
+  "pos": "nom",
+  "en": [
+   "hospital"
+  ],
+  "ipa": "/do.tó.χʷé/",
+  "ety": "From dotó (“doctor”) + xwé (“house”).",
+  "hw": "dotoxwe",
+  "id": "dotohwe|/do.tó.χʷé/|hospital"
+ },
+ {
+  "formes": [
+   "ɖaxo"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to be big"
+  ],
+  "ipa": "/ɖà.xó/",
+  "ety": "",
+  "hw": "ɖaxo",
+  "id": "daho|/ɖà.xó/|to be big"
+ },
+ {
+  "formes": [
+   "ɖɔxo",
+   "dọho"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to talk"
+  ],
+  "ipa": "/ɖɔ̀.xó/",
+  "ety": "From ɖɔ̀ (“to say”) + xó (“word”). Cognates include Fon ɖɔ̀ xó, Saxwe Gbe lɔ xó",
+  "hw": "dɔho",
+  "id": "doho|/ɖɔ̀.xó/|to talk"
+ },
+ {
+  "formes": [
+   "dọ",
+   "ɖɔ"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to say",
+   "to tell"
+  ],
+  "ipa": "/ɖɔ̀/",
+  "ety": "From Proto-Gbe *ɖɔ, *lɔ. Cognates include Fon ɖɔ̀, Saxwe Gbe lɔ̀, Ewe gblɔ",
+  "hw": "dɔ",
+  "id": "do|/ɖɔ̀/|to say"
+ },
+ {
+  "formes": [
+   "kplɔn"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to teach",
+   "to learn"
+  ],
+  "ipa": "/k͡plɔ̃́/",
+  "ety": "Cognates include Fon kplɔ́n, Saxwe Gbe kplán, Aja (West Africa) kplá",
+  "hw": "kplɔn",
+  "id": "kplon|/k͡plɔ̃́/|to teach"
+ },
+ {
+  "formes": [
+   "kpɔn"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to look",
+   "to visit"
+  ],
+  "ipa": "/k͡pɔ̃́/",
+  "ety": "From Proto-Gbe *kpɔ̃́ (“to look at”). Cognates include Fon kpɔ́n (“to look, never”), Saxwe Gbe kpɔ́n (“to look, never”), Aja (West Africa) kpɔ́ (“to look”), Aja (West Africa) kpɔa (“never”), Ewe kpɔ (“to look”)",
+  "hw": "kpɔn",
+  "id": "kpon|/k͡pɔ̃́/|to look"
+ },
+ {
+  "formes": [
+   "kpɔn"
+  ],
+  "pos": "adverbe",
+  "en": [
+   "never"
+  ],
+  "ipa": "/k͡pɔ̃́/",
+  "ety": "From Proto-Gbe *kpɔ̃́ (“to look at”). Cognates include Fon kpɔ́n (“to look, never”), Saxwe Gbe kpɔ́n (“to look, never”), Aja (West Africa) kpɔ́ (“to look”), Aja (West Africa) kpɔa (“never”), Ewe kpɔ (“to look”)",
+  "hw": "kpɔn",
+  "id": "kpon|/k͡pɔ̃́/|never"
+ },
+ {
+  "formes": [
+   "mitɔn",
+   "mitọn"
+  ],
+  "pos": "déterminant",
+  "en": [
+   "our (first-person plural possessive adjective)"
+  ],
+  "ipa": "/mí.tɔ̃̀/",
+  "ety": "From mí (“we/us”) + tɔ̀n (“of”). Cognates include Fon mítɔ̀n, Saxwe Gbe míátɔ̂n",
+  "hw": "mitɔn",
+  "id": "miton|/mí.tɔ̃̀/|our (first-person plural posse"
+ },
+ {
+  "formes": [
+   "mitɔn",
+   "mitọn"
+  ],
+  "pos": "déterminant",
+  "en": [
+   "your (second-person plural possessive adjective)"
+  ],
+  "ipa": "/mì.tɔ̃̀/",
+  "ety": "From mì (“you (plural)”) + tɔ̀n (“of”). Cognates include Fon mìtɔ̀n, Saxwe Gbe mìàtɔ̀n",
+  "hw": "mitɔn",
+  "id": "miton|/mì.tɔ̃̀/|your (second-person plural pos"
+ },
+ {
+  "formes": [
+   "zɛ"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to divide"
+  ],
+  "ipa": "/zɛ̀/",
+  "ety": "",
+  "hw": "zɛ",
+  "id": "ze|/zɛ̀/|to divide"
+ },
+ {
+  "formes": [
+   "vovo"
+  ],
+  "pos": "nom",
+  "en": [
+   "flower"
+  ],
+  "ipa": "/vò.vó/",
+  "ety": "",
+  "hw": "vovo",
+  "id": "vovo|/vò.vó/|flower"
+ },
+ {
+  "formes": [
+   "oɖɛ",
+   "odẹ"
+  ],
+  "pos": "nom",
+  "en": [
+   "tongue"
+  ],
+  "ipa": "/ò.ɖɛ́/",
+  "ety": "From Proto-Gbe *-ɖɛ́. Cognates include Fon ɖɛ̌, Saxwe Gbe ɛɖɛ́, Aja (West Africa) aɖe, Ewe aɖe, Ayizo ɖɛɛ. Possibly cognate with Gikyode ɔnandii and Nkonya ɔdandʋ.",
+  "hw": "odɛ",
+  "id": "ode|/ò.ɖɛ́/|tongue"
+ },
+ {
+  "formes": [
+   "ogbi"
+  ],
+  "pos": "nom",
+  "en": [
+   "beard"
+  ],
+  "ipa": "/ò.ɡ͡bì/",
+  "ety": "",
+  "hw": "ogbi",
+  "id": "ogbi|/ò.ɡ͡bì/|beard"
+ },
+ {
+  "formes": [
+   "nyɛ"
+  ],
+  "pos": "nom",
+  "en": [
+   "cassava"
+  ],
+  "ipa": "/ɲɛ̃̄/",
+  "ety": "",
+  "hw": "nyɛ",
+  "id": "nye|/ɲɛ̃̄/|cassava",
+  "autres": [
+   "yẹn"
+  ]
+ },
+ {
+  "formes": [
+   "nyɛ"
+  ],
+  "pos": "pronom",
+  "en": [
+   "I, me (emphatic first-person singular personal pronoun)"
+  ],
+  "ipa": "/ɲɛ̃́/",
+  "ety": "Cognates include Fon nyɛ",
+  "hw": "nyɛ",
+  "id": "nye|/ɲɛ̃́/|I, me (emphatic first-person s"
+ },
+ {
+  "formes": [
+   "etɔn",
+   "etọn"
+  ],
+  "pos": "déterminant",
+  "en": [
+   "her, his, its (third-person singular possessive adjective)"
+  ],
+  "ipa": "/é.tɔ̃̀/",
+  "ety": "From é (“he/she/it”) + tɔ̀n (“of”). Cognates include Fon étɔ̀n, Saxwe Gbe étɔ̂n",
+  "hw": "etɔn",
+  "id": "eton|/é.tɔ̃̀/|her, his, its (third-person si"
+ },
+ {
+  "formes": [
+   "yetɔn",
+   "yetọn"
+  ],
+  "pos": "déterminant",
+  "en": [
+   "their (third-person plural possessive adjective)"
+  ],
+  "ipa": "/jé.tɔ̃̀/",
+  "ety": "From yé (“they”) + tɔ̀n (“of”), literally “of them”. Cognates include Fon yětɔ̀n, Saxwe Gbe yetɔ̀n",
+  "hw": "yetɔn",
+  "id": "yeton|/jé.tɔ̃̀/|their (third-person plural pos"
+ },
+ {
+  "formes": [
+   "tɔju",
+   "tọju"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to care for"
+  ],
+  "ipa": "/tɔ́.d͡ʒú/",
+  "ety": "From Yoruba tọ́jú. Compare Fon tɔ́jú, Yoruba tọ́jú",
+  "hw": "tɔju",
+  "id": "toju|/tɔ́.d͡ʒú/|to care for"
+ },
+ {
+  "formes": [
+   "gbado"
+  ],
+  "pos": "nom",
+  "en": [
+   "corn, maize"
+  ],
+  "ipa": "/ɡ͡bà.dó/",
+  "ety": "Likely from Yoruba àgbàdo. Compare Fon agbadé, Fon gbadé, Yoruba àgbàdo",
+  "hw": "gbado",
+  "id": "gbado|/ɡ͡bà.dó/|corn, maize"
+ },
+ {
+  "formes": [
+   "lɛblanu",
+   "lẹblanu"
+  ],
+  "pos": "nom",
+  "en": [
+   "mercy"
+  ],
+  "ipa": "/lɛ́.blá.nṹ/",
+  "ety": "",
+  "hw": "lɛblanu",
+  "id": "leblanu|/lɛ́.blá.nṹ/|mercy"
+ },
+ {
+  "formes": [
+   "linfin"
+  ],
+  "pos": "nom",
+  "en": [
+   "flour"
+  ],
+  "ipa": "/lĩ̀.fĩ́/",
+  "ety": "",
+  "hw": "linfin",
+  "id": "linfin|/lĩ̀.fĩ́/|flour"
+ },
+ {
+  "formes": [
+   "lanmɛ"
+  ],
+  "pos": "nom",
+  "en": [
+   "body"
+  ],
+  "ipa": "/lã̀.mɛ̃̀/",
+  "ety": "From làn (“meat”) + mɛ̀ (“person”). Cognates include Fon lànmɛ̀, Saxwe Gbe lanmɛ̀",
+  "hw": "lanmɛ",
+  "id": "lanme|/lã̀.mɛ̃̀/|body"
+ },
+ {
+  "formes": [
+   "axɔsi",
+   "ahọsi"
+  ],
+  "pos": "nom",
+  "en": [
+   "queen"
+  ],
+  "ipa": "/à.xɔ̀.sì/",
+  "ety": "Cognates include Fon axɔ́sì",
+  "hw": "ahɔsi",
+  "id": "ahosi|/à.xɔ̀.sì/|queen"
+ },
+ {
+  "formes": [
+   "axɔlu",
+   "ahọlu"
+  ],
+  "pos": "nom",
+  "en": [
+   "king"
+  ],
+  "ipa": "/à.xɔ́.lú/",
+  "ety": "Cognates include Fon àxɔ́lú, Saxwe Gbe xɔ́lú",
+  "hw": "ahɔlu",
+  "id": "aholu|/à.xɔ́.lú/|king"
+ },
+ {
+  "formes": [
+   "kpataki"
+  ],
+  "pos": "nom",
+  "en": [
+   "importance"
+  ],
+  "ipa": "/k͡pà.tà.kì/",
+  "ety": "Compare Yoruba pàtàkì, Nupe kpàtàkì, Edo kpataki, Fon kpàtàkì.",
+  "hw": "kpataki",
+  "id": "kpataki|/k͡pà.tà.kì/|importance"
+ },
+ {
+  "formes": [
+   "Ayɔ"
+  ],
+  "pos": "nom",
+  "en": [
+   "Yorubaland"
+  ],
+  "ipa": "/a.jɔ̀/",
+  "ety": "Probably from Yoruba Ọ̀yọ́",
+  "hw": "Ayɔ",
+  "id": "ayo|/a.jɔ̀/|Yorubaland"
+ },
+ {
+  "formes": [
+   "Ayɔnu",
+   "Ayọnu"
+  ],
+  "pos": "nom",
+  "en": [
+   "Yoruba person",
+   "Yoruba"
+  ],
+  "ipa": "/ā.jɔ̀.nũ̀/",
+  "ety": "From Ayɔ̀ (“Yoruba”) + -nù (“origin suffix”). Cognates include Fon Ayɔ̀nù",
+  "hw": "Ayɔnu",
+  "id": "ayonu|/ā.jɔ̀.nũ̀/|Yoruba person"
+ },
+ {
+  "formes": [
+   "aximɛ",
+   "ahimẹ"
+  ],
+  "pos": "nom",
+  "en": [
+   "market"
+  ],
+  "ipa": "/à.xì.mɛ̃̀/",
+  "ety": "",
+  "hw": "ahimɛ",
+  "id": "ahime|/à.xì.mɛ̃̀/|market"
+ },
+ {
+  "formes": [
+   "yovozɛn"
+  ],
+  "pos": "nom",
+  "en": [
+   "orange"
+  ],
+  "ipa": "/jò.vó.zɛ̃̀/",
+  "ety": "",
+  "hw": "yovozɛn",
+  "id": "yovozen|/jò.vó.zɛ̃̀/|orange"
+ },
+ {
+  "formes": [
+   "yẹn"
+  ],
+  "pos": "nom",
+  "en": [
+   "cassava"
+  ],
+  "ipa": "/ɲɛ̃̄/",
+  "ety": "",
+  "hw": "yɛn",
+  "id": "yen|/ɲɛ̃̄/|cassava"
+ },
+ {
+  "formes": [
+   "yẹn"
+  ],
+  "pos": "pronom",
+  "en": [
+   "I, me (emphatic first-person singular personal pronoun)"
+  ],
+  "ipa": "/ɲɛ̃́/",
+  "ety": "Cognates include Fon nyɛ",
+  "hw": "yɛn",
+  "id": "yen|/ɲɛ̃́/|I, me (emphatic first-person s"
+ },
+ {
+  "formes": [
+   "ofin"
+  ],
+  "pos": "nom",
+  "en": [
+   "throne"
+  ],
+  "ipa": "",
+  "ety": "",
+  "hw": "ofin",
+  "id": "ofin||throne"
+ },
+ {
+  "formes": [
+   "ogbe"
+  ],
+  "pos": "nom",
+  "en": [
+   "language",
+   "sound",
+   "voice"
+  ],
+  "ipa": "/ō.ɡ͡bè/",
+  "ety": "From Proto-Gbe *-gbe. Cognate with Saxwe Gbe ogbè, Fon gbè, Aja (East Africa) egbe, Ewe gbe.",
+  "hw": "ogbe",
+  "id": "ogbe|/ō.ɡ͡bè/|language"
+ },
+ {
+  "formes": [
+   "ogbe"
+  ],
+  "pos": "nom",
+  "en": [
+   "grass"
+  ],
+  "ipa": "/ō.ɡ͡bé/",
+  "ety": "Cognate with Fon gbě, Saxwe Gbe ogbe, Aja (West Africa) egbe, Ewe gbe.",
+  "hw": "ogbe",
+  "id": "ogbe|/ō.ɡ͡bé/|grass"
+ },
+ {
+  "formes": [
+   "fọn"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to wake up, to rise",
+   "to stand"
+  ],
+  "ipa": "/fɔ̃́/",
+  "ety": "Cognates include Fon fɔ́n, Saxwe Gbe fɔ́n, Aja (West Africa) fɔ́n",
+  "hw": "fɔn",
+  "id": "fon|/fɔ̃́/|to wake up, to rise"
+ },
+ {
+  "formes": [
+   "xwlakɔ"
+  ],
+  "pos": "nom",
+  "en": [
+   "salt"
+  ],
+  "ipa": "/xʷlà.kɔ́/",
+  "ety": "Likely from Xwlà (“Grand-Popo, the Xwla people”) + kɔ́ (“ground”), literally “the ground of Grand-Popo / ground of the Xwla”. Grand-Popo is a city on the Beninese coast that has a rich history of salt production. Their salt was collected from the bottom of the lagoon during the dry season. They traded their salt with nearby groups such as the Gun and Fon. Cognates include Fon xwlakɔ́, Fon xulakɔ́",
+  "hw": "xwlakɔ",
+  "id": "hwlako|/xʷlà.kɔ́/|salt"
+ },
+ {
+  "formes": [
+   "hwlɛ"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to save"
+  ],
+  "ipa": "/ɣʷlɛ̀/",
+  "ety": "",
+  "hw": "hwlɛ",
+  "id": "hwle|/ɣʷlɛ̀/|to save"
+ },
+ {
+  "formes": [
+   "kpodo"
+  ],
+  "pos": "préposition",
+  "en": [
+   "with"
+  ],
+  "ipa": "/kpó.dó/",
+  "ety": "",
+  "hw": "kpodo",
+  "id": "kpodo|/kpó.dó/|with"
+ },
+ {
+  "formes": [
+   "Abọhusun",
+   "Abɔxusun"
+  ],
+  "pos": "nom_propre",
+  "en": [
+   "November"
+  ],
+  "ipa": "/ā.bɔ̀.xú.sũ̀/",
+  "ety": "From abọ̀ (“sorghum”) + hú (“to dry”) + sùn (“month”), literally “the month of drying sorghum”. Cognates include Fon Abɔxwísùn.",
+  "hw": "Abɔhusun",
+  "id": "abohusun|/ā.bɔ̀.xú.sũ̀/|November"
+ },
+ {
+  "formes": [
+   "adadoji"
+  ],
+  "pos": "nom",
+  "en": [
+   "toilet"
+  ],
+  "ipa": "/ā.dà.dò.d͡ʒí/",
+  "ety": "From adà (“excrement”) + dò (“hole”) + jí (“on”). Cognates include Fon adàdò, Saxwe Gbe dàdò and Aja (West Africa) adadu.",
+  "hw": "adadoji",
+  "id": "adadoji|/ā.dà.dò.d͡ʒí/|toilet"
+ },
+ {
+  "formes": [
+   "balekun"
+  ],
+  "pos": "nom",
+  "en": [
+   "barley"
+  ],
+  "ipa": "/bā.lē.kũ̄/",
+  "ety": "",
+  "hw": "balekun",
+  "id": "balekun|/bā.lē.kũ̄/|barley"
+ },
+ {
+  "formes": [
+   "adọvi",
+   "adɔvi"
+  ],
+  "pos": "nom",
+  "en": [
+   "intestine"
+  ],
+  "ipa": "/ā.dɔ̀.ví/",
+  "ety": "From Proto-Gbe *-dɔ-, *-dɔví. By surface analysis, adọ̀ (“intestine/innards”) + -ví (“diminutive suffix”). Cognates include Fon adɔ̀ví, Fon adɔvi, Saxwe Gbe dɔvi and Aja (West Africa) dɔvi.",
+  "hw": "adɔvi",
+  "id": "adovi|/ā.dɔ̀.ví/|intestine"
+ },
+ {
+  "formes": [
+   "afanumẹ"
+  ],
+  "pos": "nom",
+  "en": [
+   "slave"
+  ],
+  "ipa": "/ā.fā.nũ̄.mɛ̄/",
+  "ety": "",
+  "hw": "afanumɛ",
+  "id": "afanume|/ā.fā.nũ̄.mɛ̄/|slave"
+ },
+ {
+  "formes": [
+   "afọdaitẹn"
+  ],
+  "pos": "nom",
+  "en": [
+   "toilet"
+  ],
+  "ipa": "/à.fɔ̀.ɖá.jì.tɛ̃̀/",
+  "ety": "From dó àfọ̀ aì (“to defacate”) + tẹ̀n (“place”). Cognates include Fon àfɔ̀ɖáyìtɛ̀n",
+  "hw": "afɔdaitɛn",
+  "id": "afodaiten|/à.fɔ̀.ɖá.jì.tɛ̃̀/|toilet"
+ },
+ {
+  "formes": [
+   "aihundatọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "actor",
+   "player"
+  ],
+  "ipa": "/ā.ī.ɣṹ.dá.tɔ́/",
+  "ety": "From aihúndá (“play, act”) + -tọ́ (“agent suffix”). Cognates include Fon ayihúndátɔ́",
+  "hw": "aihundatɔ",
+  "id": "aihundato|/ā.ī.ɣṹ.dá.tɔ́/|actor",
+  "autres": [
+   "ayihundatɔ",
+   "ayihundatọ"
+  ]
+ },
+ {
+  "formes": [
+   "alọtlọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "lizard"
+  ],
+  "ipa": "/ā.lɔ́.tlɔ̀/",
+  "ety": "Cognates include Fon alɔ̌tlɔ̀",
+  "hw": "alɔtlɔ",
+  "id": "alotlo|/ā.lɔ́.tlɔ̀/|lizard"
+ },
+ {
+  "formes": [
+   "aslọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "cloud"
+  ],
+  "ipa": "/ā.slɔ̄/",
+  "ety": "Probably cognate with Aja (West Africa) azɔ.",
+  "hw": "aslɔ",
+  "id": "aslo|/ā.slɔ̄/|cloud"
+ },
+ {
+  "formes": [
+   "hagbẹ"
+  ],
+  "pos": "nom",
+  "en": [
+   "member"
+  ],
+  "ipa": "/hā.ɡ͡bɛ̄/",
+  "ety": "",
+  "hw": "hagbɛ",
+  "id": "hagbe|/hā.ɡ͡bɛ̄/|member"
+ },
+ {
+  "formes": [
+   "hanjitọ",
+   "hanjitɔ"
+  ],
+  "pos": "nom",
+  "en": [
+   "singer"
+  ],
+  "ipa": "/hã̀.d͡ʒì.tɔ́/",
+  "ety": "From hàn (“song”) + jì (“to sing”) + -tọ́ (“agent suffix”). Cognates include Fon hanjitɔ́, Aja (West Africa) ehajitɔ, Saxwe Gbe hàndòtɔ́",
+  "hw": "hanjitɔ",
+  "id": "hanjito|/hã̀.d͡ʒì.tɔ́/|singer"
+ },
+ {
+  "formes": [
+   "haṣinṣan"
+  ],
+  "pos": "nom",
+  "en": [
+   "relationship"
+  ],
+  "ipa": "/hā.ʃĩ̄.ʃã̄/",
+  "ety": "",
+  "hw": "haṣinṣan",
+  "id": "hasinsan|/hā.ʃĩ̄.ʃã̄/|relationship"
+ },
+ {
+  "formes": [
+   "hinhọ́n"
+  ],
+  "pos": "nom",
+  "en": [
+   "light"
+  ],
+  "ipa": "/hĩ̄.hɔ̃́/",
+  "ety": "",
+  "hw": "hinhɔ́n",
+  "id": "hinhon|/hĩ̄.hɔ̃́/|light"
+ },
+ {
+  "formes": [
+   "hlapẹpẹ"
+  ],
+  "pos": "nom",
+  "en": [
+   "cockroach"
+  ],
+  "ipa": "/hlā.k͡pɛ̄.k͡pɛ̄/",
+  "ety": "",
+  "hw": "hlapɛpɛ",
+  "id": "hlapepe|/hlā.k͡pɛ̄.k͡pɛ̄/|cockroach"
+ },
+ {
+  "formes": [
+   "hodotọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "follower, disciple"
+  ],
+  "ipa": "/hō.dō.tɔ̄/",
+  "ety": "",
+  "hw": "hodotɔ",
+  "id": "hodoto|/hō.dō.tɔ̄/|follower, disciple"
+ },
+ {
+  "formes": [
+   "homẹbibiọ",
+   "xomɛbibiɔ"
+  ],
+  "pos": "nom",
+  "en": [
+   "introduction"
+  ],
+  "ipa": "/xò.mɛ̃̀.bí.bí.ɔ́/",
+  "ety": "From hòmẹ̀ (“inside”) + bíbíọ́ (“reduplication of bíọ́ (to enter)”)",
+  "hw": "homɛbibiɔ",
+  "id": "homebibio|/xò.mɛ̃̀.bí.bí.ɔ́/|introduction"
+ },
+ {
+  "formes": [
+   "homẹdagbe"
+  ],
+  "pos": "nom",
+  "en": [
+   "kindness"
+  ],
+  "ipa": "/xò.mɛ̃̀.ɖà.ɡ͡bè/",
+  "ety": "From hòmẹ̀ (“inside”) + dàgbè (“to be good”)",
+  "hw": "homɛdagbe",
+  "id": "homedagbe|/xò.mɛ̃̀.ɖà.ɡ͡bè/|kindness"
+ },
+ {
+  "formes": [
+   "huhlọn"
+  ],
+  "pos": "nom",
+  "en": [
+   "power"
+  ],
+  "ipa": "/hù.hlɔ̃́/",
+  "ety": "",
+  "hw": "huhlɔn",
+  "id": "huhlon|/hù.hlɔ̃́/|power"
+ },
+ {
+  "formes": [
+   "huhlọn-yido-wazọ́n"
+  ],
+  "pos": "nom",
+  "en": [
+   "active force"
+  ],
+  "ipa": "/hū.hlɔ̃̄.jī.dō.wā.ɔ̃́/",
+  "ety": "",
+  "hw": "huhlɔn-yido-wazɔ́n",
+  "id": "huhlonyidowazon|/hū.hlɔ̃̄.jī.dō.wā.ɔ̃́/|active force"
+ },
+ {
+  "formes": [
+   "hunkuntọ",
+   "hunkuntɔ"
+  ],
+  "pos": "nom",
+  "en": [
+   "driver"
+  ],
+  "ipa": "/hṹ.kũ̀.tɔ́/",
+  "ety": "From hún (“vehicle”) + kùn (“to drive”) + -tọ́ (“agent suffix”). Cognates include Fon húnkùntɔ́, Saxwe Gbe ohùnkuntɔ́, Aja (West Africa) ehunkutɔ",
+  "hw": "hunkuntɔ",
+  "id": "hunkunto|/hṹ.kũ̀.tɔ́/|driver"
+ },
+ {
+  "formes": [
+   "hùwaji"
+  ],
+  "pos": "nom",
+  "en": [
+   "south"
+  ],
+  "ipa": "/hù.wā.d͡ʒī/",
+  "ety": "",
+  "hw": "hùwaji",
+  "id": "huwaji|/hù.wā.d͡ʒī/|south"
+ },
+ {
+  "formes": [
+   "họmẹsi"
+  ],
+  "pos": "nom",
+  "en": [
+   "gecko"
+  ],
+  "ipa": "/hɔ̄.mɛ̄.sī/",
+  "ety": "",
+  "hw": "hɔmɛsi",
+  "id": "homesi|/hɔ̄.mɛ̄.sī/|gecko"
+ },
+ {
+  "formes": [
+   "họntọn",
+   "xɔntɔn"
+  ],
+  "pos": "nom",
+  "en": [
+   "friend"
+  ],
+  "ipa": "/xɔ̃́.tɔ̃̀/",
+  "ety": "Cognates include Fon xɔ́ntɔ̀n, Saxwe Gbe hɔ́ntɔ̂n",
+  "hw": "hɔntɔn",
+  "id": "honton|/xɔ̃́.tɔ̃̀/|friend"
+ },
+ {
+  "formes": [
+   "jibẹwawhe"
+  ],
+  "pos": "nom",
+  "en": [
+   "harvest"
+  ],
+  "ipa": "/d͡ʒī.bɛ̄.wā.whé/",
+  "ety": "",
+  "hw": "jibɛwawhe",
+  "id": "jibewawhe|/d͡ʒī.bɛ̄.wā.whé/|harvest"
+ },
+ {
+  "formes": [
+   "jijọho"
+  ],
+  "pos": "nom",
+  "en": [
+   "peace"
+  ],
+  "ipa": "/d͡ʒī.d͡ʒɔ̄.hō/",
+  "ety": "",
+  "hw": "jijɔho",
+  "id": "jijoho|/d͡ʒī.d͡ʒɔ̄.hō/|peace"
+ },
+ {
+  "formes": [
+   "jikun"
+  ],
+  "pos": "nom",
+  "en": [
+   "rain"
+  ],
+  "ipa": "/d͡ʒí.kũ̀/",
+  "ety": "",
+  "hw": "jikun",
+  "id": "jikun|/d͡ʒí.kũ̀/|rain"
+ },
+ {
+  "formes": [
+   "jinukun"
+  ],
+  "pos": "nom",
+  "en": [
+   "grain"
+  ],
+  "ipa": "/d͡ʒī.nũ̄.kũ̄/",
+  "ety": "",
+  "hw": "jinukun",
+  "id": "jinukun|/d͡ʒī.nũ̄.kũ̄/|grain"
+ },
+ {
+  "formes": [
+   "jlọjẹ"
+  ],
+  "pos": "nom",
+  "en": [
+   "right"
+  ],
+  "ipa": "/d͡ʒlɔ̄.d͡ʒɛ̄/",
+  "ety": "",
+  "hw": "jlɔjɛ",
+  "id": "jloje|/d͡ʒlɔ̄.d͡ʒɛ̄/|right"
+ },
+ {
+  "formes": [
+   "jonọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "foreigner",
+   "visitor"
+  ],
+  "ipa": "/d͡ʒō.nɔ̄/",
+  "ety": "Cognate with Saxwe Gbe jonɔ.",
+  "hw": "jonɔ",
+  "id": "jono|/d͡ʒō.nɔ̄/|foreigner"
+ },
+ {
+  "formes": [
+   "jamajatlẹ"
+  ],
+  "pos": "nom",
+  "en": [
+   "whale"
+  ],
+  "ipa": "/d͡ʒá.mā.d͡ʒá.tlɛ̄/",
+  "ety": "",
+  "hw": "jamajatlɛ",
+  "id": "jamajatle|/d͡ʒá.mā.d͡ʒá.tlɛ̄/|whale"
+ },
+ {
+  "formes": [
+   "jẹgbakun"
+  ],
+  "pos": "nom",
+  "en": [
+   "crown"
+  ],
+  "ipa": "/d͡ʒɛ̄.ɡ͡bā.kũ̄/",
+  "ety": "",
+  "hw": "jɛgbakun",
+  "id": "jegbakun|/d͡ʒɛ̄.ɡ͡bā.kũ̄/|crown"
+ },
+ {
+  "formes": [
+   "jẹhọn"
+  ],
+  "pos": "nom",
+  "en": [
+   "air"
+  ],
+  "ipa": "/d͡ʒɛ̀.hɔ̃̀/",
+  "ety": "Cognates include Fon jɔ̀hɔ̀n, Fon jɛ̀",
+  "hw": "jɛhɔn",
+  "id": "jehon|/d͡ʒɛ̀.hɔ̃̀/|air"
+ },
+ {
+  "formes": [
+   "gẹhẹnna"
+  ],
+  "pos": "nom",
+  "en": [
+   "gehenna"
+  ],
+  "ipa": "/ɡɛ̄.hɛ̃̄.nã̄/",
+  "ety": "",
+  "hw": "gɛhɛnna",
+  "id": "gehenna|/ɡɛ̄.hɛ̃̄.nã̄/|gehenna"
+ },
+ {
+  "formes": [
+   "agɔ",
+   "agọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "celebration"
+  ],
+  "ipa": "/à.ɡɔ́/",
+  "ety": "Cognates include Fon agɔ̌",
+  "hw": "agɔ",
+  "id": "ago|/à.ɡɔ́/|celebration"
+ },
+ {
+  "formes": [
+   "ajotɔ",
+   "ajotọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "thief"
+  ],
+  "ipa": "/à.d͡ʒò.tɔ́/",
+  "ety": "From àjò (“theft”) + -tɔ́ (“agent suffix”). Congantes include Fon àjòtɔ́",
+  "hw": "ajotɔ",
+  "id": "ajoto|/à.d͡ʒò.tɔ́/|thief"
+ },
+ {
+  "formes": [
+   "alɔvi",
+   "alọvi"
+  ],
+  "pos": "nom",
+  "en": [
+   "finger"
+  ],
+  "ipa": "/à.lɔ̀.ví/",
+  "ety": "From àlɔ̀ (“hand”) + -ví (“diminutive suffix”). Cognates include Fon alɔví, Saxwe Gbe lɔví, Aja (West Africa) alɔvi",
+  "hw": "alɔvi",
+  "id": "alovi|/à.lɔ̀.ví/|finger"
+ },
+ {
+  "formes": [
+   "avɔ",
+   "avọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "cloth"
+  ],
+  "ipa": "/ā.vɔ̀/",
+  "ety": "Cognates include Fon avɔ̀, Saxwe Gbe avɔ̀, Aja (West Africa) avɔ, Ewe avɔ",
+  "hw": "avɔ",
+  "id": "avo|/ā.vɔ̀/|cloth"
+ },
+ {
+  "formes": [
+   "Glẹnsi",
+   "Glɛnsi"
+  ],
+  "pos": "nom",
+  "en": [
+   "English"
+  ],
+  "ipa": "/ɡlɛ̃̄.sí/",
+  "ety": "",
+  "hw": "Glɛnsi",
+  "id": "glensi|/ɡlɛ̃̄.sí/|English"
+ },
+ {
+  "formes": [
+   "Glɛnsigbe",
+   "Glẹnsigbe"
+  ],
+  "pos": "nom",
+  "en": [
+   "English language"
+  ],
+  "ipa": "/ɡlɛ̃̄.sí.ɡ͡bè/",
+  "ety": "From Glɛnsí (“English”) + gbè (“language”)",
+  "hw": "Glɛnsigbe",
+  "id": "glensigbe|/ɡlɛ̃̄.sí.ɡ͡bè/|English language"
+ },
+ {
+  "formes": [
+   "hwenuxo"
+  ],
+  "pos": "nom",
+  "en": [
+   "history",
+   "story"
+  ],
+  "ipa": "/ɣʷē.nū.xó/",
+  "ety": "From hwenu (“time”) + xó (“word”). Cognates include Fon hwenuxó, Saxwe Gbe hwenuxo.",
+  "hw": "hwenuxo",
+  "id": "hwenuho|/ɣʷē.nū.xó/|history"
+ },
+ {
+  "formes": [
+   "whenuho"
+  ],
+  "pos": "nom",
+  "en": [
+   "history",
+   "story"
+  ],
+  "ipa": "/ɣʷē.nū.xó/",
+  "ety": "From whenu (“time”) + hó (“word”). Cognates include Fon hwenuxó, Saxwe Gbe hwenuxo.",
+  "hw": "whenuho",
+  "id": "whenuho|/ɣʷē.nū.xó/|history",
+  "autres": [
+   "hwenuxo"
+  ]
+ },
+ {
+  "formes": [
+   "cigba"
+  ],
+  "pos": "conjonction",
+  "en": [
+   "but"
+  ],
+  "ipa": "/t͡ʃì.ɡ͡bá/",
+  "ety": "Most likely from Yoruba ṣùgbọ́n, possible cognate with Edo sokpan",
+  "hw": "cigba",
+  "id": "cigba|/t͡ʃì.ɡ͡bá/|but"
+ },
+ {
+  "formes": [
+   "ṣigba"
+  ],
+  "pos": "conjonction",
+  "en": [
+   "but"
+  ],
+  "ipa": "/t͡ʃì.ɡ͡bá/",
+  "ety": "Possibly from Yoruba ṣùgbọ́n",
+  "hw": "ṣigba",
+  "id": "sigba|/t͡ʃì.ɡ͡bá/|but",
+  "autres": [
+   "cigba"
+  ]
+ },
+ {
+  "formes": [
+   "Gungbe"
+  ],
+  "pos": "nom",
+  "en": [
+   "Gun language"
+  ],
+  "ipa": "/ɡṹ.ɡ͡bè/",
+  "ety": "From Gun (“Gun people”) + gbè (“language”)",
+  "hw": "Gungbe",
+  "id": "gungbe|/ɡṹ.ɡ͡bè/|Gun language"
+ },
+ {
+  "formes": [
+   "ɖu axɔ"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to be bankrupt, to have debt"
+  ],
+  "ipa": "/ɖù à.xɔ́/",
+  "ety": "From ɖù (“to eat”) + àxɔ́ (“debt”)",
+  "hw": "ɖu axɔ",
+  "id": "duaho|/ɖù à.xɔ́/|to be bankrupt, to have debt"
+ },
+ {
+  "formes": [
+   "axɔ"
+  ],
+  "pos": "nom",
+  "en": [
+   "debt"
+  ],
+  "ipa": "/à.xɔ́/",
+  "ety": "",
+  "hw": "axɔ",
+  "id": "aho|/à.xɔ́/|debt"
+ },
+ {
+  "formes": [
+   "ɖu kwɛ"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to spend"
+  ],
+  "ipa": "/ɖù kʷɛ́/",
+  "ety": "From ɖù (“to eat”) + kwɛ́ (“money”)",
+  "hw": "ɖu kwɛ",
+  "id": "dukwe|/ɖù kʷɛ́/|to spend"
+ },
+ {
+  "formes": [
+   "ɖu xwe"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to celebrate"
+  ],
+  "ipa": "/ɖù xʷè/",
+  "ety": "From ɖù (“to eat”) + xwè (“year”)",
+  "hw": "ɖu xwe",
+  "id": "duhwe|/ɖù xʷè/|to celebrate"
+ },
+ {
+  "formes": [
+   "ɖu gan"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to become a chief"
+  ],
+  "ipa": "/ɖù ɡã́/",
+  "ety": "From ɖù (“to eat”) + gán (“chief”). Cognates include Fon ɖù gǎn (“to make chief, to be chief, to govern, to preside”)",
+  "hw": "ɖu gan",
+  "id": "dugan|/ɖù ɡã́/|to become a chief"
+ },
+ {
+  "formes": [
+   "ɖu gbɛ"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to enjoy life"
+  ],
+  "ipa": "/ɖù ɡ͡bɛ̀/",
+  "ety": "From ɖù (“to eat”) + gbɛ̀ (“life”)",
+  "hw": "ɖu gbɛ",
+  "id": "dugbe|/ɖù ɡ͡bɛ̀/|to enjoy life"
+ },
+ {
+  "formes": [
+   "Zangbetɔ",
+   "Zangbetọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "the Zangbeto masquerade"
+  ],
+  "ipa": "/zã̀.ɡ͡bè.tɔ́/",
+  "ety": "From zàn (“night”) + gbètɔ́ (“guardian/hunter”). Cognates with Fon Zàngbètɔ́, Saxwe Gbe Zǎngbétɔ́, Aja (West Africa) Zangbetɔ.",
+  "hw": "Zangbetɔ",
+  "id": "zangbeto|/zã̀.ɡ͡bè.tɔ́/|the Zangbeto masquerade"
+ },
+ {
+  "formes": [
+   "gohọtuntun"
+  ],
+  "pos": "nom",
+  "en": [
+   "tabernacle"
+  ],
+  "ipa": "/ɡò.hɔ̄.tṹ.tṹ/",
+  "ety": "",
+  "hw": "gohɔtuntun",
+  "id": "gohotuntun|/ɡò.hɔ̄.tṹ.tṹ/|tabernacle"
+ },
+ {
+  "formes": [
+   "loboto"
+  ],
+  "pos": "adjectif",
+  "en": [
+   "round"
+  ],
+  "ipa": "/lò.bò.tò/",
+  "ety": "Possibly from Yoruba roboto. Compare Fon gblobotò, Ewe lóbó.",
+  "hw": "loboto",
+  "id": "loboto|/lò.bò.tò/|round"
+ },
+ {
+  "formes": [
+   "anɔsin"
+  ],
+  "pos": "nom",
+  "en": [
+   "breast milk"
+  ],
+  "ipa": "/à.nɔ̃́.sĩ̀/",
+  "ety": "From ànɔ́ (“mother”) + sìn (“milk”).",
+  "hw": "anɔsin",
+  "id": "anosin|/à.nɔ̃́.sĩ̀/|breast milk"
+ },
+ {
+  "formes": [
+   "nusɔnu",
+   "nusọnu"
+  ],
+  "pos": "nom",
+  "en": [
+   "soup"
+  ],
+  "ipa": "/nṹ.sɔ́.nṹ/",
+  "ety": "Cognates include Saxwe Gbe ŋutɔ́nú, Aja (West Africa) ŋtɔnu, Fon nùsúnnú",
+  "hw": "nusɔnu",
+  "id": "nusonu|/nṹ.sɔ́.nṹ/|soup"
+ },
+ {
+  "formes": [
+   "azɔn",
+   "azọn"
+  ],
+  "pos": "nom",
+  "en": [
+   "work"
+  ],
+  "ipa": "/à.zɔ̃́/",
+  "ety": "From Proto-Gbe *-dʰɔ̃́. Cognates include Fon azɔ̌, Saxwe Gbe odàn, Aja (West Africa) edɔ, Ewe dɔ",
+  "hw": "azɔn",
+  "id": "azon|/à.zɔ̃́/|work"
+ },
+ {
+  "formes": [
+   "afɔgodo"
+  ],
+  "pos": "nom",
+  "en": [
+   "heel of foot"
+  ],
+  "ipa": "/à.fɔ̀.ɡó.dó/",
+  "ety": "From àfɔ̀ (“foot”) + gódó (“back”).",
+  "hw": "afɔgodo",
+  "id": "afogodo|/à.fɔ̀.ɡó.dó/|heel of foot"
+ },
+ {
+  "formes": [
+   "kpotin"
+  ],
+  "pos": "nom",
+  "en": [
+   "stick"
+  ],
+  "ipa": "/k͡pò.tĩ́/",
+  "ety": "From kpò (“stick”) + tín (“wood”).",
+  "hw": "kpotin",
+  "id": "kpotin|/k͡pò.tĩ́/|stick"
+ },
+ {
+  "formes": [
+   "akpotin"
+  ],
+  "pos": "nom",
+  "en": [
+   "chest, trunk, box"
+  ],
+  "ipa": "/à.k͡pò.tĩ́/",
+  "ety": "From either kpòtín (“stick”) or more likely from Yoruba àpòtí which is from either Hausa àkwā̀tì or Nupe àkpàtì, cognates include Fon akpótín, Itsekiri ẹkpẹtin, Igbo akpàtì, Igala àkpàtì, Tee akpòté, Mada (Nigeria) kpàtì, Edo ẹkpẹtin, Urhobo ekpeti, Isoko ẹkpẹti.",
+  "hw": "akpotin",
+  "id": "akpotin|/à.k͡pò.tĩ́/|chest, trunk, box"
+ },
+ {
+  "formes": [
+   "miɔngban"
+  ],
+  "pos": "nom",
+  "en": [
+   "lamp"
+  ],
+  "ipa": "/mĩ́.ɔ̃́.ɡ͡bã́/",
+  "ety": "",
+  "hw": "miɔngban",
+  "id": "miongban|/mĩ́.ɔ̃́.ɡ͡bã́/|lamp"
+ },
+ {
+  "formes": [
+   "akwekwe"
+  ],
+  "pos": "nom",
+  "en": [
+   "banana"
+  ],
+  "ipa": "/à.kʷé.kʷé/",
+  "ety": "Compare Fon kwékwé",
+  "hw": "akwekwe",
+  "id": "akwekwe|/à.kʷé.kʷé/|banana"
+ },
+ {
+  "formes": [
+   "Xɔgbonu",
+   "Họgbonu"
+  ],
+  "pos": "nom_propre",
+  "en": [
+   "Porto-Novo, capital of the Benin Republic"
+  ],
+  "ipa": "/xɔ̀.ɡ͡bó.nũ̀/",
+  "ety": "",
+  "hw": "Hɔgbonu",
+  "id": "hogbonu|/xɔ̀.ɡ͡bó.nũ̀/|Porto-Novo, capital of the Ben"
+ },
+ {
+  "formes": [
+   "Ajacɛ"
+  ],
+  "pos": "nom_propre",
+  "en": [
+   "Porto-Novo, capital of the Benin Republic"
+  ],
+  "ipa": "/à.d͡ʒà.t͡ʃɛ́/",
+  "ety": "From Yoruba Àjàṣẹ́.",
+  "hw": "Ajacɛ",
+  "id": "ajace|/à.d͡ʒà.t͡ʃɛ́/|Porto-Novo, capital of the Ben"
+ },
+ {
+  "formes": [
+   "Gbagli"
+  ],
+  "pos": "nom_propre",
+  "en": [
+   "Badagry, a Gun city in southwestern Nigeria"
+  ],
+  "ipa": "/ɡ͡bā.ɡlī/",
+  "ety": "",
+  "hw": "Gbagli",
+  "id": "gbagli|/ɡ͡bā.ɡlī/|Badagry, a Gun city in southwe"
+ },
+ {
+  "formes": [
+   "Awɔnlin",
+   "Awọnlin"
+  ],
+  "pos": "nom_propre",
+  "en": [
+   "Lagos, largest city in Nigeria"
+  ],
+  "ipa": "/ā.wɔ̃̄.lĩ̀/",
+  "ety": "Possibly from Yoruba Àwórì. Cognate with Fon Awɔnlìn",
+  "hw": "Awɔnlin",
+  "id": "awonlin|/ā.wɔ̃̄.lĩ̀/|Lagos, largest city in Nigeria"
+ },
+ {
+  "formes": [
+   "ɖu winya"
+  ],
+  "pos": "nom",
+  "en": [
+   "to be ashamed"
+  ],
+  "ipa": "/ɖù wĩ̀.já/",
+  "ety": "From ɖù (“to eat”) + wìnyá (“shame”). Compare Fon ɖù wìnyá.",
+  "hw": "ɖu winya",
+  "id": "duwinya|/ɖù wĩ̀.já/|to be ashamed"
+ },
+ {
+  "formes": [
+   "winya"
+  ],
+  "pos": "nom",
+  "en": [
+   "shame"
+  ],
+  "ipa": "/wĩ̀.jã́/",
+  "ety": "Compare Fon wìnyá.",
+  "hw": "winya",
+  "id": "winya|/wĩ̀.jã́/|shame"
+ },
+ {
+  "formes": [
+   "likun"
+  ],
+  "pos": "nom",
+  "en": [
+   "wheat"
+  ],
+  "ipa": "/lī.kũ̄/",
+  "ety": "",
+  "hw": "likun",
+  "id": "likun|/lī.kũ̄/|wheat"
+ },
+ {
+  "formes": [
+   "adà"
+  ],
+  "pos": "nom",
+  "en": [
+   "paragraph"
+  ],
+  "ipa": "/ā.dà/",
+  "ety": "",
+  "hw": "adà",
+  "id": "ada|/ā.dà/|paragraph"
+ },
+ {
+  "formes": [
+   "afọvi",
+   "afɔvi"
+  ],
+  "pos": "nom",
+  "en": [
+   "toe"
+  ],
+  "ipa": "/à.fɔ̀.ví/",
+  "ety": "From àfọ̀ (“foot”) + -ví (“diminutive suffix”). Cognates include Fon afɔví, Saxwe Gbe fɔví, Aja (West Africa) afɔvi",
+  "hw": "afɔvi",
+  "id": "afovi|/à.fɔ̀.ví/|toe"
+ },
+ {
+  "formes": [
+   "yɔkpɔ"
+  ],
+  "pos": "nom",
+  "en": [
+   "child"
+  ],
+  "ipa": "/jɔ̀.k͡pɔ́/",
+  "ety": "",
+  "hw": "yɔkpɔ",
+  "id": "yokpo|/jɔ̀.k͡pɔ́/|child"
+ },
+ {
+  "formes": [
+   "ji han"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to sing song"
+  ],
+  "ipa": "/d͡ʒì ɣã̀/",
+  "ety": "From jì (“to sing”) + hàn (“song”).",
+  "hw": "ji han",
+  "id": "jihan|/d͡ʒì ɣã̀/|to sing song"
+ },
+ {
+  "formes": [
+   "ohan"
+  ],
+  "pos": "nom",
+  "en": [
+   "song"
+  ],
+  "ipa": "/ò.hã̀/",
+  "ety": "",
+  "hw": "ohan",
+  "id": "ohan|/ò.hã̀/|song"
+ },
+ {
+  "formes": [
+   "ohan"
+  ],
+  "pos": "nom",
+  "en": [
+   "pig"
+  ],
+  "ipa": "/ō.hã̀/",
+  "ety": "Cognate with Saxwe Gbe eha, Aja (West Africa) oha.",
+  "hw": "ohan",
+  "id": "ohan|/ō.hã̀/|pig"
+ },
+ {
+  "formes": [
+   "osɔ",
+   "osọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "horse"
+  ],
+  "ipa": "/ò.sɔ́/",
+  "ety": "Compare Saxwe Gbe òsɔ́, Fon sɔ́, Ewe sɔ, Aja (West Africa) esɔ",
+  "hw": "osɔ",
+  "id": "oso|/ò.sɔ́/|horse"
+ },
+ {
+  "formes": [
+   "osɔ"
+  ],
+  "pos": "adverbe",
+  "en": [
+   "yesterday"
+  ],
+  "ipa": "/ò.sɔ̀/",
+  "ety": "Compare Fon sɔ̀, Aja (West Africa) esɔ, Ewe etsɔ",
+  "hw": "osɔ",
+  "id": "oso|/ò.sɔ̀/|yesterday"
+ },
+ {
+  "formes": [
+   "lɛsi"
+  ],
+  "pos": "nom",
+  "en": [
+   "rice"
+  ],
+  "ipa": "/lɛ́sì/",
+  "ety": "Possibly from Yoruba ìrẹsì from English rice, cognates include Fon lɛ̌sì",
+  "hw": "lɛsi",
+  "id": "lesi|/lɛ́sì/|rice"
+ },
+ {
+  "formes": [
+   "akọgbe",
+   "akɔgbe"
+  ],
+  "pos": "nom",
+  "en": [
+   "dialect"
+  ],
+  "ipa": "/ā.kɔ̀.ɡ͡bè/",
+  "ety": "From akọ̀ (“tribe”) + gbè (“language”).",
+  "hw": "akɔgbe",
+  "id": "akogbe|/ā.kɔ̀.ɡ͡bè/|dialect"
+ },
+ {
+  "formes": [
+   "osọ"
+  ],
+  "pos": "adverbe",
+  "en": [
+   "yesterday",
+   "tomorrow"
+  ],
+  "ipa": "/ò.sɔ̀/",
+  "ety": "Compare Fon òsɔ̀, Aja (West Africa) esɔ, Ewe etsɔ",
+  "hw": "osɔ",
+  "id": "oso|/ò.sɔ̀/|yesterday"
+ },
+ {
+  "formes": [
+   "ganhiho",
+   "ganxixo"
+  ],
+  "pos": "nom",
+  "en": [
+   "hour"
+  ],
+  "ipa": "/ɡã̄.xī.xō/",
+  "ety": "Cognates include Fon ganxixo, Fon ganxuxo, Aja (West Africa) gaxoxo, Ewe gafofo",
+  "hw": "ganhiho",
+  "id": "ganhiho|/ɡã̄.xī.xō/|hour"
+ },
+ {
+  "formes": [
+   "yọpọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "child"
+  ],
+  "ipa": "/jɔ̀.k͡pɔ́/",
+  "ety": "",
+  "hw": "yɔpɔ",
+  "id": "yopo|/jɔ̀.k͡pɔ́/|child",
+  "autres": [
+   "yɔkpɔ"
+  ]
+ },
+ {
+  "formes": [
+   "ajọwatọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "merchant, trader"
+  ],
+  "ipa": "/à.d͡ʒɔ̀.wà.tɔ́/",
+  "ety": "From àjọ̀ (“trade”) + wà (“to do”) + -tọ́ (“agent suffix”), literally “someone that does trade”. Cognates include Fon àjɔ̀wàtɔ́, Aja (West Africa) ajɔtɔ",
+  "hw": "ajɔwatɔ",
+  "id": "ajowato|/à.d͡ʒɔ̀.wà.tɔ́/|merchant, trader"
+ },
+ {
+  "formes": [
+   "fẹnyẹn"
+  ],
+  "pos": "nom",
+  "en": [
+   "cassava"
+  ],
+  "ipa": "/fɛ̃́.ɲɛ̃̄/",
+  "ety": "Cognate with Saxwe Gbe funfwin.",
+  "hw": "fɛnyɛn",
+  "id": "fenyen|/fɛ̃́.ɲɛ̃̄/|cassava",
+  "autres": [
+   "fẹnlinyẹn",
+   "fɛnnyɛ"
+  ]
+ },
+ {
+  "formes": [
+   "fẹnlinyẹn"
+  ],
+  "pos": "nom",
+  "en": [
+   "cassava"
+  ],
+  "ipa": "/fɛ̃́.lĩ́.ɲɛ̃̄/",
+  "ety": "Cognates include Fon fɛnlínyὲ",
+  "hw": "fɛnlinyɛn",
+  "id": "fenlinyen|/fɛ̃́.lĩ́.ɲɛ̃̄/|cassava"
+ },
+ {
+  "formes": [
+   "fɛnnyɛ"
+  ],
+  "pos": "nom",
+  "en": [
+   "cassava"
+  ],
+  "ipa": "/fɛ̃́.ɲɛ̃̄/",
+  "ety": "",
+  "hw": "fɛnnyɛ",
+  "id": "fennye|/fɛ̃́.ɲɛ̃̄/|cassava"
+ },
+ {
+  "formes": [
+   "ṣivi"
+  ],
+  "pos": "nom",
+  "en": [
+   "spoon"
+  ],
+  "ipa": "/t͡ʃí.ví/",
+  "ety": "From Yoruba ṣíbí, from Hausa cibī, compare with Baatonum sibi, Fon cíví.",
+  "hw": "ṣivi",
+  "id": "sivi|/t͡ʃí.ví/|spoon",
+  "autres": [
+   "civi"
+  ]
+ },
+ {
+  "formes": [
+   "biɔ",
+   "biọ"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to ask",
+   "to enter"
+  ],
+  "ipa": "/bí.ɔ́/",
+  "ety": "From Proto-Gbe *byá, *byɔ́. Cognates include Fon byɔ́, Aja (West Africa) byɔ́, Saxwe Gbe byɔ̌",
+  "hw": "biɔ",
+  "id": "bio|/bí.ɔ́/|to ask"
+ },
+ {
+  "formes": [
+   "kan biọ",
+   "kan biɔ"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to ask"
+  ],
+  "ipa": "/kã̀ bí.ɔ́/",
+  "ety": "From kàn (“to inquire”) + bíọ́ (“to ask”). Cognates include Fon kan byɔ́",
+  "hw": "kan biɔ",
+  "id": "kanbio|/kã̀ bí.ɔ́/|to ask"
+ },
+ {
+  "formes": [
+   "tɛ kan",
+   "tẹ kan"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to call, to phone"
+  ],
+  "ipa": "/tɛ̀ kã̀/",
+  "ety": "From tɛ̀ (“to stretch”) + kàn (“cord”). Cognates include Fon tɛ̀ kàn, Saxwe Gbe tɛ okàn, Aja (West Africa) tè eka",
+  "hw": "tɛ kan",
+  "id": "tekan|/tɛ̀ kã̀/|to call, to phone"
+ },
+ {
+  "formes": [
+   "ɖu we",
+   "du we"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to dance"
+  ],
+  "ipa": "/ɖú wè/",
+  "ety": "From Proto-Gbe *ɖú (-we). Cognates include Fon ɖǔ wè, Saxwe Gbe ɖu owè, Aja (West Africa) ɖú ewe, Ewe ɖuɣe",
+  "hw": "du we",
+  "id": "duwe|/ɖú wè/|to dance"
+ },
+ {
+  "formes": [
+   "hanjinu okannọ",
+   "hanjinu okannɔ"
+  ],
+  "pos": "nom",
+  "en": [
+   "stringed instrument"
+  ],
+  "ipa": "/ɣã̀.jì.nṹ ò.kã̀.nɔ̃̀/",
+  "ety": "From hànjìnú (“instrument”) + òkànnọ̀ (“stringed”)",
+  "hw": "hanjinu okannɔ",
+  "id": "hanjinuokanno|/ɣã̀.jì.nṹ ò.kã̀.nɔ̃̀/|stringed instrument"
+ },
+ {
+  "formes": [
+   "hanjinu"
+  ],
+  "pos": "nom",
+  "en": [
+   "a musical instrument"
+  ],
+  "ipa": "/ɣã̀.jì.nṹ/",
+  "ety": "From hàn (“song”) + jì (“to sing”) + nú (“thing”)",
+  "hw": "hanjinu",
+  "id": "hanjinu|/ɣã̀.jì.nṹ/|a musical instrument"
+ },
+ {
+  "formes": [
+   "hlɔnhlɔn",
+   "hlọnhlọn"
+  ],
+  "pos": "nom",
+  "en": [
+   "power, strength"
+  ],
+  "ipa": "/ɣlɔ̃̀.ɣlɔ̃́/",
+  "ety": "Cognates include Fon hlɔ̀nhlɔ́n, Saxwe Gbe hɔ̀nhlɔ́n, Aja (West Africa) hlɔnhlɔn",
+  "hw": "hlɔnhlɔn",
+  "id": "hlonhlon|/ɣlɔ̃̀.ɣlɔ̃́/|power, strength"
+ },
+ {
+  "formes": [
+   "oxwe"
+  ],
+  "pos": "nom",
+  "en": [
+   "house"
+  ],
+  "ipa": "/ò.xʷé/",
+  "ety": "From Proto-Gbe *-χʷé. Cognates include Saxwe Gbe oxwé, Aja (West Africa) axwe, Fon xwé",
+  "hw": "oxwe",
+  "id": "ohwe|/ò.xʷé/|house"
+ },
+ {
+  "formes": [
+   "oxwe"
+  ],
+  "pos": "nom",
+  "en": [
+   "year"
+  ],
+  "ipa": "/ò.xʷè/",
+  "ety": "From Proto-Gbe *-χʷe. Cognates include Saxwe Gbe oxwè, Aja (West Africa) exwe, Fon xwè",
+  "hw": "oxwe",
+  "id": "ohwe|/ò.xʷè/|year"
+ },
+ {
+  "formes": [
+   "ayihundatɔ",
+   "ayihundatọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "actor",
+   "player"
+  ],
+  "ipa": "/ā.jī.ɣṹ.dá.tɔ́/",
+  "ety": "From ayihúndá (“play, act”) + -tɔ́ (“agent suffix”). Cognates include Fon ayihúndátɔ́",
+  "hw": "ayihundatɔ",
+  "id": "ayihundato|/ā.jī.ɣṹ.dá.tɔ́/|actor"
+ },
+ {
+  "formes": [
+   "họnmẹ",
+   "hɔnmɛ"
+  ],
+  "pos": "nom",
+  "en": [
+   "palace"
+  ],
+  "ipa": "/ɣɔ̃̀.mɛ̃̀/",
+  "ety": "Cognates include Fon hɔnmɛ̀",
+  "hw": "hɔnmɛ",
+  "id": "honme|/ɣɔ̃̀.mɛ̃̀/|palace"
+ },
+ {
+  "formes": [
+   "nuplọntọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "student"
+  ],
+  "ipa": "/nũ̀.k͡plɔ̃́.tɔ́/",
+  "ety": "From nù (“thing”) + plọ́n (“learn”) + -tọ́ (“agent suffix”), cognates include Fon nùkplɔ́ntɔ́, Aja (West Africa) enukplatɔ",
+  "hw": "nuplɔntɔ",
+  "id": "nuplonto|/nũ̀.k͡plɔ̃́.tɔ́/|student"
+ },
+ {
+  "formes": [
+   "nukplɔntɔ"
+  ],
+  "pos": "nom",
+  "en": [
+   "student"
+  ],
+  "ipa": "/nũ̀.k͡plɔ̃́.tɔ́/",
+  "ety": "From nù (“thing”) + kplɔ́n (“learn”) + -tɔ́ (“agent suffix”), cognates include Fon nùkplɔ́ntɔ́",
+  "hw": "nukplɔntɔ",
+  "id": "nukplonto|/nũ̀.k͡plɔ̃́.tɔ́/|student"
+ },
+ {
+  "formes": [
+   "plọn"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to teach",
+   "to learn"
+  ],
+  "ipa": "/k͡plɔ̃́/",
+  "ety": "Cognates include Fon kplɔ́n, Saxwe Gbe kplán, Aja (West Africa) kplá",
+  "hw": "plɔn",
+  "id": "plon|/k͡plɔ̃́/|to teach",
+  "autres": [
+   "kplɔn"
+  ]
+ },
+ {
+  "formes": [
+   "sẹn",
+   "sɛn"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to worship"
+  ],
+  "ipa": "/sɛ̃̀/",
+  "ety": "From Proto-Gbe *sẽ, *sɛ̃. Cognates include Fon sɛ̀n, Aja (West Africa) sɛ̀n. Compare Yoruba sìn, Ìjẹ̀bú Yoruba sẹ̀n, Ifè sɛ̃̀, Olukumi hẹ̀n",
+  "hw": "sɛn",
+  "id": "sen|/sɛ̃̀/|to worship"
+ },
+ {
+  "formes": [
+   "owun"
+  ],
+  "pos": "nom",
+  "en": [
+   "thorn"
+  ],
+  "ipa": "/ō.wũ̀/",
+  "ety": "From Proto-Gbe *-wũ. Cognates include Fon wùn",
+  "hw": "owun",
+  "id": "owun|/ō.wũ̀/|thorn"
+ },
+ {
+  "formes": [
+   "ɖagbe",
+   "dagbe"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to be good, nice"
+  ],
+  "ipa": "/ɖà.ɡ͡bè/",
+  "ety": "Cognates include Fon ɖàgbè",
+  "hw": "dagbe",
+  "id": "dagbe|/ɖà.ɡ͡bè/|to be good, nice"
+ },
+ {
+  "formes": [
+   "xɛ"
+  ],
+  "pos": "nom",
+  "en": [
+   "bird"
+  ],
+  "ipa": "/xɛ̀/",
+  "ety": "Possibly derived from Proto-Gbe *-χɛ. Cognates with Fon xɛ̀, Saxwe Gbe oxɛ̀, Aja (West Africa) xevi and Ewe xevi.",
+  "hw": "xɛ",
+  "id": "he|/xɛ̀/|bird"
+ },
+ {
+  "formes": [
+   "aganma"
+  ],
+  "pos": "nom",
+  "en": [
+   "chameleon"
+  ],
+  "ipa": "/ā.ɡã̀.mã̄/",
+  "ety": "Cognates with Fon aganmà, Saxwe Gbe gànmà, Aja (West Africa) ganma, Ewe agama, likely from Yoruba agẹmọ",
+  "hw": "aganma",
+  "id": "aganma|/ā.ɡã̀.mã̄/|chameleon"
+ },
+ {
+  "formes": [
+   "zlọn"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to fly"
+  ],
+  "ipa": "/zlɔ̃́/",
+  "ety": "Cognates include Fon zlɔ́n (to jump), Saxwe Gbe zɔ̀n, Aja (West Africa) zò, Ewe dzow",
+  "hw": "zlɔn",
+  "id": "zlon|/zlɔ̃́/|to fly",
+  "autres": [
+   "zrɔn"
+  ]
+ },
+ {
+  "formes": [
+   "Yovotomɛ",
+   "Yovotomẹ"
+  ],
+  "pos": "nom_propre",
+  "en": [
+   "Europe"
+  ],
+  "ipa": "/jò.vó.tò.mɛ̃̀/",
+  "ety": "From yòvó (“European”) + tòmὲ (“country”), literally “land of the Europeans”. Cognates include Fon Yovótomὲ",
+  "hw": "Yovotomɛ",
+  "id": "yovotome|/jò.vó.tò.mɛ̃̀/|Europe"
+ },
+ {
+  "formes": [
+   "haɖokpolɔ"
+  ],
+  "pos": "adverbe",
+  "en": [
+   "immediately"
+  ],
+  "ipa": "/hà.ɖò.k͡pó.lɔ́/",
+  "ety": "",
+  "hw": "haɖokpolɔ",
+  "id": "hadokpolo|/hà.ɖò.k͡pó.lɔ́/|immediately"
+ },
+ {
+  "formes": [
+   "xlan"
+  ],
+  "pos": "préposition",
+  "en": [
+   "to"
+  ],
+  "ipa": "/xlã́/",
+  "ety": "",
+  "hw": "xlan",
+  "id": "hlan|/xlã́/|to"
+ },
+ {
+  "formes": [
+   "cɔci"
+  ],
+  "pos": "nom",
+  "en": [
+   "church"
+  ],
+  "ipa": "/t͡ʃɔ́.t͡ʃì/",
+  "ety": "Borrowed either directly from the English church or from English via the Yoruba ṣọ́ọ̀ṣì",
+  "hw": "cɔci",
+  "id": "coci|/t͡ʃɔ́.t͡ʃì/|church"
+ },
+ {
+  "formes": [
+   "ṣọṣi"
+  ],
+  "pos": "nom",
+  "en": [
+   "church"
+  ],
+  "ipa": "/t͡ʃɔ́.t͡ʃì/",
+  "ety": "Borrowed either directly from the English church or from English via the Yoruba ṣọ́ọ̀ṣì",
+  "hw": "ṣɔṣi",
+  "id": "sosi|/t͡ʃɔ́.t͡ʃì/|church",
+  "autres": [
+   "cɔci"
+  ]
+ },
+ {
+  "formes": [
+   "nyikɔ"
+  ],
+  "pos": "nom",
+  "en": [
+   "name"
+  ],
+  "ipa": "/ɲĩ́.kɔ́/",
+  "ety": "Cognates include Fon nyìkɔ́, Saxwe Gbe nyíkɔ́, Aja (West Africa) nyikɔ, Ewe ŋkɔ, perhaps from the same root as Yoruba orúkọ, Ifè ɛ́kɔ",
+  "hw": "nyikɔ",
+  "id": "nyiko|/ɲĩ́.kɔ́/|name"
+ },
+ {
+  "formes": [
+   "ylọ"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to call"
+  ],
+  "ipa": "/jlɔ́/",
+  "ety": "From Proto-Gbe *ylɔ́. Cognates include Fon ylɔ́, Saxwe Gbe jɔ̌, Aja (West Africa) yɔ́ and Ewe yɔ.",
+  "hw": "ylɔ",
+  "id": "ylo|/jlɔ́/|to call"
+ },
+ {
+  "formes": [
+   "yọnnu"
+  ],
+  "pos": "nom",
+  "en": [
+   "woman"
+  ],
+  "ipa": "/ɲɔ̃̄.nṹ/",
+  "ety": "From either Proto-Gbe *yɔ̃́ɖũ, *yɔ̃́lũ or *yɔ̃́ɖũsi. Cognates include Fon nyɔnú, Saxwe Gbe nyɔnu, Aja (West Africa) nyɔnu, Ewe nyɔnu",
+  "hw": "yɔnnu",
+  "id": "yonnu|/ɲɔ̃̄.nṹ/|woman",
+  "autres": [
+   "nyɔnu"
+  ]
+ },
+ {
+  "formes": [
+   "viyọnnu"
+  ],
+  "pos": "nom",
+  "en": [
+   "girl"
+  ],
+  "ipa": "/ví.ɲɔ̃̄.nṹ/",
+  "ety": "From ví (“child”) + yọnnú (“woman”). Cognates include Fon vǐnyɔnú, Saxwe Gbe nyɔnúví, Aja (West Africa) nyɔnuvihwɛ, Ewe nyɔnuvi",
+  "hw": "viyɔnnu",
+  "id": "viyonnu|/ví.ɲɔ̃̄.nṹ/|girl",
+  "autres": [
+   "vinyɔnu"
+  ]
+ },
+ {
+  "formes": [
+   "visunnu"
+  ],
+  "pos": "nom",
+  "en": [
+   "boy"
+  ],
+  "ipa": "/ví.sṹ.nũ̀/",
+  "ety": "From ví (“child”) + súnnù (“man”). Cognates include Fon súnnúví, Aja (West Africa) ŋsuvi, Ewe ŋutsuvi",
+  "hw": "visunnu",
+  "id": "visunnu|/ví.sṹ.nũ̀/|boy"
+ },
+ {
+  "formes": [
+   "yrɔ"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to call"
+  ],
+  "ipa": "/jlɔ́/",
+  "ety": "From Proto-Gbe *ylɔ́. Cognates include Fon ylɔ́, Saxwe Gbe jɔ̌, Aja (West Africa) yɔ́ and Ewe yɔ.",
+  "hw": "yrɔ",
+  "id": "yro|/jlɔ́/|to call"
+ },
+ {
+  "formes": [
+   "yinkọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "name"
+  ],
+  "ipa": "/ɲĩ́.kɔ́/",
+  "ety": "Cognates include Fon nyìkɔ́, Saxwe Gbe nyíkɔ́, Aja (West Africa) nyikɔ, Ewe ŋkɔ",
+  "hw": "yinkɔ",
+  "id": "yinko|/ɲĩ́.kɔ́/|name",
+  "autres": [
+   "nyikɔ"
+  ]
+ },
+ {
+  "formes": [
+   "ɖo"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to plant, sow"
+  ],
+  "ipa": "/ɖó/",
+  "ety": "From Proto-Gbe *dó. Cognates include Fon ɖó, Saxwe Gbe dò, Aja (West Africa) dó",
+  "hw": "ɖo",
+  "id": "do|/ɖó/|to plant, sow"
+ },
+ {
+  "formes": [
+   "ɖo to"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to hear"
+  ],
+  "ipa": "/ɖó tó/",
+  "ety": "From ɖó (“to plant”) + tó (“ear”). Cognates include Fon ɖǒ tó",
+  "hw": "ɖo to",
+  "id": "doto|/ɖó tó/|to hear"
+ },
+ {
+  "formes": [
+   "tọjihun",
+   "tɔjihun"
+  ],
+  "pos": "nom",
+  "en": [
+   "boat"
+  ],
+  "ipa": "/tɔ̄.jī.hṹ/",
+  "ety": "From tọji + hún (“vehicle”). Cognate with Fon tɔjihún, Ewe tɔdziʋu, Aja (West Africa) tɔjihun",
+  "hw": "tɔjihun",
+  "id": "tojihun|/tɔ̄.jī.hṹ/|boat"
+ },
+ {
+  "formes": [
+   "mẹpọnnu"
+  ],
+  "pos": "nom",
+  "en": [
+   "mirror"
+  ],
+  "ipa": "/mɛ̃̀.k͡pɔ̃́.nṹ/",
+  "ety": "Cognate with Aja (West Africa) mɛkpɔnni",
+  "hw": "mɛpɔnnu",
+  "id": "meponnu|/mɛ̃̀.k͡pɔ̃́.nṹ/|mirror"
+ },
+ {
+  "formes": [
+   "mɛkpɔnnu"
+  ],
+  "pos": "nom",
+  "en": [
+   "mirror"
+  ],
+  "ipa": "/mɛ̃̀.k͡pɔ̃́.nṹ/",
+  "ety": "Cognate with Aja (West Africa) mɛkpɔnni",
+  "hw": "mɛkpɔnnu",
+  "id": "mekponnu|/mɛ̃̀.k͡pɔ̃́.nṹ/|mirror"
+ },
+ {
+  "formes": [
+   "jlẹ"
+  ],
+  "pos": "nom",
+  "en": [
+   "dispute, argument"
+  ],
+  "ipa": "/d͡ʒɾɛ̀/",
+  "ety": "Cognate with Fon jlɛ̀, Saxwe Gbe ojlɛ̀",
+  "hw": "jlɛ",
+  "id": "jle|/d͡ʒɾɛ̀/|dispute, argument",
+  "autres": [
+   "jrɛ"
+  ]
+ },
+ {
+  "formes": [
+   "jrɛ"
+  ],
+  "pos": "nom",
+  "en": [
+   "dispute, argument"
+  ],
+  "ipa": "/d͡ʒɾɛ̀/",
+  "ety": "Cognate with Fon jlɛ̀, Saxwe Gbe ojlɛ̀",
+  "hw": "jrɛ",
+  "id": "jre|/d͡ʒɾɛ̀/|dispute, argument"
+ },
+ {
+  "formes": [
+   "akpa"
+  ],
+  "pos": "nom",
+  "en": [
+   "side"
+  ],
+  "ipa": "/à.k͡pá/",
+  "ety": "Cognate with Fon àkpá, Saxwe Gbe akpáxwé, Aja (West Africa) akpaxwe",
+  "hw": "akpa",
+  "id": "akpa|/à.k͡pá/|side"
+ },
+ {
+  "formes": [
+   "kẹdẹ",
+   "kɛɖɛ"
+  ],
+  "pos": "adverbe",
+  "en": [
+   "only"
+  ],
+  "ipa": "/kɛ́.ɖɛ́/",
+  "ety": "Cognates include Fon kɛ́ɖɛ́, Aja (West Africa) kɛɖɛ",
+  "hw": "kɛdɛ",
+  "id": "kede|/kɛ́.ɖɛ́/|only"
+ },
+ {
+  "formes": [
+   "ɖɔ jrɛ"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to dispute, argue"
+  ],
+  "ipa": "/ɖɔ̀ d͡ʒɾɛ̀/",
+  "ety": "From ɖɔ̀ (“to say”) + jrɛ̀ (“dispute”). Cognate with Fon ɖɔ̀ jlɛ̀",
+  "hw": "ɖɔ jrɛ",
+  "id": "dojre|/ɖɔ̀ d͡ʒɾɛ̀/|to dispute, argue"
+ },
+ {
+  "formes": [
+   "pẹde"
+  ],
+  "pos": "adjectif",
+  "en": [
+   "little bit, few"
+  ],
+  "ipa": "/k͡pɛ̀.ɖé/",
+  "ety": "Cognate with Fon kpɛ̀ɖé",
+  "hw": "pɛde",
+  "id": "pede|/k͡pɛ̀.ɖé/|little bit, few",
+  "autres": [
+   "kpɛɖe"
+  ]
+ },
+ {
+  "formes": [
+   "kpɛɖe"
+  ],
+  "pos": "adjectif",
+  "en": [
+   "little bit, few"
+  ],
+  "ipa": "/k͡pɛ̀.ɖé/",
+  "ety": "Cognate with Fon kpɛ̀ɖé",
+  "hw": "kpɛɖe",
+  "id": "kpede|/k͡pɛ̀.ɖé/|little bit, few"
+ },
+ {
+  "formes": [
+   "afọnnu",
+   "afɔnnu"
+  ],
+  "pos": "nom",
+  "en": [
+   "morning"
+  ],
+  "ipa": "/ā.fɔ̃́.nũ̄/",
+  "ety": "",
+  "hw": "afɔnnu",
+  "id": "afonnu|/ā.fɔ̃́.nũ̄/|morning"
+ },
+ {
+  "formes": [
+   "whemẹ"
+  ],
+  "pos": "nom",
+  "en": [
+   "afternoon"
+  ],
+  "ipa": "/ɣʷè.mɛ̃̀/",
+  "ety": "From whè (“sun”) + mẹ̀ (“in”)",
+  "hw": "whemɛ",
+  "id": "wheme|/ɣʷè.mɛ̃̀/|afternoon",
+  "autres": [
+   "hwemɛ"
+  ]
+ },
+ {
+  "formes": [
+   "hwemɛ"
+  ],
+  "pos": "nom",
+  "en": [
+   "afternoon"
+  ],
+  "ipa": "/ɣʷè.mɛ̃̀/",
+  "ety": "From hwè (“sun”) + mɛ̀ (“in”)",
+  "hw": "hwemɛ",
+  "id": "hweme|/ɣʷè.mɛ̃̀/|afternoon"
+ },
+ {
+  "formes": [
+   "whejai"
+  ],
+  "pos": "nom",
+  "en": [
+   "evening"
+  ],
+  "ipa": "/ɣʷè.d͡ʒà.jí/",
+  "ety": "From whè (“sun”) + jàí (“to fall”)",
+  "hw": "whejai",
+  "id": "whejai|/ɣʷè.d͡ʒà.jí/|evening"
+ },
+ {
+  "formes": [
+   "hwejayi"
+  ],
+  "pos": "nom",
+  "en": [
+   "evening"
+  ],
+  "ipa": "/ɣʷè.d͡ʒà.jí/",
+  "ety": "From hwè (“sun”) + jàyí (“to fall”)",
+  "hw": "hwejayi",
+  "id": "hwejayi|/ɣʷè.d͡ʒà.jí/|evening"
+ },
+ {
+  "formes": [
+   "jayi"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to fall"
+  ],
+  "ipa": "/d͡ʒà.jí/",
+  "ety": "From jɛ̀ (“to fall”) + ayí (“ground”), literally “to fall on the ground”. Cognates include Fon jàyǐ, Saxwe Gbe jɛ̀ nyì, Aja (West Africa) jè anyi, Ewe dze anyí",
+  "hw": "jayi",
+  "id": "jayi|/d͡ʒà.jí/|to fall"
+ },
+ {
+  "formes": [
+   "ayigba"
+  ],
+  "pos": "nom",
+  "en": [
+   "land"
+  ],
+  "ipa": "/ā.jí.ɡ͡bà/",
+  "ety": "From ayí (“ground”) + gbà. Cognates include Ewe anyigban, Aja (West Africa) nyigban",
+  "hw": "ayigba",
+  "id": "ayigba|/ā.jí.ɡ͡bà/|land"
+ },
+ {
+  "formes": [
+   "aigba"
+  ],
+  "pos": "nom",
+  "en": [
+   "land"
+  ],
+  "ipa": "/ā.jí.ɡ͡bà/",
+  "ety": "From aí (“ground”) + gbà. Cognates include Ewe anyigban, Aja (West Africa) nyigban",
+  "hw": "aigba",
+  "id": "aigba|/ā.jí.ɡ͡bà/|land"
+ },
+ {
+  "formes": [
+   "ayiɖohwɛɖo"
+  ],
+  "pos": "nom",
+  "en": [
+   "rainbow"
+  ],
+  "ipa": "/ā.jí.ɖó.ɣʷɛ̀.ɖó/",
+  "ety": "Cognates include Fon ayìɖóhwɛɖó, Saxwe Gbe anyíɖóhwɛ̀ɖó, Aja (West Africa) anyiɖohwɛɖo",
+  "hw": "ayiɖohwɛɖo",
+  "id": "ayidohwedo|/ā.jí.ɖó.ɣʷɛ̀.ɖó/|rainbow"
+ },
+ {
+  "formes": [
+   "aidowhẹdo"
+  ],
+  "pos": "nom",
+  "en": [
+   "rainbow"
+  ],
+  "ipa": "/ā.jí.ɖó.ɣʷɛ̀.ɖó/",
+  "ety": "Cognates include Fon ayìɖóhwɛɖó, Saxwe Gbe anyíɖóhwɛ̀ɖó, Aja (West Africa) anyiɖohwɛɖo",
+  "hw": "aidowhɛdo",
+  "id": "aidowhedo|/ā.jí.ɖó.ɣʷɛ̀.ɖó/|rainbow",
+  "autres": [
+   "ayiɖohwɛɖo"
+  ]
+ },
+ {
+  "formes": [
+   "ɖokpo"
+  ],
+  "pos": "numéral",
+  "en": [
+   "one"
+  ],
+  "ipa": "/ɖò.k͡pó/",
+  "ety": "From Proto-Gbe *ɖokpó. Cognates include Fon ɖòkpó, Saxwe Gbe ɖòkpó, Saxwe Gbe lòkpó",
+  "hw": "ɖokpo",
+  "id": "dokpo|/ɖò.k͡pó/|one"
+ },
+ {
+  "formes": [
+   "hɔnhungan",
+   "họnhungan"
+  ],
+  "pos": "nom",
+  "en": [
+   "key"
+  ],
+  "ipa": "/hɔ̃̄.hũ̀.ɡã̀/",
+  "ety": "From hɔn (“door”) + hùn (“to open”) + gàn (“metal”), literally “metallic door-opener”. Cognates include Fon hɔnhungàn, Saxwe Gbe hɔngàn",
+  "hw": "hɔnhungan",
+  "id": "honhungan|/hɔ̃̄.hũ̀.ɡã̀/|key"
+ },
+ {
+  "formes": [
+   "gbangba"
+  ],
+  "pos": "adverbe",
+  "en": [
+   "outside, in the open"
+  ],
+  "ipa": "/ɡ͡bā.ŋ̄.ɡ͡bā/",
+  "ety": "From Yoruba gban̄gba.",
+  "hw": "gbangba",
+  "id": "gbangba|/ɡ͡bā.ŋ̄.ɡ͡bā/|outside, in the open"
+ },
+ {
+  "formes": [
+   "voɖutɔ"
+  ],
+  "pos": "nom",
+  "en": [
+   "candidate"
+  ],
+  "ipa": "/vò.ɖù.tɔ́/",
+  "ety": "From vò (“vote/voice”) + ɖù (“to win”) + -tɔ́ (“agent suffix”).",
+  "hw": "voɖutɔ",
+  "id": "voduto|/vò.ɖù.tɔ́/|candidate"
+ },
+ {
+  "formes": [
+   "voɖetɔ"
+  ],
+  "pos": "nom",
+  "en": [
+   "voter"
+  ],
+  "ipa": "/vò.ɖè.tɔ́/",
+  "ety": "From vò (“vote/voice”) + ɖè (“to choose”) + -tɔ́ (“agent suffix”).",
+  "hw": "voɖetɔ",
+  "id": "vodeto|/vò.ɖè.tɔ́/|voter"
+ },
+ {
+  "formes": [
+   "Alunlunsun"
+  ],
+  "pos": "nom_propre",
+  "en": [
+   "January, this month happened during the second part of harmattan in the traditional agricultural-religious-lunar calendar of the Gun people, and other Gbe speaking peoples of southwestern Nigeria, southern Benin and Togo, and southeastern Ghana."
+  ],
+  "ipa": "/ā.lṹ.lṹ.sũ̀/",
+  "ety": "From alúnlún (“dry season”) + sùn (“month”), literally “the month of the dry season”. Cognates include Fon Aluúnsùn",
+  "hw": "Alunlunsun",
+  "id": "alunlunsun|/ā.lṹ.lṹ.sũ̀/|January, this month happened d"
+ },
+ {
+  "formes": [
+   "tokpɛvi"
+  ],
+  "pos": "nom",
+  "en": [
+   "village"
+  ],
+  "ipa": "/tò.k͡pɛ̄.ví/",
+  "ety": "From tò (“city”) + kpɛví (“to be small”).",
+  "hw": "tokpɛvi",
+  "id": "tokpevi|/tò.k͡pɛ̄.ví/|village"
+ },
+ {
+  "formes": [
+   "topẹvi"
+  ],
+  "pos": "nom",
+  "en": [
+   "village"
+  ],
+  "ipa": "/tò.k͡pɛ̄.ví/",
+  "ety": "From tò (“city”) + pẹví (“to be small”).",
+  "hw": "topɛvi",
+  "id": "topevi|/tò.k͡pɛ̄.ví/|village"
+ },
+ {
+  "formes": [
+   "toɖaxo",
+   "todaho"
+  ],
+  "pos": "nom",
+  "en": [
+   "city"
+  ],
+  "ipa": "/tò.ɖà.xó/",
+  "ety": "From tò (“city”) + ɖàxó (“to be big”).",
+  "hw": "todaho",
+  "id": "todaho|/tò.ɖà.xó/|city"
+ },
+ {
+  "formes": [
+   "zrɔn"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to fly"
+  ],
+  "ipa": "/zlɔ̃́/",
+  "ety": "Cognates include Fon zlɔ́n (to jump), Saxwe Gbe zɔ̀n, Aja (West Africa) zò, Ewe dzow",
+  "hw": "zrɔn",
+  "id": "zron|/zlɔ̃́/|to fly"
+ },
+ {
+  "formes": [
+   "Misɛnmawu"
+  ],
+  "pos": "nom_propre",
+  "en": [
+   "a unisex given name"
+  ],
+  "ipa": "/mī.sɛ̃̀.mã́.wú/",
+  "ety": "From mi (“I”) + sɛ̀n (“to worship”) + Máwú (“god”), literally “I worship Mawu, I worship God”",
+  "hw": "Misɛnmawu",
+  "id": "misenmawu|/mī.sɛ̃̀.mã́.wú/|a unisex given name"
+ },
+ {
+  "formes": [
+   "Mawuyọn"
+  ],
+  "pos": "nom_propre",
+  "en": [
+   "a unisex given name meaning “God is good”"
+  ],
+  "ipa": "/mã́.wú.ɲɔ̃́/",
+  "ety": "From Máwú (“god”) + yọ́n (“to be good”), literally “God is good”.",
+  "hw": "Mawuyɔn",
+  "id": "mawuyon|/mã́.wú.ɲɔ̃́/|a unisex given name meaning “G"
+ },
+ {
+  "formes": [
+   "afintin"
+  ],
+  "pos": "nom",
+  "en": [
+   "locust beans"
+  ],
+  "ipa": "/ā.fĩ̄.tĩ́/",
+  "ety": "Cognates include Fon afintín and Saxwe Gbe ahwàtín.",
+  "hw": "afintin",
+  "id": "afintin|/ā.fĩ̄.tĩ́/|locust beans"
+ },
+ {
+  "formes": [
+   "mẹplọntọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "teacher"
+  ],
+  "ipa": "/mɛ̃̀.k͡plɔ̃́.tɔ́/",
+  "ety": "From mẹ̀ (“person”) + plọ́n (“teach”) + -tọ́ (“agent suffix”)",
+  "hw": "mɛplɔntɔ",
+  "id": "meplonto|/mɛ̃̀.k͡plɔ̃́.tɔ́/|teacher",
+  "autres": [
+   "mɛkplɔntɔ"
+  ]
+ },
+ {
+  "formes": [
+   "mɛkplɔntɔ"
+  ],
+  "pos": "nom",
+  "en": [
+   "teacher"
+  ],
+  "ipa": "/mɛ̃̀.k͡plɔ̃́.tɔ́/",
+  "ety": "From mɛ̀ (“person”) + kplɔ́n (“teach”) + -tɔ́ (“agent suffix”)",
+  "hw": "mɛkplɔntɔ",
+  "id": "mekplonto|/mɛ̃̀.k͡plɔ̃́.tɔ́/|teacher"
+ },
+ {
+  "formes": [
+   "ohunxotɔ",
+   "ohunhotọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "drummer"
+  ],
+  "ipa": "/ò.hṹ.xò.tɔ́/",
+  "ety": "From òhún (“drum”) + xò (“to hit/beat”) + -tɔ́ (“agent suffix”), literally “the person that beats the drum”. Cognates include Fon hùnxótɔ́, Aja (West Africa) ehunxotɔ",
+  "hw": "ohunhotɔ",
+  "id": "ohunhoto|/ò.hṹ.xò.tɔ́/|drummer"
+ },
+ {
+  "formes": [
+   "satɔ"
+  ],
+  "pos": "nom",
+  "en": [
+   "a tall drum used by Gun people in festivals, namely the Sato festival in Badagry"
+  ],
+  "ipa": "/sá.tɔ́/",
+  "ety": "From Sátɔ́ (“a Gun festival”). Cognates include Fon sátɔ́",
+  "hw": "satɔ",
+  "id": "sato|/sá.tɔ́/|a tall drum used by Gun people"
+ },
+ {
+  "formes": [
+   "gọbi"
+  ],
+  "pos": "nom",
+  "en": [
+   "gobi hat"
+  ],
+  "ipa": "/ɡɔ̀.bì/",
+  "ety": "From Yoruba gọ̀bì, cognates include Fon gɔbì",
+  "hw": "gɔbi",
+  "id": "gobi|/ɡɔ̀.bì/|gobi hat"
+ },
+ {
+  "formes": [
+   "agbanlin"
+  ],
+  "pos": "nom",
+  "en": [
+   "antelope",
+   "deer"
+  ],
+  "ipa": "/ā.ɡ͡bã̀.lĩ́/",
+  "ety": "Cognates include Fon agbànlín, compare with Yoruba àgbọ̀nrín",
+  "hw": "agbanlin",
+  "id": "agbanlin|/ā.ɡ͡bã̀.lĩ́/|antelope"
+ },
+ {
+  "formes": [
+   "Xwla"
+  ],
+  "pos": "nom_propre",
+  "en": [
+   "the Xwla ethnic group (also spelled Phla, Pla, Hwla), a group that resides in southwestern Benin, especially around the city of Grand-Popo",
+   "the city of Grand-Popo, a city on the Beninese coast near the Togolese border"
+  ],
+  "ipa": "/xʷlà/",
+  "ety": "Cognates include Fon Xwlà, Western Xwla Gbe Xwlà",
+  "hw": "Xwla",
+  "id": "hwla|/xʷlà/|the Xwla ethnic group (also sp"
+ },
+ {
+  "formes": [
+   "ahwan"
+  ],
+  "pos": "nom",
+  "en": [
+   "war"
+  ],
+  "ipa": "/ā.ɣʷã̀/",
+  "ety": "Cognates include Fon ahwàn, Saxwe Gbe ahwàn, Aja (West Africa) ahwa, Ewe aʋua.",
+  "hw": "ahwan",
+  "id": "ahwan|/ā.ɣʷã̀/|war"
+ },
+ {
+  "formes": [
+   "osẹ",
+   "osɛ"
+  ],
+  "pos": "nom",
+  "en": [
+   "week"
+  ],
+  "ipa": "/ō.sɛ̀/",
+  "ety": "Likely from Yoruba ọ̀sẹ̀, compare include Ìkálẹ̀ Yoruba ọ̀hẹ̀, Ìjẹ̀bú Yoruba ọ̀sẹ̀n",
+  "hw": "osɛ",
+  "id": "ose|/ō.sɛ̀/|week"
+ },
+ {
+  "formes": [
+   "ahwanfuntɔ"
+  ],
+  "pos": "nom",
+  "en": [
+   "soldier"
+  ],
+  "ipa": "/ā.ɣʷã̀.fũ̀.tɔ́/",
+  "ety": "From ahwàn (“war”) + fùn (“to fight”) + -tɔ́ (“agent suffix”). Cognates include Fon ahwanfuntɔ́",
+  "hw": "ahwanfuntɔ",
+  "id": "ahwanfunto|/ā.ɣʷã̀.fũ̀.tɔ́/|soldier"
+ },
+ {
+  "formes": [
+   "jeyi"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to be going"
+  ],
+  "ipa": "/d͡ʒé.jì/",
+  "ety": "From jé + yì (“to go”)",
+  "hw": "jeyi",
+  "id": "jeyi|/d͡ʒé.jì/|to be going"
+ },
+ {
+  "formes": [
+   "Olandu"
+  ],
+  "pos": "nom_propre",
+  "en": [
+   "Netherlands (a country in Europe)",
+   "Holland"
+  ],
+  "ipa": "/ò.lã́.dù/",
+  "ety": "Likely from English Holland",
+  "hw": "Olandu",
+  "id": "olandu|/ò.lã́.dù/|Netherlands (a country in Euro"
+ },
+ {
+  "formes": [
+   "oklunɔ"
+  ],
+  "pos": "nom",
+  "en": [
+   "lord"
+  ],
+  "ipa": "/ō.klú.nɔ̃̀/",
+  "ety": "From oklú + -nɔ̀ (“agent suffix”). Cognates include Fon aklúnɔ̀",
+  "hw": "oklunɔ",
+  "id": "okluno|/ō.klú.nɔ̃̀/|lord"
+ },
+ {
+  "formes": [
+   "oṣo"
+  ],
+  "pos": "nom",
+  "en": [
+   "nail"
+  ],
+  "ipa": "/ō.ʃó/",
+  "ety": "",
+  "hw": "oṣo",
+  "id": "oso|/ō.ʃó/|nail"
+ },
+ {
+  "formes": [
+   "milɛ",
+   "milẹ"
+  ],
+  "pos": "pronom",
+  "en": [
+   "we (first-person plural emphatic pronoun)"
+  ],
+  "ipa": "/mĩ́.lɛ́/",
+  "ety": "From mí (“we/us”) + lɛ́ (“plural marker”).",
+  "hw": "milɛ",
+  "id": "mile|/mĩ́.lɛ́/|we (first-person plural emphat"
+ },
+ {
+  "formes": [
+   "milɛ",
+   "milẹ"
+  ],
+  "pos": "pronom",
+  "en": [
+   "you (second-person plural emphatic pronoun)"
+  ],
+  "ipa": "/mĩ̀.lɛ́/",
+  "ety": "From mì (“you (plural)”) + lɛ́ (“plural marker”).",
+  "hw": "milɛ",
+  "id": "mile|/mĩ̀.lɛ́/|you (second-person plural emph"
+ },
+ {
+  "formes": [
+   "ṣie"
+  ],
+  "pos": "déterminant",
+  "en": [
+   "my (first-person singular possessive adjective)"
+  ],
+  "ipa": "/t͡ʃé/",
+  "ety": "Cognates include Fon cé",
+  "hw": "ṣie",
+  "id": "sie|/t͡ʃé/|my (first-person singular poss"
+ },
+ {
+  "formes": [
+   "yelɛ",
+   "yelẹ"
+  ],
+  "pos": "pronom",
+  "en": [
+   "they (third-person plural emphatic pronoun)"
+  ],
+  "ipa": "/jé.lɛ́/",
+  "ety": "From yé (“they”) + lɛ́ (“plural marker”).",
+  "hw": "yelɛ",
+  "id": "yele|/jé.lɛ́/|they (third-person plural emph"
+ },
+ {
+  "formes": [
+   "sopẹn"
+  ],
+  "pos": "nom",
+  "en": [
+   "bullet"
+  ],
+  "ipa": "/sò.k͡pɛ̃́/",
+  "ety": "From sò (“gun”) + pẹ́n (“rock/projectile”). Cognates include Fon sokpɛ́n",
+  "hw": "sopɛn",
+  "id": "sopen|/sò.k͡pɛ̃́/|bullet",
+  "autres": [
+   "sokpɛn"
+  ]
+ },
+ {
+  "formes": [
+   "sokpɛn"
+  ],
+  "pos": "nom",
+  "en": [
+   "bullet"
+  ],
+  "ipa": "/sò.k͡pɛ̃́/",
+  "ety": "From sò (“gun”) + kpɛ́n (“rock/projectile”). Cognates include Fon sokpɛ́n",
+  "hw": "sokpɛn",
+  "id": "sokpen|/sò.k͡pɛ̃́/|bullet"
+ },
+ {
+  "formes": [
+   "ɖu ya"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to suffer"
+  ],
+  "ipa": "/ɖù jà/",
+  "ety": "From ɖù (“to eat”) + yà (“suffering”), possibly a calque from the Yoruba word jìyà which when broken down is jẹ (“to eat”) + ìyà (“suffering”). Cognates include Fon ɖù yà, Aja (West Africa) ɖù aya.",
+  "hw": "ɖu ya",
+  "id": "duya|/ɖù jà/|to suffer"
+ },
+ {
+  "formes": [
+   "onyi"
+  ],
+  "pos": "nom",
+  "en": [
+   "cow, cattle"
+  ],
+  "ipa": "/ō.ɲĩ̀/",
+  "ety": "From Proto-Gbe *-yĩ. Cognates include Fon nyì, Saxwe Gbe onyì, Ewe enyi",
+  "hw": "onyi",
+  "id": "onyi|/ō.ɲĩ̀/|cow, cattle"
+ },
+ {
+  "formes": [
+   "linlinhiatọ",
+   "linlinxiatɔ"
+  ],
+  "pos": "nom",
+  "en": [
+   "newscaster, newsreader"
+  ],
+  "ipa": "/lĩ́.lĩ́.xí.á.tɔ́/",
+  "ety": "From línlín (“news”) + híá (“to read”) + -tọ́ (“agent suffix”), literally “reader of the news”",
+  "hw": "linlinhiatɔ",
+  "id": "linlinhiato|/lĩ́.lĩ́.xí.á.tɔ́/|newscaster, newsreader"
+ },
+ {
+  "formes": [
+   "linlinwekantọ",
+   "linlinwekantɔ"
+  ],
+  "pos": "nom",
+  "en": [
+   "journalist"
+  ],
+  "ipa": "/lĩ́.lĩ́.wé.kã́.tɔ́/",
+  "ety": "From línlín (“news”) + wé (“letter”) + kán (“to write”) + -tọ́ (“agent suffix”), literally “writer of the news”",
+  "hw": "linlinwekantɔ",
+  "id": "linlinwekanto|/lĩ́.lĩ́.wé.kã́.tɔ́/|journalist"
+ },
+ {
+  "formes": [
+   "wekantin"
+  ],
+  "pos": "nom",
+  "en": [
+   "pen"
+  ],
+  "ipa": "/wé.kã́.tĩ́/",
+  "ety": "From wé (“letter”) + kán (“to write”) + tín (“stick”), literally “writing stick”",
+  "hw": "wekantin",
+  "id": "wekantin|/wé.kã́.tĩ́/|pen"
+ },
+ {
+  "formes": [
+   "owesẹdotẹn",
+   "owesɛdotɛn"
+  ],
+  "pos": "nom",
+  "en": [
+   "library"
+  ],
+  "ipa": "/ò.wé.sɛ́.dó.tɛ̃̀/",
+  "ety": "From òwé (“book”) + sẹ́ dó (“to send”) + tẹ̀n (“place”).",
+  "hw": "owesɛdotɛn",
+  "id": "owesedoten|/ò.wé.sɛ́.dó.tɛ̃̀/|library"
+ },
+ {
+  "formes": [
+   "ayimatẹn",
+   "ayimatɛn"
+  ],
+  "pos": "nom",
+  "en": [
+   "province, state"
+  ],
+  "ipa": "/ā.jí.mã́.tɛ̃̀/",
+  "ety": "From ayí (“land/ground”) + má (“to divide/share”) + tẹ̀n (“place”), literally “place where the land is divided”.",
+  "hw": "ayimatɛn",
+  "id": "ayimaten|/ā.jí.mã́.tɛ̃̀/|province, state"
+ },
+ {
+  "formes": [
+   "avọyantọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "laundrywoman, laundryman"
+  ],
+  "ipa": "/ā.vɔ̀.ɲã̀.tɔ́/",
+  "ety": "From avọ̀ (“cloth”) + yàn (“to wash clothes”) + -tọ́ (“agent prefix”). Cognates include Fon avɔnyatɔ́ and Aja (West Africa) enunyàtɔ.",
+  "hw": "avɔyantɔ",
+  "id": "avoyanto|/ā.vɔ̀.ɲã̀.tɔ́/|laundrywoman, laundryman",
+  "autres": [
+   "avɔnyatɔ"
+  ]
+ },
+ {
+  "formes": [
+   "avɔnyatɔ"
+  ],
+  "pos": "nom",
+  "en": [
+   "laundrywoman, laundryman"
+  ],
+  "ipa": "/ā.vɔ̀.ɲã̀.tɔ́/",
+  "ety": "From avɔ̀ (“cloth”) + nyà (“to wash clothes”) + -tɔ́ (“agent prefix”). Cognates include Fon avɔnyatɔ́ and Aja (West Africa) enunyàtɔ.",
+  "hw": "avɔnyatɔ",
+  "id": "avonyato|/ā.vɔ̀.ɲã̀.tɔ́/|laundrywoman, laundryman"
+ },
+ {
+  "formes": [
+   "Glexwe"
+  ],
+  "pos": "nom_propre",
+  "en": [
+   "Ouidah, a city on the Beninese coast"
+  ],
+  "ipa": "/ɡlè.xʷé/",
+  "ety": "From Xwela Gbe Glèxwé, stemming from glè (“farm”) + xwé (“house”). Cognates include Fon Glèxwé",
+  "hw": "Glexwe",
+  "id": "glehwe|/ɡlè.xʷé/|Ouidah, a city on the Beninese"
+ },
+ {
+  "formes": [
+   "ayimatẹn-gan",
+   "ayimatɛn-gan"
+  ],
+  "pos": "nom",
+  "en": [
+   "governor"
+  ],
+  "ipa": "/ā.jí.mã́.tɛ̃̀.ɡã́/",
+  "ety": "From ayímátẹ̀n (“province/state”) + gán (“chief/leader”), literally “leader of a state”.",
+  "hw": "ayimatɛn-gan",
+  "id": "ayimatengan|/ā.jí.mã́.tɛ̃̀.ɡã́/|governor"
+ },
+ {
+  "formes": [
+   "amasin"
+  ],
+  "pos": "nom",
+  "en": [
+   "medication"
+  ],
+  "ipa": "/à.mã̀.sĩ̀/",
+  "ety": "Cognates include Fon amasìn",
+  "hw": "amasin",
+  "id": "amasin|/à.mã̀.sĩ̀/|medication"
+ },
+ {
+  "formes": [
+   "toxɔ",
+   "tohọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "city"
+  ],
+  "ipa": "/tò.xɔ̀/",
+  "ety": "From tò (“city”) + xɔ̀ (“hall/house”).",
+  "hw": "tohɔ",
+  "id": "toho|/tò.xɔ̀/|city"
+ },
+ {
+  "formes": [
+   "jɛ"
+  ],
+  "pos": "pronom",
+  "en": [
+   "you (emphatic second-person singular personal pronoun)"
+  ],
+  "ipa": "/d͡ʒɛ̀/",
+  "ety": "",
+  "hw": "jɛ",
+  "id": "je|/d͡ʒɛ̀/|you (emphatic second-person si"
+ },
+ {
+  "formes": [
+   "atɔn"
+  ],
+  "pos": "numéral",
+  "en": [
+   "three"
+  ],
+  "ipa": "/ā.tɔ̃̀/",
+  "ety": "From Proto-Gbe *-tɔ̃̀ or *è-tɔ̃̀. Cognates include Fon atɔ̀n, Saxwe Gbe atɔ̀n, Aja (West Africa) etɔn, Ewe etɔ̃. Compare Yoruba ẹ̀ta, Ifè ɛ̀ta, Igala ẹ̀ta, Itsekiri ẹ̀ta, Ayere ita.",
+  "hw": "atɔn",
+  "id": "aton|/ā.tɔ̃̀/|three"
+ },
+ {
+  "formes": [
+   "atɔn"
+  ],
+  "pos": "numéral",
+  "en": [
+   "five"
+  ],
+  "ipa": "/ā.tɔ̃́/",
+  "ety": "From Proto-Gbe *atɔ̃́ or *à-tɔ̃́ɔ̃. Cognates include Fon atɔ́n, Saxwe Gbe atún, Aja (West Africa) atɔn, Ewe atɔ̃, Ayizo àtɔ́n, Western Xwla Gbe atɔn, Maxi Gbe àtɔ́n, Gen àtɔ́n.",
+  "hw": "atɔn",
+  "id": "aton|/ā.tɔ̃́/|five"
+ },
+ {
+  "formes": [
+   "ɛnɛ"
+  ],
+  "pos": "numéral",
+  "en": [
+   "four"
+  ],
+  "ipa": "/ɛ̄.nɛ̃̀/",
+  "ety": "From Proto-Gbe *-nɛ̃̄ or *è-nɛ̀. Cognates include Fon ɛnɛ̀, Saxwe Gbe ɛnɛ̀, Aja (West Africa) ɛnɛ, Ewe ene, Ayizo ènɛ̀, Western Xwla Gbe ɛ̀nɛ̀, Maxi Gbe ɛ̀nɛ̀ and Gen ènɛ̀.",
+  "hw": "ɛnɛ",
+  "id": "ene|/ɛ̄.nɛ̃̀/|four"
+ },
+ {
+  "formes": [
+   "ciɖokpo"
+  ],
+  "pos": "numéral",
+  "en": [
+   "six"
+  ],
+  "ipa": "/t͡ʃí.ɖò.k͡pó/",
+  "ety": "From cí (“5?”) + ɖòkpó (“one”)",
+  "hw": "ciɖokpo",
+  "id": "cidokpo|/t͡ʃí.ɖò.k͡pó/|six"
+ },
+ {
+  "formes": [
+   "cinawe"
+  ],
+  "pos": "numéral",
+  "en": [
+   "seven"
+  ],
+  "ipa": "/t͡ʃí.nã̀.wè/",
+  "ety": "From cí (“5?”) + àwè (“two”)",
+  "hw": "cinawe",
+  "id": "cinawe|/t͡ʃí.nã̀.wè/|seven"
+ },
+ {
+  "formes": [
+   "kpatakpata"
+  ],
+  "pos": "adverbe",
+  "en": [
+   "completely"
+  ],
+  "ipa": "/k͡pá.tá.k͡pá.tá/",
+  "ety": "Likely from Yoruba pátápátá, cognates include Fon kpátákpátá, Krio kpatakpata, Nigerian Pidgin kpatakpata, Basa kpátákpátá, Lukpa kpátákpátá, Akpes kpátákpátá, Olukumi kpátákpátá.",
+  "hw": "kpatakpata",
+  "id": "kpatakpata|/k͡pá.tá.k͡pá.tá/|completely"
+ },
+ {
+  "formes": [
+   "awọntin"
+  ],
+  "pos": "nom",
+  "en": [
+   "nose"
+  ],
+  "ipa": "/ā.wɔ̃̄.tĩ́/",
+  "ety": "Cognates include Fon awɔntín, Ayizo awɔntin, Saxwe Gbe ŋɔtín, Aja (West Africa) ŋɔci, Ewe ŋɔti, Nkonya ɔwɔntɩ.",
+  "hw": "awɔntin",
+  "id": "awontin|/ā.wɔ̃̄.tĩ́/|nose"
+ },
+ {
+  "formes": [
+   "amì-vẹẹ"
+  ],
+  "pos": "nom",
+  "en": [
+   "palm oil"
+  ],
+  "ipa": "/ā.mĩ̀.vɛ̄ɛ̄/",
+  "ety": "",
+  "hw": "amì-vɛɛ",
+  "id": "amivee|/ā.mĩ̀.vɛ̄ɛ̄/|palm oil"
+ },
+ {
+  "formes": [
+   "ohẹ"
+  ],
+  "pos": "nom",
+  "en": [
+   "bird"
+  ],
+  "ipa": "/ō.xɛ̀/",
+  "ety": "Possibly derived from Proto-Gbe *-χɛ. Cognates with Fon xɛ̀, Saxwe Gbe oxɛ̀, Aja (West Africa) xevi and Ewe xevi.",
+  "hw": "ohɛ",
+  "id": "ohe|/ō.xɛ̀/|bird"
+ },
+ {
+  "formes": [
+   "ogbọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "goat"
+  ],
+  "ipa": "/ō.ɡ͡bɔ́/",
+  "ety": "Possibly from Proto-Gbe *agbo (“billy goat, he-goat”). Cognates include Fon gbɔ, Saxwe Gbe ogbɔ̀, Aja (West Africa) egbɔ, Ewe gbɔ̆, Yoruba àgbò, Edo agbo",
+  "hw": "ogbɔ",
+  "id": "ogbo|/ō.ɡ͡bɔ́/|goat",
+  "autres": [
+   "gbɔ"
+  ]
+ },
+ {
+  "formes": [
+   "azọn"
+  ],
+  "pos": "nom",
+  "en": [
+   "disease, sickness"
+  ],
+  "ipa": "/ā.zɔ̃̀/",
+  "ety": "From Proto-Gbe *-dʰɔ̃. Cognate with Fon azɔ̀n, Saxwe Gbe adɔ̀n, Aja (West Africa) edɔ.",
+  "hw": "azɔn",
+  "id": "azon|/ā.zɔ̃̀/|disease, sickness"
+ },
+ {
+  "formes": [
+   "ojẹ",
+   "ojɛ"
+  ],
+  "pos": "nom",
+  "en": [
+   "salt"
+  ],
+  "ipa": "/ō.d͡ʒɛ̀/",
+  "ety": "From Proto-Gbe *dyɛ, *gyɛ. Cognates include Fon jɛ̀, Ayizo jɛ̀, Saxwe Gbe ojɛ̀, Aja (West Africa) eje and Ewe dze.",
+  "hw": "ojɛ",
+  "id": "oje|/ō.d͡ʒɛ̀/|salt"
+ },
+ {
+  "formes": [
+   "ojẹ",
+   "ojɛ"
+  ],
+  "pos": "nom",
+  "en": [
+   "bead"
+  ],
+  "ipa": "/ō.d͡ʒɛ́/",
+  "ety": "Cognates include Fon jɛ̌, Saxwe Gbe jɛ̀nú, Aja (West Africa) jenu and Ewe dzonu.",
+  "hw": "ojɛ",
+  "id": "oje|/ō.d͡ʒɛ́/|bead"
+ },
+ {
+  "formes": [
+   "zannu"
+  ],
+  "pos": "nom",
+  "en": [
+   "stone"
+  ],
+  "ipa": "",
+  "ety": "",
+  "hw": "zannu",
+  "id": "zannu||stone"
+ },
+ {
+  "formes": [
+   "adọgo"
+  ],
+  "pos": "nom",
+  "en": [
+   "stomach"
+  ],
+  "ipa": "/ā.dɔ̀.ɡō/",
+  "ety": "From Proto-Gbe *-dɔ-, *-dɔví. By surface analysis, adọ̀ (“intestine/innards”) + go.\nCognates include Fon adɔ̀gbó, Fon adɔ̀gò, Saxwe Gbe dɔ̀gbò, Aja (West Africa) adɔmɛ and Ewe dɔme.",
+  "hw": "adɔgo",
+  "id": "adogo|/ā.dɔ̀.ɡō/|stomach"
+ },
+ {
+  "formes": [
+   "tonudọtọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "politician"
+  ],
+  "ipa": "/tó.nṹ.ɖɔ̀.tɔ́/",
+  "ety": "From tónú (“counsel”) + dọ̀ (“to speak”) + -tọ́ (“agent suffix”).",
+  "hw": "tonudɔtɔ",
+  "id": "tonudoto|/tó.nṹ.ɖɔ̀.tɔ́/|politician"
+ },
+ {
+  "formes": [
+   "kanlin"
+  ],
+  "pos": "nom",
+  "en": [
+   "animal"
+  ],
+  "ipa": "/kã̄.lĩ̀/",
+  "ety": "Cognates include Fon kanlìn, Saxwe Gbe kanlìn",
+  "hw": "kanlin",
+  "id": "kanlin|/kã̄.lĩ̀/|animal"
+ },
+ {
+  "formes": [
+   "ogbẹ"
+  ],
+  "pos": "nom",
+  "en": [
+   "life"
+  ],
+  "ipa": "/ō.ɡ͡bɛ̀/",
+  "ety": "From Proto-Gbe *-gbɛ. Compare Fon gbɛ̀, Saxwe Gbe ɛgbɛ̀, Aja (West Africa) egbɛ (“universe, creation, life”) and Ewe agbe.",
+  "hw": "ogbɛ",
+  "id": "ogbe|/ō.ɡ͡bɛ̀/|life"
+ },
+ {
+  "formes": [
+   "ogaba"
+  ],
+  "pos": "nom",
+  "en": [
+   "arrow"
+  ],
+  "ipa": "",
+  "ety": "",
+  "hw": "ogaba",
+  "id": "ogaba||arrow"
+ },
+ {
+  "formes": [
+   "owhan"
+  ],
+  "pos": "nom",
+  "en": [
+   "spear"
+  ],
+  "ipa": "",
+  "ety": "Cognate with Saxwe Gbe ohwan, Aja (West Africa) ehwan.",
+  "hw": "owhan",
+  "id": "owhan||spear"
+ },
+ {
+  "formes": [
+   "odọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "net"
+  ],
+  "ipa": "/ō.ɖɔ̀/",
+  "ety": "From Proto-Gbe *-ɖɔ. Cognates include Fon ɖɔ̀, Saxwe Gbe oɖɔ̀, Aja (West Africa) eɖɔ, Ewe ɖɔ",
+  "hw": "odɔ",
+  "id": "odo|/ō.ɖɔ̀/|net"
+ },
+ {
+  "formes": [
+   "gbeyantọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "hunter"
+  ],
+  "ipa": "/ɡ͡bè.ɲã̀.tɔ́/",
+  "ety": "From gbè (“hunt”) + yàn (“to hunt”) + -tọ́ (“agent suffix”). Cognates include Fon gbènyàtɔ́, Saxwe Gbe gbènyàtɔ́",
+  "hw": "gbeyantɔ",
+  "id": "gbeyanto|/ɡ͡bè.ɲã̀.tɔ́/|hunter"
+ },
+ {
+  "formes": [
+   "ajinjan"
+  ],
+  "pos": "nom",
+  "en": [
+   "porcupine"
+  ],
+  "ipa": "/ā.d͡ʒĩ̄.d͡ʒã́/",
+  "ety": "Cognates include Fon ajijá, Saxwe Gbe jìnjǎn, Aja (West Africa) jinjan. Compare Yoruba òjìgan.",
+  "hw": "ajinjan",
+  "id": "ajinjan|/ā.d͡ʒĩ̄.d͡ʒã́/|porcupine"
+ },
+ {
+  "formes": [
+   "azui"
+  ],
+  "pos": "nom",
+  "en": [
+   "rabbit, hare"
+  ],
+  "ipa": "/ā.zʷì/",
+  "ety": "Cognate with Fon azwì, Saxwe Gbe azwì, Aja (West Africa) azwi.",
+  "hw": "azui",
+  "id": "azui|/ā.zʷì/|rabbit, hare"
+ },
+ {
+  "formes": [
+   "odetin"
+  ],
+  "pos": "nom",
+  "en": [
+   "oil palm tree"
+  ],
+  "ipa": "/ō.dé.tĩ̄/",
+  "ety": "From Proto-Gbe *-dé (tĩ́). Cognate with Saxwe Gbe ɛdetin.",
+  "hw": "odetin",
+  "id": "odetin|/ō.dé.tĩ̄/|oil palm tree"
+ },
+ {
+  "formes": [
+   "detan"
+  ],
+  "pos": "nom",
+  "en": [
+   "palm wine"
+  ],
+  "ipa": "/dé.tã̀/",
+  "ety": "Cognate with Saxwe Gbe dehan, Aja (West Africa) deha, Fon dĕtàn.",
+  "hw": "detan",
+  "id": "detan|/dé.tã̀/|palm wine"
+ },
+ {
+  "formes": [
+   "aihọn"
+  ],
+  "pos": "nom",
+  "en": [
+   "world"
+  ],
+  "ipa": "/ā.ī.hɔ̃̄/",
+  "ety": "",
+  "hw": "aihɔn",
+  "id": "aihon|/ā.ī.hɔ̃̄/|world"
+ },
+ {
+  "formes": [
+   "nudida"
+  ],
+  "pos": "nom",
+  "en": [
+   "creature"
+  ],
+  "ipa": "/nũ̄.dī.dā/",
+  "ety": "",
+  "hw": "nudida",
+  "id": "nudida|/nũ̄.dī.dā/|creature"
+ },
+ {
+  "formes": [
+   "Jiwheyẹwhe"
+  ],
+  "pos": "nom",
+  "en": [
+   "God"
+  ],
+  "ipa": "/d͡ʒī.whē.jɛ̄.whē/",
+  "ety": "",
+  "hw": "Jiwheyɛwhe",
+  "id": "jiwheyewhe|/d͡ʒī.whē.jɛ̄.whē/|God"
+ },
+ {
+  "formes": [
+   "mẹdatọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "creator"
+  ],
+  "ipa": "/mɛ̄.dā.tɔ̄/",
+  "ety": "",
+  "hw": "mɛdatɔ",
+  "id": "medato|/mɛ̄.dā.tɔ̄/|creator"
+ },
+ {
+  "formes": [
+   "pozọn"
+  ],
+  "pos": "nom",
+  "en": [
+   "leprosy"
+  ],
+  "ipa": "/k͡pò.zɔ̃̀/",
+  "ety": "",
+  "hw": "pozɔn",
+  "id": "pozon|/k͡pò.zɔ̃̀/|leprosy"
+ },
+ {
+  "formes": [
+   "ajinnaku"
+  ],
+  "pos": "nom",
+  "en": [
+   "elephant"
+  ],
+  "ipa": "/ā.d͡ʒĩ̄.nã̄.kú/",
+  "ety": "Possibly from Yoruba àjànàkú. Cognate with Fon ajinakú. Compare Ifè àdzènàkúrú",
+  "hw": "ajinnaku",
+  "id": "ajinnaku|/ā.d͡ʒĩ̄.nã̄.kú/|elephant"
+ },
+ {
+  "formes": [
+   "kinnikinni"
+  ],
+  "pos": "nom",
+  "en": [
+   "lion"
+  ],
+  "ipa": "/kĩ̄.nĩ̄.kĩ̄.nĩ̄/",
+  "ety": "Cognate with Aja (West Africa) kinnikinni.",
+  "hw": "kinnikinni",
+  "id": "kinnikinni|/kĩ̄.nĩ̄.kĩ̄.nĩ̄/|lion"
+ },
+ {
+  "formes": [
+   "otẹgbọẹ"
+  ],
+  "pos": "nom",
+  "en": [
+   "antelope"
+  ],
+  "ipa": "/ō.tɛ̄.ɡ͡bɔ̄.ɛ̄/",
+  "ety": "Probably cognate with Aja (West Africa) vegbɛ.",
+  "hw": "otɛgbɔɛ",
+  "id": "otegboe|/ō.tɛ̄.ɡ͡bɔ̄.ɛ̄/|antelope"
+ },
+ {
+  "formes": [
+   "otlo"
+  ],
+  "pos": "nom",
+  "en": [
+   "mule"
+  ],
+  "ipa": "/ō.tlò/",
+  "ety": "",
+  "hw": "otlo",
+  "id": "otlo|/ō.tlò/|mule"
+ },
+ {
+  "formes": [
+   "kanklosọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "camel"
+  ],
+  "ipa": "/kã̄.klō.sɔ́/",
+  "ety": "",
+  "hw": "kanklosɔ",
+  "id": "kankloso|/kã̄.klō.sɔ́/|camel"
+ },
+ {
+  "formes": [
+   "ohọn"
+  ],
+  "pos": "nom",
+  "en": [
+   "raven"
+  ],
+  "ipa": "/ō.hɔ̃́/",
+  "ety": "",
+  "hw": "ohɔn",
+  "id": "ohon|/ō.hɔ̃́/|raven"
+ },
+ {
+  "formes": [
+   "mọlikun"
+  ],
+  "pos": "nom",
+  "en": [
+   "rice"
+  ],
+  "ipa": "/mɔ̃́.lì.kṹ/",
+  "ety": "Cognates include Fon mɔ̌likún, Saxwe Gbe mɔ́lìkún, Saxwe Gbe mɔ́lú, Aja (West Africa) mɔlu, Ewe mɔlu,",
+  "hw": "mɔlikun",
+  "id": "molikun|/mɔ̃́.lì.kṹ/|rice",
+  "autres": [
+   "mɔlikun"
+  ]
+ },
+ {
+  "formes": [
+   "ozẹn"
+  ],
+  "pos": "nom",
+  "en": [
+   "pot"
+  ],
+  "ipa": "",
+  "ety": "",
+  "hw": "ozɛn",
+  "id": "ozen||pot"
+ },
+ {
+  "formes": [
+   "fevi"
+  ],
+  "pos": "nom",
+  "en": [
+   "okra"
+  ],
+  "ipa": "/fē.ví/",
+  "ety": "Cognates include Fon feví (“okra”), Fon fè (“okra”), Aja (West Africa) fetri, Ewe fetri",
+  "hw": "fevi",
+  "id": "fevi|/fē.ví/|okra"
+ },
+ {
+  "formes": [
+   "ozin"
+  ],
+  "pos": "nom",
+  "en": [
+   "monkey, guenon, ape"
+  ],
+  "ipa": "",
+  "ety": "",
+  "hw": "ozin",
+  "id": "ozin||monkey, guenon, ape"
+ },
+ {
+  "formes": [
+   "ṣowhenu"
+  ],
+  "pos": "nom",
+  "en": [
+   "hammer"
+  ],
+  "ipa": "/ʃó.whè.nṹ/",
+  "ety": "",
+  "hw": "ṣowhenu",
+  "id": "sowhenu|/ʃó.whè.nṹ/|hammer"
+ },
+ {
+  "formes": [
+   "dasin"
+  ],
+  "pos": "nom",
+  "en": [
+   "tear"
+  ],
+  "ipa": "/dā.sĩ̄/",
+  "ety": "",
+  "hw": "dasin",
+  "id": "dasin|/dā.sĩ̄/|tear"
+ },
+ {
+  "formes": [
+   "ayajẹ"
+  ],
+  "pos": "nom",
+  "en": [
+   "joy"
+  ],
+  "ipa": "",
+  "ety": "",
+  "hw": "ayajɛ",
+  "id": "ayaje||joy"
+ },
+ {
+  "formes": [
+   "fleṣe"
+  ],
+  "pos": "nom",
+  "en": [
+   "window"
+  ],
+  "ipa": "/flē.ʃé/",
+  "ety": "Possibly from French fenêtre, cognates include Fon flɛsɛ́ɛ, Fon flɛtɛ́ɛ, Aja (West Africa) flɛsɛ, Aja (West Africa) sɛflɛ, Ewe fesre, Saxwe Gbe sɛ́flɛ́. Compare Ifè sáfɛ̀rɛ̀",
+  "hw": "fleṣe",
+  "id": "flese|/flē.ʃé/|window"
+ },
+ {
+  "formes": [
+   "owọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "fox"
+  ],
+  "ipa": "/ō.wɔ̀/",
+  "ety": "",
+  "hw": "owɔ",
+  "id": "owo|/ō.wɔ̀/|fox"
+ },
+ {
+  "formes": [
+   "opọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "leopard, tiger"
+  ],
+  "ipa": "/ō.k͡pɔ̀/",
+  "ety": "",
+  "hw": "opɔ",
+  "id": "opo|/ō.k͡pɔ̀/|leopard, tiger"
+ },
+ {
+  "formes": [
+   "lẹngbọhọtọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "shepherd"
+  ],
+  "ipa": "/lɛ̃̄.ɡ͡bɔ̄.hɔ̄.tɔ̄/",
+  "ety": "",
+  "hw": "lɛngbɔhɔtɔ",
+  "id": "lengbohoto|/lɛ̃̄.ɡ͡bɔ̄.hɔ̄.tɔ̄/|shepherd"
+ },
+ {
+  "formes": [
+   "boṣiọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "statue"
+  ],
+  "ipa": "/bō.ʃī.ɔ̄/",
+  "ety": "",
+  "hw": "boṣiɔ",
+  "id": "bosio|/bō.ʃī.ɔ̄/|statue"
+ },
+ {
+  "formes": [
+   "bọsakle"
+  ],
+  "pos": "nom",
+  "en": [
+   "cricket"
+  ],
+  "ipa": "/bɔ̀.sā.klē/",
+  "ety": "Cognate with Fon bɔsakle, Saxwe Gbe bɔsukle, Aja (West Africa) gbɔsukleli.",
+  "hw": "bɔsakle",
+  "id": "bosakle|/bɔ̀.sā.klē/|cricket"
+ },
+ {
+  "formes": [
+   "lẹdogbedevomẹ"
+  ],
+  "pos": "nom",
+  "en": [
+   "translation"
+  ],
+  "ipa": "/lɛ̄.dō.ɡ͡bē.dē.vō.mɛ̄/",
+  "ety": "",
+  "hw": "lɛdogbedevomɛ",
+  "id": "ledogbedevome|/lɛ̄.dō.ɡ͡bē.dē.vō.mɛ̄/|translation"
+ },
+ {
+  "formes": [
+   "degọn"
+  ],
+  "pos": "nom",
+  "en": [
+   "crayfish"
+  ],
+  "ipa": "/dē.ɡɔ̃̀/",
+  "ety": "Cognate with Fon degɔn.",
+  "hw": "degɔn",
+  "id": "degon|/dē.ɡɔ̃̀/|crayfish"
+ },
+ {
+  "formes": [
+   "devizọnwatọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "servant"
+  ],
+  "ipa": "/dē.vī.zɔ̃̄.wā.tɔ̄/",
+  "ety": "",
+  "hw": "devizɔnwatɔ",
+  "id": "devizonwato|/dē.vī.zɔ̃̄.wā.tɔ̄/|servant"
+ },
+ {
+  "formes": [
+   "gbetato"
+  ],
+  "pos": "nom",
+  "en": [
+   "village"
+  ],
+  "ipa": "/ɡ͡bé.tā.tò/",
+  "ety": "",
+  "hw": "gbetato",
+  "id": "gbetato|/ɡ͡bé.tā.tò/|village"
+ },
+ {
+  "formes": [
+   "azẹ"
+  ],
+  "pos": "nom",
+  "en": [
+   "paddle"
+  ],
+  "ipa": "/ā.zɛ̀/",
+  "ety": "",
+  "hw": "azɛ",
+  "id": "aze|/ā.zɛ̀/|paddle"
+ },
+ {
+  "formes": [
+   "tọṣiọvi"
+  ],
+  "pos": "nom",
+  "en": [
+   "orphan"
+  ],
+  "ipa": "/tɔ̄.ʃī.ɔvī/",
+  "ety": "",
+  "hw": "tɔṣiɔvi",
+  "id": "tosiovi|/tɔ̄.ʃī.ɔvī/|orphan"
+ },
+ {
+  "formes": [
+   "kunkan"
+  ],
+  "pos": "nom",
+  "en": [
+   "offspring, progeny"
+  ],
+  "ipa": "/kṹ.kã̀/",
+  "ety": "From kún (“lineage, race”) + kàn (“rope, link”). Cognates include Fon kúnkàn (“offspring, generation, bloodline, race”)",
+  "hw": "kunkan",
+  "id": "kunkan|/kṹ.kã̀/|offspring, progeny"
+ },
+ {
+  "formes": [
+   "opẹn"
+  ],
+  "pos": "nom",
+  "en": [
+   "cough"
+  ],
+  "ipa": "/ō.k͡pɛ̃́/",
+  "ety": "From Proto-Gbe *-kpɛ̃́, *kpẽ́. Cognates include Fon kpɛ́n, Saxwe Gbe ɛkpyɔ́n (“cough (n.)”), Saxwe Gbe kpɛ́n (“cough (v.)”), Aja (West Africa) ekpɛn (“cough (n.)”), Aja (West Africa) kpɛ́n (“cough (v.)”), Ewe kpeƒoame (“cough (n.)”), Ewe kpekpe (“cough (v.)”)",
+  "hw": "opɛn",
+  "id": "open|/ō.k͡pɛ̃́/|cough"
+ },
+ {
+  "formes": [
+   "opẹn"
+  ],
+  "pos": "nom",
+  "en": [
+   "trumpet"
+  ],
+  "ipa": "/ō.k͡pɛ̃̀/",
+  "ety": "From Proto-Gbe *-kpɛ̃, *kpẽ.",
+  "hw": "opɛn",
+  "id": "open|/ō.k͡pɛ̃̀/|trumpet"
+ },
+ {
+  "formes": [
+   "azọnjiawu"
+  ],
+  "pos": "nom",
+  "en": [
+   "miracle"
+  ],
+  "ipa": "/ā.zɔ̃́.d͡ʒī.ā.wū/",
+  "ety": "",
+  "hw": "azɔnjiawu",
+  "id": "azonjiawu|/ā.zɔ̃́.d͡ʒī.ā.wū/|miracle"
+ },
+ {
+  "formes": [
+   "dogbo"
+  ],
+  "pos": "nom",
+  "en": [
+   "boundary, limit"
+  ],
+  "ipa": "/dō.ɡ͡bó/",
+  "ety": "",
+  "hw": "dogbo",
+  "id": "dogbo|/dō.ɡ͡bó/|boundary, limit"
+ },
+ {
+  "formes": [
+   "mẹdekannujẹ"
+  ],
+  "pos": "nom",
+  "en": [
+   "freedom, liberty"
+  ],
+  "ipa": "",
+  "ety": "",
+  "hw": "mɛdekannujɛ",
+  "id": "medekannuje||freedom, liberty"
+ },
+ {
+  "formes": [
+   "kunnudetọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "witness"
+  ],
+  "ipa": "/kũ̄.nũ̄.dē.tɔ̄/",
+  "ety": "Cognate with Aja (West Africa) kunuɖetɔ.",
+  "hw": "kunnudetɔ",
+  "id": "kunnudeto|/kũ̄.nũ̄.dē.tɔ̄/|witness"
+ },
+ {
+  "formes": [
+   "kunnudenu"
+  ],
+  "pos": "nom",
+  "en": [
+   "proof"
+  ],
+  "ipa": "/kũ̄.nũ̄.dē.nũ̄/",
+  "ety": "",
+  "hw": "kunnudenu",
+  "id": "kunnudenu|/kũ̄.nũ̄.dē.nũ̄/|proof"
+ },
+ {
+  "formes": [
+   "danfafa"
+  ],
+  "pos": "nom",
+  "en": [
+   "wilderness, bush, desert"
+  ],
+  "ipa": "/dã̄.fā.fā/",
+  "ety": "",
+  "hw": "danfafa",
+  "id": "danfafa|/dã̄.fā.fā/|wilderness, bush, desert"
+ },
+ {
+  "formes": [
+   "mɔlikun"
+  ],
+  "pos": "nom",
+  "en": [
+   "rice"
+  ],
+  "ipa": "/mɔ́lìkún/",
+  "ety": "Cognates include Fon mɔ̌likún, Saxwe Gbe mɔ́lìkún, Saxwe Gbe mɔ́lú, Aja (West Africa) mɔlu, Ewe mɔlu,",
+  "hw": "mɔlikun",
+  "id": "molikun|/mɔ́lìkún/|rice"
+ },
+ {
+  "formes": [
+   "asiọvi"
+  ],
+  "pos": "nom",
+  "en": [
+   "axe"
+  ],
+  "ipa": "/ā.sʲɔ́.ví/",
+  "ety": "From asiọ́ (“axe”) + -ví (“dimiutive suffix”). Cognates include Fon asyɔ́, Aja (West Africa) efyɔ, Ewe fía",
+  "hw": "asiɔvi",
+  "id": "asiovi|/ā.sʲɔ́.ví/|axe"
+ },
+ {
+  "formes": [
+   "adọzan"
+  ],
+  "pos": "nom",
+  "en": [
+   "bed"
+  ],
+  "ipa": "/ā.dɔ́.ã̄/",
+  "ety": "",
+  "hw": "adɔzan",
+  "id": "adozan|/ā.dɔ́.ã̄/|bed"
+ },
+ {
+  "formes": [
+   "whẹyidọtọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "lawyer"
+  ],
+  "ipa": "/ɣʷɛ̀.jì.ɖɔ̀.tɔ́/",
+  "ety": "From whẹ̀ (“law”) + yì (“to support”) + dọ̀ (“to talk”) + -tọ́ (“agent suffix”).",
+  "hw": "whɛyidɔtɔ",
+  "id": "wheyidoto|/ɣʷɛ̀.jì.ɖɔ̀.tɔ́/|lawyer"
+ },
+ {
+  "formes": [
+   "ṣiọgba"
+  ],
+  "pos": "nom",
+  "en": [
+   "coffin"
+  ],
+  "ipa": "",
+  "ety": "",
+  "hw": "ṣiɔgba",
+  "id": "siogba||coffin"
+ },
+ {
+  "formes": [
+   "gbanja"
+  ],
+  "pos": "nom",
+  "en": [
+   "kola nut"
+  ],
+  "ipa": "/ɡ͡bã̄.d͡ʒā/",
+  "ety": "",
+  "hw": "gbanja",
+  "id": "gbanja|/ɡ͡bã̄.d͡ʒā/|kola nut"
+ },
+ {
+  "formes": [
+   "owin"
+  ],
+  "pos": "nom",
+  "en": [
+   "bee",
+   "honey"
+  ],
+  "ipa": "/ō.wĩ́/",
+  "ety": "Cognates include Fon wǐín, Saxwe Gbe owín (“bee”), Aja (West Africa) enyi (“bee”), Ewe anyi (“bee”). Compare with Yoruba oyin, Olukumi oyin, Ifè oyin, Itsekiri oyin",
+  "hw": "owin",
+  "id": "owin|/ō.wĩ́/|bee"
+ },
+ {
+  "formes": [
+   "ayẹyẹ"
+  ],
+  "pos": "nom",
+  "en": [
+   "spider"
+  ],
+  "ipa": "/ā.jɛ̄.jɛ̄/",
+  "ety": "Cognates include Fon yɛ̀, Saxwe Gbe oyɛ̀, Aja (West Africa) ɣeɣi, Ewe ayiyi",
+  "hw": "ayɛyɛ",
+  "id": "ayeye|/ā.jɛ̄.jɛ̄/|spider"
+ },
+ {
+  "formes": [
+   "sunwhlẹvu"
+  ],
+  "pos": "nom",
+  "en": [
+   "star"
+  ],
+  "ipa": "/sũ̄.whlɛ̀.vú/",
+  "ety": "Likely from sun (“moon”) + whlẹ̀ + -vú (“diminutive suffix”). Cognate with Saxwe Gbe sunhwèví, Saxwe Gbe syɛ́nhwèví, Saxwe Gbe sunvǐ, Fon sunví. Compare Aja (West Africa) wlecivi, Ewe ɣletíví.",
+  "hw": "sunwhlɛvu",
+  "id": "sunwhlevu|/sũ̄.whlɛ̀.vú/|star"
+ },
+ {
+  "formes": [
+   "aklasu"
+  ],
+  "pos": "nom",
+  "en": [
+   "vulture"
+  ],
+  "ipa": "/ā.klā.sú/",
+  "ety": "Cognates include Fon aklasú, Aja (West Africa) klansu. Compare Yoruba àkàlà",
+  "hw": "aklasu",
+  "id": "aklasu|/ā.klā.sú/|vulture"
+ },
+ {
+  "formes": [
+   "aklekle"
+  ],
+  "pos": "nom",
+  "en": [
+   "scorpion"
+  ],
+  "ipa": "/ā.klé.klé/",
+  "ety": "Cognates include Fon hɔnkékélé, Saxwe Gbe oyɛ̀klekle, Aja (West Africa) kekli, Eastern Xwla Gbe kekire, Yoruba àkéekèe, Ijebu Yoruba akerékerè, Ayere ikẽkè, Nupe kínkèrè",
+  "hw": "aklekle",
+  "id": "aklekle|/ā.klé.klé/|scorpion"
+ },
+ {
+  "formes": [
+   "owhin"
+  ],
+  "pos": "nom",
+  "en": [
+   "giraffe"
+  ],
+  "ipa": "/ō.whĩ́/",
+  "ety": "",
+  "hw": "owhin",
+  "id": "owhin|/ō.whĩ́/|giraffe"
+ },
+ {
+  "formes": [
+   "oyọnẹn"
+  ],
+  "pos": "nom",
+  "en": [
+   "knowledge"
+  ],
+  "ipa": "/ō.ɲʷɛ̃́/",
+  "ety": "Cognates include Fon nywɛ́, Saxwe Gbe onúnyínywɛ́ (“knowledge, wisdom”), Saxwe Gbe nywɛ́wá (“practical knowledge”)",
+  "hw": "oyɔnɛn",
+  "id": "oyonen|/ō.ɲʷɛ̃́/|knowledge"
+ },
+ {
+  "formes": [
+   "weyọnẹntọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "scholar, professor"
+  ],
+  "ipa": "/wé.ɲʷɛ̃́.tɔ́/",
+  "ety": "From wé (“book”) + yọnẹ́n (“knowledge”) + -tọ́ (“agent suffix”).",
+  "hw": "weyɔnɛntɔ",
+  "id": "weyonento|/wé.ɲʷɛ̃́.tɔ́/|scholar, professor",
+  "autres": [
+   "wenywɛtɔ"
+  ]
+ },
+ {
+  "formes": [
+   "abọẹ"
+  ],
+  "pos": "adverbe",
+  "en": [
+   "silently"
+  ],
+  "ipa": "/ā.bɔ̄.ɛ́/",
+  "ety": "Cognates include Fon abɔɛ́.",
+  "hw": "abɔɛ",
+  "id": "aboe|/ā.bɔ̄.ɛ́/|silently"
+ },
+ {
+  "formes": [
+   "zẹẹmẹgbe"
+  ],
+  "pos": "nom",
+  "en": [
+   "adjective"
+  ],
+  "ipa": "/zɛ̄ɛ̄.mɛ̄.ɡ͡bē/",
+  "ety": "From zẹẹmẹ + ogbe.",
+  "hw": "zɛɛmɛgbe",
+  "id": "zeemegbe|/zɛ̄ɛ̄.mɛ̄.ɡ͡bē/|adjective"
+ },
+ {
+  "formes": [
+   "zẹẹmẹ"
+  ],
+  "pos": "nom",
+  "en": [
+   "meaning"
+  ],
+  "ipa": "/zɛ̄ɛ̄.mɛ̄/",
+  "ety": "",
+  "hw": "zɛɛmɛ",
+  "id": "zeeme|/zɛ̄ɛ̄.mɛ̄/|meaning"
+ },
+ {
+  "formes": [
+   "wezẹhomẹ"
+  ],
+  "pos": "nom",
+  "en": [
+   "dictionary"
+  ],
+  "ipa": "/wé.zɛ̀.xó.mɛ̃̀/",
+  "ety": "From wé (“book”) + zẹ̀ (“to divide”) + hó (“word”) + mẹ̀ (“inside”).",
+  "hw": "wezɛhomɛ",
+  "id": "wezehome|/wé.zɛ̀.xó.mɛ̃̀/|dictionary"
+ },
+ {
+  "formes": [
+   "kọmẹnu"
+  ],
+  "pos": "nom",
+  "en": [
+   "neighbor"
+  ],
+  "ipa": "/kɔ̄.mɛ̄.nũ̄/",
+  "ety": "Possibly cognate with Aja (West Africa) axomu.",
+  "hw": "kɔmɛnu",
+  "id": "komenu|/kɔ̄.mɛ̄.nũ̄/|neighbor"
+ },
+ {
+  "formes": [
+   "kẹntọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "enemy"
+  ],
+  "ipa": "/kɛ̃̄.tɔ̄/",
+  "ety": "From kẹ́n + -tọ́ (“agent suffix”). Cognates include Fon kɛ́ntɔ́, Saxwe Gbe kɛntɔ́, Aja (West Africa) ketɔnɔ, Aja (West Africa) ketɔ",
+  "hw": "kɛntɔ",
+  "id": "kento|/kɛ̃̄.tɔ̄/|enemy"
+ },
+ {
+  "formes": [
+   "sẹnhẹngba"
+  ],
+  "pos": "nom",
+  "en": [
+   "crime"
+  ],
+  "ipa": "",
+  "ety": "",
+  "hw": "sɛnhɛngba",
+  "id": "senhengba||crime"
+ },
+ {
+  "formes": [
+   "gbowle"
+  ],
+  "pos": "nom",
+  "en": [
+   "shark"
+  ],
+  "ipa": "/ɡ͡bò.wlē/",
+  "ety": "",
+  "hw": "gbowle",
+  "id": "gbowle|/ɡ͡bò.wlē/|shark"
+ },
+ {
+  "formes": [
+   "fataka"
+  ],
+  "pos": "nom",
+  "en": [
+   "silver"
+  ],
+  "ipa": "/fà.tá.kà/",
+  "ety": "From Yoruba fàdákà",
+  "hw": "fataka",
+  "id": "fataka|/fà.tá.kà/|silver"
+ },
+ {
+  "formes": [
+   "opẹ"
+  ],
+  "pos": "nom",
+  "en": [
+   "watermelon"
+  ],
+  "ipa": "/ō.k͡pɛ̀/",
+  "ety": "",
+  "hw": "opɛ",
+  "id": "ope|/ō.k͡pɛ̀/|watermelon"
+ },
+ {
+  "formes": [
+   "yọdo"
+  ],
+  "pos": "nom",
+  "en": [
+   "grave, tomb"
+  ],
+  "ipa": "/jɔ̀.dō/",
+  "ety": "Cognate with Aja (West Africa) yɔdu.",
+  "hw": "yɔdo",
+  "id": "yodo|/jɔ̀.dō/|grave, tomb"
+ },
+ {
+  "formes": [
+   "gbigbọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "spirit"
+  ],
+  "ipa": "/ɡ͡bī.ɡ͡bɔ̀/",
+  "ety": "From Proto-Gbe *gbɔ̃ (“inhale, breathe”) or *gbũgbɔ̃ (“inhale, breathe”). Cognate with Fon gbigbɔ̀ (“breath, life, rest, break”), Saxwe Gbe gbìgbɔ̀ (“spirit, breath, soul, behaviour”), Aja (West Africa) gbɔngbɔn (“spirit, breath, rest, break, relief”), Ewe gbɔgbɔ (“spirit, breath, soul”).",
+  "hw": "gbigbɔ",
+  "id": "gbigbo|/ɡ͡bī.ɡ͡bɔ̀/|spirit"
+ },
+ {
+  "formes": [
+   "olọn"
+  ],
+  "pos": "nom",
+  "en": [
+   "heaven"
+  ],
+  "ipa": "/ō.lɔ̃̄/",
+  "ety": "",
+  "hw": "olɔn",
+  "id": "olon|/ō.lɔ̃̄/|heaven"
+ },
+ {
+  "formes": [
+   "agahomẹ"
+  ],
+  "pos": "nom",
+  "en": [
+   "sky"
+  ],
+  "ipa": "/ā.ɡā.hō.mɛ̄/",
+  "ety": "",
+  "hw": "agahomɛ",
+  "id": "agahome|/ā.ɡā.hō.mɛ̄/|sky"
+ },
+ {
+  "formes": [
+   "ajalẹn"
+  ],
+  "pos": "nom",
+  "en": [
+   "harp"
+  ],
+  "ipa": "/ā.d͡ʒā.lɛ̃̄/",
+  "ety": "",
+  "hw": "ajalɛn",
+  "id": "ajalen|/ā.d͡ʒā.lɛ̃̄/|harp"
+ },
+ {
+  "formes": [
+   "apọsteli"
+  ],
+  "pos": "nom",
+  "en": [
+   "apostle"
+  ],
+  "ipa": "",
+  "ety": "",
+  "hw": "apɔsteli",
+  "id": "aposteli||apostle"
+ },
+ {
+  "formes": [
+   "baptẹm"
+  ],
+  "pos": "nom",
+  "en": [
+   "baptism"
+  ],
+  "ipa": "/bā.k͡ptɛ̄.m/",
+  "ety": "",
+  "hw": "baptɛm",
+  "id": "baptem|/bā.k͡ptɛ̄.m/|baptism"
+ },
+ {
+  "formes": [
+   "wenywɛtɔ"
+  ],
+  "pos": "nom",
+  "en": [
+   "scholar, professor"
+  ],
+  "ipa": "/wé.ɲʷɛ̃́.tɔ́/",
+  "ety": "From wé (“book”) + nywɛ́ (“knowledge”) + -tɔ́ (“agent suffix”).",
+  "hw": "wenywɛtɔ",
+  "id": "wenyweto|/wé.ɲʷɛ̃́.tɔ́/|scholar, professor"
+ },
+ {
+  "formes": [
+   "vivẹ"
+  ],
+  "pos": "nom",
+  "en": [
+   "pain"
+  ],
+  "ipa": "/vivɛ́/",
+  "ety": "",
+  "hw": "vivɛ",
+  "id": "vive|/vivɛ́/|pain"
+ },
+ {
+  "formes": [
+   "galọtọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "prostitute"
+  ],
+  "ipa": "/ɡā.lɔ̄.tɔ̄/",
+  "ety": "",
+  "hw": "galɔtɔ",
+  "id": "galoto|/ɡā.lɔ̄.tɔ̄/|prostitute"
+ },
+ {
+  "formes": [
+   "gletoho"
+  ],
+  "pos": "nom",
+  "en": [
+   "countryside"
+  ],
+  "ipa": "/ɡlè.tō.hō/",
+  "ety": "",
+  "hw": "gletoho",
+  "id": "gletoho|/ɡlè.tō.hō/|countryside"
+ },
+ {
+  "formes": [
+   "whẹdatọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "judge"
+  ],
+  "ipa": "/whɛ̄.dā.tɔ̄/",
+  "ety": "",
+  "hw": "whɛdatɔ",
+  "id": "whedato|/whɛ̄.dā.tɔ̄/|judge"
+ },
+ {
+  "formes": [
+   "nuplọnmẹwe"
+  ],
+  "pos": "nom",
+  "en": [
+   "textbook"
+  ],
+  "ipa": "/nũ̄.k͡plɔ̃̄.mɛ̄.wē/",
+  "ety": "From nù (“thing”) + plọ́n (“learn”) + mẹ + we (“book”),",
+  "hw": "nuplɔnmɛwe",
+  "id": "nuplonmewe|/nũ̄.k͡plɔ̃̄.mɛ̄.wē/|textbook"
+ },
+ {
+  "formes": [
+   "nukọntọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "leader"
+  ],
+  "ipa": "/nũ̄.kɔ̃̄.tɔ̄/",
+  "ety": "Cognate with Aja (West Africa) ŋkɔnɔtɔ.",
+  "hw": "nukɔntɔ",
+  "id": "nukonto|/nũ̄.kɔ̃̄.tɔ̄/|leader"
+ },
+ {
+  "formes": [
+   "nukunbianamẹtọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "terrorist"
+  ],
+  "ipa": "/nũ̄.kũ̄.bī.ā.nã̄.mɛ̄.tɔ̄/",
+  "ety": "",
+  "hw": "nukunbianamɛtɔ",
+  "id": "nukunbianameto|/nũ̄.kũ̄.bī.ā.nã̄.mɛ̄.tɔ̄/|terrorist"
+ },
+ {
+  "formes": [
+   "nuwagbe"
+  ],
+  "pos": "nom",
+  "en": [
+   "verb"
+  ],
+  "ipa": "",
+  "ety": "",
+  "hw": "nuwagbe",
+  "id": "nuwagbe||verb"
+ },
+ {
+  "formes": [
+   "yinkọgbe"
+  ],
+  "pos": "nom",
+  "en": [
+   "noun"
+  ],
+  "ipa": "/ɲĩ́.kɔ́.ɡ͡bè/",
+  "ety": "From yínkọ́ (“name”) + gbè (“language, sound”).",
+  "hw": "yinkɔgbe",
+  "id": "yinkogbe|/ɲĩ́.kɔ́.ɡ͡bè/|noun"
+ },
+ {
+  "formes": [
+   "sọgan"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to be able to, can"
+  ],
+  "ipa": "/sɔ̄.ɡã̄/",
+  "ety": "",
+  "hw": "sɔgan",
+  "id": "sogan|/sɔ̄.ɡã̄/|to be able to, can"
+ },
+ {
+  "formes": [
+   "tẹpamẹ"
+  ],
+  "pos": "nom",
+  "en": [
+   "cemetery"
+  ],
+  "ipa": "/tɛ́.k͡pā.mɛ̄/",
+  "ety": "",
+  "hw": "tɛpamɛ",
+  "id": "tepame|/tɛ́.k͡pā.mɛ̄/|cemetery"
+ },
+ {
+  "formes": [
+   "klọ"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to deceive"
+  ],
+  "ipa": "",
+  "ety": "",
+  "hw": "klɔ",
+  "id": "klo||to deceive"
+ },
+ {
+  "formes": [
+   "fọnsọnku"
+  ],
+  "pos": "nom",
+  "en": [
+   "resurrection"
+  ],
+  "ipa": "/fɔ̃́.sɔ̃́.kú/",
+  "ety": "From fọ́n (“to wake up”) + sọ́n (“from”) + kú (“death”). Cognates include Fon fɔ́nsínkú, Saxwe Gbe fínfɔ́n sɔ́n ókú. Compare Aja (West Africa) fɔnfɔn, Ewe fɔfɔ",
+  "hw": "fɔnsɔnku",
+  "id": "fonsonku|/fɔ̃́.sɔ̃́.kú/|resurrection"
+ },
+ {
+  "formes": [
+   "fọnsọnku"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to resurrect, to wake up from death",
+   "to resuscitate"
+  ],
+  "ipa": "/fɔ̃́.sɔ̃́.kú/",
+  "ety": "From fọ́n (“to wake up”) + sọ́n (“from”) + kú (“death”). Cognates include Fon fɔ́nsínkú, Saxwe Gbe fínfɔ́n sɔ́n ókú. Compare Aja (West Africa) fɔnfɔn, Ewe fɔfɔ",
+  "hw": "fɔnsɔnku",
+  "id": "fonsonku|/fɔ̃́.sɔ̃́.kú/|to resurrect, to wake up from "
+ },
+ {
+  "formes": [
+   "whẹndo"
+  ],
+  "pos": "nom",
+  "en": [
+   "family"
+  ],
+  "ipa": "/whɛ̃̄.dō/",
+  "ety": "Cognate with Saxwe Gbe hwɛndo.",
+  "hw": "whɛndo",
+  "id": "whendo|/whɛ̃̄.dō/|family"
+ },
+ {
+  "formes": [
+   "enẹgodo"
+  ],
+  "pos": "adverbe",
+  "en": [
+   "then"
+  ],
+  "ipa": "/ē.nɛ̄.ɡō.dō/",
+  "ety": "",
+  "hw": "enɛgodo",
+  "id": "enegodo|/ē.nɛ̄.ɡō.dō/|then"
+ },
+ {
+  "formes": [
+   "wefọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "verse"
+  ],
+  "ipa": "/wē.fɔ̄/",
+  "ety": "",
+  "hw": "wefɔ",
+  "id": "wefo|/wē.fɔ̄/|verse"
+ },
+ {
+  "formes": [
+   "azọnwhe"
+  ],
+  "pos": "nom",
+  "en": [
+   "company"
+  ],
+  "ipa": "/à.zɔ̃́.xʷé/",
+  "ety": "From àzọ́n (“work”) + whé (“house”).",
+  "hw": "azɔnwhe",
+  "id": "azonwhe|/à.zɔ̃́.xʷé/|company",
+  "autres": [
+   "azɔnxwe"
+  ]
+ },
+ {
+  "formes": [
+   "azọnyọnẹntọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "expert"
+  ],
+  "ipa": "/à.zɔ̃́.ɲʷɛ̃́.tɔ́/",
+  "ety": "From àzọ́n (“work”) + yọnẹ́n (“knowledge”) + -tọ́ (“agent suffix”).",
+  "hw": "azɔnyɔnɛntɔ",
+  "id": "azonyonento|/à.zɔ̃́.ɲʷɛ̃́.tɔ́/|expert",
+  "autres": [
+   "azɔnnywɛtɔ"
+  ]
+ },
+ {
+  "formes": [
+   "azọnkuẹ"
+  ],
+  "pos": "nom",
+  "en": [
+   "wage, salary"
+  ],
+  "ipa": "/à.zɔ̃́.kʷɛ́/",
+  "ety": "From àzọ́n (“work”) + àkuẹ́ (“money”). Cognates include Fon azɔ̀kwɛ́",
+  "hw": "azɔnkuɛ",
+  "id": "azonkue|/à.zɔ̃́.kʷɛ́/|wage, salary"
+ },
+ {
+  "formes": [
+   "azọnwatọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "worker"
+  ],
+  "ipa": "/à.zɔ̃́.wà.tɔ́/",
+  "ety": "From àzọ́n (“work”) + wà (“to do”) + -tọ́ (“agent suffix”), literally “someone that does work”. Cognates include Fon azɔwatɔ́, Aja (West Africa) edɔwatɔ",
+  "hw": "azɔnwatɔ",
+  "id": "azonwato|/à.zɔ̃́.wà.tɔ́/|worker"
+ },
+ {
+  "formes": [
+   "azọnwanu"
+  ],
+  "pos": "nom",
+  "en": [
+   "tool"
+  ],
+  "ipa": "/à.zɔ̃́.wà.nũ̀/",
+  "ety": "From àzọ́n (“work”) + wà (“to do”) + nù (“thing”). Cognates include Fon azɔwanú (“tool for work”), Aja (West Africa) edɔwanu, Ewe dɔwɔnu",
+  "hw": "azɔnwanu",
+  "id": "azonwanu|/à.zɔ̃́.wà.nũ̀/|tool"
+ },
+ {
+  "formes": [
+   "tamẹnuplọnmẹtọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "philosopher"
+  ],
+  "ipa": "",
+  "ety": "",
+  "hw": "tamɛnuplɔnmɛtɔ",
+  "id": "tamenuplonmeto||philosopher"
+ },
+ {
+  "formes": [
+   "opli"
+  ],
+  "pos": "nom",
+  "en": [
+   "meeting"
+  ],
+  "ipa": "/ō.k͡plī/",
+  "ety": "",
+  "hw": "opli",
+  "id": "opli|/ō.k͡plī/|meeting"
+ },
+ {
+  "formes": [
+   "oklunọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "lord"
+  ],
+  "ipa": "/ō.klū.nɔ̄/",
+  "ety": "From oklú + -nọ (“agent suffix”). Cognates include Fon aklúnɔ̀",
+  "hw": "oklunɔ",
+  "id": "okluno|/ō.klū.nɔ̄/|lord"
+ },
+ {
+  "formes": [
+   "gbedide"
+  ],
+  "pos": "nom",
+  "en": [
+   "commandment"
+  ],
+  "ipa": "/ɡ͡bē.dī.dē/",
+  "ety": "",
+  "hw": "gbedide",
+  "id": "gbedide|/ɡ͡bē.dī.dē/|commandment"
+ },
+ {
+  "formes": [
+   "adọkun"
+  ],
+  "pos": "nom",
+  "en": [
+   "wealth"
+  ],
+  "ipa": "/ā.dɔ̄.kũ̄/",
+  "ety": "",
+  "hw": "adɔkun",
+  "id": "adokun|/ā.dɔ̄.kũ̄/|wealth"
+ },
+ {
+  "formes": [
+   "awọyinu"
+  ],
+  "pos": "nom",
+  "en": [
+   "shield"
+  ],
+  "ipa": "",
+  "ety": "",
+  "hw": "awɔyinu",
+  "id": "awoyinu||shield"
+ },
+ {
+  "formes": [
+   "agọnkẹ"
+  ],
+  "pos": "nom",
+  "en": [
+   "coconut"
+  ],
+  "ipa": "/ā.ɡɔ̃̀.kɛ́/",
+  "ety": "Cognates include Fon agɔ̀nkɛ́, Saxwe Gbe gɔ́nnɛ̌",
+  "hw": "agɔnkɛ",
+  "id": "agonke|/ā.ɡɔ̃̀.kɛ́/|coconut"
+ },
+ {
+  "formes": [
+   "biṣọpu"
+  ],
+  "pos": "nom",
+  "en": [
+   "bishop"
+  ],
+  "ipa": "/bī.ʃɔ̄.k͡pū/",
+  "ety": "From English bishop.",
+  "hw": "biṣɔpu",
+  "id": "bisopu|/bī.ʃɔ̄.k͡pū/|bishop"
+ },
+ {
+  "formes": [
+   "vẹgo"
+  ],
+  "pos": "nom",
+  "en": [
+   "throat"
+  ],
+  "ipa": "/vɛ́.ɡō/",
+  "ety": "",
+  "hw": "vɛgo",
+  "id": "vego|/vɛ́.ɡō/|throat"
+ },
+ {
+  "formes": [
+   "mẹho"
+  ],
+  "pos": "adjectif",
+  "en": [
+   "old"
+  ],
+  "ipa": "/mɛ̄.hō/",
+  "ety": "",
+  "hw": "mɛho",
+  "id": "meho|/mɛ̄.hō/|old"
+ },
+ {
+  "formes": [
+   "lɛngbɔ",
+   "lẹngbọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "sheep"
+  ],
+  "ipa": "/lɛ̃̀.ɡ͡bɔ́/",
+  "ety": "From lɛ̀n (“stubborn, stupid”) + gbɔ́ (“goat”). Cognates include Fon lɛ̀ngbɔ́, Saxwe Gbe lɛngbɔ̌, Aja (West Africa) lɛngbɔ and Aŋlo Ewe alɛ̃gbɔ.",
+  "hw": "lɛngbɔ",
+  "id": "lengbo|/lɛ̃̀.ɡ͡bɔ́/|sheep"
+ },
+ {
+  "formes": [
+   "gbɔ"
+  ],
+  "pos": "nom",
+  "en": [
+   "goat"
+  ],
+  "ipa": "/ɡ͡bɔ́/",
+  "ety": "Possibly from Proto-Gbe *agbo (“billy goat, he-goat”). Cognates include Fon gbɔ́, Saxwe Gbe ogbɔ̀, Aja (West Africa) egbɔ, Ewe gbɔ̆, Yoruba àgbò, Edo agbo",
+  "hw": "gbɔ",
+  "id": "gbo|/ɡ͡bɔ́/|goat"
+ },
+ {
+  "formes": [
+   "Akuẹmahọ"
+  ],
+  "pos": "nom_propre",
+  "en": [
+   "a unisex given name meaning “Money doesn't buy a child”"
+  ],
+  "ipa": "/à.kʷɛ́.má.xɔ̀/",
+  "ety": "From àkuẹ́ (“money”) + má (“negative particle”) + họ̀ (“to buy”), literally “Money doesn't buy a child”.",
+  "hw": "Akuɛmahɔ",
+  "id": "akuemaho|/à.kʷɛ́.má.xɔ̀/|a unisex given name meaning “M"
+ },
+ {
+  "formes": [
+   "Gbẹnayọn"
+  ],
+  "pos": "nom_propre",
+  "en": [
+   "a unisex given name"
+  ],
+  "ipa": "/ɡ͡bɛ̀.nã́.ɲɔ̃́/",
+  "ety": "From gbẹ̀ (“life”) + ná (“will”) + yọ́n (“to be good”), literally “life will be good”.",
+  "hw": "Gbɛnayɔn",
+  "id": "gbenayon|/ɡ͡bɛ̀.nã́.ɲɔ̃́/|a unisex given name"
+ },
+ {
+  "formes": [
+   "Sẹlọmẹ"
+  ],
+  "pos": "nom_propre",
+  "en": [
+   "a unisex given name meaning “In God's hand”"
+  ],
+  "ipa": "/sɛ́.lɔ̀.mɛ̃̀/",
+  "ety": "From Sẹ́ (“god”) + àlọ̀ (“hand”) + mẹ̀ (“in”), literally “In God's hand”.",
+  "hw": "Sɛlɔmɛ",
+  "id": "selome|/sɛ́.lɔ̀.mɛ̃̀/|a unisex given name meaning “I"
+ },
+ {
+  "formes": [
+   "avunvi"
+  ],
+  "pos": "nom",
+  "en": [
+   "puppy"
+  ],
+  "ipa": "/à.vṹ.ví/",
+  "ety": "From Proto-Gbe *avṹ (“dog”) + Proto-Gbe *-ví (“child”). By surface analysis, àvún (“dog”) + -ví (“diminutive suffix”). Cognates include Fon avùnví",
+  "hw": "avunvi",
+  "id": "avunvi|/à.vṹ.ví/|puppy"
+ },
+ {
+  "formes": [
+   "Viyọn"
+  ],
+  "pos": "nom_propre",
+  "en": [
+   "a unisex given name meaning “The child is good”"
+  ],
+  "ipa": "/ví.ɲɔ̃́/",
+  "ety": "From ví (“child”) + yọ́n (“to be good”), literally “The child is good”.",
+  "hw": "Viyɔn",
+  "id": "viyon|/ví.ɲɔ̃́/|a unisex given name meaning “T"
+ },
+ {
+  "formes": [
+   "Gbɛnanyɔ"
+  ],
+  "pos": "nom_propre",
+  "en": [
+   "a unisex given name meaning “Life will be good”"
+  ],
+  "ipa": "/ɡ͡bɛ̀.nã́.ɲɔ̃́/",
+  "ety": "From gbɛ̀ (“life”) + ná (“will”) + nyɔ́ (“to be good”), literally “life will be good”.",
+  "hw": "Gbɛnanyɔ",
+  "id": "gbenanyo|/ɡ͡bɛ̀.nã́.ɲɔ̃́/|a unisex given name meaning “L"
+ },
+ {
+  "formes": [
+   "nyɔ"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to be good"
+  ],
+  "ipa": "/ɲɔ̃́/",
+  "ety": "From Proto-Gbe *yṍ. Cognates include Fon nyɔ́, Saxwe Gbe nyɔ́, Aja (West Africa) nyɔ́ and Ewe nyo.",
+  "hw": "nyɔ",
+  "id": "nyo|/ɲɔ̃́/|to be good"
+ },
+ {
+  "formes": [
+   "Sɔnanyɔ"
+  ],
+  "pos": "nom_propre",
+  "en": [
+   "a unisex given name"
+  ],
+  "ipa": "/sɔ̀.nã́.ɲɔ̃́/",
+  "ety": "From sɔ̀ (“tomorrow, future”) + ná (“will”) + nyɔ́ (“to be good”), literally “the future will be good”.",
+  "hw": "Sɔnanyɔ",
+  "id": "sonanyo|/sɔ̀.nã́.ɲɔ̃́/|a unisex given name"
+ },
+ {
+  "formes": [
+   "lẹngbọvu"
+  ],
+  "pos": "nom",
+  "en": [
+   "lamb"
+  ],
+  "ipa": "/lɛ̃̀.ɡ͡bɔ́.vú/",
+  "ety": "From lẹ̀n (“stubborn, stupid”) + gbọ́ (“goat”) + -vú (“diminutive suffix”). Cognates include Fon lɛ̀ngbɔ́ví, Saxwe Gbe lɛngbɔví, Aja (West Africa) lɛngbɔvi",
+  "hw": "lɛngbɔvu",
+  "id": "lengbovu|/lɛ̃̀.ɡ͡bɔ́.vú/|lamb"
+ },
+ {
+  "formes": [
+   "afɔɖayitɛn"
+  ],
+  "pos": "nom",
+  "en": [
+   "toilet"
+  ],
+  "ipa": "/à.fɔ̀.ɖá.jì.tɛ̃̀/",
+  "ety": "From ɖó àfɔ̀ ayì (“to defecate”) + tɛ̀n (“place”). Cognates include Fon àfɔ̀ɖáyìtɛ̀n",
+  "hw": "afɔɖayitɛn",
+  "id": "afodayiten|/à.fɔ̀.ɖá.jì.tɛ̃̀/|toilet"
+ },
+ {
+  "formes": [
+   "Sọnayọn"
+  ],
+  "pos": "nom_propre",
+  "en": [
+   "a unisex given name meaning “The future will be good”"
+  ],
+  "ipa": "/sɔ̀.nã́.ɲɔ̃́/",
+  "ety": "From sọ̀ (“tomorrow, future”) + ná (“will”) + yọ́n (“to be good”), literally “the future will be good”.",
+  "hw": "Sɔnayɔn",
+  "id": "sonayon|/sɔ̀.nã́.ɲɔ̃́/|a unisex given name meaning “T",
+  "autres": [
+   "Sɔnanyɔ"
+  ]
+ },
+ {
+  "formes": [
+   "supọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "fly"
+  ],
+  "ipa": "/sū.k͡pɔ̀/",
+  "ety": "Cognate with Fon sukpɔ̀, possibly with Saxwe Gbe tukpɔsú, Aja (West Africa) tɔbɔsu",
+  "hw": "supɔ",
+  "id": "supo|/sū.k͡pɔ̀/|fly",
+  "autres": [
+   "sukpɔ"
+  ]
+ },
+ {
+  "formes": [
+   "sukpɔ"
+  ],
+  "pos": "nom",
+  "en": [
+   "fly"
+  ],
+  "ipa": "/sū.k͡pɔ̀/",
+  "ety": "Cognate with Fon sukpɔ̀, possibly with Saxwe Gbe tukpɔsú, Aja (West Africa) tɔbɔsu",
+  "hw": "sukpɔ",
+  "id": "sukpo|/sū.k͡pɔ̀/|fly"
+ },
+ {
+  "formes": [
+   "alikplitɛn"
+  ],
+  "pos": "nom",
+  "en": [
+   "crossroads, intersection"
+  ],
+  "ipa": "/ā.lì.k͡plí.tɛ̃̀/",
+  "ety": "From alì (“road”) + kplí (“to come together”) + tɛ̀n (“place”), literally “the place where roads come together”. Cognates include Fon alìkplétɛ̀n",
+  "hw": "alikplitɛn",
+  "id": "alikpliten|/ā.lì.k͡plí.tɛ̃̀/|crossroads, intersection",
+  "autres": [
+   "aliplitẹn"
+  ]
+ },
+ {
+  "formes": [
+   "aliplitẹn"
+  ],
+  "pos": "nom",
+  "en": [
+   "crossroads, intersection"
+  ],
+  "ipa": "/ā.lì.k͡plí.tɛ̃̀/",
+  "ety": "From alì (“road”) + plí (“to come together”) + tẹ̀n (“place”), literally “the place where roads come together”. Cognates include Fon alìkplétɛ̀n",
+  "hw": "aliplitɛn",
+  "id": "alipliten|/ā.lì.k͡plí.tɛ̃̀/|crossroads, intersection"
+ },
+ {
+  "formes": [
+   "aliklan"
+  ],
+  "pos": "nom",
+  "en": [
+   "street"
+  ],
+  "ipa": "/ā.lì.klɑ̃́/",
+  "ety": "From alì (“road”) + klán (“to be separated”). Cognates include Fon alìklán (“crossroads”)",
+  "hw": "aliklan",
+  "id": "aliklan|/ā.lì.klɑ̃́/|street"
+ },
+ {
+  "formes": [
+   "alikpa"
+  ],
+  "pos": "nom",
+  "en": [
+   "street"
+  ],
+  "ipa": "/ā.lì.k͡pá/",
+  "ety": "From alì (“road”) + kpá (“side”). Cognates include Fon alìkpá (“by the roadside”)",
+  "hw": "alikpa",
+  "id": "alikpa|/ā.lì.k͡pá/|street"
+ },
+ {
+  "formes": [
+   "vlavo"
+  ],
+  "pos": "adverbe",
+  "en": [
+   "maybe, by mistake, randomly, such as"
+  ],
+  "ipa": "/vlā.vò/",
+  "ety": "Cognates include Fon vlavò, Fon vlafò, Aja (West Africa) vlavo",
+  "hw": "vlavo",
+  "id": "vlavo|/vlā.vò/|maybe, by mistake, randomly, s"
+ },
+ {
+  "formes": [
+   "Lẹgba",
+   "Lɛgba"
+  ],
+  "pos": "nom_propre",
+  "en": [
+   "An important Vodún deity worshipped by the Gun people and other neighboring groups such as the Fon, Yoruba (see Èṣù), Saxwe. Lẹ́gbà serves as the connection between the Earth and the heavens, and is also seen as a trickster in some traditions. He is worshipped in addition by many Afro-descended groups in the Americas, see Papa Legba.",
+   "the Devil, Satan"
+  ],
+  "ipa": "/lɛ́.ɡ͡bà/",
+  "ety": "From Yoruba Ẹlẹ́gbà, cognates include Fon Lɛ́gbà, Saxwe Gbe Lɛ́gbà, Spanish Elegguá, Spanish Eleguá, Portuguese Lebá, Haitian Creole Legba",
+  "hw": "Lɛgba",
+  "id": "legba|/lɛ́.ɡ͡bà/|An important Vodún deity worsh"
+ },
+ {
+  "formes": [
+   "wekanhlanmẹ",
+   "wekanxlanmɛ"
+  ],
+  "pos": "nom",
+  "en": [
+   "letter"
+  ],
+  "ipa": "/wé.kã́.xlã́.mɛ̃̄/",
+  "ety": "From wé (“book, paper”) + kán (“to write”) + hlán (“to”) + mẹ (“person”).",
+  "hw": "wekanhlanmɛ",
+  "id": "wekanhlanme|/wé.kã́.xlã́.mɛ̃̄/|letter"
+ },
+ {
+  "formes": [
+   "wekantẹn",
+   "wekantɛn"
+  ],
+  "pos": "nom",
+  "en": [
+   "office"
+  ],
+  "ipa": "/wé.kã́.tɛ̃̀/",
+  "ety": "From wé (“book, paper”) + kán (“to write”) + tẹ̀n (“place”).",
+  "hw": "wekantɛn",
+  "id": "wekanten|/wé.kã́.tɛ̃̀/|office"
+ },
+ {
+  "formes": [
+   "tẹn"
+  ],
+  "pos": "nom",
+  "en": [
+   "place"
+  ],
+  "ipa": "/tɛ̃̀/",
+  "ety": "Cognates include Fon tɛ̀n, Saxwe Gbe tɛnxó, Aja (West Africa) etɛn",
+  "hw": "tɛn",
+  "id": "ten|/tɛ̃̀/|place"
+ },
+ {
+  "formes": [
+   "fiɖe"
+  ],
+  "pos": "adverbe",
+  "en": [
+   "somewhere"
+  ],
+  "ipa": "/fí.ɖé/",
+  "ety": "From fí (“place”) + ɖé (“one”). Cognates include Fon fí ɖĕ, Aja (West Africa) afiɖe, Ewe afiaɖe",
+  "hw": "fiɖe",
+  "id": "fide|/fí.ɖé/|somewhere"
+ },
+ {
+  "formes": [
+   "mɛɖe"
+  ],
+  "pos": "pronom",
+  "en": [
+   "someone, somebody"
+  ],
+  "ipa": "/mɛ̃̄.ɖé/",
+  "ety": "From mɛ (“person”) + ɖé (“one”). Cognates include Fon mɛ ɖé and Ewe ame aɖe.",
+  "hw": "mɛɖe",
+  "id": "mede|/mɛ̃̄.ɖé/|someone, somebody"
+ },
+ {
+  "formes": [
+   "ahlinhan"
+  ],
+  "pos": "nom",
+  "en": [
+   "peacock",
+   "egret"
+  ],
+  "ipa": "/ā.ɣlí.ɣã́/",
+  "ety": "Cognates include Fon ahlǐhǎn (“peacock, egret, crane, hoopoe”)",
+  "hw": "ahlinhan",
+  "id": "ahlinhan|/ā.ɣlí.ɣã́/|peacock"
+ },
+ {
+  "formes": [
+   "yẹnvi"
+  ],
+  "pos": "nom",
+  "en": [
+   "needle"
+  ],
+  "ipa": "/ɲɛ̃̀.ví/",
+  "ety": "From yẹ̀n (“needle”) + -ví (“diminutive suffix”). Cognates include Fon nyɛ̀ví, Aja (West Africa) enyɛvi, Aja (West Africa) enyɛ",
+  "hw": "yɛnvi",
+  "id": "yenvi|/ɲɛ̃̀.ví/|needle"
+ },
+ {
+  "formes": [
+   "akokoe"
+  ],
+  "pos": "nom",
+  "en": [
+   "banana"
+  ],
+  "ipa": "/à.kó.kʷé/",
+  "ety": "Compare Fon kwékwé",
+  "hw": "akokoe",
+  "id": "akokoe|/à.kó.kʷé/|banana"
+ },
+ {
+  "formes": [
+   "akuẹsẹdotẹn"
+  ],
+  "pos": "nom",
+  "en": [
+   "bank"
+  ],
+  "ipa": "/à.kʷɛ́.sɛ́.dó.tɛ̃̀/",
+  "ety": "From àkuẹ́ (“money”) + sẹ́ dó (“to send”) + tẹ̀n (“place”).",
+  "hw": "akuɛsɛdotɛn",
+  "id": "akuesedoten|/à.kʷɛ́.sɛ́.dó.tɛ̃̀/|bank",
+  "autres": [
+   "akwɛsɛdotɛn"
+  ]
+ },
+ {
+  "formes": [
+   "aigbanọ"
+  ],
+  "pos": "nom",
+  "en": [
+   "landowner"
+  ],
+  "ipa": "/ā.jí.ɡ͡bà.nɔ̃̀/",
+  "ety": "From aígbà (“land”) + -nọ̀ (“owner suffix”). Congantes include Fon ayǐnɔ̀",
+  "hw": "aigbanɔ",
+  "id": "aigbano|/ā.jí.ɡ͡bà.nɔ̃̀/|landowner",
+  "autres": [
+   "ayigbanɔ"
+  ]
+ },
+ {
+  "formes": [
+   "agbegbe"
+  ],
+  "pos": "nom",
+  "en": [
+   "region, area",
+   "vicinity, locale"
+  ],
+  "ipa": "/ā.ɡ͡bè.ɡ͡bè/",
+  "ety": "From Yoruba agbègbè",
+  "hw": "agbegbe",
+  "id": "agbegbe|/ā.ɡ͡bè.ɡ͡bè/|region, area"
+ },
+ {
+  "formes": [
+   "akwɛsɛdotɛn"
+  ],
+  "pos": "nom",
+  "en": [
+   "bank"
+  ],
+  "ipa": "/à.kʷɛ́.sɛ́.dó.tɛ̃̀/",
+  "ety": "From àkwɛ́ (“money”) + sɛ́ dó (“to send”) + tɛ̀n (“place”).",
+  "hw": "akwɛsɛdotɛn",
+  "id": "akwesedoten|/à.kʷɛ́.sɛ́.dó.tɛ̃̀/|bank"
+ },
+ {
+  "formes": [
+   "ayigbanɔ"
+  ],
+  "pos": "nom",
+  "en": [
+   "landowner"
+  ],
+  "ipa": "/ā.jí.ɡ͡bà.nɔ̃̀/",
+  "ety": "From ayígbà (“land”) + -nɔ̀ (“owner suffix”). Congantes include Fon ayǐnɔ̀",
+  "hw": "ayigbanɔ",
+  "id": "ayigbano|/ā.jí.ɡ͡bà.nɔ̃̀/|landowner"
+ },
+ {
+  "formes": [
+   "azɔnnywɛtɔ"
+  ],
+  "pos": "nom",
+  "en": [
+   "expert"
+  ],
+  "ipa": "/à.zɔ̃́.ɲʷɛ̃́.tɔ́/",
+  "ety": "From àzɔ́n (“work”) + nywɛ́ (“knowledge”) + -tɔ́ (“agent suffix”).",
+  "hw": "azɔnnywɛtɔ",
+  "id": "azonnyweto|/à.zɔ̃́.ɲʷɛ̃́.tɔ́/|expert"
+ },
+ {
+  "formes": [
+   "azɔnxwe"
+  ],
+  "pos": "nom",
+  "en": [
+   "company"
+  ],
+  "ipa": "/à.zɔ̃́.xʷé/",
+  "ety": "From àzɔ́n (“work”) + xwé (“house”).",
+  "hw": "azɔnxwe",
+  "id": "azonhwe|/à.zɔ̃́.xʷé/|company"
+ },
+ {
+  "formes": [
+   "awhan"
+  ],
+  "pos": "nom",
+  "en": [
+   "war"
+  ],
+  "ipa": "/ā.ɣʷã̀/",
+  "ety": "Cognates include Fon ahwàn, Saxwe Gbe ahwàn, Aja (West Africa) ahwa, Ewe aʋua.",
+  "hw": "awhan",
+  "id": "awhan|/ā.ɣʷã̀/|war"
+ },
+ {
+  "formes": [
+   "eɔ"
+  ],
+  "pos": "pronom",
+  "en": [
+   "she, he, it (emphatic third-person singular personal pronoun)"
+  ],
+  "ipa": "/é.ɔ̀/",
+  "ety": "",
+  "hw": "eɔ",
+  "id": "eo|/é.ɔ̀/|she, he, it (emphatic third-pe"
+ },
+ {
+  "formes": [
+   "tọn"
+  ],
+  "pos": "préposition",
+  "en": [
+   "of"
+  ],
+  "ipa": "/tɔ̃̀/",
+  "ety": "Cognates include Fon tɔ̀n, Aja (West Africa) tɔ",
+  "hw": "tɔn",
+  "id": "ton|/tɔ̃̀/|of"
+ },
+ {
+  "formes": [
+   "họngbo",
+   "hɔngbo"
+  ],
+  "pos": "nom",
+  "en": [
+   "gate"
+  ],
+  "ipa": "/hɔ̃̀.ɡ͡bó/",
+  "ety": "From họ̀n (“door”) + gbó. Cognates include Fon hɔ̀ngbó (“main door of a house”)",
+  "hw": "hɔngbo",
+  "id": "hongbo|/hɔ̃̀.ɡ͡bó/|gate"
+ },
+ {
+  "formes": [
+   "kpaca"
+  ],
+  "pos": "nom",
+  "en": [
+   "surprise"
+  ],
+  "ipa": "/k͡pá.t͡ʃá/",
+  "ety": "Cognates include Fon kpácá, Aja (West Africa) kpácá",
+  "hw": "kpaca",
+  "id": "kpaca|/k͡pá.t͡ʃá/|surprise"
+ },
+ {
+  "formes": [
+   "kpaca"
+  ],
+  "pos": "verbe",
+  "en": [
+   "to surprise, shock",
+   "to be surprising"
+  ],
+  "ipa": "/k͡pá.t͡ʃá/",
+  "ety": "Cognates include Fon kpácá, Aja (West Africa) kpácá",
+  "hw": "kpaca",
+  "id": "kpaca|/k͡pá.t͡ʃá/|to surprise, shock"
+ }
+]

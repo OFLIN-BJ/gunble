@@ -1,0 +1,46 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/wiktionnaire-lot-05.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: goun-lan-001
+headword: lan
+headword_ascii: lan
+pos: nom
+senses:
+- id: 1
+  definition_fr: viande
+  definition_en: meat
+  domain: alimentation
+  translations:
+    fr: viande
+    en: meat
+  examples:
+  - goun: Maja yin matintọ to 1976 to owhe kanwe e lan ṣinatọn.
+    source: Wikipédia en gun (CC BY-SA 4.0)
+    ref: guwwiki:116
+  - goun: Omẹ lẹ nọ dù whèvi, koklo, oyìn-lan, gbọgbọẹ, po ajaka po.
+    source: Wikipédia en gun (CC BY-SA 4.0)
+    ref: guwwiki:197
+etymology:
+  notes: 'Wiktionnaire (en anglais) : Cognates include Fon làn, Saxwe Gbe olàn, Aja (West Africa) elan, Ewe lã.'
+attested_forms:
+- form: lan
+  source: wiktionnaire-gun
+phonetic: /lã̀/
+provenance:
+  origin: publication
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs: []
+  confidence: 0.75
+  open_questions:
+  - Tons et transcription phonétique à établir par des locuteurs.
+metadata:
+  contributor: Jules TODJINOU
+  source: Wiktionnaire (gun), CC BY-SA
+  created_at: '2026-12-02'
+  updated_at: '2026-12-02'
+  version: 1
+status: proposed
+tags:
+- wiktionnaire-lot-05

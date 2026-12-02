@@ -24,6 +24,9 @@ except ImportError:
     print("[ERREUR] Dépendance manquante. Exécutez : pip install pyyaml")
     sys.exit(1)
 
+# lecture rapide (analyseur C) quand il est disponible
+yaml.safe_load = lambda s: yaml.load(s, Loader=getattr(yaml, "CSafeLoader", yaml.SafeLoader))
+
 ROOT = Path(__file__).resolve().parent.parent
 ENTRIES = ROOT / "data" / "entries"
 PHRASES = ROOT / "data" / "phrases"
@@ -116,13 +119,15 @@ def main():
     for e in entries:
         s = {a.get("source") for a in e.get("attested_forms") or []}
         for a in e.get("attested_forms") or []:
-            (att_h if a.get("source") == "ecc-cantiques" else att_b).add(a.get("form"))
+            {"ecc-cantiques": att_h, "bible-bwl23": att_b}.get(a.get("source"), set()).add(a.get("form"))
         if "ecc-cantiques" in s and "bible-bwl23" in s:
             src["cantiques + Bible"] += 1
         elif "ecc-cantiques" in s:
             src["cantiques seulement"] += 1
         elif "bible-bwl23" in s:
             src["Bible seulement"] += 1
+        elif "wiktionnaire-gun" in s or "wikipedia-gun" in s:
+            src["Wiktionnaire ou Wikipédia"] += 1
         else:
             src["aucun corpus (saisie manuelle)"] += 1
 

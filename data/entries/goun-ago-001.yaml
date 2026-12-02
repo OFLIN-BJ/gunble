@@ -1,0 +1,48 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/wiktionnaire-lot-05.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: goun-ago-001
+headword: agɔ
+headword_ascii: ago
+pos: nom
+senses:
+- id: 1
+  definition_fr: fête, célébration
+  definition_en: celebration
+  domain: ceremonies
+  translations:
+    fr: fête, célébration
+    en: celebration
+  examples:
+  - goun: To ojlẹ awetọ etọn me, e do agó 28.
+    source: Wikipédia en gun (CC BY-SA 4.0)
+    ref: guwwiki:2848
+  - goun: Adler Mannheim,E do agó 24 poun to aihundida 48 me.
+    source: Wikipédia en gun (CC BY-SA 4.0)
+    ref: guwwiki:2848
+etymology:
+  notes: 'Wiktionnaire (en anglais) : Cognates include Fon agɔ̌'
+attested_forms:
+- form: agɔ
+  source: wiktionnaire-gun
+- form: agọ
+  source: wiktionnaire-gun
+phonetic: /à.ɡɔ́/
+provenance:
+  origin: publication
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs: []
+  confidence: 0.75
+  open_questions:
+  - Tons et transcription phonétique à établir par des locuteurs.
+metadata:
+  contributor: Jules TODJINOU
+  source: Wiktionnaire (gun), CC BY-SA
+  created_at: '2026-12-02'
+  updated_at: '2026-12-02'
+  version: 1
+status: proposed
+tags:
+- wiktionnaire-lot-05

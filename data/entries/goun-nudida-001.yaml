@@ -1,6 +1,6 @@
 # PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
 # Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
-# Si vous corrigez cette entrée, passez `status` à draft ou review.
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
 
 id: goun-nudida-001
 headword: Núdida
@@ -58,6 +58,12 @@ provenance:
     - creatures (0.57, 6)
     - creature (0.25, 5)
     - chebar (0.20, 2)
+  - corpus: wiktionnaire-gun
+    sense: 1
+    verdict: confirme
+    form: nudida
+    candidates_en:
+    - creature
 metadata:
   contributor: Jules TODJINOU
   source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/

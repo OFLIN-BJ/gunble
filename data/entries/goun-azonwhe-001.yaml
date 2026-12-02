@@ -1,0 +1,48 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/wiktionnaire-lot-05.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: goun-azonwhe-001
+headword: azɔnwhe
+headword_ascii: azonwhe
+pos: nom
+senses:
+- id: 1
+  definition_fr: entreprise, société
+  definition_en: company
+  domain: economie
+  translations:
+    fr: entreprise, société
+    en: company
+  examples:
+  - goun: Ewọ wẹ sọ yin ogán na azọnwhe .
+    source: Wikipédia en gun (CC BY-SA 4.0)
+    ref: guwwiki:61
+  - goun: Azọnwhé lọ yin to Food Concepts Plc glo.
+    source: Wikipédia en gun (CC BY-SA 4.0)
+    ref: guwwiki:232
+etymology:
+  notes: 'Wiktionnaire (en anglais) : From àzọ́n (“work”) + whé (“house”).'
+attested_forms:
+- form: azọnwhe
+  source: wiktionnaire-gun
+- form: azɔnxwe
+  source: wiktionnaire-gun
+phonetic: /à.zɔ̃́.xʷé/
+provenance:
+  origin: publication
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs: []
+  confidence: 0.75
+  open_questions:
+  - Tons et transcription phonétique à établir par des locuteurs.
+metadata:
+  contributor: Jules TODJINOU
+  source: Wiktionnaire (gun), CC BY-SA
+  created_at: '2026-12-02'
+  updated_at: '2026-12-02'
+  version: 1
+status: proposed
+tags:
+- wiktionnaire-lot-05

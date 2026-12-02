@@ -1,0 +1,44 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/wiktionnaire-lot-05.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: goun-xa-001
+headword: xa
+headword_ascii: xa
+pos: nom
+senses:
+- id: 1
+  definition_fr: panier
+  definition_en: basket
+  domain: habitat
+  translations:
+    fr: panier
+    en: basket
+  examples:
+  - goun: Eyin alọvi lẹpo ha, e nọ lezun Akotokun.
+    source: Wikipédia en gun (CC BY-SA 4.0)
+    ref: guwwiki:131
+  - goun: Racket siwo wotsɔ carbon wɔ hã mebɔ o.
+    source: Wikipédia en gun (CC BY-SA 4.0)
+    ref: guwwiki:220
+attested_forms:
+- form: xa
+  source: wiktionnaire-gun
+phonetic: /xà/
+provenance:
+  origin: publication
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs: []
+  confidence: 0.75
+  open_questions:
+  - Tons et transcription phonétique à établir par des locuteurs.
+metadata:
+  contributor: Jules TODJINOU
+  source: Wiktionnaire (gun), CC BY-SA
+  created_at: '2026-12-02'
+  updated_at: '2026-12-02'
+  version: 1
+status: proposed
+tags:
+- wiktionnaire-lot-05

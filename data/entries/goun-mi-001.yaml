@@ -1,6 +1,6 @@
-# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# ENTRÉE GÉNÉRÉE, relue par un locuteur.
 # Auteur : Jules TODJINOU  |  Lot : data/proposals/ecc-lot-01.yaml  |  Outil : GunbleGenerator
-# Si vous corrigez cette entrée, passez `status` à draft ou review.
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
 
 id: goun-mi-001
 headword: mi
@@ -125,6 +125,30 @@ provenance:
     - ye (0.64, 2260)
     - you (0.60, 1857)
     - your (0.34, 917)
+  - corpus: wiktionnaire-gun
+    sense: 3
+    verdict: confirme
+    form: mi
+    candidates_en:
+    - you (second-person plural personal pronoun)
+  - corpus: wiktionnaire-gun
+    sense: 1
+    verdict: confirme
+    form: mi
+    candidates_en:
+    - me (first-person singular personal object pronoun)
+  - corpus: wiktionnaire-gun
+    sense: 1
+    verdict: confirme
+    form: mi
+    candidates_en:
+    - us (first-person plural personal object pronoun)
+  - corpus: wiktionnaire-gun
+    sense: 1
+    verdict: confirme
+    form: mi
+    candidates_en:
+    - you (second-person plural personal object pronoun)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

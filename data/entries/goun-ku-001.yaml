@@ -1,6 +1,6 @@
-# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# ENTRÉE GÉNÉRÉE, relue par un locuteur.
 # Auteur : Jules TODJINOU  |  Lot : data/proposals/ecc-lot-01.yaml  |  Outil : GunbleGenerator
-# Si vous corrigez cette entrée, passez `status` à draft ou review.
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
 
 id: goun-ku-001
 headword: kú
@@ -77,16 +77,29 @@ provenance:
     - die (0.65, 273)
     - died (0.48, 175)
     - dead (0.16, 70)
+  - corpus: wiktionnaire-gun
+    sense: 1
+    verdict: confirme
+    form: ku
+    candidates_en:
+    - death
+  - corpus: wiktionnaire-gun
+    sense: 1
+    verdict: confirme
+    form: ku
+    candidates_en:
+    - to die
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/
   created_at: '2026-12-01'
   updated_at: '2026-12-02'
   version: 1
-  notes: 'Réponse de Jules TODJINOU (locuteur) le 2026-12-02 [corrige] sens : mourir ; la mort | exemple : oku(la mort), e ku ( il mourrut)'
+  notes: 'Prononciation : Wiktionnaire (CC BY-SA), à confirmer. Réponse de Jules TODJINOU (locuteur) le 2026-12-02 [corrige] sens : mourir ; la mort | exemple : oku(la mort), e ku ( il mourrut)'
   reviewers:
   - Jules TODJINOU
 status: review
 tags:
 - ecc-lot-01
 - cantique
+phonetic: /kú/

@@ -1,0 +1,50 @@
+# Titres de la Wikipédia gun retenus pour le lot 5 (relus dans titres.tsv).
+# Le sens vient de l'équivalent français ou anglais du même article (liens entre langues).
+# Écartés : personnes, rois, films, titres composés transparents, mots déjà connus.
+
+titres:
+  - {mot: "Adajahú", fr: "sternum", en: "sternum", d: corps_humain}
+  - {mot: "Afọpatitọ", fr: "superstition", en: "superstition", d: culture, c: 0.5, q: ["Sens exact à vérifier : le titre est traduit par « superstition »."]}
+  - {mot: "Ahi", fr: "marché", en: "market", d: commerce, c: 0.85}
+  - {mot: "Alọnuzọnwiwa", fr: "artisanat", en: "craft", d: artisanat}
+  - {mot: "Alọnuzọ́n", fr: "métier, travail manuel", en: "job", d: economie}
+  - {mot: "Awulẹpamẹ", fr: "salle de bains, douche", en: "bathroom", d: habitat}
+  - {mot: "Ayọnu", fr: "Yoruba (peuple)", en: "Yoruba people", d: noms_propres, pos: nom_propre}
+  - {mot: "Bọlu-hihò", fr: "baseball (litt. « frapper la balle »)", en: "baseball", d: vie_quotidienne, c: 0.5}
+  - {mot: "Davunṣo", fr: "peigne", en: "comb", d: habitat}
+  - {mot: "Fọnnu", fr: "Fon (peuple)", en: "Fon people", d: noms_propres, pos: nom_propre}
+  - {mot: "Gunnu", fr: "Goun (peuple)", en: "Gun people", d: noms_propres, pos: nom_propre}
+  - {mot: "Hodide", fr: "avortement", en: "abortion", d: sante}
+  - {mot: "Hogbe", fr: "mot", en: "word", d: communication}
+  - {mot: "Jijizan", fr: "jour de naissance, anniversaire", en: "birth", d: temps, q: ["jiji (naître) + azán (jour) ?"]}
+  - {mot: "Jijọ", fr: "comportement, caractère", en: "behavior", d: culture}
+  - {mot: "Jọja", fr: "jeunesse, jeune", en: "youth", d: famille}
+  - {mot: "Jọwamọ", fr: "nature", en: "nature", d: nature}
+  - {mot: "Kansẹẹ-zọ̀n", fr: "cancer", en: "cancer", d: sante}
+  - {mot: "Linlin", fr: "nouvelle, information, actualité", en: "news", d: communication}
+  - {mot: "Lẹdowhenu", fr: "domestication (?)", en: "domestication", d: animaux, c: 0.35}
+  - {mot: "Naijilia", fr: "Nigeria", en: "Nigeria", d: noms_propres, pos: nom_propre}
+  - {mot: "Benẹ", fr: "Bénin", en: "Benin", d: noms_propres, pos: nom_propre}
+  - {mot: "Aflika", fr: "Afrique", en: "Africa", d: noms_propres, pos: nom_propre}
+  - {mot: "Ninọmẹ", fr: "éthique ; état, condition (?)", en: "ethics", d: culture, c: 0.4}
+  - {mot: "Nukunhunhun", fr: "civilisation (litt. « yeux ouverts » ?)", en: "civilization", d: culture}
+  - {mot: "Nukuntintọn", fr: "cécité", en: "blindness", d: sante}
+  - {mot: "Numọtolanmẹ", fr: "émotion, sentiment", en: "emotion", d: culture}
+  - {mot: "Nunina", fr: "cadeau, don", en: "gift", d: culture}
+  - {mot: "Odanflo", fr: "serpent", en: "snake", d: animaux, c: 0.55}
+  - {mot: "Ogangbakun", fr: "casque", en: "helmet", d: vetements}
+  - {mot: "Osẹnsisa", fr: "peinture", en: "painting", d: artisanat}
+  - {mot: "Otàngblo", fr: "légende, conte", en: "legend", d: culture}
+  - {mot: "Otànwe", fr: "roman (livre)", en: "novel", d: culture}
+  - {mot: "Sunzanhiawe", fr: "calendrier", en: "calendar", d: temps}
+  - {mot: "Tadudu", fr: "mal de tête", en: "headache", d: sante}
+  - {mot: "Takuẹ", fr: "impôt, taxe", en: "tax", d: economie}
+  - {mot: "Tohodidọ", fr: "politique (nom)", en: "politics", d: culture}
+  - {mot: "Towhan", fr: "guerre civile", en: "civil war", d: culture}
+  - {mot: "Tíátà", fr: "théâtre", en: "theatre", d: culture}
+  - {mot: "Wehọmẹvi", fr: "élève, étudiant", en: "student", d: culture}
+  - {mot: "Whehutọ", fr: "pêcheur", en: "fisherman", d: peche}
+  - {mot: "Wẹkẹ", fr: "univers", en: "universe", d: nature}
+  - {mot: "Yẹdenanutọ", fr: "photographe", en: "photographer", d: artisanat}
+  - {mot: "Zẹndido", fr: "poterie (fabrication)", en: "pottery", d: artisanat}
+  - {mot: "Ṣanmadídó", fr: "basilic africain (Ocimum gratissimum)", en: "African basil", d: plantes}

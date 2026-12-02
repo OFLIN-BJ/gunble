@@ -1,6 +1,6 @@
-# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# ENTRÉE GÉNÉRÉE, relue par un locuteur.
 # Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
-# Si vous corrigez cette entrée, passez `status` à draft ou review.
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
 
 id: goun-ogaba-001
 headword: ogába
@@ -8,8 +8,8 @@ headword_ascii: ogaba
 pos: nom
 senses:
 - id: 1
-  definition_fr: arc
-  definition_en: bow
+  definition_fr: flèche
+  definition_en: arrow
   domain: artisanat
   examples:
   - goun: … yí gbéyannu towe lẹ, ogába towe, po ogágọ towe …
@@ -22,8 +22,8 @@ senses:
     source: Bible gun 1923 (extrait)
     ref: bible-bwl23:2KI.9.24
   translations:
-    fr: arc
-    en: bow
+    fr: flèche
+    en: arrow
 attested_forms:
 - form: ogába
   source: bible-bwl23
@@ -47,10 +47,11 @@ provenance:
   open_questions:
   - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
   - Tons et transcription phonétique à établir par des locuteurs.
+  - 'Ancien sens proposé : arc. Dans la Bible 1923, ogába traduit « arc » (0.51) et ogá « arc ; flèche » : à départager.'
   evidence:
   - corpus: bible-bwl23
     sense: 1
-    verdict: confirme
+    verdict: a_verifier
     form: ogába
     verses: 30
     candidates_fr:
@@ -61,13 +62,19 @@ provenance:
     - bow (0.38, 24)
     - bows (0.32, 7)
     - bent (0.21, 4)
+  - corpus: wiktionnaire-gun
+    sense: 1
+    verdict: confirme
+    form: ogaba
+    candidates_en:
+    - arrow
 metadata:
   contributor: Jules TODJINOU
   source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
   created_at: '2026-12-01'
   updated_at: '2026-12-02'
   version: 1
-  notes: Sens confirmé par Jules TODJINOU (locuteur) le 2026-12-02.
+  notes: 'Réponse de Jules TODJINOU (locuteur) le 2026-12-02 [corrige] sens : flèche | note : les reste tu peux patcheer et metre la version de wiki Sens confirmé par Jules TODJINOU (locuteur) le 2026-12-02.'
   reviewers:
   - Jules TODJINOU
 status: review

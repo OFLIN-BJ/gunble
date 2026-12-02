@@ -6,13 +6,13 @@
 
 | Indicateur | Valeur |
 |---|---|
-| Entrées (mots, noms propres) | 1390 |
-| Sens | 1420 |
+| Entrées (mots, noms propres) | 1777 |
+| Sens | 1807 |
 | Expressions et phrases | 41 |
-| Relues par un locuteur | 759 (55 %) |
-| Encore à vérifier (`proposed`) | 628 (45 %) |
-| Exemples | 3970 (cantiques 934, Bible 3019, dont 562 traduits) |
-| Questions ouvertes pour les locuteurs | 2954 |
+| Relues par un locuteur | 759 (43 %) |
+| Encore à vérifier (`proposed`) | 1015 (57 %) |
+| Exemples | 4311 (cantiques 934, Bible 3019, dont 562 traduits) |
+| Questions ouvertes pour les locuteurs | 3442 |
 | Couverture des cantiques | 76.4 % des mots |
 | Couverture de la Bible 1923 | 15.9 % des mots |
 
@@ -32,8 +32,8 @@ Pour chaque mot des listes `data/listes/` (GunbleFinder) : déjà dans le dictio
 
 | Statut | Entrées | Part |
 |---|---|---|
-| relue par un locuteur | 759 | 55 % |
-| proposée (à vérifier) | 628 | 45 % |
+| proposée (à vérifier) | 1015 | 57 % |
+| relue par un locuteur | 759 | 43 % |
 | brouillon humain | 3 | 0 % |
 
 ## Par lot
@@ -41,6 +41,7 @@ Pour chaque mot des listes `data/listes/` (GunbleFinder) : déjà dans le dictio
 | Lot | Entrées | Statuts |
 |---|---|---|
 | bible-lot-03 | 897 | proposée (à vérifier) 628, relue par un locuteur 269 |
+| wiktionnaire-lot-05 | 387 | proposée (à vérifier) 387 |
 | bible-lot-02 | 240 | relue par un locuteur 240 |
 | ecc-lot-01 | 136 | relue par un locuteur 136 |
 | vie-courante-lot-04 | 102 | relue par un locuteur 102 |
@@ -53,6 +54,7 @@ Pour chaque mot des listes `data/listes/` (GunbleFinder) : déjà dans le dictio
 | Origine | Entrées |
 |---|---|
 | outils Gunble | 1380 |
+| publication | 387 |
 | contribution de locuteur | 7 |
 | saisie manuelle | 3 |
 
@@ -60,18 +62,18 @@ Pour chaque mot des listes `data/listes/` (GunbleFinder) : déjà dans le dictio
 
 | Catégorie | Entrées |
 |---|---|
-| nom_propre | 627 |
-| nom | 480 |
-| verbe | 115 |
-| adjectif | 42 |
-| adverbe | 34 |
-| numéral | 27 |
-| pronom | 16 |
+| nom | 771 |
+| nom_propre | 650 |
+| verbe | 159 |
+| adverbe | 45 |
+| adjectif | 44 |
+| numéral | 29 |
+| pronom | 23 |
+| déterminant | 11 |
+| préposition | 11 |
+| conjonction | 10 |
 | postposition | 10 |
-| déterminant | 9 |
-| préposition | 9 |
-| conjonction | 8 |
-| particule | 7 |
+| particule | 8 |
 | interjection | 5 |
 | locution | 1 |
 
@@ -79,38 +81,39 @@ Pour chaque mot des listes `data/listes/` (GunbleFinder) : déjà dans le dictio
 
 | Domaine | Code | Sens |
 |---|---|---|
-| Noms propres (personnes, peuples, lieux) | noms_propres | 627 |
-| Grammaire et éléments fonctionnels | grammaire | 113 |
-| Religion et spiritualité (Vodoun et autres) | religion | 109 |
-| Culture et société | culture | 97 |
-| Nombres et quantités | nombres | 46 |
-| Animaux | animaux | 40 |
-| Habitat et maison | habitat | 37 |
-| Corps humain | corps_humain | 36 |
-| Langues et communication | communication | 35 |
-| Espace et directions | espace | 34 |
-| Nature et environnement | nature | 29 |
-| Famille et relations sociales | famille | 29 |
-| Artisanat et métiers | artisanat | 26 |
-| Alimentation et boissons | alimentation | 23 |
-| Temps et durée | temps | 20 |
-| Activités économiques | economie | 17 |
-| Santé et médecine | sante | 17 |
-| Vie quotidienne | vie_quotidienne | 17 |
-| Plantes et végétation | plantes | 15 |
-| Vêtements et parures | vetements | 11 |
-| Météo et phénomènes naturels | meteo | 9 |
-| Eau et milieu aquatique | eau | 8 |
-| Musique et arts du spectacle | musique | 7 |
-| Sol et agriculture | sol_agriculture | 5 |
-| Cérémonies et rites | ceremonies | 4 |
-| Commerce et marché | commerce | 3 |
-| Pêche | peche | 2 |
-| Cuisine et préparation | cuisine | 2 |
+| Noms propres (personnes, peuples, lieux) | noms_propres | 653 |
+| Culture et société | culture | 150 |
+| Grammaire et éléments fonctionnels | grammaire | 134 |
+| Religion et spiritualité (Vodoun et autres) | religion | 119 |
+| Animaux | animaux | 77 |
+| Langues et communication | communication | 67 |
+| Habitat et maison | habitat | 65 |
+| Corps humain | corps_humain | 54 |
+| Nombres et quantités | nombres | 51 |
+| Espace et directions | espace | 47 |
+| Alimentation et boissons | alimentation | 46 |
+| Artisanat et métiers | artisanat | 40 |
+| Nature et environnement | nature | 39 |
+| Famille et relations sociales | famille | 36 |
+| Temps et durée | temps | 35 |
+| Santé et médecine | sante | 29 |
+| Vie quotidienne | vie_quotidienne | 29 |
+| Activités économiques | economie | 25 |
+| Plantes et végétation | plantes | 20 |
+| Vêtements et parures | vetements | 16 |
+| Musique et arts du spectacle | musique | 14 |
+| Eau et milieu aquatique | eau | 12 |
+| Météo et phénomènes naturels | meteo | 10 |
+| Cérémonies et rites | ceremonies | 9 |
+| Sol et agriculture | sol_agriculture | 9 |
+| Commerce et marché | commerce | 8 |
+| Pêche | peche | 4 |
+| Cuisine et préparation | cuisine | 4 |
+| Ingrédients et épices | ingredients | 3 |
 | Salutations et formules de politesse | salutations | 1 |
 | Espace et temps | espace_temps | 1 |
 
-**Domaines encore vides :** Ingrédients et épices, Proverbes et sagesse populaire
+**Domaines encore vides :** Proverbes et sagesse populaire
 
 
 ## Preuves et confiance
@@ -119,17 +122,17 @@ Preuves bibliques, par sens (`confirme` = le sens proposé figure parmi les meil
 
 | Verdict | Sens |
 |---|---|
-| confirme | 1374 |
-| a_verifier | 18 |
+| confirme | 1594 |
+| a_verifier | 23 |
 | absent_bible | 4 |
 
 Confiance déclarée :
 
 | Confiance | Entrées | Part |
 |---|---|---|
-| moyenne (0,6 – 0,8) | 537 | 39 % |
-| élevée (≥ 0,8) | 528 | 38 % |
-| faible (< 0,6) | 322 | 23 % |
+| moyenne (0,6 – 0,8) | 918 | 52 % |
+| élevée (≥ 0,8) | 529 | 30 % |
+| faible (< 0,6) | 327 | 18 % |
 | non renseignée | 3 | 0 % |
 
 ## Sources
@@ -137,13 +140,14 @@ Confiance déclarée :
 | Attestée dans | Entrées |
 |---|---|
 | Bible seulement | 1030 |
+| Wiktionnaire ou Wikipédia | 387 |
 | cantiques + Bible | 226 |
 | cantiques seulement | 131 |
 | aucun corpus (saisie manuelle) | 3 |
 
 - **Cantiques :** 606 formes sur 2196 rattachées à une entrée, soit 76.4 % des 29052 mots du corpus.
 - **Bible 1923 :** 1346 formes sur 25329, soit 15.9 % des 865167 mots du corpus.
-- **Entrées sans aucun exemple :** 0.
+- **Entrées sans aucun exemple :** 199.
 
 ## Relues par un locuteur
 
@@ -175,7 +179,7 @@ Confiance déclarée :
 | agbàn | goun-agban-001 | Jules TODJINOU | fardeau, charge ; biens |
 | agbanlin | goun-agbanlin-001 | Jules TODJINOU | cerf, antilope |
 | agbánvla | goun-agbanvla-001 | Jules TODJINOU | plat, bassin |
-| agbasa | goun-agbasa-001 | Jules TODJINOU | corps |
+| agbasa | goun-agbasa-001 | Jules TODJINOU | peau |
 | agbasalan | goun-agbasalan-001 | Jules TODJINOU | chair |
 | agbátɔnɔ | goun-agbatono-001 | Jules TODJINOU | indigent, nécessiteux |
 | agbègbèji | goun-agbegbeji-001 | Jules TODJINOU | environs, banlieue (d'une ville) |
@@ -188,7 +192,7 @@ Confiance déclarée :
 | agùndaho | goun-agundaho-001 | Jules TODJINOU | foule, multitude |
 | ahàn | goun-ahan-001 | Jules TODJINOU | boisson forte, liqueur |
 | ahididona | goun-ahididona-001 | Jules TODJINOU | estimation, évaluation |
-| ahlinhán | goun-ahlinhan-001 | Jules TODJINOU | chauve-souris |
+| ahlinhán | goun-ahlinhan-001 | Jules TODJINOU | paon ; aigrette |
 | ahɔ́ | goun-aho-001 | Jules TODJINOU | dette |
 | ahoho | goun-ahoho-001 | Jules TODJINOU | jumeaux |
 | ahɔlu | goun-aholu-001 | Jules TODJINOU | roi |
@@ -210,7 +214,7 @@ Confiance déclarée :
 | ajɔtɔ | goun-ajoto-002 | Jules TODJINOU | marchand, commerçant |
 | akán | goun-akan-001 | Jules TODJINOU | charbon, braise |
 | akasia | goun-akasia-001 | Jules TODJINOU | acacia |
-| akla | goun-akla-001 | Jules TODJINOU | pain |
+| akla | goun-akla-001 | Jules TODJINOU | biscuit, beignet de haricot |
 | aklahihi | goun-aklahihi-001 | Jules TODJINOU | gâteau |
 | aklekle | goun-aklekle-001 | Jules TODJINOU | scorpion |
 | akɔta | goun-akota-001 | Jules TODJINOU | nation, peuple |
@@ -610,7 +614,7 @@ Confiance déclarée :
 | oflin | goun-oflin-001 | Jules TODJINOU | souvenir, mémoire |
 | ofún | goun-ofun-001 | Jules TODJINOU | poil, cheveu |
 | ogá | goun-oga-001 | Jules TODJINOU | arc ; flèche |
-| ogába | goun-ogaba-001 | Jules TODJINOU | arc |
+| ogába | goun-ogaba-001 | Jules TODJINOU | flèche |
 | ogàntɔ | goun-oganto-001 | Jules TODJINOU | prisonnier |
 | ogànvɛ̃ | goun-oganve-001 | Jules TODJINOU | airain, bronze |
 | ogbàn | goun-ogban-001 | Jules TODJINOU | trente |
@@ -710,7 +714,7 @@ Confiance déclarée :
 | owhè | goun-owhe-001 | Jules TODJINOU | soleil ; année, an |
 | owhe | goun-owhe-002 | Jules TODJINOU | maison |
 | owhɛgbo | goun-owhegbo-001 | Jules TODJINOU | circoncision |
-| owhín | goun-owhin-001 | Jules TODJINOU | gazelle, chevreuil |
+| owhín | goun-owhin-001 | Jules TODJINOU | girafe |
 | owhlɛ | goun-owhle-001 | Jules TODJINOU | planche |
 | owhle | goun-owhle-002 | Jules TODJINOU | tourterelle, pigeon |
 | owín | goun-owin-001 | Jules TODJINOU | miel |
@@ -913,5 +917,5 @@ Confiance déclarée :
 
 | Contributeur | Entrées |
 |---|---|
-| Jules TODJINOU | 1389 |
+| Jules TODJINOU | 1776 |
 | Jules Todjinou | 1 |

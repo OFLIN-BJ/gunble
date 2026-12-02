@@ -1,6 +1,6 @@
-# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# ENTRÉE GÉNÉRÉE, relue par un locuteur.
 # Auteur : Jules TODJINOU  |  Lot : data/proposals/ecc-lot-01.yaml  |  Outil : GunbleGenerator
-# Si vous corrigez cette entrée, passez `status` à draft ou review.
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
 
 id: goun-hinhon-001
 headword: hinhɔn
@@ -63,16 +63,23 @@ provenance:
     - light (0.12, 16)
     - shining (0.12, 2)
     - candle (0.11, 2)
+  - corpus: wiktionnaire-gun
+    sense: 1
+    verdict: confirme
+    form: hinhọ́n
+    candidates_en:
+    - light
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/
   created_at: '2026-12-01'
   updated_at: '2026-12-02'
   version: 1
-  notes: Sens confirmé par Jules TODJINOU (locuteur) le 2026-12-02.
+  notes: 'Prononciation : Wiktionnaire (CC BY-SA), à confirmer. Sens confirmé par Jules TODJINOU (locuteur) le 2026-12-02.'
   reviewers:
   - Jules TODJINOU
 status: review
 tags:
 - ecc-lot-01
 - cantique
+phonetic: /hĩ̄.hɔ̃́/

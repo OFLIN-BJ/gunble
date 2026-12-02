@@ -1,6 +1,6 @@
-# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# ENTRÉE GÉNÉRÉE, relue par un locuteur.
 # Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
-# Si vous corrigez cette entrée, passez `status` à draft ou review.
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
 
 id: goun-whedato-001
 headword: whɛ̀datɔ
@@ -65,6 +65,12 @@ provenance:
     - judges (0.68, 33)
     - judge (0.14, 15)
     - punished (0.06, 2)
+  - corpus: wiktionnaire-gun
+    sense: 1
+    verdict: confirme
+    form: whẹdatọ
+    candidates_en:
+    - judge
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/

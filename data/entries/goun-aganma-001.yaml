@@ -1,0 +1,39 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/wiktionnaire-lot-05.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: goun-aganma-001
+headword: aganma
+headword_ascii: aganma
+pos: nom
+senses:
+- id: 1
+  definition_fr: caméléon
+  definition_en: chameleon
+  domain: animaux
+  translations:
+    fr: caméléon
+    en: chameleon
+etymology:
+  notes: 'Wiktionnaire (en anglais) : Cognates with Fon aganmà, Saxwe Gbe gànmà, Aja (West Africa) ganma, Ewe agama, likely from Yoruba agẹmọ'
+attested_forms:
+- form: aganma
+  source: wiktionnaire-gun
+phonetic: /ā.ɡã̀.mã̄/
+provenance:
+  origin: publication
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs: []
+  confidence: 0.75
+  open_questions:
+  - Tons et transcription phonétique à établir par des locuteurs.
+metadata:
+  contributor: Jules TODJINOU
+  source: Wiktionnaire (gun), CC BY-SA
+  created_at: '2026-12-02'
+  updated_at: '2026-12-02'
+  version: 1
+status: proposed
+tags:
+- wiktionnaire-lot-05

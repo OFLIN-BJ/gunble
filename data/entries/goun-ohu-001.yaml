@@ -1,6 +1,6 @@
-# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# ENTRÉE GÉNÉRÉE, relue par un locuteur.
 # Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
-# Si vous corrigez cette entrée, passez `status` à draft ou review.
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
 
 id: goun-ohu-001
 headword: ohù
@@ -72,6 +72,18 @@ provenance:
     - sea (0.90, 313)
     - waters (0.15, 44)
     - red (0.14, 27)
+  - corpus: wiktionnaire-gun
+    sense: 1
+    verdict: confirme
+    form: ohu
+    candidates_en:
+    - sea, ocean
+  - corpus: wiktionnaire-gun
+    sense: 1
+    verdict: confirme
+    form: xu
+    candidates_en:
+    - sea, ocean
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/

@@ -1,6 +1,6 @@
-# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# ENTRÉE GÉNÉRÉE, relue par un locuteur.
 # Auteur : Jules TODJINOU  |  Lot : data/proposals/ecc-lot-01.yaml  |  Outil : GunbleGenerator
-# Si vous corrigez cette entrée, passez `status` à draft ou review.
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
 
 id: goun-sogan-001
 headword: sɔgan
@@ -66,6 +66,12 @@ provenance:
     - can (0.34, 192)
     - cannot (0.28, 152)
     - could (0.26, 141)
+  - corpus: wiktionnaire-gun
+    sense: 1
+    verdict: confirme
+    form: sọgan
+    candidates_en:
+    - to be able to, can
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

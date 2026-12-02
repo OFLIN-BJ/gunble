@@ -1,0 +1,44 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/wiktionnaire-lot-05.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: goun-awu-001
+headword: awu
+headword_ascii: awu
+pos: nom
+senses:
+- id: 1
+  definition_fr: vêtement, habit
+  definition_en: garment; coat
+  domain: vetements
+  translations:
+    fr: vêtement, habit
+    en: garment
+  examples:
+  - goun: Mlɔetɔa tso ʋɔnudrɔ̃lawo ƒe awu blɔ siwo wodona le kɔnu nu gbɔ.
+    source: Wikipédia en gun (CC BY-SA 4.0)
+    ref: guwwiki:220
+  - goun: Tsɔ kpe ɖe eŋu la, ametakpɔwu lae plate umpire dona le eƒe awu te.
+    source: Wikipédia en gun (CC BY-SA 4.0)
+    ref: guwwiki:220
+attested_forms:
+- form: awu
+  source: wiktionnaire-gun
+phonetic: /ā.wù/
+provenance:
+  origin: publication
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs: []
+  confidence: 0.75
+  open_questions:
+  - Tons et transcription phonétique à établir par des locuteurs.
+metadata:
+  contributor: Jules TODJINOU
+  source: Wiktionnaire (gun), CC BY-SA
+  created_at: '2026-12-02'
+  updated_at: '2026-12-02'
+  version: 1
+status: proposed
+tags:
+- wiktionnaire-lot-05

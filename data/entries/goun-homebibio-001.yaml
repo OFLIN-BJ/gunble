@@ -1,0 +1,45 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/wiktionnaire-lot-05.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: goun-homebibio-001
+headword: homɛbibiɔ
+headword_ascii: homebibio
+pos: nom
+senses:
+- id: 1
+  definition_fr: introduction
+  definition_en: introduction
+  domain: communication
+  translations:
+    fr: introduction
+    en: introduction
+  examples:
+  - goun: Otàn lọ bẹ po homẹbibiọ de po gando nawé de go.
+    source: Wikipédia en gun (CC BY-SA 4.0)
+    ref: guwwiki:3263
+etymology:
+  notes: 'Wiktionnaire (en anglais) : From hòmẹ̀ (“inside”) + bíbíọ́ (“reduplication of bíọ́ (to enter)”)'
+attested_forms:
+- form: homẹbibiọ
+  source: wiktionnaire-gun
+- form: xomɛbibiɔ
+  source: wiktionnaire-gun
+phonetic: /xò.mɛ̃̀.bí.bí.ɔ́/
+provenance:
+  origin: publication
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs: []
+  confidence: 0.75
+  open_questions:
+  - Tons et transcription phonétique à établir par des locuteurs.
+metadata:
+  contributor: Jules TODJINOU
+  source: Wiktionnaire (gun), CC BY-SA
+  created_at: '2026-12-02'
+  updated_at: '2026-12-02'
+  version: 1
+status: proposed
+tags:
+- wiktionnaire-lot-05

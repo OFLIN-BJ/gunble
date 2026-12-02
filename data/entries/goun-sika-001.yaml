@@ -1,6 +1,6 @@
-# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# ENTRÉE GÉNÉRÉE, relue par un locuteur.
 # Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
-# Si vous corrigez cette entrée, passez `status` à draft ou review.
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
 
 id: goun-sika-001
 headword: sika
@@ -65,13 +65,19 @@ provenance:
     - gold (0.94, 344)
     - silver (0.48, 158)
     - pure (0.17, 41)
+  - corpus: wiktionnaire-gun
+    sense: 1
+    verdict: confirme
+    form: sika
+    candidates_en:
+    - gold
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
   created_at: '2026-12-01'
   updated_at: '2026-12-02'
   version: 1
-  notes: Sens confirmé par Jules TODJINOU (locuteur) le 2026-12-02.
+  notes: 'Prononciation : Wiktionnaire (CC BY-SA), à confirmer. Sens confirmé par Jules TODJINOU (locuteur) le 2026-12-02.'
   reviewers:
   - Jules TODJINOU
 status: review
@@ -79,3 +85,4 @@ tags:
 - bible-lot-02
 - cantique
 - bible
+phonetic: /sí.ká/

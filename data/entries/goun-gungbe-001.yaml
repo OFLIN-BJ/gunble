@@ -1,0 +1,46 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/wiktionnaire-lot-05.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: goun-gungbe-001
+headword: Gungbe
+headword_ascii: gungbe
+pos: nom
+senses:
+- id: 1
+  definition_fr: langue gun
+  definition_en: Gun language
+  domain: communication
+  translations:
+    fr: langue gun
+    en: Gun language
+  examples:
+  - goun: Gungbe wẹ yin ogbè awetọ he nọ yin didó hugan to Bénin.
+    source: Wikipédia en gun (CC BY-SA 4.0)
+    ref: guwwiki:341
+  - goun: Gungbe wɛ nyí ogbè awetɔ xe nɔ nyí didó húgǎn to Bénin.
+    source: Wikipédia en gun (CC BY-SA 4.0)
+    ref: guwwiki:2635
+etymology:
+  notes: 'Wiktionnaire (en anglais) : From Gun (“Gun people”) + gbè (“language”)'
+attested_forms:
+- form: Gungbe
+  source: wiktionnaire-gun
+phonetic: /ɡṹ.ɡ͡bè/
+provenance:
+  origin: publication
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs: []
+  confidence: 0.75
+  open_questions:
+  - Tons et transcription phonétique à établir par des locuteurs.
+metadata:
+  contributor: Jules TODJINOU
+  source: Wiktionnaire (gun), CC BY-SA
+  created_at: '2026-12-02'
+  updated_at: '2026-12-02'
+  version: 1
+status: proposed
+tags:
+- wiktionnaire-lot-05

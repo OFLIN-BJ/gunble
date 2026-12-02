@@ -1,6 +1,6 @@
-# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# ENTRÉE GÉNÉRÉE, relue par un locuteur.
 # Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
-# Si vous corrigez cette entrée, passez `status` à draft ou review.
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
 
 id: goun-lengbohoto-001
 headword: lɛngbɔhɔtɔ
@@ -68,6 +68,12 @@ provenance:
     - shepherd (0.55, 23)
     - shepherds (0.27, 10)
     - pastors (0.16, 4)
+  - corpus: wiktionnaire-gun
+    sense: 1
+    verdict: confirme
+    form: lẹngbọhọtọ
+    candidates_en:
+    - shepherd
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/

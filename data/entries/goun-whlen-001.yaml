@@ -1,6 +1,6 @@
-# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# ENTRÉE GÉNÉRÉE, relue par un locuteur.
 # Auteur : Jules TODJINOU  |  Lot : data/proposals/ecc-lot-01.yaml  |  Outil : GunbleGenerator
-# Si vous corrigez cette entrée, passez `status` à draft ou review.
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
 
 id: goun-whlen-001
 headword: whlɛn
@@ -78,16 +78,23 @@ provenance:
     - save (0.44, 155)
     - deliver (0.38, 147)
     - saved (0.26, 76)
+  - corpus: wiktionnaire-gun
+    sense: 1
+    verdict: confirme
+    form: hwlɛ
+    candidates_en:
+    - to save
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/
   created_at: '2026-12-01'
   updated_at: '2026-12-02'
   version: 1
-  notes: Sens confirmé par Jules TODJINOU (locuteur) le 2026-12-02.
+  notes: 'Prononciation : Wiktionnaire (CC BY-SA), à confirmer. Sens confirmé par Jules TODJINOU (locuteur) le 2026-12-02.'
   reviewers:
   - Jules TODJINOU
 status: review
 tags:
 - ecc-lot-01
 - cantique
+phonetic: /ɣʷlɛ̀/

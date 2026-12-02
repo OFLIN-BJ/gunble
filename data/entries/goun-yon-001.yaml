@@ -1,0 +1,48 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/wiktionnaire-lot-05.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: goun-yon-001
+headword: yɔn
+headword_ascii: yon
+pos: verbe
+senses:
+- id: 1
+  definition_fr: être bon
+  definition_en: to be good
+  domain: grammaire
+  translations:
+    fr: être bon
+    en: to be good
+  examples:
+  - goun: mí yọn do Akran Ahọlu Menutoyí.
+    source: Wikipédia en gun (CC BY-SA 4.0)
+    ref: guwwiki:321
+  - goun: Gbeyinyan ko zọn bọ kanlin delẹ ma yọn mọ ba.
+    source: Wikipédia en gun (CC BY-SA 4.0)
+    ref: guwwiki:327
+etymology:
+  notes: 'Wiktionnaire (en anglais) : From Proto-Gbe *yṍ. Cognates include Fon nyɔ́, Saxwe Gbe nyɔ́, Aja (West Africa) nyɔ́ and Ewe nyo.'
+attested_forms:
+- form: yọn
+  source: wiktionnaire-gun
+- form: nyɔ
+  source: wiktionnaire-gun
+phonetic: /ɲɔ̃́/
+provenance:
+  origin: publication
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs: []
+  confidence: 0.75
+  open_questions:
+  - Tons et transcription phonétique à établir par des locuteurs.
+metadata:
+  contributor: Jules TODJINOU
+  source: Wiktionnaire (gun), CC BY-SA
+  created_at: '2026-12-02'
+  updated_at: '2026-12-02'
+  version: 1
+status: proposed
+tags:
+- wiktionnaire-lot-05

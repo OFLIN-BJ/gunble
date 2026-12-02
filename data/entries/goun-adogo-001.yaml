@@ -1,0 +1,48 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/wiktionnaire-lot-05.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: goun-adogo-001
+headword: adɔgo
+headword_ascii: adogo
+pos: nom
+senses:
+- id: 1
+  definition_fr: estomac
+  definition_en: stomach
+  domain: corps_humain
+  translations:
+    fr: estomac
+    en: stomach
+  examples:
+  - goun: ‎Flumẹjijẹ ehe tọn zọ́n bọ e adọgo lọ gble do e.
+    source: Wikipédia en gun (CC BY-SA 4.0)
+    ref: guwwiki:3089
+  - goun: ‎Flumɛjijɛ exe tɔn zɔ́n bɔ é aɖɔgo lɔ gble dó é.
+    source: Wikipédia en gun (CC BY-SA 4.0)
+    ref: guwwiki:3203
+etymology:
+  notes: 'Wiktionnaire (en anglais) : From Proto-Gbe *-dɔ-, *-dɔví. By surface analysis, adọ̀ (“intestine/innards”) + go.
+
+    Cognates include Fon adɔ̀gbó, Fon adɔ̀gò, Saxwe Gbe dɔ̀gbò, Aja (West Africa) adɔmɛ and Ewe dɔme.'
+attested_forms:
+- form: adọgo
+  source: wiktionnaire-gun
+phonetic: /ā.dɔ̀.ɡō/
+provenance:
+  origin: publication
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs: []
+  confidence: 0.75
+  open_questions:
+  - Tons et transcription phonétique à établir par des locuteurs.
+metadata:
+  contributor: Jules TODJINOU
+  source: Wiktionnaire (gun), CC BY-SA
+  created_at: '2026-12-02'
+  updated_at: '2026-12-02'
+  version: 1
+status: proposed
+tags:
+- wiktionnaire-lot-05

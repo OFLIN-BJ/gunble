@@ -1,6 +1,6 @@
-# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# ENTRÉE GÉNÉRÉE, relue par un locuteur.
 # Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
-# Si vous corrigez cette entrée, passez `status` à draft ou review.
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
 
 id: goun-oga-001
 headword: ogá
@@ -64,6 +64,12 @@ provenance:
     - arrows (0.58, 35)
     - bow (0.34, 30)
     - arrow (0.29, 14)
+  - corpus: wiktionnaire-gun
+    sense: 1
+    verdict: confirme
+    form: oga
+    candidates_en:
+    - bow (weapon)
 metadata:
   contributor: Jules TODJINOU
   source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/

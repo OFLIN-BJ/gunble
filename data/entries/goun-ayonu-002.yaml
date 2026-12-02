@@ -1,0 +1,44 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/wiktionnaire-lot-05.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: goun-ayonu-002
+headword: Ayɔnu
+headword_ascii: ayonu
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Yoruba (peuple)
+  definition_en: Yoruba people
+  domain: noms_propres
+  translations:
+    fr: Yoruba
+    en: Yoruba people
+  examples:
+  - goun: E sọ yin Ayọnu vijiji de.
+    source: Wikipédia en gun (CC BY-SA 4.0)
+    ref: guwwiki:356
+  - goun: Suhugan ayọnu lẹ tọn wẹ nọ do Ayọ-gbe .
+    source: Wikipédia en gun (CC BY-SA 4.0)
+    ref: guwwiki:180
+attested_forms:
+- form: Ayọnu
+  source: wikipedia-gun
+provenance:
+  origin: publication
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs: []
+  confidence: 0.65
+  open_questions:
+  - 'Sens tiré du titre d''un article de Wikipédia et de son équivalent français ou anglais : à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+metadata:
+  contributor: Jules TODJINOU
+  source: Wikipédia en gun, CC BY-SA 4.0
+  created_at: '2026-12-02'
+  updated_at: '2026-12-02'
+  version: 1
+status: proposed
+tags:
+- wiktionnaire-lot-05

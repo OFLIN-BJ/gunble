@@ -1,0 +1,46 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/wiktionnaire-lot-05.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: goun-sato-001
+headword: satɔ
+headword_ascii: sato
+pos: nom
+senses:
+- id: 1
+  definition_fr: sato, grand tambour des fêtes gun
+  definition_en: a tall drum used by Gun people in festivals, namely the Sato festival in Badagry
+  domain: musique
+  translations:
+    fr: sato, grand tambour des fêtes gun
+    en: a tall drum used by Gun people in festivals, namely the Sato festival in Badagry
+  examples:
+  - goun: Onọ etọn sọ yin bledi satọ de.
+    source: Wikipédia en gun (CC BY-SA 4.0)
+    ref: guwwiki:116
+  - goun: The Sato drum is played at major festivals and ceremonies.
+    source: Wikipédia en gun (CC BY-SA 4.0)
+    ref: guwwiki:2721
+etymology:
+  notes: 'Wiktionnaire (en anglais) : From Sátɔ́ (“a Gun festival”). Cognates include Fon sátɔ́'
+attested_forms:
+- form: satɔ
+  source: wiktionnaire-gun
+phonetic: /sá.tɔ́/
+provenance:
+  origin: publication
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs: []
+  confidence: 0.75
+  open_questions:
+  - Tons et transcription phonétique à établir par des locuteurs.
+metadata:
+  contributor: Jules TODJINOU
+  source: Wiktionnaire (gun), CC BY-SA
+  created_at: '2026-12-02'
+  updated_at: '2026-12-02'
+  version: 1
+status: proposed
+tags:
+- wiktionnaire-lot-05

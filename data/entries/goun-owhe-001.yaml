@@ -1,6 +1,6 @@
-# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# ENTRÉE GÉNÉRÉE, relue par un locuteur.
 # Auteur : Jules TODJINOU  |  Lot : data/proposals/ecc-lot-01.yaml  |  Outil : GunbleGenerator
-# Si vous corrigez cette entrée, passez `status` à draft ou review.
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
 
 id: goun-owhe-001
 headword: owhè
@@ -104,6 +104,30 @@ provenance:
     - years (0.65, 428)
     - year (0.49, 297)
     - sun (0.26, 135)
+  - corpus: wiktionnaire-gun
+    sense: 1
+    verdict: confirme
+    form: whe
+    candidates_en:
+    - sun
+  - corpus: wiktionnaire-gun
+    sense: 2
+    verdict: confirme
+    form: whe
+    candidates_en:
+    - year
+  - corpus: wiktionnaire-gun
+    sense: 2
+    verdict: confirme
+    form: xwe
+    candidates_en:
+    - year
+  - corpus: wiktionnaire-gun
+    sense: 2
+    verdict: confirme
+    form: oxwe
+    candidates_en:
+    - year
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

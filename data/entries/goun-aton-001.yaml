@@ -1,6 +1,6 @@
-# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# ENTRÉE GÉNÉRÉE, relue par un locuteur.
 # Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
-# Si vous corrigez cette entrée, passez `status` à draft ou review.
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
 
 id: goun-aton-001
 headword: atɔ̀n
@@ -65,13 +65,19 @@ provenance:
     - three (0.78, 278)
     - days (0.10, 55)
     - months (0.10, 17)
+  - corpus: wiktionnaire-gun
+    sense: 1
+    verdict: confirme
+    form: atɔn
+    candidates_en:
+    - three
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
   created_at: '2026-12-01'
   updated_at: '2026-12-02'
   version: 1
-  notes: Sens confirmé par Jules TODJINOU (locuteur) le 2026-12-02.
+  notes: 'Prononciation : Wiktionnaire (CC BY-SA), à confirmer. Sens confirmé par Jules TODJINOU (locuteur) le 2026-12-02.'
   reviewers:
   - Jules TODJINOU
 status: review
@@ -79,3 +85,4 @@ tags:
 - bible-lot-02
 - cantique
 - bible
+phonetic: /ā.tɔ̃̀/

@@ -1,6 +1,6 @@
-# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# ENTRÉE GÉNÉRÉE, relue par un locuteur.
 # Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
-# Si vous corrigez cette entrée, passez `status` à draft ou review.
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
 
 id: goun-ohu-002
 headword: ohú
@@ -73,6 +73,18 @@ provenance:
     - bones (0.83, 78)
     - bone (0.28, 17)
     - skin (0.09, 8)
+  - corpus: wiktionnaire-gun
+    sense: 1
+    verdict: confirme
+    form: ohu
+    candidates_en:
+    - bone
+  - corpus: wiktionnaire-gun
+    sense: 1
+    verdict: confirme
+    form: xu
+    candidates_en:
+    - bone
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/

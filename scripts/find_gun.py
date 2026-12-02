@@ -41,6 +41,9 @@ except ImportError:
     print("[ERREUR] Dépendance manquante. Exécutez : pip install pyyaml")
     sys.exit(1)
 
+# lecture rapide (analyseur C) quand il est disponible
+yaml.safe_load = lambda s: yaml.load(s, Loader=getattr(yaml, "CSafeLoader", yaml.SafeLoader))
+
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from extract_ecc_corpus import normalize_form  # noqa: E402
 from align_bible import aligned_refs, base_form, load_version, tokens_gun, tokens_target  # noqa: E402

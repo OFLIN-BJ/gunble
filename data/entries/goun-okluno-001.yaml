@@ -1,6 +1,6 @@
-# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# ENTRÉE GÉNÉRÉE, relue par un locuteur.
 # Auteur : Jules TODJINOU  |  Lot : data/proposals/ecc-lot-01.yaml  |  Outil : GunbleGenerator
-# Si vous corrigez cette entrée, passez `status` à draft ou review.
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
 
 id: goun-okluno-001
 headword: Oklunɔ
@@ -78,6 +78,18 @@ provenance:
     - lord (0.98, 6474)
     - the (0.41, 6241)
     - of (0.36, 4438)
+  - corpus: wiktionnaire-gun
+    sense: 1
+    verdict: confirme
+    form: oklunɔ
+    candidates_en:
+    - lord
+  - corpus: wiktionnaire-gun
+    sense: 1
+    verdict: confirme
+    form: oklunọ
+    candidates_en:
+    - lord
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

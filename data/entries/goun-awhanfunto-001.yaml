@@ -1,6 +1,6 @@
-# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# ENTRÉE GÉNÉRÉE, relue par un locuteur.
 # Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
-# Si vous corrigez cette entrée, passez `status` à draft ou review.
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
 
 id: goun-awhanfunto-001
 headword: awhànfuntɔ
@@ -61,16 +61,23 @@ provenance:
     - army (0.59, 42)
     - forces (0.21, 9)
     - kareah (0.20, 8)
+  - corpus: wiktionnaire-gun
+    sense: 1
+    verdict: confirme
+    form: ahwanfuntɔ
+    candidates_en:
+    - soldier
 metadata:
   contributor: Jules TODJINOU
   source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
   created_at: '2026-12-01'
   updated_at: '2026-12-02'
   version: 1
-  notes: 'Réponse de Jules TODJINOU (locuteur) le 2026-12-02 [corrige] sens : armée, troupe, guerier,, combatant'
+  notes: 'Prononciation : Wiktionnaire (CC BY-SA), à confirmer. Réponse de Jules TODJINOU (locuteur) le 2026-12-02 [corrige] sens : armée, troupe, guerier,, combatant'
   reviewers:
   - Jules TODJINOU
 status: review
 tags:
 - bible-lot-03
 - bible
+phonetic: /ā.ɣʷã̀.fũ̀.tɔ́/

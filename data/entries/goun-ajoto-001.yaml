@@ -1,6 +1,6 @@
-# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# ENTRÉE GÉNÉRÉE, relue par un locuteur.
 # Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
-# Si vous corrigez cette entrée, passez `status` à draft ou review.
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
 
 id: goun-ajoto-001
 headword: ajotɔ
@@ -65,13 +65,19 @@ provenance:
     - thief (0.70, 26)
     - thieves (0.48, 15)
     - robbers (0.25, 7)
+  - corpus: wiktionnaire-gun
+    sense: 1
+    verdict: confirme
+    form: ajotɔ
+    candidates_en:
+    - thief
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
   created_at: '2026-12-01'
   updated_at: '2026-12-02'
   version: 1
-  notes: Sens confirmé par Jules TODJINOU (locuteur) le 2026-12-02.
+  notes: 'Prononciation : Wiktionnaire (CC BY-SA), à confirmer. Sens confirmé par Jules TODJINOU (locuteur) le 2026-12-02.'
   reviewers:
   - Jules TODJINOU
 status: review
@@ -79,3 +85,4 @@ tags:
 - bible-lot-03
 - cantique
 - bible
+phonetic: /à.d͡ʒò.tɔ́/

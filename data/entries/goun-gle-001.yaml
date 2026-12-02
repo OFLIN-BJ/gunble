@@ -1,0 +1,46 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/wiktionnaire-lot-05.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: goun-gle-001
+headword: gle
+headword_ascii: gle
+pos: nom
+senses:
+- id: 1
+  definition_fr: champ, ferme
+  definition_en: farm
+  domain: sol_agriculture
+  translations:
+    fr: champ, ferme
+    en: farm
+  examples:
+  - goun: Ọbasanjọ sin ogle gbloada bọ ada gle tọn de ma dẹ́n to finẹ.
+    source: Wikipédia en gun (CC BY-SA 4.0)
+    ref: guwwiki:588
+  - goun: Mẹheto oto lọ mẹ lẹ yin yinyọnẹn na gle zọn ye tọn le.
+    source: Wikipédia en gun (CC BY-SA 4.0)
+    ref: guwwiki:859
+etymology:
+  notes: 'Wiktionnaire (en anglais) : Cognates include Fon glèta, Xwela Gbe glè, Ewe agble.'
+attested_forms:
+- form: gle
+  source: wiktionnaire-gun
+phonetic: /ɡlè/
+provenance:
+  origin: publication
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs: []
+  confidence: 0.75
+  open_questions:
+  - Tons et transcription phonétique à établir par des locuteurs.
+metadata:
+  contributor: Jules TODJINOU
+  source: Wiktionnaire (gun), CC BY-SA
+  created_at: '2026-12-02'
+  updated_at: '2026-12-02'
+  version: 1
+status: proposed
+tags:
+- wiktionnaire-lot-05

@@ -1,6 +1,6 @@
-# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# ENTRÉE GÉNÉRÉE, relue par un locuteur.
 # Auteur : Jules TODJINOU  |  Lot : data/proposals/ecc-lot-01.yaml  |  Outil : GunbleGenerator
-# Si vous corrigez cette entrée, passez `status` à draft ou review.
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
 
 id: goun-vi-001
 headword: vi
@@ -64,6 +64,18 @@ provenance:
     - children (0.77, 1364)
     - israel (0.31, 674)
     - son (0.26, 504)
+  - corpus: wiktionnaire-gun
+    sense: 1
+    verdict: confirme
+    form: vi
+    candidates_en:
+    - child
+  - corpus: wiktionnaire-gun
+    sense: 1
+    verdict: confirme
+    form: ovi
+    candidates_en:
+    - child
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

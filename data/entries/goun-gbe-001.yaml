@@ -1,6 +1,6 @@
-# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# ENTRÉE GÉNÉRÉE, relue par un locuteur.
 # Auteur : Jules TODJINOU  |  Lot : data/proposals/ecc-lot-01.yaml  |  Outil : GunbleGenerator
-# Si vous corrigez cette entrée, passez `status` à draft ou review.
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
 
 id: goun-gbe-001
 headword: gbɛ
@@ -64,6 +64,18 @@ provenance:
     - day (0.46, 607)
     - house (0.32, 450)
     - on (0.14, 200)
+  - corpus: wiktionnaire-gun
+    sense: 1
+    verdict: confirme
+    form: gbɛ
+    candidates_en:
+    - life
+  - corpus: wiktionnaire-gun
+    sense: 1
+    verdict: confirme
+    form: ogbẹ
+    candidates_en:
+    - life
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

@@ -1,0 +1,46 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/wiktionnaire-lot-05.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: goun-dotoxwe-001
+headword: dotoxwe
+headword_ascii: dotoxwe
+pos: nom
+senses:
+- id: 1
+  definition_fr: hôpital
+  definition_en: hospital
+  domain: sante
+  translations:
+    fr: hôpital
+    en: hospital
+  examples:
+  - goun: N se ɖɔ é tindó dótoxwe to Obinze, sɛkpɔ owěrri, ayimatɛn Imo tɔn.
+    source: Wikipédia en gun (CC BY-SA 4.0)
+    ref: guwwiki:2628
+  - goun: Tutu ku to dótoxwé ɖaxo Cape Town tɔn to azán koatɔn-nukúndókpótɔ Awewesun oxwe 2021.
+    source: Wikipédia en gun (CC BY-SA 4.0)
+    ref: guwwiki:2605
+etymology:
+  notes: 'Wiktionnaire (en anglais) : From dotó (“doctor”) + xwé (“house”).'
+attested_forms:
+- form: dotoxwe
+  source: wiktionnaire-gun
+phonetic: /do.tó.χʷé/
+provenance:
+  origin: publication
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs: []
+  confidence: 0.75
+  open_questions:
+  - Tons et transcription phonétique à établir par des locuteurs.
+metadata:
+  contributor: Jules TODJINOU
+  source: Wiktionnaire (gun), CC BY-SA
+  created_at: '2026-12-02'
+  updated_at: '2026-12-02'
+  version: 1
+status: proposed
+tags:
+- wiktionnaire-lot-05

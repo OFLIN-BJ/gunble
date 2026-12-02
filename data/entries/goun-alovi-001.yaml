@@ -1,0 +1,48 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/wiktionnaire-lot-05.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: goun-alovi-001
+headword: alɔvi
+headword_ascii: alovi
+pos: nom
+senses:
+- id: 1
+  definition_fr: doigt
+  definition_en: finger
+  domain: corps_humain
+  translations:
+    fr: doigt
+    en: finger
+  examples:
+  - goun: Popolẹpo to pọmẹ nọ yin alọvi atọ́n.
+    source: Wikipédia en gun (CC BY-SA 4.0)
+    ref: guwwiki:131
+  - goun: Kpókpólɛkpó to kpɔmɛ nɔ nyí alɔvi atɔ́n.
+    source: Wikipédia en gun (CC BY-SA 4.0)
+    ref: guwwiki:2980
+etymology:
+  notes: 'Wiktionnaire (en anglais) : From àlɔ̀ (“hand”) + -ví (“diminutive suffix”). Cognates include Fon alɔví, Saxwe Gbe lɔví, Aja (West Africa) alɔvi'
+attested_forms:
+- form: alɔvi
+  source: wiktionnaire-gun
+- form: alọvi
+  source: wiktionnaire-gun
+phonetic: /à.lɔ̀.ví/
+provenance:
+  origin: publication
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs: []
+  confidence: 0.75
+  open_questions:
+  - Tons et transcription phonétique à établir par des locuteurs.
+metadata:
+  contributor: Jules TODJINOU
+  source: Wiktionnaire (gun), CC BY-SA
+  created_at: '2026-12-02'
+  updated_at: '2026-12-02'
+  version: 1
+status: proposed
+tags:
+- wiktionnaire-lot-05

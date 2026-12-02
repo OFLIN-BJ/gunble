@@ -1,6 +1,6 @@
-# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# ENTRÉE GÉNÉRÉE, relue par un locuteur.
 # Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
-# Si vous corrigez cette entrée, passez `status` à draft ou review.
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
 
 id: goun-akue-001
 headword: akuɛ
@@ -65,6 +65,20 @@ provenance:
     - money (0.82, 104)
     - price (0.17, 14)
     - sacks (0.13, 9)
+  - corpus: wiktionnaire-gun
+    sense: 1
+    verdict: confirme
+    form: akwẹ
+    candidates_en:
+    - money
+    - shell, cowry shell
+  - corpus: wiktionnaire-gun
+    sense: 1
+    verdict: confirme
+    form: akwɛ
+    candidates_en:
+    - money
+    - shell, cowry shell
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/

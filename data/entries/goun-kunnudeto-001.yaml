@@ -1,6 +1,6 @@
-# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# ENTRÉE GÉNÉRÉE, relue par un locuteur.
 # Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
-# Si vous corrigez cette entrée, passez `status` à draft ou review.
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
 
 id: goun-kunnudeto-001
 headword: kunnudetɔ
@@ -64,6 +64,12 @@ provenance:
     - witnesses (0.62, 40)
     - witness (0.38, 38)
     - false (0.20, 14)
+  - corpus: wiktionnaire-gun
+    sense: 1
+    verdict: confirme
+    form: kunnudetọ
+    candidates_en:
+    - witness
 metadata:
   contributor: Jules TODJINOU
   source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/

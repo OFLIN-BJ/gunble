@@ -1,6 +1,6 @@
-# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# ENTRÉE GÉNÉRÉE, relue par un locuteur.
 # Auteur : Jules TODJINOU  |  Lot : data/proposals/ecc-lot-01.yaml  |  Outil : GunbleGenerator
-# Si vous corrigez cette entrée, passez `status` à draft ou review.
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
 
 id: goun-miton-001
 headword: mitɔn
@@ -63,6 +63,18 @@ provenance:
     - your (0.19, 138)
     - doings (0.10, 11)
     - fathers (0.07, 23)
+  - corpus: wiktionnaire-gun
+    sense: 1
+    verdict: confirme
+    form: mitɔn
+    candidates_en:
+    - our (first-person plural possessive adjective)
+  - corpus: wiktionnaire-gun
+    sense: 1
+    verdict: confirme
+    form: mitɔn
+    candidates_en:
+    - your (second-person plural possessive adjective)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

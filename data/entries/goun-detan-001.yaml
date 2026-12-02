@@ -1,0 +1,39 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/wiktionnaire-lot-05.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: goun-detan-001
+headword: detan
+headword_ascii: detan
+pos: nom
+senses:
+- id: 1
+  definition_fr: vin de palme
+  definition_en: palm wine
+  domain: alimentation
+  translations:
+    fr: vin de palme
+    en: palm wine
+etymology:
+  notes: 'Wiktionnaire (en anglais) : Cognate with Saxwe Gbe dehan, Aja (West Africa) deha, Fon dĕtàn.'
+attested_forms:
+- form: detan
+  source: wiktionnaire-gun
+phonetic: /dé.tã̀/
+provenance:
+  origin: publication
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs: []
+  confidence: 0.75
+  open_questions:
+  - Tons et transcription phonétique à établir par des locuteurs.
+metadata:
+  contributor: Jules TODJINOU
+  source: Wiktionnaire (gun), CC BY-SA
+  created_at: '2026-12-02'
+  updated_at: '2026-12-02'
+  version: 1
+status: proposed
+tags:
+- wiktionnaire-lot-05

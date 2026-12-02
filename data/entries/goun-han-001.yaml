@@ -1,6 +1,6 @@
-# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# ENTRÉE GÉNÉRÉE, relue par un locuteur.
 # Auteur : Jules TODJINOU  |  Lot : data/proposals/ecc-lot-01.yaml  |  Outil : GunbleGenerator
-# Si vous corrigez cette entrée, passez `status` à draft ou review.
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
 
 id: goun-han-001
 headword: hàn
@@ -66,6 +66,18 @@ provenance:
     - song (0.40, 34)
     - songs (0.31, 18)
     - swine (0.26, 15)
+  - corpus: wiktionnaire-gun
+    sense: 1
+    verdict: confirme
+    form: han
+    candidates_en:
+    - song
+  - corpus: wiktionnaire-gun
+    sense: 1
+    verdict: confirme
+    form: ohan
+    candidates_en:
+    - song
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

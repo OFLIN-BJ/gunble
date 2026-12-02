@@ -1,6 +1,6 @@
-# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# ENTRÉE GÉNÉRÉE, relue par un locuteur.
 # Auteur : Jules TODJINOU  |  Lot : data/proposals/ecc-lot-01.yaml  |  Outil : GunbleGenerator
-# Si vous corrigez cette entrée, passez `status` à draft ou review.
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
 
 id: goun-jegbakun-001
 headword: jɛgbakun
@@ -64,6 +64,12 @@ provenance:
     - crown (0.06, 2)
     - to (0.00, 2)
     - and (0.00, 2)
+  - corpus: wiktionnaire-gun
+    sense: 1
+    verdict: confirme
+    form: jẹgbakun
+    candidates_en:
+    - crown
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

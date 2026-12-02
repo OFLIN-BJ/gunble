@@ -1,6 +1,6 @@
-# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# ENTRÉE GÉNÉRÉE, relue par un locuteur.
 # Auteur : Jules TODJINOU  |  Lot : data/proposals/ecc-lot-01.yaml  |  Outil : GunbleGenerator
-# Si vous corrigez cette entrée, passez `status` à draft ou review.
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
 
 id: goun-to-001
 headword: to
@@ -90,6 +90,18 @@ provenance:
     - the (0.66, 13309)
     - and (0.64, 12828)
     - in (0.64, 8189)
+  - corpus: wiktionnaire-gun
+    sense: 2
+    verdict: confirme
+    form: to
+    candidates_en:
+    - a present progressive or habitual tense marker, only used before nouns
+  - corpus: wiktionnaire-gun
+    sense: 1
+    verdict: confirme
+    form: to
+    candidates_en:
+    - in, at
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

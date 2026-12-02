@@ -29,6 +29,9 @@ except ImportError:
     sys.exit(1)
 
 
+# lecture rapide (analyseur C) quand il est disponible
+yaml.safe_load = lambda s: yaml.load(s, Loader=getattr(yaml, "CSafeLoader", yaml.SafeLoader))
+
 # Chemins relatifs depuis la racine du projet
 ROOT = Path(__file__).parent.parent
 SCHEMA_PATH = ROOT / "schema" / "entry.schema.json"

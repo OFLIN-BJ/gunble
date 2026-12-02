@@ -1,6 +1,6 @@
-# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# ENTRÉE GÉNÉRÉE, relue par un locuteur.
 # Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-03.yaml  |  Outil : GunbleGenerator
-# Si vous corrigez cette entrée, passez `status` à draft ou review.
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
 
 id: goun-legba-001
 headword: lɛgba
@@ -66,13 +66,20 @@ provenance:
     - devil (0.62, 29)
     - devils (0.14, 6)
     - possessed (0.13, 5)
+  - corpus: wiktionnaire-gun
+    sense: 1
+    verdict: confirme
+    form: Lẹgba
+    candidates_en:
+    - An important Vodún deity worshipped by the Gun people and other neighboring groups such as the Fon, Yoruba (see Èṣù), Saxwe. Lẹ́gbà serves as the connection between the Earth and the heavens, and is also seen as a trickster in some traditions. He is worshipped in addition by many Afro-descended groups in the Americas, see Papa Legba.
+    - the Devil, Satan
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
   created_at: '2026-12-01'
   updated_at: '2026-12-02'
   version: 1
-  notes: Sens confirmé par Jules TODJINOU (locuteur) le 2026-12-02.
+  notes: 'Prononciation : Wiktionnaire (CC BY-SA), à confirmer. Sens confirmé par Jules TODJINOU (locuteur) le 2026-12-02.'
   reviewers:
   - Jules TODJINOU
 status: review
@@ -80,3 +87,4 @@ tags:
 - bible-lot-03
 - cantique
 - bible
+phonetic: /lɛ́.ɡ͡bà/

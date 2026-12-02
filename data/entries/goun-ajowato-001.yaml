@@ -1,0 +1,46 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/wiktionnaire-lot-05.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: goun-ajowato-001
+headword: ajɔwatɔ
+headword_ascii: ajowato
+pos: nom
+senses:
+- id: 1
+  definition_fr: commerçant, marchand
+  definition_en: merchant, trader
+  domain: commerce
+  translations:
+    fr: commerçant, marchand
+    en: merchant, trader
+  examples:
+  - goun: E yin kúnkan ajọwatọ afanumẹ lẹ tọn.
+    source: Wikipédia en gun (CC BY-SA 4.0)
+    ref: guwwiki:617
+  - goun: David Lanre Messan , yin Ajọwatọ otòvi Naijilia tọn.
+    source: Wikipédia en gun (CC BY-SA 4.0)
+    ref: guwwiki:253
+etymology:
+  notes: 'Wiktionnaire (en anglais) : From àjọ̀ (“trade”) + wà (“to do”) + -tọ́ (“agent suffix”), literally “someone that does trade”. Cognates include Fon àjɔ̀wàtɔ́, Aja (West Africa) ajɔtɔ'
+attested_forms:
+- form: ajọwatọ
+  source: wiktionnaire-gun
+phonetic: /à.d͡ʒɔ̀.wà.tɔ́/
+provenance:
+  origin: publication
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs: []
+  confidence: 0.75
+  open_questions:
+  - Tons et transcription phonétique à établir par des locuteurs.
+metadata:
+  contributor: Jules TODJINOU
+  source: Wiktionnaire (gun), CC BY-SA
+  created_at: '2026-12-02'
+  updated_at: '2026-12-02'
+  version: 1
+status: proposed
+tags:
+- wiktionnaire-lot-05

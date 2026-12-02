@@ -1,0 +1,10 @@
+{
+  "source": "https://guw.wikipedia.org",
+  "licence": "CC BY-SA 4.0",
+  "generator": "GunbleWikipedia (scripts/wikipedia.py)",
+  "articles": 1841,
+  "mots": 355439,
+  "formes": 25323,
+  "titres_traduits": 146,
+  "mots_a_expliquer": 931
+}

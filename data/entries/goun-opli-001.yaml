@@ -1,6 +1,6 @@
-# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# ENTRÉE GÉNÉRÉE, relue par un locuteur.
 # Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
-# Si vous corrigez cette entrée, passez `status` à draft ou review.
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
 
 id: goun-opli-001
 headword: opli
@@ -62,6 +62,12 @@ provenance:
     - tabernacle (0.57, 131)
     - congregation (0.55, 136)
     - door (0.27, 45)
+  - corpus: wiktionnaire-gun
+    sense: 1
+    verdict: confirme
+    form: opli
+    candidates_en:
+    - meeting
 metadata:
   contributor: Jules TODJINOU
   source: Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/

@@ -125,7 +125,7 @@ form.panel input.gun, form.panel textarea.gun { font-family: var(--font-gun); fo
 .verdict.juste { background: var(--ok-soft); color: var(--ok); }
 .verdict.faux { background: var(--bad-soft); color: var(--bad); }
 .verdict.corrige, .verdict.propose { background: var(--accent-soft); color: var(--accent); }
-.verdict.sais_pas { background: var(--sunk); color: var(--muted); }
+.verdict.sais_pas, .verdict.pas_gun { background: var(--sunk); color: var(--muted); }
 .linkbtn { background: none; border: 0; color: var(--accent); cursor: pointer; font: inherit; font-size: 0.85rem; padding: 0; }
 h2.section { font-family: var(--font-display); font-size: 1.05rem; margin: 6px 0 0; }
 .note { font-size: 0.85rem; color: var(--muted); }
@@ -144,6 +144,7 @@ textarea.export { width: 100%; min-height: 160px; font: 0.8rem ui-monospace, Con
     <nav class="tabs" role="tablist">
       <button role="tab" id="tab-verify" aria-selected="true" data-mode="verify">Vérifier <span class="n" id="n-verify"></span></button>
       <button role="tab" id="tab-collect" aria-selected="false" data-mode="collect">Collecter <span class="n" id="n-collect"></span></button>
+      <button role="tab" id="tab-explain" aria-selected="false" data-mode="explain">Expliquer <span class="n" id="n-explain"></span></button>
       <button role="tab" id="tab-mine" aria-selected="false" data-mode="mine">Mes réponses <span class="n" id="n-mine"></span></button>
     </nav>
   </header>
@@ -174,6 +175,14 @@ textarea.export { width: 100%; min-height: 160px; font: 0.8rem ui-monospace, Con
     <div id="collect-card"></div>
   </section>
 
+  <section id="view-explain" hidden>
+    <div style="display:flex;flex-direction:column;gap:4px;margin-block:4px 12px">
+      <div class="progress"><i id="bar-explain"></i></div>
+      <div class="progress-label" id="lbl-explain"></div>
+    </div>
+    <div id="explain-card"></div>
+  </section>
+
   <section id="view-mine" hidden>
     <div id="mine"></div>
   </section>
@@ -187,19 +196,21 @@ textarea.export { width: 100%; min-height: 160px; font: 0.8rem ui-monospace, Con
 // ---------------------------------------------------------------------------------------------
 const LOTS = {
   "ecc-lot-01": "Cantiques", "bible-lot-02": "Bible · lot 2", "bible-lot-03": "Bible · lot 3",
-  "vie-courante-lot-04": "Vie courante", "locuteur-01": "Contributions", "locuteur-02": "Contributions 2", "saisie manuelle": "Saisie manuelle"
+  "vie-courante-lot-04": "Vie courante", "locuteur-01": "Contributions", "locuteur-02": "Contributions 2", "wiktionnaire-lot-05": "Wiktionnaire · Wikipédia", "saisie manuelle": "Saisie manuelle"
 };
 const POS = { nom: "nom", nom_propre: "nom propre", verbe: "verbe", adjectif: "adjectif", adverbe: "adverbe",
   pronom: "pronom", conjonction: "conjonction", "préposition": "préposition", postposition: "postposition",
   interjection: "interjection", "numéral": "nombre", "déterminant": "déterminant", particule: "particule", locution: "locution" };
-const VERDICTS = { juste: "Juste", faux: "Faux", corrige: "Corrigé", sais_pas: "Je ne sais pas", propose: "Proposé" };
+const VERDICTS = { juste: "Juste", faux: "Faux", corrige: "Corrigé", sais_pas: "Je ne sais pas", propose: "Proposé", pas_gun: "Pas un mot gun" };
 const GUN_KEYS = ["ɛ", "ɔ", "ɖ", "ẹ", "ọ", "ŋ", "́", "̀", "̂", "̃"];
 const GUN_KEY_LABEL = { "́": "◌́", "̀": "◌̀", "̂": "◌̂", "̃": "◌̃" };
 
 const state = {
-  data: { entries: [], collect: [] },
+  data: { entries: [], collect: [], explain: [] },
   answers: new Map(),     // id d'entrée -> réponse
   collected: new Map(),   // clé du mot -> réponse
+  explained: new Map(),   // mot gun -> réponse
+  explainKey: null,
   mode: "verify",
   filters: { lot: "", dom: "", names: false, unsure: false },
   verifyId: null, collectKey: null, panel: null, history: [],
@@ -232,11 +243,12 @@ function loadLocal() {
     const saved = JSON.parse(raw);
     for (const a of saved.answers || []) state.answers.set(a.entree, a);
     for (const c of saved.collected || []) state.collected.set(c.cle, c);
+    for (const c of saved.explained || []) state.explained.set(c.mot, c);
   } catch (e) { /* stockage indisponible : on continue sans */ }
 }
 function saveLocal() {
   try {
-    localStorage.setItem(LOCAL_KEY, JSON.stringify({ answers: [...state.answers.values()], collected: [...state.collected.values()] }));
+    localStorage.setItem(LOCAL_KEY, JSON.stringify({ answers: [...state.answers.values()], collected: [...state.collected.values()], explained: [...state.explained.values()] }));
   } catch (e) { /* ignore */ }
 }
 function setStoreState(text, strong) {
@@ -273,7 +285,7 @@ async function initStore() {
 
 function subscribe() {
   const base = `avis/${store.uid}`;
-  let pending = 2;
+  let pending = 3;
   const timer = setTimeout(() => { if (pending > 0) setStoreState("la base tarde à répondre ; les réponses affichées peuvent être incomplètes.", "Patience :"); }, 10000);
   const done = (snap) => { if (!snap.metadata.fromCache && pending > 0 && --pending === 0) clearTimeout(timer); };
   const fail = (e) => { clearTimeout(timer); setStoreState(`la base est indisponible (${e.code}).`, "Attention :"); };
@@ -282,9 +294,18 @@ function subscribe() {
     for (const d of snap.docs) { const v = d.data(); if (v && v.entree) state.answers.set(v.entree, v); }
     done(snap); render(true);
   }, fail);
+  subscribeExplained(base, done, fail);
   store.db.collection(`${base}/collecte`).onSnapshot((snap) => {
     state.collected.clear();
     for (const d of snap.docs) { const v = d.data(); if (v && v.cle) state.collected.set(v.cle, v); }
+    done(snap); render(true);
+  }, fail);
+}
+
+function subscribeExplained(base, done, fail) {
+  store.db.collection(`${base}/explications`).onSnapshot((snap) => {
+    state.explained.clear();
+    for (const d of snap.docs) { const v = d.data(); if (v && v.mot) state.explained.set(v.mot, v); }
     done(snap); render(true);
   }, fail);
 }
@@ -295,14 +316,17 @@ async function touchProfile() {
   try { await store.db.doc(`avis/${store.uid}`).set({ derniere_activite: nowIso(), page: "Relecture Gunble" }); } catch (e) { store.touched = false; }
 }
 
+const mapOf = (kind) => ({ reponses: state.answers, collecte: state.collected, explications: state.explained })[kind];
+// identifiant de document sans perte : deux mots qui ne diffèrent que par un accent restent distincts
+const explainId = (mot) => [...mot].map((c) => /[A-Za-z0-9_-]/.test(c) ? c : `~${c.codePointAt(0).toString(16)}~`).join("");
 async function putAnswer(kind, key, record) {
-  const map = kind === "reponses" ? state.answers : state.collected;
+  const map = mapOf(kind);
   const prev = map.get(key);
   map.set(key, record);
   render();
   if (store.kind === "db") {
     try {
-      await store.db.doc(`avis/${store.uid}/${kind}/${docId(key)}`).set(record);
+      await store.db.doc(`avis/${store.uid}/${kind}/${kind === "explications" ? explainId(key) : docId(key)}`).set(record);
       touchProfile();
     } catch (e) {
       if (e && e.code === "invalid_argument") {
@@ -320,11 +344,11 @@ async function putAnswer(kind, key, record) {
   return true;
 }
 async function removeAnswer(kind, key) {
-  const map = kind === "reponses" ? state.answers : state.collected;
+  const map = mapOf(kind);
   map.delete(key);
   render();
   if (store.kind === "db") {
-    try { await store.db.doc(`avis/${store.uid}/${kind}/${docId(key)}`).delete(); }
+    try { await store.db.doc(`avis/${store.uid}/${kind}/${kind === "explications" ? explainId(key) : docId(key)}`).delete(); }
     catch (e) { toast(`Suppression impossible (${e && e.code || "erreur"}).`); }
   } else saveLocal();
 }
@@ -382,6 +406,7 @@ function meter(c) {
 function refLabel(ref) {
   if (!ref) return "";
   if (ref.startsWith("ecc-cantiques:")) return "Cantique " + ref.split(":")[1].replace(/^goun_/, "").replace(/#.*/, "");
+  if (ref.startsWith("guwwiki:")) return "Wikipédia en gun";
   if (ref.startsWith("bible-bwl23:")) return "Bible 1923 · " + ref.split(":")[1].replace(/\./, " ").replace(/\./, ":");
   return ref;
 }
@@ -414,9 +439,10 @@ function renderVerify() {
   state.verifyId = e.id;
   const card = el("article", { class: "card", "aria-live": "polite" });
   card.append(el("div", { class: "card-head" },
-    el("div", {}, el("p", { class: "hw", lang: "guw", text: e.hw })),
+    el("div", {}, el("p", { class: "hw", lang: "guw", text: e.hw }), e.ipa ? el("span", { class: "ask-en", text: e.ipa }) : null),
     el("div", { class: "chips" },
       el("span", { class: "chip", text: POS[e.pos] || e.pos }),
+      e.wk ? el("span", { class: "chip", text: "confirmé par le Wiktionnaire" }) : null,
       el("span", { class: "chip lot", text: LOTS[e.lot] || e.lot }),
       e.status === "review" ? el("span", { class: "chip reviewed", text: "déjà relue" }) : null,
       meter(e.c))));
@@ -528,6 +554,50 @@ async function collect(w, verdict, extra) {
   if (ok) toast(verdict === "propose" ? `« ${w.fr} » = ${extra.gun}` : `« ${w.fr} » : passé`, () => { removeAnswer("collecte", key); state.collectKey = key; render(); });
 }
 
+function explainQueue() { return state.data.explain.filter((w) => !state.explained.has(w.m)); }
+function renderExplain() {
+  const all = state.data.explain;
+  const q = explainQueue();
+  const done = all.length - q.length;
+  $("bar-explain").style.width = all.length ? `${(100 * done) / all.length}%` : "0";
+  $("lbl-explain").textContent = `${done} mot${done > 1 ? "s" : ""} sur ${all.length} · mots fréquents dans la Wikipédia en gun, absents du dictionnaire`;
+  const box = $("explain-card");
+  box.textContent = "";
+  const w = q.find((x) => x.m === state.explainKey) || q[0];
+  if (!w) { box.append(el("div", { class: "card empty" }, el("p", { text: "Tous les mots ont une réponse. Merci !" }))); return; }
+  state.explainKey = w.m;
+  const def = el("input", { id: "x-def", type: "text", placeholder: "Ce qu'il veut dire en français", autocomplete: "off" });
+  const note = el("input", { id: "x-note", type: "text", placeholder: "Mot mal écrit, composé de…, autre forme (facultatif)" });
+  const form = el("form", { class: "panel", id: "form-explain" },
+    el("label", { for: "x-def" }, "Sens", def), el("label", { for: "x-note" }, "Remarque", note),
+    el("div", { class: "actions" },
+      el("button", { class: "btn primary", type: "submit" }, "Enregistrer"),
+      el("button", { class: "btn", type: "button", onclick: () => explain(w, "sais_pas", {}) }, "Je ne sais pas"),
+      el("button", { class: "btn", type: "button", onclick: () => explain(w, "pas_gun", {}) }, "Pas un mot gun"),
+      el("button", { class: "btn", type: "button", onclick: () => { state.explainKey = q.length > 1 ? q[(q.indexOf(w) + 1) % q.length].m : null; render(); } }, "Passer")));
+  form.addEventListener("submit", (ev) => {
+    ev.preventDefault();
+    if (!def.value.trim()) { def.focus(); return; }
+    const extra = { sens: def.value.trim() };
+    if (note.value.trim()) extra.note = note.value.trim();
+    explain(w, "propose", extra);
+  });
+  box.append(el("article", { class: "card" },
+    el("p", { class: "ask", text: "Que veut dire…" }),
+    el("p", { class: "hw", lang: "guw", text: w.m }),
+    ...w.ex.map((x) => el("figure", { class: "ex" }, el("span", { class: "g", lang: "guw", text: x.g }),
+      el("a", { class: "r", href: `https://guw.wikipedia.org/?curid=${Number(x.page)}`, text: "Wikipédia en gun" }))),
+    form));
+}
+async function explain(w, verdict, extra) {
+  const q = explainQueue();
+  const i = q.indexOf(w);
+  const next = q[i + 1] || q[i - 1] || null;
+  state.explainKey = next ? next.m : null;
+  const ok = await putAnswer("explications", w.m, { mot: w.m, verdict, date: nowIso(), ...extra });
+  if (ok) toast(verdict === "propose" ? `${w.m} = ${extra.sens}` : `${w.m} : ${VERDICTS[verdict].toLowerCase()}`, () => { removeAnswer("explications", w.m); state.explainKey = w.m; render(); });
+}
+
 function yamlExport() {
   const line = (o) => "  - {" + Object.entries(o).map(([k, v]) => `${k}: ${JSON.stringify(v)}`).join(", ") + "}";
   const ans = [...state.answers.values()].sort((a, b) => (a.date < b.date ? -1 : 1));
@@ -536,7 +606,8 @@ function yamlExport() {
     `# Réponses de relecture Gunble — exportées le ${new Date().toLocaleString("fr-FR")}`,
     "# À transmettre pour intégration dans un lot de locuteur (data/proposals/locuteur-NN.yaml).",
     "reponses:", ...(ans.length ? ans.map(line) : ["  []"]),
-    "collecte:", ...(col.length ? col.map(line) : ["  []"]), ""].join("\n");
+    "collecte:", ...(col.length ? col.map(line) : ["  []"]),
+    "explications:", ...(state.explained.size ? [...state.explained.values()].map(line) : ["  []"]), ""].join("\n");
 }
 
 function renderMine() {
@@ -570,6 +641,13 @@ function renderMine() {
       el("button", { class: "linkbtn", type: "button", text: "Annuler", onclick: () => removeAnswer("collecte", c.cle) })));
   }
   box.append(list2);
+  const exp = [...state.explained.values()].sort((a, b) => (a.date < b.date ? 1 : -1));
+  box.append(el("h2", { class: "section", text: `Mots expliqués (${exp.length})` }));
+  box.append(el("div", { class: "list" }, exp.map((c) => el("div", { class: "item" },
+    el("span", { class: "w", lang: "guw", text: c.mot }),
+    el("span", { class: `verdict ${c.verdict}`, text: VERDICTS[c.verdict] || c.verdict }),
+    el("span", { class: "d", text: [c.sens, c.note].filter(Boolean).join(" · ") }),
+    el("button", { class: "linkbtn", type: "button", text: "Annuler", onclick: () => removeAnswer("explications", c.mot) })))));
   const ta = el("textarea", { class: "export", id: "export", readonly: true, "aria-label": "Export de tes réponses" });
   ta.value = yamlExport();
   box.append(el("h2", { class: "section", text: "Exporter" }),
@@ -589,17 +667,19 @@ async function download() {
 }
 
 function render(fromSnapshot = false) {
-  for (const m of ["verify", "collect", "mine"]) {
+  for (const m of ["verify", "collect", "explain", "mine"]) {
     $(`view-${m}`).hidden = state.mode !== m;
     $(`tab-${m}`).setAttribute("aria-selected", String(state.mode === m));
   }
   $("n-verify").textContent = verifyQueue().length;
   $("n-collect").textContent = collectQueue().length;
-  $("n-mine").textContent = state.answers.size + state.collected.size;
+  $("n-explain").textContent = explainQueue().length;
+  $("n-mine").textContent = state.answers.size + state.collected.size + state.explained.size;
   // une mise à jour venue de la base ne doit pas effacer un formulaire en cours de saisie
   const typing = (sel) => fromSnapshot && document.activeElement && document.activeElement.closest(sel);
   if (state.mode === "verify") { if (!typing("#form-correct")) renderVerify(); }
   else if (state.mode === "collect") { if (!typing("#form-collect")) renderCollect(); }
+  else if (state.mode === "explain") { if (!typing("#form-explain")) renderExplain(); }
   else renderMine();
 }
 
@@ -638,7 +718,7 @@ document.addEventListener("keydown", (ev) => {
 });
 window.addEventListener("hashchange", () => {
   const m = location.hash.slice(1);
-  if (["verify", "collect", "mine"].includes(m)) { state.mode = m; render(); }
+  if (["verify", "collect", "explain", "mine"].includes(m)) { state.mode = m; render(); }
 });
 
 // ---------------------------------------------------------------------------------------------
@@ -646,11 +726,11 @@ window.addEventListener("hashchange", () => {
 // ---------------------------------------------------------------------------------------------
 async function start() {
   const m = location.hash.slice(1);
-  if (["verify", "collect", "mine"].includes(m)) state.mode = m;
+  if (["verify", "collect", "explain", "mine"].includes(m)) state.mode = m;
   loadLocal();
   try {
     const res = await fetch("data.json");
-    state.data = await res.json();
+    state.data = { explain: [], ...(await res.json()) };
   } catch (e) {
     $("verify-card").append(el("div", { class: "card empty" }, el("p", { text: "Les données du dictionnaire n'ont pas pu être chargées. Recharge la page." })));
     return;

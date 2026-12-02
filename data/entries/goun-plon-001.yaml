@@ -1,0 +1,48 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/wiktionnaire-lot-05.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: goun-plon-001
+headword: plɔn
+headword_ascii: plon
+pos: verbe
+senses:
+- id: 1
+  definition_fr: enseigner ; apprendre
+  definition_en: to teach; to learn
+  domain: culture
+  translations:
+    fr: enseigner
+    en: to teach
+  examples:
+  - goun: lẹnnuyinyọnẹntọ lẹ plọn lehe jọwamọnu lẹ nọ wazọn do.
+    source: Wikipédia en gun (CC BY-SA 4.0)
+    ref: guwwiki:434
+  - goun: E tindo ojlo nado plọn nulẹpo to whenue e to ovu.
+    source: Wikipédia en gun (CC BY-SA 4.0)
+    ref: guwwiki:238
+etymology:
+  notes: 'Wiktionnaire (en anglais) : Cognates include Fon kplɔ́n, Saxwe Gbe kplán, Aja (West Africa) kplá'
+attested_forms:
+- form: plọn
+  source: wiktionnaire-gun
+- form: kplɔn
+  source: wiktionnaire-gun
+phonetic: /k͡plɔ̃́/
+provenance:
+  origin: publication
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs: []
+  confidence: 0.75
+  open_questions:
+  - Tons et transcription phonétique à établir par des locuteurs.
+metadata:
+  contributor: Jules TODJINOU
+  source: Wiktionnaire (gun), CC BY-SA
+  created_at: '2026-12-02'
+  updated_at: '2026-12-02'
+  version: 1
+status: proposed
+tags:
+- wiktionnaire-lot-05

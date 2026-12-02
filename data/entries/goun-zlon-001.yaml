@@ -1,0 +1,48 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/wiktionnaire-lot-05.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: goun-zlon-001
+headword: zlɔn
+headword_ascii: zlon
+pos: verbe
+senses:
+- id: 1
+  definition_fr: voler (dans l'air)
+  definition_en: to fly
+  domain: animaux
+  translations:
+    fr: voler
+    en: to fly
+  examples:
+  - goun: Omu tin to kanlin he nọ zlọn lẹ mẹ.
+    source: Wikipédia en gun (CC BY-SA 4.0)
+    ref: guwwiki:596
+  - goun: To whenuena yé ho awà yetọn lẹ, yé nọ zlọn sọn kọmẹ.
+    source: Wikipédia en gun (CC BY-SA 4.0)
+    ref: guwwiki:153
+etymology:
+  notes: 'Wiktionnaire (en anglais) : Cognates include Fon zlɔ́n (to jump), Saxwe Gbe zɔ̀n, Aja (West Africa) zò, Ewe dzow'
+attested_forms:
+- form: zlọn
+  source: wiktionnaire-gun
+- form: zrɔn
+  source: wiktionnaire-gun
+phonetic: /zlɔ̃́/
+provenance:
+  origin: publication
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs: []
+  confidence: 0.75
+  open_questions:
+  - Tons et transcription phonétique à établir par des locuteurs.
+metadata:
+  contributor: Jules TODJINOU
+  source: Wiktionnaire (gun), CC BY-SA
+  created_at: '2026-12-02'
+  updated_at: '2026-12-02'
+  version: 1
+status: proposed
+tags:
+- wiktionnaire-lot-05

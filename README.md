@@ -106,6 +106,17 @@ Avant de contribuer, il est fortement recommandé de lire la documentation :
 - [Phonologie et Tons](data/phonology/phonologie-goun.md)
 - [Grammaire GOUN](data/grammar/grammaire-goun.md)
 
+## 📚 Sources externes
+
+- **Wiktionnaire** (entrées gun, via kaikki.org) et **Wikipédia en gun** : CC BY-SA 4.0, voir
+  [wiktionnaire-gun](data/corpus/wiktionnaire-gun/README.md) et [wikipedia-gun](data/corpus/wikipedia-gun/README.md).
+- **Bible gun 1923** : © Bible Society of Benin and Bible Society of Nigeria, voir [bible-bwl23](data/corpus/bible-bwl23/README.md).
+- **Louis Segond 1910** et **King James** : domaine public (via eBible.org).
+
+## ⚖️ Licence
+
+Données : **CC BY-SA 4.0**. Scripts et page : **MIT**. Les extraits de la Bible gun 1923 ne sont pas couverts. Voir [LICENSE.md](LICENSE.md).
+
 ## 👤 Auteur
 
 Projet initié et mené par **Jules TODJINOU** — julestodjinou1@gmail.com
@@ -123,6 +134,8 @@ Projet initié et mené par **Jules TODJINOU** — julestodjinou1@gmail.com
 | **GunbleFinder** | `scripts/find_gun.py` | Part de listes de mots français (Swadesh, vie courante) et cherche l'équivalent gun ; produit la liste des mots à collecter |
 | **GunbleAvis** | `scripts/avis.py` | Importe les réponses de la page Relecture (`data/avis/`) ; GunbleGenerator les applique à chaque génération |
 | **GunbleExport** | `scripts/export_page.py` | Prépare les données de la page Relecture |
+| **GunbleWiktionnaire** | `scripts/wiktionnaire.py` | Compare le dictionnaire au Wiktionnaire gun : confirmations, prononciations, mots nouveaux |
+| **GunbleWikipedia** | `scripts/wikipedia.py` | Vocabulaire actuel de la Wikipédia en gun : titres traduits, mots à expliquer |
 | **GunbleStats** | `scripts/stats.py` | Fait le point : volume, statuts, domaines, preuves, couverture des corpus ([STATS.md](STATS.md)) |
 
 Chaque entrée proposée indique l'outil qui l'a produite (`provenance.generator`) et l'assistant

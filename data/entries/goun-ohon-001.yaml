@@ -1,6 +1,6 @@
-# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# ENTRÉE GÉNÉRÉE, relue par un locuteur.
 # Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
-# Si vous corrigez cette entrée, passez `status` à draft ou review.
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
 
 id: goun-ohon-001
 headword: ohòn
@@ -68,6 +68,18 @@ provenance:
     - door (0.59, 86)
     - doors (0.30, 28)
     - tabernacle (0.17, 35)
+  - corpus: wiktionnaire-gun
+    sense: 1
+    verdict: confirme
+    form: họn
+    candidates_en:
+    - door
+  - corpus: wiktionnaire-gun
+    sense: 1
+    verdict: confirme
+    form: hɔn
+    candidates_en:
+    - door
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/

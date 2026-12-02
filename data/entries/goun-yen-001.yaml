@@ -1,6 +1,6 @@
-# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# ENTRÉE GÉNÉRÉE, relue par un locuteur.
 # Auteur : Jules TODJINOU  |  Lot : data/proposals/ecc-lot-01.yaml  |  Outil : GunbleGenerator
-# Si vous corrigez cette entrée, passez `status` à draft ou review.
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
 
 id: goun-yen-001
 headword: yɛn
@@ -63,16 +63,29 @@ provenance:
     - i (0.95, 5612)
     - will (0.45, 1927)
     - my (0.38, 1701)
+  - corpus: wiktionnaire-gun
+    sense: 1
+    verdict: confirme
+    form: yẹn
+    candidates_en:
+    - I, me (emphatic first-person singular personal pronoun)
+  - corpus: wiktionnaire-gun
+    sense: 1
+    verdict: confirme
+    form: nyɛ
+    candidates_en:
+    - I, me (emphatic first-person singular personal pronoun)
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/
   created_at: '2026-12-01'
   updated_at: '2026-12-02'
   version: 1
-  notes: Sens confirmé par Jules TODJINOU (locuteur) le 2026-12-02.
+  notes: 'Prononciation : Wiktionnaire (CC BY-SA), à confirmer. Sens confirmé par Jules TODJINOU (locuteur) le 2026-12-02.'
   reviewers:
   - Jules TODJINOU
 status: review
 tags:
 - ecc-lot-01
 - cantique
+phonetic: /ɲɛ̃́/

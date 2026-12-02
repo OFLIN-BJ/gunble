@@ -1,0 +1,48 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/wiktionnaire-lot-05.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: goun-awonlin-001
+headword: Awɔnlin
+headword_ascii: awonlin
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Lagos (ville du Nigeria)
+  definition_en: Lagos, largest city in Nigeria
+  domain: noms_propres
+  translations:
+    fr: Lagos
+    en: Lagos, largest city in Nigeria
+  examples:
+  - goun: Mẹtogantẹmẹ Obasa Maja yin Awọnlin tọn.
+    source: Wikipédia en gun (CC BY-SA 4.0)
+    ref: guwwiki:116
+  - goun: Lateef Jakande lẹzun ayimatẹngán to Ayimatẹn Awọnlin tọn.
+    source: Wikipédia en gun (CC BY-SA 4.0)
+    ref: guwwiki:105
+etymology:
+  notes: 'Wiktionnaire (en anglais) : Possibly from Yoruba Àwórì. Cognate with Fon Awɔnlìn'
+attested_forms:
+- form: Awɔnlin
+  source: wiktionnaire-gun
+- form: Awọnlin
+  source: wiktionnaire-gun
+phonetic: /ā.wɔ̃̄.lĩ̀/
+provenance:
+  origin: publication
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs: []
+  confidence: 0.75
+  open_questions:
+  - Tons et transcription phonétique à établir par des locuteurs.
+metadata:
+  contributor: Jules TODJINOU
+  source: Wiktionnaire (gun), CC BY-SA
+  created_at: '2026-12-02'
+  updated_at: '2026-12-02'
+  version: 1
+status: proposed
+tags:
+- wiktionnaire-lot-05

@@ -1,0 +1,10 @@
+# Décisions données de vive voix (échanges avec l'assistant), mot pour mot.
+
+locuteur: "Jules TODJINOU"
+reponses:
+  - {entree: "goun-ahlinhan-001", mot: "ahlinhán", verdict: "corrige", sens: "paon, aigrette", note: "les reste tu peux patcheer et metre la version de wiki", date: "2026-12-02T17:00:00Z"}
+  - {entree: "goun-owhin-001", mot: "owhín", verdict: "corrige", sens: "girafe", note: "les reste tu peux patcheer et metre la version de wiki", date: "2026-12-02T17:00:00Z"}
+  - {entree: "goun-akla-001", mot: "akla", verdict: "corrige", sens: "biscuit, beignet de haricot", note: "les reste tu peux patcheer et metre la version de wiki", date: "2026-12-02T17:00:00Z"}
+  - {entree: "goun-agbasa-001", mot: "agbasa", verdict: "corrige", sens: "peau", note: "les reste tu peux patcheer et metre la version de wiki", date: "2026-12-02T17:00:00Z"}
+  - {entree: "goun-ogaba-001", mot: "ogába", verdict: "corrige", sens: "flèche", note: "les reste tu peux patcheer et metre la version de wiki", date: "2026-12-02T17:00:00Z"}
+  - {entree: "goun-keke-001", mot: "kɛkɛ", verdict: "corrige", sens: "char ; moto, engin", note: "a par le kɛkɛ pour qui tu maintient ce que j'ai proposé", date: "2026-12-02T17:00:00Z"}

@@ -1,0 +1,39 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/wiktionnaire-lot-05.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: goun-odetin-001
+headword: odetin
+headword_ascii: odetin
+pos: nom
+senses:
+- id: 1
+  definition_fr: palmier à huile
+  definition_en: oil palm tree
+  domain: plantes
+  translations:
+    fr: palmier à huile
+    en: oil palm tree
+etymology:
+  notes: 'Wiktionnaire (en anglais) : From Proto-Gbe *-dé (tĩ́). Cognate with Saxwe Gbe ɛdetin.'
+attested_forms:
+- form: odetin
+  source: wiktionnaire-gun
+phonetic: /ō.dé.tĩ̄/
+provenance:
+  origin: publication
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs: []
+  confidence: 0.75
+  open_questions:
+  - Tons et transcription phonétique à établir par des locuteurs.
+metadata:
+  contributor: Jules TODJINOU
+  source: Wiktionnaire (gun), CC BY-SA
+  created_at: '2026-12-02'
+  updated_at: '2026-12-02'
+  version: 1
+status: proposed
+tags:
+- wiktionnaire-lot-05

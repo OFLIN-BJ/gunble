@@ -1,6 +1,6 @@
-# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# ENTRÉE GÉNÉRÉE, relue par un locuteur.
 # Auteur : Jules TODJINOU  |  Lot : data/proposals/ecc-lot-01.yaml  |  Outil : GunbleGenerator
-# Si vous corrigez cette entrée, passez `status` à draft ou review.
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
 
 id: goun-olon-001
 headword: olɔn
@@ -70,6 +70,12 @@ provenance:
     - heaven (0.85, 512)
     - heavens (0.31, 123)
     - earth (0.26, 202)
+  - corpus: wiktionnaire-gun
+    sense: 1
+    verdict: confirme
+    form: olọn
+    candidates_en:
+    - heaven
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

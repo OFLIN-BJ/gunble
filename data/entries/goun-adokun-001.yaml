@@ -1,6 +1,6 @@
-# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# ENTRÉE GÉNÉRÉE, relue par un locuteur.
 # Auteur : Jules TODJINOU  |  Lot : data/proposals/bible-lot-02.yaml  |  Outil : GunbleGenerator
-# Si vous corrigez cette entrée, passez `status` à draft ou review.
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
 
 id: goun-adokun-001
 headword: adɔkun
@@ -68,6 +68,12 @@ provenance:
     - riches (0.80, 83)
     - wealth (0.21, 15)
     - honour (0.12, 15)
+  - corpus: wiktionnaire-gun
+    sense: 1
+    verdict: confirme
+    form: adọkun
+    candidates_en:
+    - wealth
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/

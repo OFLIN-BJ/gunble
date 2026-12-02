@@ -1,0 +1,48 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/wiktionnaire-lot-05.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: goun-jei-001
+headword: jei
+headword_ascii: jei
+pos: verbe
+senses:
+- id: 1
+  definition_fr: être en train de partir
+  definition_en: to be going
+  domain: espace
+  translations:
+    fr: être en train de partir
+    en: to be going
+  examples:
+  - goun: Ahi Ajegbemileke wẹ Yéwándé Jei whẹpo Asu Etọn dó kú.
+    source: Wikipédia en gun (CC BY-SA 4.0)
+    ref: guwwiki:450
+  - goun: Ohunkuntọ, azọ́n etọn wẹ nado kun mẹlẹ yi fide he ye jei.
+    source: Wikipédia en gun (CC BY-SA 4.0)
+    ref: guwwiki:1458
+etymology:
+  notes: 'Wiktionnaire (en anglais) : From jé + yì (“to go”)'
+attested_forms:
+- form: jei
+  source: wiktionnaire-gun
+- form: jeyi
+  source: wiktionnaire-gun
+phonetic: /d͡ʒé.jì/
+provenance:
+  origin: publication
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs: []
+  confidence: 0.75
+  open_questions:
+  - Tons et transcription phonétique à établir par des locuteurs.
+metadata:
+  contributor: Jules TODJINOU
+  source: Wiktionnaire (gun), CC BY-SA
+  created_at: '2026-12-02'
+  updated_at: '2026-12-02'
+  version: 1
+status: proposed
+tags:
+- wiktionnaire-lot-05

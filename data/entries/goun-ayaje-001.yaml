@@ -1,6 +1,6 @@
-# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# ENTRÉE GÉNÉRÉE, relue par un locuteur.
 # Auteur : Jules TODJINOU  |  Lot : data/proposals/ecc-lot-01.yaml  |  Outil : GunbleGenerator
-# Si vous corrigez cette entrée, passez `status` à draft ou review.
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
 
 id: goun-ayaje-001
 headword: ayajɛ
@@ -72,6 +72,12 @@ provenance:
     - joy (0.45, 71)
     - rejoice (0.31, 53)
     - rejoiced (0.16, 16)
+  - corpus: wiktionnaire-gun
+    sense: 1
+    verdict: confirme
+    form: ayajẹ
+    candidates_en:
+    - joy
 metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/

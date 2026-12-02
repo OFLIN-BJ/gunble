@@ -36,7 +36,11 @@ except ImportError:
     print("[ERREUR] Dépendance manquante. Exécutez : pip install pyyaml")
     sys.exit(1)
 
+# lecture rapide (analyseur C) quand il est disponible
+yaml.safe_load = lambda s: yaml.load(s, Loader=getattr(yaml, "CSafeLoader", yaml.SafeLoader))
+
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import wiktionnaire  # noqa: E402
 from avis import appliquer as appliquer_avis, charger as charger_avis  # noqa: E402
 from extract_ecc_corpus import skeleton, tokenize  # noqa: E402
 
@@ -285,7 +289,8 @@ def main():
 
     header = (f"# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.\n"
               f"# Auteur : {author}  |  Lot : {lot_rel}  |  Outil : {generator}\n"
-              f"# Si vous corrigez cette entrée, passez `status` à draft ou review.\n\n")
+              f"# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).\n\n")
+    header_relue = header.replace("PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.", "ENTRÉE GÉNÉRÉE, relue par un locuteur.")
 
     written = skipped = 0
     warnings = []
@@ -322,7 +327,7 @@ def main():
             s_bible = [b for b in (s_bible or []) if b in b_freq]
             b_refs = [r for b in sorted(s_bible, key=lambda x: (-b_freq[x], x)) for r in b_conc.get(b, [])]
             bex = bible_texts.examples(set(s_bible), b_refs, MAX_EXAMPLES - len(exs), used_bible_refs)
-            if not exs and not bex:
+            if not exs and not bex and not item.get("attest"):
                 warnings.append(f"{hw} sens {i} : aucun exemple trouvé")
             sense = {"id": i, "definition_fr": s["fr"]}
             if s.get("en"):
@@ -385,7 +390,11 @@ def main():
         ] + [
             {"form": b, "source": "bible-bwl23", "count": b_freq[b]}
             for b in sorted(b_forms, key=lambda x: (-b_freq[x], x))
-        ]
+        ] + [{"form": f, "source": item["attest"]["source"]} for f in (item.get("attest") or {}).get("formes", [])]
+        if item.get("phon"):
+            entry["phonetic"] = item["phon"]
+        if item.get("ex"):      # exemples fournis par le lot (Wikipédia)
+            entry["senses"][0].setdefault("examples", []).extend(item["ex"])
         entry["provenance"] = {
             "origin": item.get("origin") or lot.get("origin", "generateur"),
             "generator": generator,
@@ -411,7 +420,8 @@ def main():
                 entry["provenance"]["evidence"] = ev_list
         elif evidence:
             warnings.append(f"{hw} : preuves désalignées (relancer align_bible.py après modification du lot)")
-        sources = []
+        sources = {"wiktionnaire-gun": ["Wiktionnaire (gun), CC BY-SA"], "wikipedia-gun": ["Wikipédia en gun, CC BY-SA 4.0"]}.get(
+            (item.get("attest") or {}).get("source"), [])
         if forms:
             sources.append("ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/")
         if b_forms:
@@ -429,13 +439,14 @@ def main():
             entry["metadata"]["notes"] = item["note"]
         entry["status"] = status
         entry["tags"] = [lot_name] + (["cantique"] if forms else []) + (["bible"] if b_forms else [])
+        wiktionnaire.appliquer(entry)
         appliquer_avis(entry, avis_reponses, avis_decisions, warnings)
 
         path = ENTRIES_DIR / f"{entry_id}.yaml"
         if path.exists() and not args.update:
             skipped += 1
             continue
-        dump_yaml(path, header, entry)
+        dump_yaml(path, header_relue if entry["status"] == "review" else header, entry)
         written += 1
 
     # --- Expressions -> data/phrases ----------------------------------------------

@@ -1,0 +1,46 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/wiktionnaire-lot-05.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: goun-mee-001
+headword: mɛɖe
+headword_ascii: mee
+pos: pronom
+senses:
+- id: 1
+  definition_fr: quelqu'un
+  definition_en: someone, somebody
+  domain: grammaire
+  translations:
+    fr: quelqu'un
+    en: someone, somebody
+  examples:
+  - goun: Mẹde ma gbawhan etọn pọn.
+    source: Wikipédia en gun (CC BY-SA 4.0)
+    ref: guwwiki:130
+  - goun: Mẹde sọgan sọ tindo ojlo na họntọn kavi whẹndo.
+    source: Wikipédia en gun (CC BY-SA 4.0)
+    ref: guwwiki:606
+etymology:
+  notes: 'Wiktionnaire (en anglais) : From mɛ (“person”) + ɖé (“one”). Cognates include Fon mɛ ɖé and Ewe ame aɖe.'
+attested_forms:
+- form: mɛɖe
+  source: wiktionnaire-gun
+phonetic: /mɛ̃̄.ɖé/
+provenance:
+  origin: publication
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs: []
+  confidence: 0.75
+  open_questions:
+  - Tons et transcription phonétique à établir par des locuteurs.
+metadata:
+  contributor: Jules TODJINOU
+  source: Wiktionnaire (gun), CC BY-SA
+  created_at: '2026-12-02'
+  updated_at: '2026-12-02'
+  version: 1
+status: proposed
+tags:
+- wiktionnaire-lot-05

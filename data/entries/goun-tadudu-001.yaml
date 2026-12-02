@@ -1,0 +1,44 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/wiktionnaire-lot-05.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: goun-tadudu-001
+headword: Tadudu
+headword_ascii: tadudu
+pos: nom
+senses:
+- id: 1
+  definition_fr: mal de tête
+  definition_en: headache
+  domain: sante
+  translations:
+    fr: mal de tête
+    en: headache
+  examples:
+  - goun: Tadudu wẹ whenue ota mitọn mọ awugble.
+    source: Wikipédia en gun (CC BY-SA 4.0)
+    ref: guwwiki:701
+  - goun: E sọ nọ yin yiyizan nado gbọ ova po tadudu po.
+    source: Wikipédia en gun (CC BY-SA 4.0)
+    ref: guwwiki:615
+attested_forms:
+- form: Tadudu
+  source: wikipedia-gun
+provenance:
+  origin: publication
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs: []
+  confidence: 0.65
+  open_questions:
+  - 'Sens tiré du titre d''un article de Wikipédia et de son équivalent français ou anglais : à confirmer.'
+  - Tons et transcription phonétique à établir par des locuteurs.
+metadata:
+  contributor: Jules TODJINOU
+  source: Wikipédia en gun, CC BY-SA 4.0
+  created_at: '2026-12-02'
+  updated_at: '2026-12-02'
+  version: 1
+status: proposed
+tags:
+- wiktionnaire-lot-05

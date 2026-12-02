@@ -1,0 +1,48 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/wiktionnaire-lot-05.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: goun-nusonu-001
+headword: nusɔnu
+headword_ascii: nusonu
+pos: nom
+senses:
+- id: 1
+  definition_fr: sauce, soupe
+  definition_en: soup
+  domain: cuisine
+  translations:
+    fr: sauce, soupe
+    en: soup
+  examples:
+  - goun: Nusọnu wunmẹ awe wẹ tin.
+    source: Wikipédia en gun (CC BY-SA 4.0)
+    ref: guwwiki:554
+  - goun: Nusọnu yin wunmẹ nududu tọn dé.
+    source: Wikipédia en gun (CC BY-SA 4.0)
+    ref: guwwiki:554
+etymology:
+  notes: 'Wiktionnaire (en anglais) : Cognates include Saxwe Gbe ŋutɔ́nú, Aja (West Africa) ŋtɔnu, Fon nùsúnnú'
+attested_forms:
+- form: nusɔnu
+  source: wiktionnaire-gun
+- form: nusọnu
+  source: wiktionnaire-gun
+phonetic: /nṹ.sɔ́.nṹ/
+provenance:
+  origin: publication
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs: []
+  confidence: 0.75
+  open_questions:
+  - Tons et transcription phonétique à établir par des locuteurs.
+metadata:
+  contributor: Jules TODJINOU
+  source: Wiktionnaire (gun), CC BY-SA
+  created_at: '2026-12-02'
+  updated_at: '2026-12-02'
+  version: 1
+status: proposed
+tags:
+- wiktionnaire-lot-05

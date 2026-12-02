@@ -43,7 +43,7 @@ decisions:
 
   # --- nouveaux sens ------------------------------------------------------------------------------
   goun-dayi-001: {ajouts: [{fr: "prendre conscience"}]}
-  goun-keke-001: {ajouts: [{fr: "moto, engin (usage actuel)", d: vie_quotidienne}]}
+  goun-keke-001: {resolu_wiktionnaire: true, ajouts: [{fr: "moto, engin (usage actuel)", d: vie_quotidienne}]}
   goun-su-001:
     ajouts: [{fr: "augmenter, élever"}]
     q: ["Bible 1923 : sú = fermer (shut 0.51), sù = suffire, être nombreux (enough 0.18). « Augmenter, élever » : sú ou sù ?"]
@@ -102,6 +102,38 @@ decisions:
   goun-kededi-001:
     fr: "selon, conformément à ; comme"
     ex: [{goun: "Kẹdẹ di yin", fr: "comme moi"}]
+
+  # --- désaccords avec le Wiktionnaire, tranchés par Jules TODJINOU (2026-12-02) : version du Wiktionnaire ------
+  goun-ahlinhan-001:
+    remplace: true
+    resolu_wiktionnaire: true
+    fr: "paon ; aigrette"
+    en: "peacock; egret"
+    q: ["Ancien sens proposé : chauve-souris (4 versets seulement ; la Bible 1923 l'emploie aussi pour « paons », « héron », « huppe »)."]
+  goun-owhin-001:
+    remplace: true
+    resolu_wiktionnaire: true
+    fr: "girafe"
+    en: "giraffe"
+    q: ["Ancien sens proposé : gazelle, chevreuil. La Bible 1923 emploie owhín pour « hart » (0.56), « roebuck » (0.40) : aussi un cervidé ?"]
+  goun-akla-001:
+    remplace: true
+    resolu_wiktionnaire: true
+    fr: "biscuit, beignet de haricot"
+    en: "biscuit; a deep-fried ball made of beans"
+    q: ["Ancien sens proposé : pain. Dans la Bible 1923, akla traduit « bread » (0.78, 245 versets) : sens ancien ou toujours vivant ?"]
+  goun-agbasa-001:
+    remplace: true
+    resolu_wiktionnaire: true
+    fr: "peau"
+    en: "skin"
+    q: ["Ancien sens proposé : corps. Dans la Bible 1923, agbasa traduit « body » (0.70, 123 versets) et ayú traduit « peau » : deux sens ?"]
+  goun-ogaba-001:
+    remplace: true
+    resolu_wiktionnaire: true
+    fr: "flèche"
+    en: "arrow"
+    q: ["Ancien sens proposé : arc. Dans la Bible 1923, ogába traduit « arc » (0.51) et ogá « arc ; flèche » : à départager."]
 
   # --- en attente de confirmation ---------------------------------------------------------------------
   goun-mon-001:

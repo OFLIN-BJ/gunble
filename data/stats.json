@@ -1,32 +1,33 @@
 {
   "date": "2026-12-02",
-  "entrees": 1390,
-  "sens": 1420,
+  "entrees": 1777,
+  "sens": 1807,
   "phrases_expressions": 41,
   "statuts": {
     "review": 759,
-    "proposed": 628,
+    "proposed": 1015,
     "draft": 3
   },
   "origines": {
     "generateur": 1380,
+    "publication": 387,
     "saisie manuelle": 3,
     "contributeur": 7
   },
   "categories": {
-    "pronom": 16,
-    "nom_propre": 627,
-    "nom": 480,
-    "adjectif": 42,
-    "adverbe": 34,
+    "pronom": 23,
+    "nom_propre": 650,
+    "nom": 771,
+    "adverbe": 45,
+    "adjectif": 44,
     "interjection": 5,
-    "numéral": 27,
-    "verbe": 115,
-    "conjonction": 8,
-    "déterminant": 9,
-    "préposition": 9,
+    "conjonction": 10,
+    "numéral": 29,
+    "verbe": 159,
+    "déterminant": 11,
+    "préposition": 11,
     "postposition": 10,
-    "particule": 7,
+    "particule": 8,
     "locution": 1
   },
   "lots": {
@@ -43,6 +44,9 @@
     "bible-lot-02": {
       "review": 240
     },
+    "wiktionnaire-lot-05": {
+      "proposed": 387
+    },
     "saisie manuelle": {
       "draft": 3
     },
@@ -54,62 +58,64 @@
     }
   },
   "domaines": {
-    "grammaire": 113,
-    "noms_propres": 627,
-    "meteo": 9,
-    "habitat": 37,
-    "corps_humain": 36,
-    "culture": 97,
-    "economie": 17,
-    "espace": 34,
-    "nature": 29,
-    "temps": 20,
-    "vetements": 11,
-    "religion": 109,
-    "animaux": 40,
-    "eau": 8,
-    "famille": 29,
-    "alimentation": 23,
-    "commerce": 3,
-    "musique": 7,
-    "plantes": 15,
-    "sante": 17,
-    "vie_quotidienne": 17,
-    "ceremonies": 4,
-    "nombres": 46,
-    "artisanat": 26,
-    "communication": 35,
-    "sol_agriculture": 5,
+    "grammaire": 134,
+    "noms_propres": 653,
+    "meteo": 10,
+    "habitat": 65,
+    "corps_humain": 54,
+    "communication": 67,
+    "temps": 35,
+    "culture": 150,
+    "economie": 25,
+    "espace": 47,
+    "nature": 39,
+    "ingredients": 3,
+    "vetements": 16,
+    "animaux": 77,
+    "religion": 119,
+    "eau": 12,
+    "ceremonies": 9,
+    "famille": 36,
+    "alimentation": 46,
+    "commerce": 8,
+    "musique": 14,
+    "plantes": 20,
+    "sante": 29,
+    "sol_agriculture": 9,
+    "vie_quotidienne": 29,
+    "artisanat": 40,
+    "nombres": 51,
+    "peche": 4,
+    "cuisine": 4,
     "salutations": 1,
-    "espace_temps": 1,
-    "peche": 2,
-    "cuisine": 2
+    "espace_temps": 1
   },
   "preuves_par_sens": {
-    "a_verifier": 18,
-    "confirme": 1374,
+    "a_verifier": 23,
+    "confirme": 1594,
     "absent_bible": 4
   },
   "confiance": {
-    "faible (< 0,6)": 322,
-    "élevée (≥ 0,8)": 528,
-    "moyenne (0,6 – 0,8)": 537,
+    "faible (< 0,6)": 327,
+    "élevée (≥ 0,8)": 529,
+    "moyenne (0,6 – 0,8)": 918,
     "non renseignée": 3
   },
   "sources": {
     "cantiques seulement": 131,
     "Bible seulement": 1030,
+    "Wiktionnaire ou Wikipédia": 387,
     "cantiques + Bible": 226,
     "aucun corpus (saisie manuelle)": 3
   },
   "exemples": {
-    "total": 3970,
+    "total": 4311,
     "cantiques": 934,
     "bible": 3019,
     "avec_traduction": 562,
-    "entrees_sans_exemple": 0
+    "entrees_sans_exemple": 199
   },
-  "questions_ouvertes": 2954,
+  "questions_ouvertes": 3442,
   "relues_par_locuteur": [
     {
       "id": "goun-a-001",
@@ -5429,7 +5435,7 @@
     "Jules TODJINOU": 759
   },
   "contributeurs": {
-    "Jules TODJINOU": 1389,
+    "Jules TODJINOU": 1776,
     "Jules Todjinou": 1
   },
   "couverture_cantiques": {
@@ -5447,7 +5453,6 @@
     "formes_couvertes": 1346
   },
   "domaines_vides": [
-    "ingredients",
     "proverbes"
   ],
   "listes_de_reference": {

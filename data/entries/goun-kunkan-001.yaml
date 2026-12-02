@@ -1,0 +1,46 @@
+# PROPOSITION GÉNÉRÉE — à vérifier par des locuteurs.
+# Auteur : Jules TODJINOU  |  Lot : data/proposals/wiktionnaire-lot-05.yaml  |  Outil : GunbleGenerator
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: goun-kunkan-001
+headword: kunkan
+headword_ascii: kunkan
+pos: nom
+senses:
+- id: 1
+  definition_fr: descendance, progéniture
+  definition_en: offspring, progeny
+  domain: famille
+  translations:
+    fr: descendance, progéniture
+    en: offspring, progeny
+  examples:
+  - goun: E yin kúnkan ajọwatọ afanumẹ lẹ tọn.
+    source: Wikipédia en gun (CC BY-SA 4.0)
+    ref: guwwiki:617
+  - goun: É nyí kúnkan ajɔwatɔ afanumɛ lɛ tɔn.
+    source: Wikipédia en gun (CC BY-SA 4.0)
+    ref: guwwiki:2542
+etymology:
+  notes: 'Wiktionnaire (en anglais) : From kún (“lineage, race”) + kàn (“rope, link”). Cognates include Fon kúnkàn (“offspring, generation, bloodline, race”)'
+attested_forms:
+- form: kunkan
+  source: wiktionnaire-gun
+phonetic: /kṹ.kã̀/
+provenance:
+  origin: publication
+  generator: GunbleGenerator
+  assistant: Claude Opus 5.5 (assistant pilote)
+  corpus_refs: []
+  confidence: 0.75
+  open_questions:
+  - Tons et transcription phonétique à établir par des locuteurs.
+metadata:
+  contributor: Jules TODJINOU
+  source: Wiktionnaire (gun), CC BY-SA
+  created_at: '2026-12-02'
+  updated_at: '2026-12-02'
+  version: 1
+status: proposed
+tags:
+- wiktionnaire-lot-05
