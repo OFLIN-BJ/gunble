@@ -8,8 +8,8 @@ headword_ascii: akla
 pos: nom
 senses:
 - id: 1
-  definition_fr: biscuit, beignet de haricot
-  definition_en: biscuit; a deep-fried ball made of beans
+  definition_fr: pain
+  definition_en: bread
   domain: alimentation
   examples:
   - goun: Akla po olan vivi po
@@ -28,8 +28,14 @@ senses:
     en: And they that did eat of the loaves were about five thousand men.
     translation_status: proposed
   translations:
+    fr: pain
+    en: bread
+- id: 2
+  definition_fr: biscuit, beignet de haricot
+  domain: alimentation
+  translations:
     fr: biscuit
-    en: biscuit
+  definition_en: biscuit; a deep-fried ball made of beans
 attested_forms:
 - form: akla
   source: ecc-cantiques
@@ -57,11 +63,11 @@ provenance:
   - 'Sens déduit de l''alignement biblique (Louis Segond / King James) : à confirmer par des locuteurs.'
   - 'Formes des cantiques rattachées par simple ressemblance graphique : à vérifier.'
   - Tons et transcription phonétique à établir par des locuteurs.
-  - 'Ancien sens proposé : pain. Dans la Bible 1923, akla traduit « bread » (0.78, 245 versets) : sens ancien ou toujours vivant ?'
+  - 'Sens 2 donné par le Wiktionnaire seulement : à confirmer.'
   evidence:
   - corpus: bible-bwl23
     sense: 1
-    verdict: a_verifier
+    verdict: confirme
     form: akla
     verses: 298
     candidates_fr:
@@ -73,7 +79,7 @@ provenance:
     - unleavened (0.24, 42)
     - eat (0.21, 94)
   - corpus: wiktionnaire-gun
-    sense: 1
+    sense: 2
     verdict: confirme
     form: akla
     candidates_en:
@@ -83,9 +89,9 @@ metadata:
   contributor: Jules TODJINOU
   source: ECC-Cantiques (goun), voir data/corpus/ecc-cantiques/ ; Bible gun 1923, données dérivées, voir data/corpus/bible-bwl23/
   created_at: '2026-12-01'
-  updated_at: '2026-12-02'
+  updated_at: '2026-12-03'
   version: 1
-  notes: 'Prononciation : Wiktionnaire (CC BY-SA), à confirmer. Réponse de Jules TODJINOU (locuteur) le 2026-12-02 [corrige] sens : biscuit, beignet de haricot | note : les reste tu peux patcheer et metre la version de wiki Sens confirmé par Jules TODJINOU (locuteur) le 2026-12-02.'
+  notes: 'Prononciation : Wiktionnaire (CC BY-SA), à confirmer. Réponse de Jules TODJINOU (locuteur) le 2026-12-02 [corrige] sens : biscuit, beignet de haricot | note : les reste tu peux patcheer et metre la version de wiki Réponse de Jules TODJINOU (locuteur) le 2026-12-03 [corrige] sens : pain | note : akla c''est le pain je crois et agbasa c''est la chair Sens confirmé par Jules TODJINOU (locuteur) le 2026-12-02.'
   reviewers:
   - Jules TODJINOU
 status: review

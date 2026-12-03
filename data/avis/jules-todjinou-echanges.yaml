@@ -8,3 +8,7 @@ reponses:
   - {entree: "goun-agbasa-001", mot: "agbasa", verdict: "corrige", sens: "peau", note: "les reste tu peux patcheer et metre la version de wiki", date: "2026-12-02T17:00:00Z"}
   - {entree: "goun-ogaba-001", mot: "ogába", verdict: "corrige", sens: "flèche", note: "les reste tu peux patcheer et metre la version de wiki", date: "2026-12-02T17:00:00Z"}
   - {entree: "goun-keke-001", mot: "kɛkɛ", verdict: "corrige", sens: "char ; moto, engin", note: "a par le kɛkɛ pour qui tu maintient ce que j'ai proposé", date: "2026-12-02T17:00:00Z"}
+  - {entree: "goun-mon-001", mot: "món", verdict: "corrige", sens: "voir", note: "je crois que món design voir", date: "2026-12-03T09:00:00Z"}
+  - {entree: "goun-mawe-001", mot: "mawé", verdict: "corrige", sens: "impureté, menstrues", note: "mawe signifierait impureté, donc menstrues aussi dans l'expression", date: "2026-12-03T09:00:00Z"}
+  - {entree: "goun-akla-001", mot: "akla", verdict: "corrige", sens: "pain", note: "akla c'est le pain je crois et agbasa c'est la chair", date: "2026-12-03T09:00:00Z"}
+  - {entree: "goun-agbasa-001", mot: "agbasa", verdict: "corrige", sens: "chair", note: "lors du communion le pain simbolise la chair de dieu, c'est deux sens different", date: "2026-12-03T09:00:00Z"}

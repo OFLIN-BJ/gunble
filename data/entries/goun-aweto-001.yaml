@@ -11,8 +11,8 @@ pos: "numéral"
 
 senses:
   - id: 1
-    definition_fr: "Deux; second; unité."
-    definition_en: "Two; second; unit."
+    definition_fr: "Deuxième, second."
+    definition_en: "Second."
     domain: "nombres"
     register: "neutre"
     examples:
@@ -20,8 +20,8 @@ senses:
         fr: "Du second au quatrième"
         en: "For the second to the fourth"
     translations:
-      fr: "Second;deux"
-      en: "second; two"
+      fr: "deuxième"
+      en: "second"
 
 metadata:
   contributor: "Jules TODJINOU"
@@ -29,11 +29,12 @@ metadata:
   created_at: "2026-08-14"
   updated_at: "2026-08-14"
   version: 1
-  notes: "Entrée initiale — à compléter."
+  reviewers: ["Jules TODJINOU"]
+  notes: "Sens précisé par Jules TODJINOU (locuteur) le 2026-12-03 : « aweto et titant designent deuxieme et primier »."
 
 tags:
   - "un"
   - "numéral"
   - "goun"
 
-status: "draft"
+status: "review"

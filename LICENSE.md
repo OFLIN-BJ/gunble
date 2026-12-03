@@ -4,7 +4,7 @@ Copyright (c) 2026 Jules TODJINOU et les contributeurs de Gunble.
 
 | Contenu | Licence |
 |---|---|
-| Données du dictionnaire (`data/`, `page/data.json`), documentation | [Creative Commons Attribution – Partage dans les mêmes conditions 4.0 (CC BY-SA 4.0)](LICENSES/CC-BY-SA-4.0.txt) |
+| Données du dictionnaire (`data/`, `dist/`, `page/data.json`), documentation | [Creative Commons Attribution – Partage dans les mêmes conditions 4.0 (CC BY-SA 4.0)](LICENSES/CC-BY-SA-4.0.txt) |
 | Scripts, schémas et page (`scripts/`, `schema/`, `page/relecture.html`) | [MIT](LICENSES/MIT.txt) |
 
 Pour réutiliser les données : citer « Gunble, Jules TODJINOU et contributeurs » et partager vos adaptations sous la même licence.

@@ -106,6 +106,18 @@ Avant de contribuer, il est fortement recommandé de lire la documentation :
 - [Phonologie et Tons](data/phonology/phonologie-goun.md)
 - [Grammaire GOUN](data/grammar/grammaire-goun.md)
 
+## 🔌 API
+
+Des fichiers JSON, sans serveur ni inscription :
+
+| Fichier | Contenu |
+|---|---|
+| [`meta.json`](https://cdn.jsdelivr.net/gh/jules-mahounou/gunble@main/dist/v1/meta.json) | version, date, empreintes : à lire en premier |
+| `dictionnaire.json` | entrées et expressions |
+| `a-collecter.json`, `a-expliquer.json` | questions à poser aux locuteurs |
+
+Mise à jour : `python scripts/export_page.py && python scripts/api.py`. Application : `gunble-android`.
+
 ## 📚 Sources externes
 
 - **Wiktionnaire** (entrées gun, via kaikki.org) et **Wikipédia en gun** : CC BY-SA 4.0, voir
@@ -136,6 +148,7 @@ Projet initié et mené par **Jules TODJINOU** — julestodjinou1@gmail.com
 | **GunbleExport** | `scripts/export_page.py` | Prépare les données de la page Relecture |
 | **GunbleWiktionnaire** | `scripts/wiktionnaire.py` | Compare le dictionnaire au Wiktionnaire gun : confirmations, prononciations, mots nouveaux |
 | **GunbleWikipedia** | `scripts/wikipedia.py` | Vocabulaire actuel de la Wikipédia en gun : titres traduits, mots à expliquer |
+| **GunbleAPI** | `scripts/api.py` | Produit l'API JSON publique (`dist/v1/`), sans les extraits de la Bible gun |
 | **GunbleStats** | `scripts/stats.py` | Fait le point : volume, statuts, domaines, preuves, couverture des corpus ([STATS.md](STATS.md)) |
 
 Chaque entrée proposée indique l'outil qui l'a produite (`provenance.generator`) et l'assistant

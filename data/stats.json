@@ -1,12 +1,11 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "entrees": 1777,
-  "sens": 1807,
+  "sens": 1809,
   "phrases_expressions": 41,
   "statuts": {
-    "review": 759,
-    "proposed": 1015,
-    "draft": 3
+    "review": 763,
+    "proposed": 1014
   },
   "origines": {
     "generateur": 1380,
@@ -35,8 +34,8 @@
       "review": 136
     },
     "bible-lot-03": {
-      "proposed": 628,
-      "review": 269
+      "proposed": 627,
+      "review": 270
     },
     "vie-courante-lot-04": {
       "review": 102
@@ -48,7 +47,7 @@
       "proposed": 387
     },
     "saisie manuelle": {
-      "draft": 3
+      "review": 3
     },
     "locuteur-02": {
       "review": 3
@@ -62,7 +61,7 @@
     "noms_propres": 653,
     "meteo": 10,
     "habitat": 65,
-    "corps_humain": 54,
+    "corps_humain": 55,
     "communication": 67,
     "temps": 35,
     "culture": 150,
@@ -76,7 +75,7 @@
     "eau": 12,
     "ceremonies": 9,
     "famille": 36,
-    "alimentation": 46,
+    "alimentation": 47,
     "commerce": 8,
     "musique": 14,
     "plantes": 20,
@@ -91,8 +90,8 @@
     "espace_temps": 1
   },
   "preuves_par_sens": {
-    "a_verifier": 23,
-    "confirme": 1594,
+    "a_verifier": 22,
+    "confirme": 1595,
     "absent_bible": 4
   },
   "confiance": {
@@ -115,7 +114,7 @@
     "avec_traduction": 562,
     "entrees_sans_exemple": 199
   },
-  "questions_ouvertes": 3442,
+  "questions_ouvertes": 3441,
   "relues_par_locuteur": [
     {
       "id": "goun-a-001",
@@ -664,6 +663,13 @@
       ]
     },
     {
+      "id": "goun-alo-001",
+      "headword": "alò",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
       "id": "goun-alo-002",
       "headword": "alɔ",
       "par": [
@@ -1009,6 +1015,13 @@
     {
       "id": "goun-awe-001",
       "headword": "awe",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
+      "id": "goun-aweto-001",
+      "headword": "Awetọ",
       "par": [
         "Jules TODJINOU"
       ]
@@ -2974,6 +2987,13 @@
       ]
     },
     {
+      "id": "goun-mon-001",
+      "headword": "món",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
       "id": "goun-mu-001",
       "headword": "mú",
       "par": [
@@ -4591,6 +4611,13 @@
       ]
     },
     {
+      "id": "goun-titan-001",
+      "headword": "Titan",
+      "par": [
+        "Jules TODJINOU"
+      ]
+    },
+    {
       "id": "goun-titi-001",
       "headword": "titi",
       "par": [
@@ -5432,7 +5459,7 @@
     }
   ],
   "relecteurs": {
-    "Jules TODJINOU": 759
+    "Jules TODJINOU": 763
   },
   "contributeurs": {
     "Jules TODJINOU": 1776,

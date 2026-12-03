@@ -62,9 +62,10 @@ metadata:
   created_at: "2026-08-13"
   updated_at: "2026-08-13"
   version: 1
-  notes: "Entrée de démonstration pour valider le schéma."
+  reviewers: ["Jules TODJINOU"]
+  notes: "Confirmé par Jules TODJINOU (locuteur) le 2026-12-03 : selon la forme du o, alo = allô, bonjour, ou la main (goun-alo-002, alɔ)."
 
-status: "draft"
+status: "review"
 tags:
   - "salutation"
   - "vie_quotidienne"

@@ -1,18 +1,18 @@
 # 📊 Gunble — où en est le dictionnaire ?
 
-*Généré par GunbleStats le 2026-12-02 — `python scripts/stats.py` pour mettre à jour.*
+*Généré par GunbleStats le 2026-12-03 — `python scripts/stats.py` pour mettre à jour.*
 
 ## En bref
 
 | Indicateur | Valeur |
 |---|---|
 | Entrées (mots, noms propres) | 1777 |
-| Sens | 1807 |
+| Sens | 1809 |
 | Expressions et phrases | 41 |
-| Relues par un locuteur | 759 (43 %) |
-| Encore à vérifier (`proposed`) | 1015 (57 %) |
+| Relues par un locuteur | 763 (43 %) |
+| Encore à vérifier (`proposed`) | 1014 (57 %) |
 | Exemples | 4311 (cantiques 934, Bible 3019, dont 562 traduits) |
-| Questions ouvertes pour les locuteurs | 3442 |
+| Questions ouvertes pour les locuteurs | 3441 |
 | Couverture des cantiques | 76.4 % des mots |
 | Couverture de la Bible 1923 | 15.9 % des mots |
 
@@ -32,21 +32,20 @@ Pour chaque mot des listes `data/listes/` (GunbleFinder) : déjà dans le dictio
 
 | Statut | Entrées | Part |
 |---|---|---|
-| proposée (à vérifier) | 1015 | 57 % |
-| relue par un locuteur | 759 | 43 % |
-| brouillon humain | 3 | 0 % |
+| proposée (à vérifier) | 1014 | 57 % |
+| relue par un locuteur | 763 | 43 % |
 
 ## Par lot
 
 | Lot | Entrées | Statuts |
 |---|---|---|
-| bible-lot-03 | 897 | proposée (à vérifier) 628, relue par un locuteur 269 |
+| bible-lot-03 | 897 | proposée (à vérifier) 627, relue par un locuteur 270 |
 | wiktionnaire-lot-05 | 387 | proposée (à vérifier) 387 |
 | bible-lot-02 | 240 | relue par un locuteur 240 |
 | ecc-lot-01 | 136 | relue par un locuteur 136 |
 | vie-courante-lot-04 | 102 | relue par un locuteur 102 |
 | locuteur-01 | 9 | relue par un locuteur 9 |
-| saisie manuelle | 3 | brouillon humain 3 |
+| saisie manuelle | 3 | relue par un locuteur 3 |
 | locuteur-02 | 3 | relue par un locuteur 3 |
 
 ## Origine
@@ -88,10 +87,10 @@ Pour chaque mot des listes `data/listes/` (GunbleFinder) : déjà dans le dictio
 | Animaux | animaux | 77 |
 | Langues et communication | communication | 67 |
 | Habitat et maison | habitat | 65 |
-| Corps humain | corps_humain | 54 |
+| Corps humain | corps_humain | 55 |
 | Nombres et quantités | nombres | 51 |
 | Espace et directions | espace | 47 |
-| Alimentation et boissons | alimentation | 46 |
+| Alimentation et boissons | alimentation | 47 |
 | Artisanat et métiers | artisanat | 40 |
 | Nature et environnement | nature | 39 |
 | Famille et relations sociales | famille | 36 |
@@ -122,8 +121,8 @@ Preuves bibliques, par sens (`confirme` = le sens proposé figure parmi les meil
 
 | Verdict | Sens |
 |---|---|
-| confirme | 1594 |
-| a_verifier | 23 |
+| confirme | 1595 |
+| a_verifier | 22 |
 | absent_bible | 4 |
 
 Confiance déclarée :
@@ -179,7 +178,7 @@ Confiance déclarée :
 | agbàn | goun-agban-001 | Jules TODJINOU | fardeau, charge ; biens |
 | agbanlin | goun-agbanlin-001 | Jules TODJINOU | cerf, antilope |
 | agbánvla | goun-agbanvla-001 | Jules TODJINOU | plat, bassin |
-| agbasa | goun-agbasa-001 | Jules TODJINOU | peau |
+| agbasa | goun-agbasa-001 | Jules TODJINOU | chair, corps ; peau |
 | agbasalan | goun-agbasalan-001 | Jules TODJINOU | chair |
 | agbátɔnɔ | goun-agbatono-001 | Jules TODJINOU | indigent, nécessiteux |
 | agbègbèji | goun-agbegbeji-001 | Jules TODJINOU | environs, banlieue (d'une ville) |
@@ -214,7 +213,7 @@ Confiance déclarée :
 | ajɔtɔ | goun-ajoto-002 | Jules TODJINOU | marchand, commerçant |
 | akán | goun-akan-001 | Jules TODJINOU | charbon, braise |
 | akasia | goun-akasia-001 | Jules TODJINOU | acacia |
-| akla | goun-akla-001 | Jules TODJINOU | biscuit, beignet de haricot |
+| akla | goun-akla-001 | Jules TODJINOU | pain ; biscuit, beignet de haricot |
 | aklahihi | goun-aklahihi-001 | Jules TODJINOU | gâteau |
 | aklekle | goun-aklekle-001 | Jules TODJINOU | scorpion |
 | akɔta | goun-akota-001 | Jules TODJINOU | nation, peuple |
@@ -231,6 +230,7 @@ Confiance déclarée :
 | alindɔn | goun-alindon-001 | Jules TODJINOU | âme |
 | alki | goun-alki-001 | Jules TODJINOU | arche |
 | almɔndi | goun-almondi-001 | Jules TODJINOU | amande |
+| alò | goun-alo-001 | Jules TODJINOU | Bonjour. Salutation générale utilisée à toute heure de la journée. ; Allô. Formule utilisée au téléphone pour répondre (emprunt sémantique). |
 | alɔ | goun-alo-002 | Jules TODJINOU | main |
 | alɔkɛ | goun-aloke-001 | Jules TODJINOU | anneau, bague |
 | alɔkɛyi | goun-alokeyi-001 | Jules TODJINOU | agréable, acceptable |
@@ -281,6 +281,7 @@ Confiance déclarée :
 | awà | goun-awa-001 | Jules TODJINOU | aile ; bras |
 | awàgbà | goun-awagba-001 | Jules TODJINOU | coudée (mesure) |
 | awe | goun-awe-001 | Jules TODJINOU | deux |
+| Awetọ | goun-aweto-001 | Jules TODJINOU | Deuxième, second. |
 | awhàn | goun-awhan-001 | Jules TODJINOU | guerre, combat |
 | awhànfuntɔ | goun-awhanfunto-001 | Jules TODJINOU | guerrier, combattant ; armée, troupe |
 | awhàngán | goun-awhangan-001 | Jules TODJINOU | chef militaire, capitaine |
@@ -533,7 +534,7 @@ Confiance déclarée :
 | matin | goun-matin-001 | Jules TODJINOU | sans (litt. « il n'y a pas ») |
 | mawàdódó | goun-mawadodo-001 | Jules TODJINOU | injustice |
 | mawàdódónɔ | goun-mawadodono-001 | Jules TODJINOU | injuste |
-| mawé | goun-mawe-001 | Jules TODJINOU | impur ; impureté |
+| mawé | goun-mawe-001 | Jules TODJINOU | impur ; impureté (aussi les menstrues, dans l'expression) |
 | Mawu | goun-mawu-001 | Jules TODJINOU | Dieu |
 | mɛ | goun-me-001 | Jules TODJINOU | dans, à l'intérieur de ; personne, quelqu'un (nom) |
 | mɛdagun | goun-medagun-001 | Jules TODJINOU | messager |
@@ -561,6 +562,7 @@ Confiance déclarée :
 | miyɔngbántin | goun-miyongbantin-001 | Jules TODJINOU | chandelier |
 | mɔ | goun-mo-001 | Jules TODJINOU | voir ; trouver |
 | mɔhò | goun-moho-001 | Jules TODJINOU | concevoir (un enfant), être enceinte |
+| món | goun-mon-001 | Jules TODJINOU | voir |
 | mú | goun-mu-001 | Jules TODJINOU | vert ; cru |
 | na | goun-na-001 | Jules TODJINOU | marque du futur (« X na + verbe » : X va / X fera) ; à, pour (datif) |
 | nado | goun-nado-001 | Jules TODJINOU | pour, afin de (que) |
@@ -792,6 +794,7 @@ Confiance déclarée :
 | tenu | goun-tenu-001 | Jules TODJINOU | souper, repas du soir |
 | tin | goun-tin-001 | Jules TODJINOU | exister, être présent, il y a |
 | tintan | goun-tintan-001 | Jules TODJINOU | premier |
+| Titan | goun-titan-001 | Jules TODJINOU | Premier. |
 | titi | goun-titi-001 | Jules TODJINOU | propre (à soi) |
 | titli | goun-titli-001 | Jules TODJINOU | ferme, fermement ; (nuit) noire, épaisse (« la nuit ferme ») |
 | tlɛ | goun-tle-001 | Jules TODJINOU | même si, bien que |
