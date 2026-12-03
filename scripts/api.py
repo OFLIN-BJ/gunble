@@ -9,7 +9,7 @@ Produit l'API publique du dictionnaire : de simples fichiers JSON, servis par un
     dist/v1/a-collecter.json     mots français dont le gun manque
     dist/v1/a-expliquer.json     mots gun dont le sens manque
 
-Exemple : https://cdn.jsdelivr.net/gh/jules-mahounou/gunble@main/dist/v1/meta.json
+Exemple : https://cdn.jsdelivr.net/gh/OFLIN-BJ/gunble@main/dist/v1/meta.json
 
 Les extraits de la Bible gun 1923 sont EXCLUS (droits réservés). La suite v1 ne change pas de forme :
 on peut ajouter des champs, jamais en retirer ni changer leur sens.
@@ -114,7 +114,7 @@ def main():
             "entrees": len(entrees), "relues": sum(e["statut"] in ("review", "validated") for e in entrees),
             "expressions": len(expressions), "a_collecter": len(collecter), "a_expliquer": len(expliquer),
             "licence": "CC BY-SA 4.0", "attribution": "Gunble, Jules TODJINOU et contributeurs ; ECC-Cantiques, Wiktionnaire, Wikipédia en gun",
-            "projet": "https://github.com/jules-mahounou/gunble", "fichiers": fichiers}
+            "projet": "https://github.com/OFLIN-BJ/gunble", "fichiers": fichiers}
     meta_path.write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
     print(f"[OK] dist/v1 version {version} : {len(entrees)} entrées ({sum(any('exemples' in s for s in e['sens']) for e in entrees)} avec exemple), "
           f"{len(expressions)} expressions, {sum(f['octets'] for f in fichiers.values()) // 1024} Ko")

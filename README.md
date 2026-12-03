@@ -112,7 +112,7 @@ Des fichiers JSON, sans serveur ni inscription :
 
 | Fichier | Contenu |
 |---|---|
-| [`meta.json`](https://cdn.jsdelivr.net/gh/jules-mahounou/gunble@main/dist/v1/meta.json) | version, date, empreintes : à lire en premier |
+| [`meta.json`](https://cdn.jsdelivr.net/gh/OFLIN-BJ/gunble@main/dist/v1/meta.json) | version, date, empreintes : à lire en premier |
 | `dictionnaire.json` | entrées et expressions |
 | `a-collecter.json`, `a-expliquer.json` | questions à poser aux locuteurs |
 
