@@ -84,8 +84,8 @@ def appliquer_communaute(entrees: list) -> dict:
             o["relu_par"] = n["relu_par"]
         entrees.append(o)
     return {"date": c.get("date"), "regles": c["regles"], "contributeurs": c["contributeurs"],
-            "mots": {k: [v["etat"], v["pour"], v["contre"]] for k, v in c["mots"].items()},
-            "nouveaux": [{k: n[k] for k in ("cle", "id", "gun", "fr", "exemple", "etat", "pour", "contre") if k in n}
+            "mots": {k: [v["etat"], v["pour"], v["contre"], v.get("aime", 0)] for k, v in c["mots"].items()},
+            "nouveaux": [{k: n[k] for k in ("cle", "id", "gun", "fr", "exemple", "etat", "pour", "contre", "date", "par") if k in n}
                          for n in c["nouveaux"]]}
 
 

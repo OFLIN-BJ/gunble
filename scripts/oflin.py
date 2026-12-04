@@ -101,15 +101,18 @@ def etat(pour: int, contre: int, relecteur: str | None, nouveau: bool) -> str:
 
 def decider(gens: list, rep: list) -> dict:
     pseudo = {g["appareil"]: g["pseudo"].strip() for g in gens}
-    mots = defaultdict(lambda: {"pour": set(), "contre": set(), "relecteur": None, "remarques": []})
+    mots = defaultdict(lambda: {"pour": set(), "contre": set(), "aime": set(), "relecteur": None, "remarques": []})
     nouveaux = defaultdict(lambda: {"pour": set(), "contre": set(), "relecteur": None, "gun": Counter(), "fr": Counter(),
-                                    "exemple": Counter(), "remarques": []})
+                                    "exemple": Counter(), "remarques": [], "date": None, "par": None})
     for r in sorted(rep, key=lambda r: r["date_reponse"]):
         a, v, b = r["appareil"], r["verdict"], r["bloc"]
         qui = pseudo.get(a) or "anonyme"
-        if b == "reponses":
+        if b in ("reponses", "aime"):
+            # J'aime sur une définition : une voix pour, et un compteur à part
             m = mots[r["cle"]]
             gun = fr = None
+            if b == "aime":
+                m["aime"].add(a)
         else:
             # un mot nouveau, d'où qu'il vienne : (gun, sens français), comme la clé « ajouts » de l'application
             # (un vote Juste / Faux sur un mot en attente arrive en « ajouts » avec la même clé ; Faux peut être sans texte)
@@ -125,6 +128,8 @@ def decider(gens: list, rep: list) -> dict:
             m["relecteur"] = v
         if gun is not None and cle_gun(gun) and cle_fr(fr) and (v == "propose" or (v == "juste" and not m["gun"])):
             poids = 1000 if a.lower() in RELECTEURS else 1     # la graphie d'un relecteur l'emporte
+            if v == "propose" and m["date"] is None:      # première proposition : date et auteur
+                m["date"], m["par"] = r["date_reponse"][:10], pseudo.get(a) or None
             m["gun"][gun.strip()] += poids
             m["fr"][fr.strip()] += poids
             if r["exemple"]:
@@ -135,6 +140,8 @@ def decider(gens: list, rep: list) -> dict:
     def compte(m, nouveau):
         e = {"etat": etat(len(m["pour"]), len(m["contre"]), m["relecteur"], nouveau), "pour": len(m["pour"]),
              "contre": len(m["contre"])}
+        if m.get("aime"):
+            e["aime"] = len(m["aime"])
         if m["relecteur"] in POUR:
             e["relu_par"] = sorted({pseudo.get(a) or "relecteur" for a in m["pour"] if a.lower() in RELECTEURS})
         return e
@@ -150,6 +157,9 @@ def decider(gens: list, rep: list) -> dict:
              "gun": m["gun"].most_common(1)[0][0], "fr": m["fr"].most_common(1)[0][0], **compte(m, True)}
         if m["exemple"]:
             e["exemple"] = m["exemple"].most_common(1)[0][0]
+        for c in ("date", "par"):
+            if m[c]:
+                e[c] = m[c]
         sortie_nouveaux.append(e)
     remarques = {k: m["remarques"] for k, m in list(mots.items()) + list(nouveaux.items()) if m["remarques"]}
     return {"mots": sortie_mots, "nouveaux": sortie_nouveaux}, remarques
