@@ -1,0 +1,54 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-huesuvi-001
+language: gej
+headword: hùesuvi
+headword_ascii: huesuvi
+pos: null
+senses:
+- id: 1
+  definition_fr: sauterelle
+  definition_en: locust
+  domain: animaux
+attested_forms:
+- form: hùesuvi
+  source: bible
+  count: 5
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.55
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: hùesuvi
+    verses: 5
+    dice: 0.545
+    candidates_fr:
+    - sauterelle (0.55, 3)
+    - sauterelles (0.19, 3)
+    candidates_en:
+    - locust (0.36, 2)
+    - locusts (0.29, 3)
+    - away (0.01, 3)
+  - corpus: traduction
+    sense: 1
+    verdict: a_verifier
+    note: 'Sens anglais déduit de l''autre langue : dictionnaire gun relu, sinon Louis Segond ↔ King James.'
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej
+- animaux

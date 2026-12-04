@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-gbogbo-001
+language: gej
+headword: gbɔ̃gbɔ̃
+headword_ascii: gbogbo
+pos: null
+senses:
+- id: 1
+  definition_fr: esprit
+  definition_en: spirit
+attested_forms:
+- form: gbɔ̃gbɔ̃
+  source: bible
+  count: 600
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.7
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: gbɔ̃gbɔ̃
+    verses: 522
+    dice: 0.701
+    candidates_fr:
+    - esprit (0.70, 345)
+    - saint (0.24, 94)
+    - démons (0.14, 37)
+    candidates_en:
+    - spirit (0.57, 263)
+    - ghost (0.30, 91)
+    - holy (0.20, 98)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

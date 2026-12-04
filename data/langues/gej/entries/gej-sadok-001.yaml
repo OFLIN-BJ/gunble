@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-sadok-001
+language: gej
+headword: Sadɔk
+headword_ascii: sadok
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Tsadok
+  definition_en: Zadok
+attested_forms:
+- form: Sadɔk
+  source: bible
+  count: 57
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Sadɔk
+    verses: 51
+    dice: 0.96
+    candidates_fr:
+    - tsadok (0.96, 36)
+    - abiathar (0.34, 11)
+    - achithub (0.21, 5)
+    candidates_en:
+    - zadok (0.96, 36)
+    - abiathar (0.35, 11)
+    - ahitub (0.21, 5)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

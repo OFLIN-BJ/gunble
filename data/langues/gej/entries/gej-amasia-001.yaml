@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-amasia-001
+language: gej
+headword: Àmasìa
+headword_ascii: amasia
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Amatsia
+  definition_en: Amaziah
+attested_forms:
+- form: Àmasìa
+  source: bible
+  count: 39
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.88
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Àmasìa
+    verses: 38
+    dice: 0.883
+    candidates_fr:
+    - amatsia (0.88, 34)
+    - joas (0.29, 13)
+    - joachaz (0.20, 6)
+    candidates_en:
+    - amaziah (0.87, 33)
+    - joash (0.23, 9)
+    - jehoahaz (0.20, 6)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

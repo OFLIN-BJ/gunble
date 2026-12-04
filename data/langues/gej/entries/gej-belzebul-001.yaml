@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-belzebul-001
+language: gej
+headword: Bɛlzebul
+headword_ascii: belzebul
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Béelzébul
+  definition_en: Beelzebub
+attested_forms:
+- form: Bɛlzebul
+  source: bible
+  count: 6
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Bɛlzebul
+    verses: 6
+    dice: 0.923
+    candidates_fr:
+    - béelzébul (0.92, 6)
+    - chasse (0.28, 5)
+    - démons (0.23, 5)
+    candidates_en:
+    - beelzebub (0.92, 6)
+    - casteth (0.21, 2)
+    - devils (0.19, 5)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

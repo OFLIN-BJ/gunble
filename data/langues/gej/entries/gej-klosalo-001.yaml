@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-klosalo-001
+language: gej
+headword: klòsalò
+headword_ascii: klosalo
+pos: null
+senses:
+- id: 1
+  definition_fr: argent
+  definition_en: silver
+attested_forms:
+- form: klòsalò
+  source: bible
+  count: 297
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.74
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: klòsalò
+    verses: 256
+    dice: 0.741
+    candidates_fr:
+    - argent (0.74, 217)
+    - sicles (0.23, 36)
+    - sicle (0.14, 19)
+    candidates_en:
+    - silver (0.88, 214)
+    - gold (0.46, 130)
+    - shekels (0.18, 28)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

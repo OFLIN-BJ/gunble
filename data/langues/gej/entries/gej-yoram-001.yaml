@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-yoram-001
+language: gej
+headword: Yòram
+headword_ascii: yoram
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Joram
+  definition_en: Joram
+attested_forms:
+- form: Yòram
+  source: bible
+  count: 66
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.81
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Yòram
+    verses: 48
+    dice: 0.809
+    candidates_fr:
+    - joram (0.81, 36)
+    - achazia (0.30, 12)
+    - jéhu (0.21, 11)
+    candidates_en:
+    - joram (0.60, 20)
+    - jehoram (0.55, 18)
+    - ahaziah (0.31, 11)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

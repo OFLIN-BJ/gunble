@@ -1,0 +1,51 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-ja-001
+language: gej
+headword: jà
+headword_ascii: ja
+pos: null
+senses:
+- id: 1
+  definition_fr: pluie
+  definition_en: rain
+  domain: nature
+attested_forms:
+- form: jà
+  source: bible
+  count: 79
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.51
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: jà
+    verses: 70
+    dice: 0.507
+    candidates_fr:
+    - pluie (0.51, 36)
+    - pleuvoir (0.23, 9)
+    - grêle (0.23, 11)
+    candidates_en:
+    - rain (0.56, 40)
+    - hail (0.19, 9)
+    - rained (0.17, 6)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej
+- nature

@@ -1,0 +1,214 @@
+# GÉNÉRÉ par GunbleLangue : liste de Swadesh (207 mots de base) pour le mina.
+# « candidat » : le mot de la Bible le plus lié au mot français (indice). Remplir « gej » après vérification,
+# puis retirer « GÉNÉRÉ » de la première ligne pour que le fichier ne soit plus refait.
+
+liste: swadesh
+langue: gej
+mots:
+  - {fr: "je", en: "i", gej: "", candidat: ""}
+  - {fr: "tu", en: "thou", gej: "", candidat: ""}
+  - {fr: "il", en: "he", gej: "", candidat: ""}
+  - {fr: "nous", en: "we", gej: "", candidat: ""}
+  - {fr: "vous", en: "ye", gej: "", candidat: ""}
+  - {fr: "ils", en: "they", gej: "", candidat: ""}
+  - {fr: "ceci", en: "this", gej: "", candidat: ""}
+  - {fr: "cela", en: "that", gej: "", candidat: ""}
+  - {fr: "ici", en: "here", gej: "", candidat: "fikèa (0.53, 108)"}
+  - {fr: "là", en: "there", gej: "", candidat: "funua (0.24, 181)"}
+  - {fr: "qui", en: "who", gej: "", candidat: ""}
+  - {fr: "quoi", en: "what", gej: "", candidat: ""}
+  - {fr: "où", en: "where", gej: "", candidat: ""}
+  - {fr: "quand", en: "when", gej: "", candidat: ""}
+  - {fr: "comment", en: "how", gej: "", candidat: ""}
+  - {fr: "ne pas", en: "not", gej: "", candidat: ""}
+  - {fr: "tout", en: "all", gej: "", candidat: ""}
+  - {fr: "beaucoup", en: "many", gej: "", candidat: "sùgbɔ (0.32, 145)"}
+  - {fr: "quelques", en: "some", gej: "", candidat: "ɖewo (0.40, 104)"}
+  - {fr: "peu", en: "few", gej: "", candidat: ""}
+  - {fr: "autre", en: "other", gej: "", candidat: ""}
+  - {fr: "un", en: "one", gej: "", candidat: ""}
+  - {fr: "deux", en: "two", gej: "", candidat: "èvè (0.64, 466)"}
+  - {fr: "trois", en: "three", gej: "", candidat: "ètɔ̃ (0.73, 286)"}
+  - {fr: "quatre", en: "four", gej: "", candidat: "ènè (0.48, 109)"}
+  - {fr: "cinq", en: "five", gej: "", candidat: "àtɔ̃ (0.69, 191)"}
+  - {fr: "grand", en: "great", gej: "", candidat: "gã (0.15, 102)"}
+  - {fr: "long", en: "long", gej: "", candidat: "dìdìa (0.11, 2)"}
+  - {fr: "large", en: "wide", gej: "", candidat: "kèkè (0.15, 11)"}
+  - {fr: "épais", en: "thick", gej: "", candidat: "lilikpowo (0.10, 3)"}
+  - {fr: "lourd", en: "heavy", gej: "", candidat: "kpɛ̃kpɛ̃ (0.05, 2)"}
+  - {fr: "petit", en: "small", gej: "", candidat: "ɖèvi (0.13, 14)"}
+  - {fr: "court", en: "short", gej: "", candidat: "àsiwo (0.08, 2)"}
+  - {fr: "étroit", en: "narrow", gej: "", candidat: "hùe (0.03, 2)"}
+  - {fr: "mince", en: "thin", gej: "", candidat: ""}
+  - {fr: "femme", en: "woman", gej: "", candidat: "nyɔ̃nù (0.49, 311)"}
+  - {fr: "homme (mâle)", en: "male", gej: "", candidat: ""}
+  - {fr: "homme (être humain)", en: "man", gej: "", candidat: ""}
+  - {fr: "enfant", en: "child", gej: "", candidat: "ɖèvia (0.46, 61)"}
+  - {fr: "épouse", en: "wife", gej: "", candidat: "nyɔ̃nùkpekpe (0.25, 2)"}
+  - {fr: "mari", en: "husband", gej: "", candidat: "èsrɔ̃a (0.37, 52)"}
+  - {fr: "mère", en: "mother", gej: "", candidat: "ènɔa (0.60, 126)"}
+  - {fr: "père", en: "father", gej: "", candidat: "ètɔ (0.51, 320)"}
+  - {fr: "animal", en: "beast", gej: "", candidat: "fèsu (0.13, 3)"}
+  - {fr: "poisson", en: "fish", gej: "", candidat: "lãa (0.24, 3)"}
+  - {fr: "oiseau", en: "bird", gej: "", candidat: "xèvi (0.49, 17)"}
+  - {fr: "chien", en: "dog", gej: "", candidat: "àvũ (0.21, 10)"}
+  - {fr: "pou", en: "louse", gej: "", candidat: ""}
+  - {fr: "serpent", en: "serpent", gej: "", candidat: "èdã (0.79, 30)"}
+  - {fr: "ver", en: "worm", gej: "", candidat: "èŋɔvi (0.50, 2)"}
+  - {fr: "arbre", en: "tree", gej: "", candidat: "àti (0.29, 43)"}
+  - {fr: "forêt", en: "forest", gej: "", candidat: "àve (0.50, 23)"}
+  - {fr: "bâton", en: "staff", gej: "", candidat: "èkpò (0.21, 12)"}
+  - {fr: "fruit", en: "fruit", gej: "", candidat: "èkusɛ̃sɛ̃ (0.18, 14)"}
+  - {fr: "graine", en: "seed", gej: "", candidat: "ɣe (0.06, 2)"}
+  - {fr: "feuille", en: "leaf", gej: "", candidat: "àmàkpa (0.59, 5)"}
+  - {fr: "racine", en: "root", gej: "", candidat: "èkè (0.44, 10)"}
+  - {fr: "écorce", en: "bark", gej: "", candidat: ""}
+  - {fr: "fleur", en: "flower", gej: "", candidat: "èwɔ (0.65, 48)"}
+  - {fr: "herbe", en: "grass", gej: "", candidat: "ègbe (0.35, 42)"}
+  - {fr: "corde", en: "cord", gej: "", candidat: "xa (0.03, 2)"}
+  - {fr: "peau", en: "skin", gej: "", candidat: "àgbàzea (0.57, 30)"}
+  - {fr: "viande", en: "flesh", gej: "", candidat: "ènuɖàze (0.23, 3)"}
+  - {fr: "sang", en: "blood", gej: "", candidat: "èhũ (0.73, 238)"}
+  - {fr: "os", en: "bone", gej: "", candidat: "èpu (0.53, 30)"}
+  - {fr: "graisse", en: "fat", gej: "", candidat: "àmìa (0.30, 17)"}
+  - {fr: "œuf", en: "egg", gej: "", candidat: "la (0.00, 2)"}
+  - {fr: "corne", en: "horn", gej: "", candidat: "fèsu (0.70, 8)"}
+  - {fr: "queue", en: "tail", gej: "", candidat: "àdɔ̀mènuawoa (0.50, 4)"}
+  - {fr: "plume", en: "feather", gej: "", candidat: "nyè (0.00, 2)"}
+  - {fr: "cheveu", en: "hair", gej: "", candidat: "kui (0.35, 4)"}
+  - {fr: "tête", en: "head", gej: "", candidat: "èta (0.41, 194)"}
+  - {fr: "oreille", en: "ear", gej: "", candidat: "ɖoto (0.16, 22)"}
+  - {fr: "œil", en: "eye", gej: "", candidat: "ŋùkuvi (0.17, 21)"}
+  - {fr: "nez", en: "nose", gej: "", candidat: "ŋɔ̀ti (0.64, 8)"}
+  - {fr: "bouche", en: "mouth", gej: "", candidat: "nupo (0.10, 49)"}
+  - {fr: "dent", en: "tooth", gej: "", candidat: "àɖu (0.45, 5)"}
+  - {fr: "langue", en: "tongue", gej: "", candidat: "àɖe (0.35, 33)"}
+  - {fr: "ongle", en: "nail", gej: "", candidat: "vɔsaa (0.05, 2)"}
+  - {fr: "pied", en: "foot", gej: "", candidat: "àfɔ̀ (0.19, 36)"}
+  - {fr: "jambe", en: "leg", gej: "", candidat: ""}
+  - {fr: "genou", en: "knee", gej: "", candidat: "èklòwo (0.29, 2)"}
+  - {fr: "main", en: "hand", gej: "", candidat: "àlɔ̀ (0.33, 255)"}
+  - {fr: "aile", en: "wing", gej: "", candidat: "àwàda (0.26, 5)"}
+  - {fr: "ventre", en: "belly", gej: "", candidat: "pòdo (0.43, 17)"}
+  - {fr: "entrailles", en: "bowels", gej: "", candidat: "àdɔ̀mènuawo (0.19, 8)"}
+  - {fr: "cou", en: "neck", gej: "", candidat: "èkɔ̀ (0.31, 36)"}
+  - {fr: "dos", en: "back", gej: "", candidat: "ŋùgbedòmè (0.13, 5)"}
+  - {fr: "sein", en: "breast", gej: "", candidat: "àdɔ̀mè (0.12, 18)"}
+  - {fr: "cœur", en: "heart", gej: "", candidat: "èjì (0.53, 343)"}
+  - {fr: "foie", en: "liver", gej: "", candidat: "àgòa (0.92, 11)"}
+  - {fr: "boire", en: "drink", gej: "", candidat: "nù (0.41, 81)"}
+  - {fr: "manger", en: "eat", gej: "", candidat: "ɖùɖu (0.14, 25)"}
+  - {fr: "mordre", en: "bite", gej: "", candidat: "ɖù (0.00, 2)"}
+  - {fr: "sucer", en: "suck", gej: "", candidat: ""}
+  - {fr: "cracher", en: "spit", gej: "", candidat: ""}
+  - {fr: "vomir", en: "vomit", gej: "", candidat: ""}
+  - {fr: "souffler", en: "blow", gej: "", candidat: "àyaa (0.27, 3)"}
+  - {fr: "respirer", en: "breathe", gej: "", candidat: "viɖe (0.05, 2)"}
+  - {fr: "rire", en: "laugh", gej: "", candidat: "ènukòko (0.33, 2)"}
+  - {fr: "voir", en: "see", gej: "", candidat: "yèwoa (0.06, 9)"}
+  - {fr: "entendre", en: "hear", gej: "", candidat: "yèwoa (0.07, 8)"}
+  - {fr: "savoir", en: "know", gej: "", candidat: "màa (0.06, 3)"}
+  - {fr: "penser", en: "think", gej: "", candidat: "titɔ (0.09, 3)"}
+  - {fr: "sentir", en: "smell", gej: "", candidat: "crɔ̃ (0.01, 2)"}
+  - {fr: "craindre", en: "fear", gej: "", candidat: "sùu (0.10, 2)"}
+  - {fr: "dormir", en: "sleep", gej: "", candidat: "viɖe (0.07, 3)"}
+  - {fr: "vivre", en: "live", gej: "", candidat: "jrona (0.08, 3)"}
+  - {fr: "mourir", en: "die", gej: "", candidat: "wù (0.22, 105)"}
+  - {fr: "tuer", en: "kill", gej: "", candidat: "kàkò (0.11, 2)"}
+  - {fr: "se battre", en: "fight", gej: "", candidat: ""}
+  - {fr: "chasser (gibier)", en: "hunt", gej: "", candidat: ""}
+  - {fr: "frapper", en: "smite", gej: "", candidat: "èkɔ̃ (0.09, 2)"}
+  - {fr: "couper", en: "cut", gej: "", candidat: "hanun (0.25, 2)"}
+  - {fr: "fendre", en: "cleave", gej: "", candidat: ""}
+  - {fr: "poignarder", en: "stab", gej: "", candidat: ""}
+  - {fr: "gratter", en: "scrape", gej: "", candidat: ""}
+  - {fr: "creuser", en: "dig", gej: "", candidat: ""}
+  - {fr: "nager", en: "swim", gej: "", candidat: "èsìa (0.03, 2)"}
+  - {fr: "voler (oiseau)", en: "fly", gej: "", candidat: ""}
+  - {fr: "marcher", en: "walk", gej: "", candidat: "àzɔ̃lìa (0.08, 3)"}
+  - {fr: "venir", en: "come", gej: "", candidat: "jɔ̀gbèvuɛ̃ (0.11, 16)"}
+  - {fr: "s'étendre", en: "lie", gej: "", candidat: ""}
+  - {fr: "s'asseoir", en: "sit", gej: "", candidat: ""}
+  - {fr: "se tenir debout", en: "stand", gej: "", candidat: ""}
+  - {fr: "tourner", en: "turn", gej: "", candidat: "levìawo (0.19, 4)"}
+  - {fr: "tomber", en: "fall", gej: "", candidat: "àgɔ̀jènua (0.09, 3)"}
+  - {fr: "donner", en: "give", gej: "", candidat: "fìã (0.20, 34)"}
+  - {fr: "tenir", en: "hold", gej: "", candidat: "àhùawɔ̀nu (0.09, 2)"}
+  - {fr: "serrer", en: "squeeze", gej: "", candidat: "àsi (0.00, 2)"}
+  - {fr: "frotter", en: "rub", gej: "", candidat: ""}
+  - {fr: "laver", en: "wash", gej: "", candidat: "kɔklɔ (0.22, 2)"}
+  - {fr: "essuyer", en: "wipe", gej: "", candidat: ""}
+  - {fr: "tirer", en: "pull", gej: "", candidat: "èbo (0.25, 2)"}
+  - {fr: "pousser", en: "push", gej: "", candidat: "mìɔ̃ (0.05, 2)"}
+  - {fr: "jeter", en: "throw", gej: "", candidat: "nènemea (0.10, 2)"}
+  - {fr: "lier", en: "bind", gej: "", candidat: "dàlilà (0.19, 3)"}
+  - {fr: "coudre", en: "sew", gej: "", candidat: ""}
+  - {fr: "compter", en: "count", gej: "", candidat: "àpùta (0.17, 3)"}
+  - {fr: "dire", en: "say", gej: "", candidat: "ɖoɖa (0.13, 69)"}
+  - {fr: "chanter", en: "sing", gej: "", candidat: "èhà (0.03, 3)"}
+  - {fr: "jouer", en: "play", gej: "", candidat: "pònà (0.04, 2)"}
+  - {fr: "flotter", en: "float", gej: "", candidat: ""}
+  - {fr: "couler", en: "flow", gej: "", candidat: "srà (0.18, 4)"}
+  - {fr: "geler", en: "freeze", gej: "", candidat: ""}
+  - {fr: "gonfler", en: "swell", gej: "", candidat: ""}
+  - {fr: "soleil", en: "sun", gej: "", candidat: "èwè (0.44, 52)"}
+  - {fr: "lune", en: "moon", gej: "", candidat: "èwè (0.26, 16)"}
+  - {fr: "étoile", en: "star", gej: "", candidat: "wètrivia (0.60, 6)"}
+  - {fr: "eau", en: "water", gej: "", candidat: "èsì (0.53, 216)"}
+  - {fr: "pluie", en: "rain", gej: "", candidat: "jà (0.51, 36)"}
+  - {fr: "rivière", en: "river", gej: "", candidat: "gbèa (0.01, 2)"}
+  - {fr: "lac", en: "lake", gej: "", candidat: "ètɔ̀jihũ (0.11, 2)"}
+  - {fr: "mer", en: "sea", gej: "", candidat: "àpù (0.49, 118)"}
+  - {fr: "sel", en: "salt", gej: "", candidat: "èjè (0.55, 16)"}
+  - {fr: "pierre", en: "stone", gej: "", candidat: "petrò (0.64, 149)"}
+  - {fr: "sable", en: "sand", gej: "", candidat: "àpùta (0.47, 10)"}
+  - {fr: "poussière", en: "dust", gej: "", candidat: "ɖiɖɔɛ (0.23, 14)"}
+  - {fr: "terre (sol)", en: "earth", gej: "", candidat: ""}
+  - {fr: "nuage", en: "cloud", gej: "", candidat: "lilikpo (0.19, 5)"}
+  - {fr: "brouillard", en: "mist", gej: "", candidat: ""}
+  - {fr: "ciel", en: "heaven", gej: "", candidat: "jiŋùkusi (0.52, 201)"}
+  - {fr: "vent", en: "wind", gej: "", candidat: "àya (0.57, 92)"}
+  - {fr: "neige", en: "snow", gej: "", candidat: "ɖètifu (0.25, 3)"}
+  - {fr: "glace", en: "ice", gej: "", candidat: "àvìvɔ (0.14, 2)"}
+  - {fr: "fumée", en: "smoke", gej: "", candidat: "àzìzɔ (0.60, 23)"}
+  - {fr: "feu", en: "fire", gej: "", candidat: "èzò (0.62, 295)"}
+  - {fr: "cendre", en: "ashes", gej: "", candidat: "àfia (0.18, 4)"}
+  - {fr: "brûler", en: "burn", gej: "", candidat: "tɔzò (0.15, 9)"}
+  - {fr: "route", en: "way", gej: "", candidat: "èmɔ̃a (0.15, 12)"}
+  - {fr: "montagne", en: "mountain", gej: "", candidat: "ètoa (0.51, 164)"}
+  - {fr: "rouge", en: "red", gej: "", candidat: "plãŋùpòfɛ̃ (0.70, 20)"}
+  - {fr: "vert", en: "green", gej: "", candidat: "vũa (0.22, 2)"}
+  - {fr: "jaune", en: "yellow", gej: "", candidat: ""}
+  - {fr: "blanc", en: "white", gej: "", candidat: "ɣe (0.48, 23)"}
+  - {fr: "noir", en: "black", gej: "", candidat: "càkà (0.40, 3)"}
+  - {fr: "nuit", en: "night", gej: "", candidat: "èzã (0.73, 223)"}
+  - {fr: "jour", en: "day", gej: "", candidat: "gbè (0.47, 457)"}
+  - {fr: "an", en: "year", gej: "", candidat: "àlɛ̃vi (0.64, 51)"}
+  - {fr: "chaud", en: "hot", gej: "", candidat: "zòzo (0.17, 3)"}
+  - {fr: "froid", en: "cold", gej: "", candidat: "àvìvɔ (0.40, 8)"}
+  - {fr: "plein", en: "full", gej: "", candidat: "dɔ̃ŋùkusu (0.10, 6)"}
+  - {fr: "nouveau", en: "new", gej: "", candidat: "yeye (0.24, 35)"}
+  - {fr: "vieux", en: "old", gej: "", candidat: "sĩ (0.17, 13)"}
+  - {fr: "bon", en: "good", gej: "", candidat: "nyɔ (0.21, 68)"}
+  - {fr: "mauvais", en: "bad", gej: "", candidat: "vuɛ̃ (0.10, 15)"}
+  - {fr: "pourri", en: "rotten", gej: "", candidat: ""}
+  - {fr: "sale", en: "dirty", gej: "", candidat: ""}
+  - {fr: "droit (rectiligne)", en: "straight", gej: "", candidat: ""}
+  - {fr: "rond", en: "round", gej: "", candidat: ""}
+  - {fr: "tranchant", en: "sharp", gej: "", candidat: "ɖaɖa (0.16, 4)"}
+  - {fr: "émoussé", en: "dull", gej: "", candidat: "èfiɔ (0.33, 2)"}
+  - {fr: "lisse", en: "smooth", gej: "", candidat: ""}
+  - {fr: "mouillé", en: "wet", gej: "", candidat: ""}
+  - {fr: "sec", en: "dry", gej: "", candidat: "pupuia (0.22, 6)"}
+  - {fr: "juste (correct)", en: "right", gej: "", candidat: ""}
+  - {fr: "près", en: "near", gej: "", candidat: "ètɔ̀a (0.10, 28)"}
+  - {fr: "loin", en: "far", gej: "", candidat: "boo (0.20, 31)"}
+  - {fr: "droite (côté)", en: "right hand", gej: "", candidat: ""}
+  - {fr: "gauche", en: "left", gej: "", candidat: "èmìɔ̃ (0.81, 54)"}
+  - {fr: "à", en: "at", gej: "", candidat: ""}
+  - {fr: "dans", en: "in", gej: "", candidat: ""}
+  - {fr: "avec", en: "with", gej: "", candidat: ""}
+  - {fr: "et", en: "and", gej: "", candidat: ""}
+  - {fr: "si", en: "if", gej: "", candidat: ""}
+  - {fr: "parce que", en: "because", gej: "", candidat: ""}
+  - {fr: "nom", en: "name", gej: "", candidat: "nyikɔ (0.67, 458)"}

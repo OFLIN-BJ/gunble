@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-ruben-001
+language: gej
+headword: Rubɛ̀n
+headword_ascii: ruben
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Ruben
+  definition_en: Reuben
+attested_forms:
+- form: Rubɛ̀n
+  source: bible
+  count: 91
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Rubɛ̀n
+    verses: 82
+    dice: 0.904
+    candidates_fr:
+    - ruben (0.90, 52)
+    - rubénites (0.30, 11)
+    - gad (0.23, 14)
+    candidates_en:
+    - reuben (0.90, 52)
+    - reubenites (0.30, 11)
+    - gad (0.23, 14)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-perizitowo-001
+language: gej
+headword: Perizìtɔwo
+headword_ascii: perizitowo
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Phéréziens
+  definition_en: Perizzites
+attested_forms:
+- form: Perizìtɔwo
+  source: bible
+  count: 15
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.74
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Perizìtɔwo
+    verses: 15
+    dice: 0.743
+    candidates_fr:
+    - phéréziens (0.74, 13)
+    - héthiens (0.62, 12)
+    - héviens (0.53, 10)
+    candidates_en:
+    - perizzites (0.69, 11)
+    - hittites (0.51, 9)
+    - hivites (0.45, 7)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-alevi-001
+language: gej
+headword: àlɛ̃vi
+headword_ascii: alevi
+pos: null
+senses:
+- id: 1
+  definition_fr: an
+  definition_en: lamb
+attested_forms:
+- form: àlɛ̃vi
+  source: bible
+  count: 94
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.64
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: àlɛ̃vi
+    verses: 93
+    dice: 0.642
+    candidates_fr:
+    - an (0.64, 51)
+    - agneaux (0.54, 48)
+    - agneau (0.44, 40)
+    candidates_en:
+    - lamb (0.50, 43)
+    - lambs (0.48, 33)
+    - rams (0.25, 17)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-yuda-001
+language: gej
+headword: Yudà
+headword_ascii: yuda
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Juda
+  definition_en: Judah
+attested_forms:
+- form: Yudà
+  source: bible
+  count: 770
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.86
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Yudà
+    verses: 718
+    dice: 0.856
+    candidates_fr:
+    - juda (0.86, 603)
+    - jérusalem (0.19, 135)
+    - roi (0.18, 205)
+    candidates_en:
+    - judah (0.86, 571)
+    - jerusalem (0.20, 133)
+    - king (0.18, 197)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

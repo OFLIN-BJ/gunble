@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-hiram-001
+language: gej
+headword: Hiràm
+headword_ascii: hiram
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Hiram
+  definition_en: Hiram
+attested_forms:
+- form: Hiràm
+  source: bible
+  count: 34
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.65
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Hiràm
+    verses: 33
+    dice: 0.649
+    candidates_fr:
+    - hiram (0.65, 12)
+    - sandal (0.14, 2)
+    - tyr (0.14, 5)
+    candidates_en:
+    - hiram (0.61, 11)
+    - tyre (0.22, 6)
+    - navy (0.21, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

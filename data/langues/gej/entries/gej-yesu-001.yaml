@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-yesu-001
+language: gej
+headword: Yesù
+headword_ascii: yesu
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Jésus
+  definition_en: Jesus
+attested_forms:
+- form: Yesù
+  source: bible
+  count: 1760
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.8
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Yesù
+    verses: 1626
+    dice: 0.796
+    candidates_fr:
+    - jésus (0.80, 1082)
+    - christ (0.23, 238)
+    - dit (0.17, 438)
+    candidates_en:
+    - jesus (0.69, 888)
+    - christ (0.23, 250)
+    - disciples (0.16, 147)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-ikonia-001
+language: gej
+headword: Ikonìa
+headword_ascii: ikonia
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Icone
+  definition_en: Iconium
+attested_forms:
+- form: Ikonìa
+  source: bible
+  count: 3
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.6
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Ikonìa
+    verses: 3
+    dice: 0.6
+    candidates_fr:
+    - icone (0.60, 3)
+    - lystre (0.44, 2)
+    - antioche (0.27, 3)
+    candidates_en:
+    - iconium (0.67, 3)
+    - lystra (0.44, 2)
+    - antioch (0.29, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-oze-001
+language: gej
+headword: Òze
+headword_ascii: oze
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Osée
+  definition_en: Hoshea
+attested_forms:
+- form: Òze
+  source: bible
+  count: 10
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.8
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Òze
+    verses: 9
+    dice: 0.8
+    candidates_fr:
+    - osée (0.80, 8)
+    - salmanasar (0.40, 2)
+    - éla (0.38, 4)
+    candidates_en:
+    - hoshea (0.89, 8)
+    - shalmaneser (0.40, 2)
+    - elah (0.36, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

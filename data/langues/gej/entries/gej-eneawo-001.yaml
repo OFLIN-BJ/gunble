@@ -1,0 +1,54 @@
+# MOT SANS DÉFINITION, relevé dans la Bible Mina de l'Alliance biblique du Togo par GunbleLangue (scripts/langue_bible.py).
+# Tu connais ce mot ? Remplis definition_fr (et si tu peux definition_en, pos, domain, phonetic), puis propose une
+# pull request. Les candidats ci-dessous (mots français et anglais des mêmes versets) ne sont que des indices.
+# Une fois definition_fr rempli, le mot entre au dictionnaire comme « proposé » et ce fichier n'est plus réécrit.
+
+id: gej-eneawo-001
+language: gej
+headword: ènèawo
+headword_ascii: eneawo
+pos: null
+senses:
+- id: 1
+  definition_fr: ''
+  definition_en: ''
+  domain: null
+  examples: []
+attested_forms:
+- form: ènèawo
+  source: bible
+  count: 71
+provenance:
+  origin: releve
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0
+  open_questions:
+  - Sens à trouver par un locuteur.
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: indice
+    form: ènèawo
+    verses: 63
+    candidates_fr:
+    - coins (0.30, 13)
+    - quatre (0.29, 52)
+    - vents (0.26, 11)
+    candidates_en:
+    - corners (0.37, 18)
+    - four (0.33, 52)
+    - winds (0.20, 8)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+  reviewers: []
+status: a_definir
+tags:
+- gej
+- sans-definition
+phonetic: null

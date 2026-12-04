@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-teman-001
+language: gej
+headword: Temàn
+headword_ascii: teman
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Théman
+  definition_en: Teman
+attested_forms:
+- form: Temàn
+  source: bible
+  count: 15
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.88
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Temàn
+    verses: 15
+    dice: 0.875
+    candidates_fr:
+    - théman (0.88, 14)
+    - éliphaz (0.48, 7)
+    - kenaz (0.38, 5)
+    candidates_en:
+    - teman (0.77, 10)
+    - eliphaz (0.48, 7)
+    - kenaz (0.38, 5)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

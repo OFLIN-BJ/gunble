@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-ka-001
+language: gej
+headword: ka
+headword_ascii: ka
+pos: null
+senses:
+- id: 1
+  definition_fr: crucifié
+  definition_en: crucified
+attested_forms:
+- form: ka
+  source: bible
+  count: 73
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.64
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: ka
+    verses: 63
+    dice: 0.638
+    candidates_fr:
+    - crucifié (0.64, 30)
+    - crucifie (0.15, 5)
+    - pilate (0.13, 8)
+    candidates_en:
+    - crucified (0.72, 35)
+    - crucify (0.33, 12)
+    - pilate (0.12, 7)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

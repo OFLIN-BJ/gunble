@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-enyo-001
+language: gej
+headword: ènyɔ̃
+headword_ascii: enyo
+pos: null
+senses:
+- id: 1
+  definition_fr: dauphins
+  definition_en: badgers
+attested_forms:
+- form: ènyɔ̃
+  source: bible
+  count: 11
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: ènyɔ̃
+    verses: 11
+    dice: 0.917
+    candidates_fr:
+    - dauphins (0.92, 11)
+    - peaux (0.81, 11)
+    - placeront (0.57, 6)
+    candidates_en:
+    - badgers (0.88, 11)
+    - skins (0.76, 11)
+    - covering (0.35, 9)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-haran-001
+language: gej
+headword: Haràn
+headword_ascii: haran
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Charan
+  definition_en: Haran
+attested_forms:
+- form: Haràn
+  source: bible
+  count: 22
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.69
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Haràn
+    verses: 19
+    dice: 0.69
+    candidates_fr:
+    - charan (0.69, 10)
+    - haran (0.59, 8)
+    - térach (0.36, 5)
+    candidates_en:
+    - haran (0.94, 17)
+    - terah (0.34, 5)
+    - charran (0.19, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

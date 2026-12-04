@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-emio-001
+language: gej
+headword: èmìɔ̃
+headword_ascii: emio
+pos: null
+senses:
+- id: 1
+  definition_fr: gauche
+attested_forms:
+- form: èmìɔ̃
+  source: bible
+  count: 74
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.81
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: èmìɔ̃
+    verses: 72
+    dice: 0.812
+    candidates_fr:
+    - gauche (0.81, 54)
+    - droite (0.35, 45)
+    - détourner (0.09, 4)
+    candidates_en:
+    - left (0.28, 53)
+    - right (0.28, 48)
+    - hand (0.08, 47)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

@@ -1,0 +1,55 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-evi-001
+language: gej
+headword: èvi
+headword_ascii: evi
+pos: null
+senses:
+- id: 1
+  definition_fr: fils
+  definition_en: son
+  domain: famille
+attested_forms:
+- form: èvi
+  source: bible
+  count: 1687
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.47
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: èvi
+    verses: 1350
+    dice: 0.465
+    candidates_fr:
+    - fils (0.46, 942)
+    - fille (0.14, 109)
+    - roi (0.12, 166)
+    candidates_en:
+    - son (0.51, 721)
+    - sons (0.22, 227)
+    - daughter (0.14, 104)
+  - corpus: traduction
+    sense: 1
+    verdict: a_verifier
+    note: 'Sens anglais déduit de l''autre langue : dictionnaire gun relu, sinon Louis Segond ↔ King James.'
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej
+- famille

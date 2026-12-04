@@ -1,0 +1,54 @@
+# MOT SANS DÉFINITION, relevé dans la Bible Mina de l'Alliance biblique du Togo par GunbleLangue (scripts/langue_bible.py).
+# Tu connais ce mot ? Remplis definition_fr (et si tu peux definition_en, pos, domain, phonetic), puis propose une
+# pull request. Les candidats ci-dessous (mots français et anglais des mêmes versets) ne sont que des indices.
+# Une fois definition_fr rempli, le mot entre au dictionnaire comme « proposé » et ce fichier n'est plus réécrit.
+
+id: gej-tegbe-002
+language: gej
+headword: tɛ̀gbɛ̀
+headword_ascii: tegbe
+pos: null
+senses:
+- id: 1
+  definition_fr: ''
+  definition_en: ''
+  domain: null
+  examples: []
+attested_forms:
+- form: tɛ̀gbɛ̀
+  source: bible
+  count: 177
+provenance:
+  origin: releve
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0
+  open_questions:
+  - Sens à trouver par un locuteur.
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: indice
+    form: tɛ̀gbɛ̀
+    verses: 175
+    candidates_fr:
+    - toujours (0.37, 89)
+    - dure (0.36, 42)
+    - miséricorde (0.24, 39)
+    candidates_en:
+    - endureth (0.43, 45)
+    - ever (0.34, 82)
+    - mercy (0.22, 41)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+  reviewers: []
+status: a_definir
+tags:
+- gej
+- sans-definition
+phonetic: null

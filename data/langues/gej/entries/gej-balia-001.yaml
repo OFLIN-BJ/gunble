@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-balia-001
+language: gej
+headword: bàlìa
+headword_ascii: balia
+pos: null
+senses:
+- id: 1
+  definition_fr: vallée
+  definition_en: valley
+attested_forms:
+- form: bàlìa
+  source: bible
+  count: 116
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.68
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: bàlìa
+    verses: 107
+    dice: 0.684
+    candidates_fr:
+    - vallée (0.68, 80)
+    - hinnom (0.17, 10)
+    - torrent (0.12, 11)
+    candidates_en:
+    - valley (0.58, 61)
+    - hinnom (0.18, 10)
+    - brook (0.14, 9)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

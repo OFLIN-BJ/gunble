@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-ewezepe-001
+language: gej
+headword: èwèzɛ̃pe
+headword_ascii: ewezepe
+pos: null
+senses:
+- id: 1
+  definition_fr: orient
+  definition_en: east
+attested_forms:
+- form: èwèzɛ̃pe
+  source: bible
+  count: 173
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.71
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: èwèzɛ̃pe
+    verses: 166
+    dice: 0.713
+    candidates_fr:
+    - orient (0.71, 107)
+    - occident (0.29, 33)
+    - jourdain (0.16, 25)
+    candidates_en:
+    - east (0.65, 91)
+    - eastward (0.30, 27)
+    - west (0.26, 27)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

@@ -1,0 +1,64 @@
+# MOT SANS DÉFINITION, relevé dans la Bible Mina de l'Alliance biblique du Togo par GunbleLangue (scripts/langue_bible.py).
+# Tu connais ce mot ? Remplis definition_fr (et si tu peux definition_en, pos, domain, phonetic), puis propose une
+# pull request. Les candidats ci-dessous (mots français et anglais des mêmes versets) ne sont que des indices.
+# Une fois definition_fr rempli, le mot entre au dictionnaire comme « proposé » et ce fichier n'est plus réécrit.
+
+id: gej-sia-001
+language: gej
+headword: sia
+headword_ascii: sia
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: ''
+  definition_en: ''
+  domain: null
+  examples: []
+attested_forms:
+- form: sia
+  source: bible
+  count: 1501
+- form: sìa
+  source: bible
+  count: 69
+- form: sĩa
+  source: bible
+  count: 15
+- form: Sià
+  source: bible
+  count: 2
+provenance:
+  origin: releve
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0
+  open_questions:
+  - Sens à trouver par un locuteur.
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: indice
+    form: sia
+    verses: 1330
+    candidates_fr:
+    - selon (0.09, 88)
+    - jour (0.09, 111)
+    - dieu (0.08, 183)
+    candidates_en:
+    - every (0.37, 397)
+    - man (0.14, 243)
+    - things (0.09, 102)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+  reviewers: []
+status: a_definir
+tags:
+- gej
+- sans-definition
+- nom-propre
+phonetic: null

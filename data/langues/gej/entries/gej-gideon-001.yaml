@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-gideon-001
+language: gej
+headword: Gideɔ̀n
+headword_ascii: gideon
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Gédéon
+  definition_en: Gideon
+attested_forms:
+- form: Gideɔ̀n
+  source: bible
+  count: 67
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.8
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Gideɔ̀n
+    verses: 64
+    dice: 0.804
+    candidates_fr:
+    - gédéon (0.80, 45)
+    - madian (0.27, 16)
+    - tsalmunna (0.16, 6)
+    candidates_en:
+    - gideon (0.69, 35)
+    - midianites (0.19, 8)
+    - midian (0.18, 9)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

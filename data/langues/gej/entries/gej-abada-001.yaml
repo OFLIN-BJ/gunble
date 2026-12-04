@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-abada-001
+language: gej
+headword: àbaɖà
+headword_ascii: abada
+pos: null
+senses:
+- id: 1
+  definition_fr: teigne
+  definition_en: scall
+attested_forms:
+- form: àbaɖà
+  source: bible
+  count: 13
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.67
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: àbaɖà
+    verses: 9
+    dice: 0.667
+    candidates_fr:
+    - teigne (0.67, 9)
+    - jaunâtre (0.50, 3)
+    - profonde (0.30, 4)
+    candidates_en:
+    - scall (1.00, 9)
+    - yellow (0.50, 3)
+    - deeper (0.44, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

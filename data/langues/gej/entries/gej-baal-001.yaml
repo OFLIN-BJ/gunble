@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-baal-001
+language: gej
+headword: Baal
+headword_ascii: baal
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Baal
+  definition_en: Baal
+attested_forms:
+- form: Baal
+  source: bible
+  count: 104
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.83
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Baal
+    verses: 90
+    dice: 0.826
+    candidates_fr:
+    - baal (0.83, 69)
+    - baals (0.26, 13)
+    - hanan (0.10, 5)
+    candidates_en:
+    - baal (0.82, 67)
+    - baalim (0.24, 11)
+    - served (0.14, 10)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-silo-001
+language: gej
+headword: Silò
+headword_ascii: silo
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Silo
+  definition_en: Shiloh
+attested_forms:
+- form: Silò
+  source: bible
+  count: 35
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.84
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Silò
+    verses: 33
+    dice: 0.844
+    candidates_fr:
+    - silo (0.84, 27)
+    - achija (0.24, 6)
+    - éli (0.13, 4)
+    candidates_en:
+    - shiloh (0.77, 23)
+    - ahijah (0.25, 6)
+    - shilonite (0.23, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

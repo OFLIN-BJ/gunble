@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-ramot-001
+language: gej
+headword: Ramɔ̀t
+headword_ascii: ramot
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Ramoth
+  definition_en: Ramoth
+attested_forms:
+- form: Ramɔ̀t
+  source: bible
+  count: 23
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Ramɔ̀t
+    verses: 23
+    dice: 0.933
+    candidates_fr:
+    - ramoth (0.93, 21)
+    - galaad (0.31, 20)
+    - renoncer (0.29, 4)
+    candidates_en:
+    - ramoth (0.97, 16)
+    - gilead (0.27, 15)
+    - golan (0.21, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

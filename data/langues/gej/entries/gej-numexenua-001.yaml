@@ -1,0 +1,52 @@
+# MOT SANS DÉFINITION, relevé dans la Bible Mina de l'Alliance biblique du Togo par GunbleLangue (scripts/langue_bible.py).
+# Tu connais ce mot ? Remplis definition_fr (et si tu peux definition_en, pos, domain, phonetic), puis propose une
+# pull request. Les candidats ci-dessous (mots français et anglais des mêmes versets) ne sont que des indices.
+# Une fois definition_fr rempli, le mot entre au dictionnaire comme « proposé » et ce fichier n'est plus réécrit.
+
+id: gej-numexenua-001
+language: gej
+headword: ŋùmèxenua
+headword_ascii: numexenua
+pos: null
+senses:
+- id: 1
+  definition_fr: ''
+  definition_en: ''
+  domain: null
+  examples: []
+attested_forms:
+- form: ŋùmèxenua
+  source: bible
+  count: 4
+provenance:
+  origin: releve
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0
+  open_questions:
+  - Sens à trouver par un locuteur.
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: indice
+    form: ŋùmèxenua
+    verses: 4
+    candidates_fr:
+    - voile (0.13, 4)
+    - cœurs (0.05, 2)
+    candidates_en:
+    - vail (0.21, 4)
+    - away (0.01, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+  reviewers: []
+status: a_definir
+tags:
+- gej
+- sans-definition
+phonetic: null

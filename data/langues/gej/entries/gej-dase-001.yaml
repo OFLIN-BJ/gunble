@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-dase-001
+language: gej
+headword: ɖase
+headword_ascii: dase
+pos: null
+senses:
+- id: 1
+  definition_fr: témoignage
+  definition_en: witness
+attested_forms:
+- form: ɖase
+  source: bible
+  count: 132
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.61
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: ɖase
+    verses: 122
+    dice: 0.607
+    candidates_fr:
+    - témoignage (0.61, 81)
+    - rendu (0.14, 15)
+    - faux (0.13, 11)
+    candidates_en:
+    - witness (0.43, 47)
+    - testimony (0.22, 20)
+    - testify (0.21, 15)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

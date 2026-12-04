@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-abel-001
+language: gej
+headword: Abɛ̀l
+headword_ascii: abel
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Abel
+  definition_en: Abel
+attested_forms:
+- form: Abɛ̀l
+  source: bible
+  count: 23
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Abɛ̀l
+    verses: 20
+    dice: 0.923
+    candidates_fr:
+    - abel (0.92, 18)
+    - caïn (0.28, 5)
+    - ijjon (0.27, 3)
+    candidates_en:
+    - abel (0.92, 18)
+    - ijon (0.27, 3)
+    - cain (0.27, 5)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

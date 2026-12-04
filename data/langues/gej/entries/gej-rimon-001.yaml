@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-rimon-001
+language: gej
+headword: Rimɔ̀n
+headword_ascii: rimon
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Rimmon
+  definition_en: Rimmon
+attested_forms:
+- form: Rimɔ̀n
+  source: bible
+  count: 18
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Rimɔ̀n
+    verses: 18
+    dice: 0.914
+    candidates_fr:
+    - rimmon (0.91, 16)
+    - aïn (0.27, 3)
+    - baana (0.25, 3)
+    candidates_en:
+    - rimmon (0.85, 14)
+    - beerothite (0.29, 3)
+    - ain (0.27, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

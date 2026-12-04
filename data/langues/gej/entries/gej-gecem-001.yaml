@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-gecem-001
+language: gej
+headword: Gecɛ̀m
+headword_ascii: gecem
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Guéschem
+  definition_en: Geshem
+attested_forms:
+- form: Gecɛ̀m
+  source: bible
+  count: 4
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.86
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Gecɛ̀m
+    verses: 4
+    dice: 0.857
+    candidates_fr:
+    - guéschem (0.86, 3)
+    - arabe (0.50, 2)
+    - sanballat (0.46, 3)
+    candidates_en:
+    - geshem (0.86, 3)
+    - sanballat (0.50, 3)
+    - arabian (0.50, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

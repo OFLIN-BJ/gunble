@@ -1,0 +1,51 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-ami-001
+language: gej
+headword: àmì
+headword_ascii: ami
+pos: null
+senses:
+- id: 1
+  definition_fr: huile
+  definition_en: oil
+  domain: nourriture
+attested_forms:
+- form: àmì
+  source: bible
+  count: 405
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.61
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: àmì
+    verses: 361
+    dice: 0.61
+    candidates_fr:
+    - huile (0.61, 161)
+    - farine (0.24, 48)
+    - fleur (0.20, 41)
+    candidates_en:
+    - oil (0.58, 140)
+    - anointed (0.27, 54)
+    - flour (0.21, 38)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej
+- nourriture

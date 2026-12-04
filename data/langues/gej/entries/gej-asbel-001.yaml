@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-asbel-001
+language: gej
+headword: Asbɛ̀l
+headword_ascii: asbel
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Aschbel
+  definition_en: Ashbel
+attested_forms:
+- form: Asbɛ̀l
+  source: bible
+  count: 4
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Asbɛ̀l
+    verses: 3
+    dice: 1.0
+    candidates_fr:
+    - aschbel (1.00, 3)
+    - béla (0.38, 3)
+    - benjamin (0.04, 3)
+    candidates_en:
+    - ashbel (1.00, 3)
+    - bela (0.27, 2)
+    - benjamin (0.04, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

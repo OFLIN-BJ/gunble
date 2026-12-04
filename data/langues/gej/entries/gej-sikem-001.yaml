@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-sikem-001
+language: gej
+headword: Sikɛ̀m
+headword_ascii: sikem
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Sichem
+  definition_en: Shechem
+attested_forms:
+- form: Sikɛ̀m
+  source: bible
+  count: 69
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.88
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Sikɛ̀m
+    verses: 62
+    dice: 0.883
+    candidates_fr:
+    - sichem (0.88, 53)
+    - hamor (0.32, 12)
+    - abimélec (0.32, 20)
+    candidates_en:
+    - shechem (0.84, 47)
+    - hamor (0.33, 12)
+    - abimelech (0.33, 20)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

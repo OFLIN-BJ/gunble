@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-xose-001
+language: gej
+headword: xɔ̀sè
+headword_ascii: xose
+pos: null
+senses:
+- id: 1
+  definition_fr: foi
+  definition_en: faith
+attested_forms:
+- form: xɔ̀sè
+  source: bible
+  count: 289
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.67
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: xɔ̀sè
+    verses: 266
+    dice: 0.667
+    candidates_fr:
+    - foi (0.67, 166)
+    - charité (0.10, 16)
+    - christ (0.08, 31)
+    candidates_en:
+    - faith (0.67, 166)
+    - believe (0.23, 45)
+    - believed (0.12, 22)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

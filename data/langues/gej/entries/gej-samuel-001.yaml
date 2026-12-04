@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-samuel-001
+language: gej
+headword: Samuɛl
+headword_ascii: samuel
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Samuel
+  definition_en: Samuel
+attested_forms:
+- form: Samuɛl
+  source: bible
+  count: 169
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Samuɛl
+    verses: 134
+    dice: 0.925
+    candidates_fr:
+    - samuel (0.93, 118)
+    - saül (0.19, 43)
+    - éli (0.11, 9)
+    candidates_en:
+    - samuel (0.93, 117)
+    - saul (0.17, 38)
+    - eli (0.11, 9)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

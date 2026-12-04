@@ -1,0 +1,51 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-agbo-001
+language: gej
+headword: àgbò
+headword_ascii: agbo
+pos: null
+senses:
+- id: 1
+  definition_fr: bélier
+  definition_en: ram
+  domain: animaux
+attested_forms:
+- form: àgbò
+  source: bible
+  count: 107
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.61
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: àgbò
+    verses: 106
+    dice: 0.608
+    candidates_fr:
+    - bélier (0.61, 55)
+    - béliers (0.55, 48)
+    - an (0.48, 41)
+    candidates_en:
+    - ram (0.60, 48)
+    - rams (0.56, 40)
+    - lambs (0.42, 31)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej
+- animaux

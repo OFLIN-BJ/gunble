@@ -1,0 +1,51 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-jinukusi-001
+language: gej
+headword: jiŋùkusi
+headword_ascii: jinukusi
+pos: null
+senses:
+- id: 1
+  definition_fr: ciel
+  definition_en: heaven
+  domain: nature
+attested_forms:
+- form: jiŋùkusi
+  source: bible
+  count: 481
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.52
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: jiŋùkusi
+    verses: 461
+    dice: 0.516
+    candidates_fr:
+    - ciel (0.52, 201)
+    - cieux (0.50, 191)
+    - terre (0.21, 158)
+    candidates_en:
+    - heaven (0.64, 285)
+    - heavens (0.28, 71)
+    - earth (0.24, 142)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej
+- nature

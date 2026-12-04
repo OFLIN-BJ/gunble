@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-absalom-001
+language: gej
+headword: Àbsàlɔm
+headword_ascii: absalom
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Absalom
+  definition_en: Absalom
+attested_forms:
+- form: Àbsàlɔm
+  source: bible
+  count: 125
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Àbsàlɔm
+    verses: 94
+    dice: 0.98
+    candidates_fr:
+    - absalom (0.98, 74)
+    - achitophel (0.28, 13)
+    - huschaï (0.20, 9)
+    candidates_en:
+    - absalom (0.98, 73)
+    - ahithophel (0.28, 13)
+    - hushai (0.20, 9)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

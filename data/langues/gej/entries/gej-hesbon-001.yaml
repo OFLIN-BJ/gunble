@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-hesbon-001
+language: gej
+headword: Hɛsbɔ̀n
+headword_ascii: hesbon
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Hesbon
+  definition_en: Heshbon
+attested_forms:
+- form: Hɛsbɔ̀n
+  source: bible
+  count: 34
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Hɛsbɔ̀n
+    verses: 33
+    dice: 0.954
+    candidates_fr:
+    - hesbon (0.95, 31)
+    - sihon (0.61, 19)
+    - amoréens (0.20, 11)
+    candidates_en:
+    - heshbon (0.95, 30)
+    - sihon (0.62, 19)
+    - amorites (0.22, 11)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

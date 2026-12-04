@@ -1,0 +1,51 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-kpono-002
+language: gej
+headword: kpɔ̃nɔ
+headword_ascii: kpono
+pos: null
+senses:
+- id: 1
+  definition_fr: pains
+  definition_en: bread
+  domain: nourriture
+attested_forms:
+- form: kpɔ̃nɔ
+  source: bible
+  count: 188
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.68
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: kpɔ̃nɔ
+    verses: 168
+    dice: 0.679
+    candidates_fr:
+    - pains (0.68, 90)
+    - levain (0.42, 48)
+    - pain (0.33, 66)
+    candidates_en:
+    - bread (0.45, 106)
+    - unleavened (0.42, 43)
+    - loaves (0.28, 26)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej
+- nourriture

@@ -1,0 +1,51 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-ahosi-001
+language: gej
+headword: àhòsì
+headword_ascii: ahosi
+pos: null
+senses:
+- id: 1
+  definition_fr: veuve
+  definition_en: widow
+  domain: famille
+attested_forms:
+- form: àhòsì
+  source: bible
+  count: 36
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.59
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: àhòsì
+    verses: 35
+    dice: 0.587
+    candidates_fr:
+    - veuve (0.59, 27)
+    - orphelin (0.23, 7)
+    - répudiée (0.18, 4)
+    candidates_en:
+    - widow (0.62, 26)
+    - fatherless (0.20, 7)
+    - mites (0.11, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej
+- famille

@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-jese-001
+language: gej
+headword: Jesè
+headword_ascii: jese
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Isaï
+  definition_en: Jesse
+attested_forms:
+- form: Jesè
+  source: bible
+  count: 52
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Jesè
+    verses: 45
+    dice: 0.963
+    candidates_fr:
+    - isaï (0.96, 39)
+    - obed (0.14, 5)
+    - bethléhémite (0.14, 3)
+    candidates_en:
+    - jesse (0.97, 42)
+    - obed (0.14, 5)
+    - lehemite (0.12, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

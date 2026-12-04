@@ -1,0 +1,51 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-egba-001
+language: gej
+headword: ègbã
+headword_ascii: egba
+pos: null
+senses:
+- id: 1
+  definition_fr: trente
+  definition_en: thirty
+  domain: nombres
+attested_forms:
+- form: ègbã
+  source: bible
+  count: 120
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.59
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: ègbã
+    verses: 110
+    dice: 0.586
+    candidates_fr:
+    - trente (0.59, 77)
+    - soixante (0.16, 20)
+    - ans (0.15, 32)
+    candidates_en:
+    - thirty (0.58, 73)
+    - threescore (0.13, 12)
+    - years (0.12, 32)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej
+- nombres

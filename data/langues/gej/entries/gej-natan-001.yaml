@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-natan-001
+language: gej
+headword: Natàn
+headword_ascii: natan
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Nathan
+  definition_en: Nathan
+attested_forms:
+- form: Natàn
+  source: bible
+  count: 46
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Natàn
+    verses: 41
+    dice: 0.961
+    candidates_fr:
+    - nathan (0.96, 37)
+    - schobab (0.14, 3)
+    - tsadok (0.13, 5)
+    candidates_en:
+    - nathan (0.95, 36)
+    - shobab (0.15, 3)
+    - zadok (0.14, 5)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

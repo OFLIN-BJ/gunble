@@ -1,0 +1,51 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-anyigba-001
+language: gej
+headword: ànyigbã
+headword_ascii: anyigba
+pos: null
+senses:
+- id: 1
+  definition_fr: terre
+  definition_en: earth
+  domain: nature
+attested_forms:
+- form: ànyigbã
+  source: bible
+  count: 2202
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.51
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: ànyigbã
+    verses: 1963
+    dice: 0.509
+    candidates_fr:
+    - terre (0.51, 741)
+    - pays (0.41, 687)
+    - éternel (0.14, 524)
+    candidates_en:
+    - earth (0.46, 582)
+    - land (0.41, 634)
+    - lord (0.14, 525)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej
+- nature

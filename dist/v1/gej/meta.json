@@ -1,0 +1,33 @@
+{
+  "api": 1,
+  "langue": "gej",
+  "version": "33c8c64168c0",
+  "date": "2026-12-04",
+  "entrees": 1302,
+  "relues": 0,
+  "expressions": 0,
+  "a_collecter": 73,
+  "a_expliquer": 300,
+  "formes_sans_definition": 13889,
+  "licence": "CC BY-SA 4.0",
+  "attribution": "Gunble, Jules TODJINOU et contributeurs ; correspondances tirées de la Bible de l'Alliance biblique du Togo (formes seulement), de Louis Segond 1910 et de la King James ; Wiktionnaire",
+  "projet": "https://github.com/OFLIN-BJ/gunble",
+  "fichiers": {
+    "dictionnaire.json": {
+      "octets": 206957,
+      "sha256": "2e28fc9f909c8af3a81e7488b65d1e135e25b7f5374d9f991801b7d2e1323242"
+    },
+    "a-collecter.json": {
+      "octets": 5266,
+      "sha256": "f51a30fcf6cdb9e4d227ea6d24e51e3e8eceb84602a8bd01d9eadab681b2f170"
+    },
+    "a-expliquer.json": {
+      "octets": 13050,
+      "sha256": "b042ffd239dd5c70b7e3737acf63ed485c6e68a4713149b866fcd679e3a3e5e6"
+    },
+    "formes.json": {
+      "octets": 264464,
+      "sha256": "475553b052884005d6f699ff8b651451551e518b60eae5a647ea000e8c108784"
+    }
+  }
+}

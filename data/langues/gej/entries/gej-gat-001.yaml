@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-gat-001
+language: gej
+headword: Gat
+headword_ascii: gat
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Gath
+  definition_en: Gath
+attested_forms:
+- form: Gat
+  source: bible
+  count: 39
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.8
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Gat
+    verses: 36
+    dice: 0.8
+    candidates_fr:
+    - gath (0.80, 30)
+    - asdod (0.16, 4)
+    - goliath (0.16, 3)
+    candidates_en:
+    - gath (0.71, 23)
+    - gittite (0.26, 5)
+    - goliath (0.16, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

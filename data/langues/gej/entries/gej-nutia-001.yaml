@@ -1,0 +1,54 @@
+# MOT SANS DÉFINITION, relevé dans la Bible Mina de l'Alliance biblique du Togo par GunbleLangue (scripts/langue_bible.py).
+# Tu connais ce mot ? Remplis definition_fr (et si tu peux definition_en, pos, domain, phonetic), puis propose une
+# pull request. Les candidats ci-dessous (mots français et anglais des mêmes versets) ne sont que des indices.
+# Une fois definition_fr rempli, le mot entre au dictionnaire comme « proposé » et ce fichier n'est plus réécrit.
+
+id: gej-nutia-001
+language: gej
+headword: ŋutia
+headword_ascii: nutia
+pos: null
+senses:
+- id: 1
+  definition_fr: ''
+  definition_en: ''
+  domain: null
+  examples: []
+attested_forms:
+- form: ŋutia
+  source: bible
+  count: 1094
+provenance:
+  origin: releve
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0
+  open_questions:
+  - Sens à trouver par un locuteur.
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: indice
+    form: ŋutia
+    verses: 1051
+    candidates_fr:
+    - cause (0.09, 72)
+    - sera (0.08, 85)
+    - dieu (0.08, 168)
+    candidates_en:
+    - wherefore (0.10, 65)
+    - god (0.08, 179)
+    - lord (0.08, 280)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+  reviewers: []
+status: a_definir
+tags:
+- gej
+- sans-definition
+phonetic: null

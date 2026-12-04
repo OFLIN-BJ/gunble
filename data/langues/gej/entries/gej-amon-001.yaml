@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-amon-001
+language: gej
+headword: Amɔ̀n
+headword_ascii: amon
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Ammon
+  definition_en: Ammon
+attested_forms:
+- form: Amɔ̀n
+  source: bible
+  count: 100
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.63
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Amɔ̀n
+    verses: 94
+    dice: 0.63
+    candidates_fr:
+    - ammon (0.63, 57)
+    - amon (0.33, 18)
+    - jephthé (0.22, 13)
+    candidates_en:
+    - ammon (0.65, 56)
+    - amon (0.30, 16)
+    - jephthah (0.22, 13)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

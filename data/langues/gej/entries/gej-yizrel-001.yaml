@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-yizrel-001
+language: gej
+headword: Yizrɛ̀l
+headword_ascii: yizrel
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Jizreel
+  definition_en: Jezreel
+attested_forms:
+- form: Yizrɛ̀l
+  source: bible
+  count: 22
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.65
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Yizrɛ̀l
+    verses: 21
+    dice: 0.645
+    candidates_fr:
+    - jizreel (0.65, 20)
+    - jéhu (0.28, 11)
+    - battait (0.25, 3)
+    candidates_en:
+    - jezreel (0.68, 15)
+    - jezreelite (0.24, 3)
+    - jezebel (0.22, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

@@ -1,0 +1,51 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-adre-001
+language: gej
+headword: adrɛ̃
+headword_ascii: adre
+pos: null
+senses:
+- id: 1
+  definition_fr: sept
+  definition_en: seven
+  domain: nombres
+attested_forms:
+- form: adrɛ̃
+  source: bible
+  count: 368
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.83
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: adrɛ̃
+    verses: 323
+    dice: 0.832
+    candidates_fr:
+    - sept (0.83, 278)
+    - jours (0.21, 88)
+    - pendant (0.17, 61)
+    candidates_en:
+    - seven (0.84, 268)
+    - days (0.17, 85)
+    - times (0.13, 27)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej
+- nombres

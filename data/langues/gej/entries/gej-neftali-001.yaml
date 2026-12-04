@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-neftali-001
+language: gej
+headword: Neftalì
+headword_ascii: neftali
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Nephthali
+  definition_en: Naphtali
+attested_forms:
+- form: Neftalì
+  source: bible
+  count: 49
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Neftalì
+    verses: 46
+    dice: 0.93
+    candidates_fr:
+    - nephthali (0.93, 40)
+    - aser (0.23, 9)
+    - zabulon (0.19, 8)
+    candidates_en:
+    - naphtali (0.94, 37)
+    - asher (0.21, 8)
+    - ahira (0.18, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

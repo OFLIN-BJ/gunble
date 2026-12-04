@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-alenuda-001
+language: gej
+headword: àlɛ̃ŋudà
+headword_ascii: alenuda
+pos: null
+senses:
+- id: 1
+  definition_fr: lin
+  definition_en: linen
+attested_forms:
+- form: àlɛ̃ŋudà
+  source: bible
+  count: 57
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.72
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: àlɛ̃ŋudà
+    verses: 48
+    dice: 0.723
+    candidates_fr:
+    - lin (0.72, 43)
+    - retors (0.41, 14)
+    - pourpre (0.40, 19)
+    candidates_en:
+    - linen (0.69, 44)
+    - purple (0.42, 19)
+    - twined (0.41, 14)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

@@ -1,0 +1,51 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-eta-001
+language: gej
+headword: èta
+headword_ascii: eta
+pos: null
+senses:
+- id: 1
+  definition_fr: tête
+  definition_en: head
+  domain: corps
+attested_forms:
+- form: èta
+  source: bible
+  count: 666
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.41
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: èta
+    verses: 624
+    dice: 0.409
+    candidates_fr:
+    - tête (0.41, 194)
+    - têtes (0.08, 26)
+    - oint (0.08, 25)
+    candidates_en:
+    - head (0.40, 172)
+    - anointed (0.13, 41)
+    - heads (0.11, 37)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej
+- corps

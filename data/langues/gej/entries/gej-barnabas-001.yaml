@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-barnabas-001
+language: gej
+headword: Barnabas
+headword_ascii: barnabas
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Barnabas
+  definition_en: Barnabas
+attested_forms:
+- form: Barnabas
+  source: bible
+  count: 43
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.89
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Barnabas
+    verses: 40
+    dice: 0.889
+    candidates_fr:
+    - barnabas (0.89, 32)
+    - saul (0.25, 8)
+    - icone (0.17, 4)
+    candidates_en:
+    - barnabas (0.82, 28)
+    - antioch (0.17, 5)
+    - iconium (0.13, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

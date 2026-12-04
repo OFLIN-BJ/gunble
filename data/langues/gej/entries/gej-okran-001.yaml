@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-okran-001
+language: gej
+headword: Okràn
+headword_ascii: okran
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Ocran
+  definition_en: Ocran
+attested_forms:
+- form: Okràn
+  source: bible
+  count: 6
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Okràn
+    verses: 6
+    dice: 0.909
+    candidates_fr:
+    - ocran (0.91, 5)
+    - paguiel (0.91, 5)
+    - aser (0.18, 4)
+    candidates_en:
+    - ocran (0.91, 5)
+    - pagiel (0.91, 5)
+    - asher (0.19, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

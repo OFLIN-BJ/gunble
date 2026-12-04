@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-hasor-001
+language: gej
+headword: Hasɔ̀r
+headword_ascii: hasor
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Hatsor
+  definition_en: Hazor
+attested_forms:
+- form: Hasɔ̀r
+  source: bible
+  count: 17
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Hasɔ̀r
+    verses: 16
+    dice: 0.914
+    candidates_fr:
+    - hatsor (0.91, 16)
+    - jabin (0.25, 3)
+    - kédesch (0.23, 3)
+    candidates_en:
+    - hazor (0.91, 16)
+    - jabin (0.27, 3)
+    - kedesh (0.23, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

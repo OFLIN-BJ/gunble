@@ -1,0 +1,51 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-eje-001
+language: gej
+headword: èjè
+headword_ascii: eje
+pos: null
+senses:
+- id: 1
+  definition_fr: sel
+  definition_en: salt
+  domain: nourriture
+attested_forms:
+- form: èjè
+  source: bible
+  count: 45
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.55
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: èjè
+    verses: 41
+    dice: 0.552
+    candidates_fr:
+    - sel (0.55, 16)
+    - salée (0.42, 10)
+    - saveur (0.15, 3)
+    candidates_en:
+    - salt (0.75, 26)
+    - salted (0.15, 3)
+    - bay (0.14, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej
+- nourriture

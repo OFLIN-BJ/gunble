@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-abogligo-001
+language: gej
+headword: àbɔglìgo
+headword_ascii: abogligo
+pos: null
+senses:
+- id: 1
+  definition_fr: coudées
+  definition_en: cubits
+attested_forms:
+- form: àbɔglìgo
+  source: bible
+  count: 216
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.77
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: àbɔglìgo
+    verses: 125
+    dice: 0.767
+    candidates_fr:
+    - coudées (0.77, 97)
+    - largeur (0.59, 60)
+    - longueur (0.52, 51)
+    candidates_en:
+    - cubits (0.76, 95)
+    - breadth (0.51, 52)
+    - length (0.45, 44)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

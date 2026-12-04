@@ -1,0 +1,51 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-nugonu-001
+language: gej
+headword: ŋùgonu
+headword_ascii: nugonu
+pos: null
+senses:
+- id: 1
+  definition_fr: front
+  definition_en: foreheads
+  domain: corps
+attested_forms:
+- form: ŋùgonu
+  source: bible
+  count: 26
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.64
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: ŋùgonu
+    verses: 25
+    dice: 0.638
+    candidates_fr:
+    - front (0.64, 15)
+    - marque (0.25, 5)
+    - diadème (0.17, 3)
+    candidates_en:
+    - foreheads (0.48, 8)
+    - forehead (0.47, 9)
+    - mark (0.17, 5)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej
+- corps

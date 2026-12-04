@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-ezekias-001
+language: gej
+headword: Èzekìas
+headword_ascii: ezekias
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Ézéchias
+  definition_en: Hezekiah
+attested_forms:
+- form: Èzekìas
+  source: bible
+  count: 72
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.66
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Èzekìas
+    verses: 68
+    dice: 0.66
+    candidates_fr:
+    - ézéchias (0.66, 63)
+    - ésaïe (0.21, 14)
+    - assyrie (0.18, 17)
+    candidates_en:
+    - hezekiah (0.66, 60)
+    - isaiah (0.24, 12)
+    - assyria (0.18, 15)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

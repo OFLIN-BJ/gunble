@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-xixea-001
+language: gej
+headword: xixea
+headword_ascii: xixea
+pos: null
+senses:
+- id: 1
+  definition_fr: monde
+  definition_en: world
+attested_forms:
+- form: xixea
+  source: bible
+  count: 285
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.6
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: xixea
+    verses: 253
+    dice: 0.6
+    candidates_fr:
+    - monde (0.60, 139)
+    - terre (0.08, 55)
+    - fondation (0.06, 7)
+    candidates_en:
+    - world (0.58, 138)
+    - earth (0.09, 48)
+    - foundation (0.07, 10)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

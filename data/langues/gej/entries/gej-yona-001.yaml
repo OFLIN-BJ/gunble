@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-yona-001
+language: gej
+headword: Yonà
+headword_ascii: yona
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Jonas
+  definition_en: Jonah
+attested_forms:
+- form: Yonà
+  source: bible
+  count: 39
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.79
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Yonà
+    verses: 32
+    dice: 0.787
+    candidates_fr:
+    - jonas (0.79, 24)
+    - poisson (0.18, 4)
+    - ricin (0.17, 3)
+    candidates_en:
+    - jonah (0.64, 9)
+    - jonas (0.48, 7)
+    - gourd (0.26, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

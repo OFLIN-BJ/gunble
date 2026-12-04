@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-mose-001
+language: gej
+headword: Mosè
+headword_ascii: mose
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Moïse
+  definition_en: Moses
+attested_forms:
+- form: Mosè
+  source: bible
+  count: 931
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Mosè
+    verses: 855
+    dice: 0.945
+    candidates_fr:
+    - moïse (0.95, 732)
+    - aaron (0.24, 133)
+    - parla (0.20, 98)
+    candidates_en:
+    - moses (0.93, 688)
+    - aaron (0.22, 115)
+    - spake (0.21, 137)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

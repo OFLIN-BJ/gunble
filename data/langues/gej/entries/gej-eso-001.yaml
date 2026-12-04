@@ -1,0 +1,51 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-eso-001
+language: gej
+headword: èsɔ̀
+headword_ascii: eso
+pos: null
+senses:
+- id: 1
+  definition_fr: demain
+  definition_en: morrow
+  domain: temps
+attested_forms:
+- form: èsɔ̀
+  source: bible
+  count: 70
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.53
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: èsɔ̀
+    verses: 68
+    dice: 0.533
+    candidates_fr:
+    - demain (0.53, 28)
+    - hier (0.15, 5)
+    - heure (0.11, 9)
+    candidates_en:
+    - morrow (0.42, 31)
+    - yesterday (0.14, 5)
+    - latter (0.08, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej
+- temps

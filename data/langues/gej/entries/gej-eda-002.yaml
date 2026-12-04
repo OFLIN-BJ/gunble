@@ -1,0 +1,51 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-eda-002
+language: gej
+headword: èɖà
+headword_ascii: eda
+pos: null
+senses:
+- id: 1
+  definition_fr: cheveux
+  definition_en: hair
+  domain: corps
+attested_forms:
+- form: èɖà
+  source: bible
+  count: 52
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.55
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: èɖà
+    verses: 49
+    dice: 0.552
+    candidates_fr:
+    - cheveux (0.55, 24)
+    - cheveu (0.23, 6)
+    - chevelure (0.15, 4)
+    candidates_en:
+    - hair (0.42, 21)
+    - locks (0.23, 6)
+    - hairs (0.18, 5)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej
+- corps

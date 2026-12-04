@@ -1,0 +1,51 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-wetri-001
+language: gej
+headword: wètri
+headword_ascii: wetri
+pos: null
+senses:
+- id: 1
+  definition_fr: mois
+  definition_en: month
+  domain: temps
+attested_forms:
+- form: wètri
+  source: bible
+  count: 278
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.83
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: wètri
+    verses: 265
+    dice: 0.835
+    candidates_fr:
+    - mois (0.84, 190)
+    - lune (0.25, 36)
+    - année (0.21, 50)
+    candidates_en:
+    - month (0.71, 143)
+    - months (0.33, 49)
+    - moon (0.26, 37)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej
+- temps

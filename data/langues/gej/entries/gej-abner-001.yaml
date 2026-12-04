@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-abner-001
+language: gej
+headword: Abnɛ̀r
+headword_ascii: abner
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Abner
+  definition_en: Abner
+attested_forms:
+- form: Abnɛ̀r
+  source: bible
+  count: 69
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Abnɛ̀r
+    verses: 55
+    dice: 0.953
+    candidates_fr:
+    - abner (0.95, 51)
+    - ner (0.37, 13)
+    - asaël (0.20, 7)
+    candidates_en:
+    - abner (0.96, 52)
+    - ner (0.37, 13)
+    - asahel (0.22, 8)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

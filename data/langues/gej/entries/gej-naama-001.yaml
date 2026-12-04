@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-naama-001
+language: gej
+headword: Naamà
+headword_ascii: naama
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Naama
+attested_forms:
+- form: Naamà
+  source: bible
+  count: 8
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.82
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Naamà
+    verses: 8
+    dice: 0.824
+    candidates_fr:
+    - naama (0.82, 7)
+    - tsophar (0.67, 4)
+    - ammonite (0.32, 3)
+    candidates_en:
+    - naamathite (0.67, 4)
+    - zophar (0.67, 4)
+    - ammonitess (0.50, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

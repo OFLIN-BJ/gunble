@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-ejipte-001
+language: gej
+headword: Ejiptè
+headword_ascii: ejipte
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Égypte
+  definition_en: Egypt
+attested_forms:
+- form: Ejiptè
+  source: bible
+  count: 665
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Ejiptè
+    verses: 607
+    dice: 0.9
+    candidates_fr:
+    - égypte (0.90, 507)
+    - pays (0.24, 246)
+    - pharaon (0.22, 91)
+    candidates_en:
+    - egypt (0.88, 464)
+    - land (0.24, 220)
+    - pharaoh (0.22, 84)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

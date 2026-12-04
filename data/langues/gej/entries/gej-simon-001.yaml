@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-simon-001
+language: gej
+headword: Simɔ̀n
+headword_ascii: simon
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Simon
+  definition_en: Simon
+attested_forms:
+- form: Simɔ̀n
+  source: bible
+  count: 77
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Simɔ̀n
+    verses: 71
+    dice: 0.972
+    candidates_fr:
+    - simon (0.97, 70)
+    - andré (0.22, 9)
+    - pierre (0.18, 33)
+    candidates_en:
+    - simon (0.96, 68)
+    - peter (0.26, 30)
+    - andrew (0.22, 9)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

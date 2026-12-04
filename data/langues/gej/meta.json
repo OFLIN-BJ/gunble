@@ -1,0 +1,28 @@
+{
+ "langue": "gej",
+ "nom": "Mina",
+ "date": "2026-12-04",
+ "source": "https://www.bible.com/fr/bible/2236/GEN.1.GEN",
+ "editeur": "l'Alliance biblique du Togo",
+ "licence_source": "Bible de l'Alliance biblique du Togo, sous droits : texte jamais publié, seulement des formes, fréquences et correspondances",
+ "versets": 30595,
+ "versets_alignes_fr": 28971,
+ "versets_alignes_en": 27549,
+ "formes": 17347,
+ "noms_propres": 1048,
+ "entrees": 1302,
+ "fichiers_ecrits": 1302,
+ "fiches_a_definir_ecrites": 14621,
+ "fiches_a_definir_retirees": 0,
+ "par_domaine": {
+  "maison": 8,
+  "autre": 135,
+  "animaux": 30,
+  "nature": 20,
+  "corps": 15,
+  "nombres": 14,
+  "famille": 13,
+  "nourriture": 8,
+  "temps": 11
+ }
+}

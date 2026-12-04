@@ -1,0 +1,51 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-noti-001
+language: gej
+headword: ŋɔ̀ti
+headword_ascii: noti
+pos: null
+senses:
+- id: 1
+  definition_fr: nez
+  definition_en: nose
+  domain: corps
+attested_forms:
+- form: ŋɔ̀ti
+  source: bible
+  count: 18
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.64
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: ŋɔ̀ti
+    verses: 18
+    dice: 0.64
+    candidates_fr:
+    - nez (0.64, 8)
+    - narines (0.41, 7)
+    - anneau (0.28, 4)
+    candidates_en:
+    - nose (0.52, 6)
+    - nostrils (0.37, 5)
+    - hook (0.22, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej
+- corps

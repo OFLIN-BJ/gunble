@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-yotam-001
+language: gej
+headword: Yotàm
+headword_ascii: yotam
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Jotham
+  definition_en: Jotham
+attested_forms:
+- form: Yotàm
+  source: bible
+  count: 22
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.77
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Yotàm
+    verses: 22
+    dice: 0.766
+    candidates_fr:
+    - jotham (0.77, 18)
+    - pékach (0.30, 5)
+    - remalia (0.29, 5)
+    candidates_en:
+    - jotham (0.74, 16)
+    - pekah (0.31, 5)
+    - remaliah (0.30, 5)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

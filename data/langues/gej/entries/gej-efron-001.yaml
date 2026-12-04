@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-efron-001
+language: gej
+headword: Efrɔ̀n
+headword_ascii: efron
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Éphron
+  definition_en: Ephron
+attested_forms:
+- form: Efrɔ̀n
+  source: bible
+  count: 13
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Efrɔ̀n
+    verses: 12
+    dice: 1.0
+    candidates_fr:
+    - éphron (1.00, 12)
+    - macpéla (0.44, 4)
+    - mamré (0.36, 4)
+    candidates_en:
+    - ephron (1.00, 11)
+    - machpelah (0.47, 4)
+    - mamre (0.38, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

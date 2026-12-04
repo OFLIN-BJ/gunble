@@ -1,0 +1,51 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-enyi-001
+language: gej
+headword: ènyi
+headword_ascii: enyi
+pos: null
+senses:
+- id: 1
+  definition_fr: huit
+  definition_en: eight
+  domain: nombres
+attested_forms:
+- form: ènyi
+  source: bible
+  count: 74
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.66
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: ènyi
+    verses: 74
+    dice: 0.658
+    candidates_fr:
+    - huit (0.66, 50)
+    - seize (0.16, 7)
+    - trente (0.11, 12)
+    candidates_en:
+    - eight (0.74, 47)
+    - sixteen (0.16, 7)
+    - thirty (0.11, 12)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej
+- nombres

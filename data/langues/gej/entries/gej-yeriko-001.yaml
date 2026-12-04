@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-yeriko-001
+language: gej
+headword: Yerikò
+headword_ascii: yeriko
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Jéricho
+  definition_en: Jericho
+attested_forms:
+- form: Yerikò
+  source: bible
+  count: 60
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.87
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Yerikò
+    verses: 56
+    dice: 0.87
+    candidates_fr:
+    - jéricho (0.87, 47)
+    - plaines (0.35, 14)
+    - jourdain (0.16, 17)
+    candidates_en:
+    - jericho (0.86, 47)
+    - plains (0.36, 14)
+    - jordan (0.15, 16)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

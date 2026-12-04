@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-zion-001
+language: gej
+headword: Ziɔ̀n
+headword_ascii: zion
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Sion
+  definition_en: Zion
+attested_forms:
+- form: Ziɔ̀n
+  source: bible
+  count: 131
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.83
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Ziɔ̀n
+    verses: 126
+    dice: 0.828
+    candidates_fr:
+    - sion (0.83, 113)
+    - montagne (0.12, 28)
+    - fille (0.11, 22)
+    candidates_en:
+    - zion (0.83, 91)
+    - daughter (0.13, 22)
+    - mount (0.11, 18)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

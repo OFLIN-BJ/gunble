@@ -1,0 +1,51 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-aya-001
+language: gej
+headword: àya
+headword_ascii: aya
+pos: null
+senses:
+- id: 1
+  definition_fr: vent
+  definition_en: wind
+  domain: nature
+attested_forms:
+- form: àya
+  source: bible
+  count: 237
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.57
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: àya
+    verses: 222
+    dice: 0.573
+    candidates_fr:
+    - vent (0.57, 92)
+    - tempête (0.16, 19)
+    - souffle (0.16, 21)
+    candidates_en:
+    - wind (0.56, 85)
+    - whirlwind (0.14, 16)
+    - winds (0.12, 13)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej
+- nature

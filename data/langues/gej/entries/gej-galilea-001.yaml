@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-galilea-001
+language: gej
+headword: Galilea
+headword_ascii: galilea
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Galilée
+  definition_en: Galilee
+attested_forms:
+- form: Galilea
+  source: bible
+  count: 63
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.88
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Galilea
+    verses: 62
+    dice: 0.88
+    candidates_fr:
+    - galilée (0.88, 55)
+    - judée (0.17, 9)
+    - nazareth (0.14, 6)
+    candidates_en:
+    - galilee (0.87, 56)
+    - nazareth (0.13, 6)
+    - cana (0.12, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

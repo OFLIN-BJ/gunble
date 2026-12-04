@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-festo-001
+language: gej
+headword: Fɛstò
+headword_ascii: festo
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Festus
+  definition_en: Festus
+attested_forms:
+- form: Fɛstò
+  source: bible
+  count: 17
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Fɛstò
+    verses: 16
+    dice: 0.933
+    candidates_fr:
+    - festus (0.93, 14)
+    - agrippa (0.37, 5)
+    - bérénice (0.32, 3)
+    candidates_en:
+    - festus (0.90, 13)
+    - agrippa (0.36, 5)
+    - bernice (0.32, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

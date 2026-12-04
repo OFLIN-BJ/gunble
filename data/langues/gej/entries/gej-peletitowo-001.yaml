@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-peletitowo-001
+language: gej
+headword: Peletìtɔwo
+headword_ascii: peletitowo
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Péléthiens
+  definition_en: Pelethites
+attested_forms:
+- form: Peletìtɔwo
+  source: bible
+  count: 4
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.73
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Peletìtɔwo
+    verses: 4
+    dice: 0.727
+    candidates_fr:
+    - péléthiens (0.73, 4)
+    - kéréthiens (0.57, 4)
+    - benaja (0.13, 3)
+    candidates_en:
+    - pelethites (0.73, 4)
+    - cherethites (0.62, 4)
+    - benaiah (0.14, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-yakan-001
+language: gej
+headword: Yakàn
+headword_ascii: yakan
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Jaakan
+  definition_en: jaakan
+attested_forms:
+- form: Yakàn
+  source: bible
+  count: 3
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.86
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Yakàn
+    verses: 3
+    dice: 0.857
+    candidates_fr:
+    - jaakan (0.86, 3)
+    - bené (0.67, 3)
+    - partirent (0.06, 3)
+    candidates_en:
+    - jaakan (1.00, 3)
+    - bene (0.67, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

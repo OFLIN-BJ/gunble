@@ -1,0 +1,51 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-su-001
+language: gej
+headword: su
+headword_ascii: su
+pos: null
+senses:
+- id: 1
+  definition_fr: taureau
+  definition_en: bullock
+  domain: animaux
+attested_forms:
+- form: su
+  source: bible
+  count: 126
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.42
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: su
+    verses: 118
+    dice: 0.418
+    candidates_fr:
+    - taureau (0.42, 41)
+    - bélier (0.34, 32)
+    - an (0.32, 29)
+    candidates_en:
+    - bullock (0.44, 43)
+    - goats (0.36, 35)
+    - ram (0.34, 31)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej
+- animaux

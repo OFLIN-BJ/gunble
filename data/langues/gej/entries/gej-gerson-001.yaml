@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-gerson-001
+language: gej
+headword: Gɛrsɔ̀n
+headword_ascii: gerson
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Guerschon
+  definition_en: Gershon
+attested_forms:
+- form: Gɛrsɔ̀n
+  source: bible
+  count: 44
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.63
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Gɛrsɔ̀n
+    verses: 42
+    dice: 0.627
+    candidates_fr:
+    - guerschon (0.63, 16)
+    - guerschonites (0.48, 11)
+    - guerschom (0.28, 6)
+    candidates_en:
+    - gershon (0.65, 17)
+    - gershonites (0.41, 9)
+    - gershom (0.28, 6)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

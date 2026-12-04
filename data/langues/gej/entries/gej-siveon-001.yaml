@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-siveon-001
+language: gej
+headword: Sìveɔ̀n
+headword_ascii: siveon
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Tsibeon
+  definition_en: Zibeon
+attested_forms:
+- form: Sìveɔ̀n
+  source: bible
+  count: 4
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.6
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Sìveɔ̀n
+    verses: 3
+    dice: 0.6
+    candidates_fr:
+    - tsibeon (0.60, 3)
+    - lothan (0.50, 2)
+    - ana (0.46, 3)
+    candidates_en:
+    - zibeon (0.60, 3)
+    - lotan (0.50, 2)
+    - anah (0.46, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-david-001
+language: gej
+headword: David
+headword_ascii: david
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: David
+  definition_en: David
+attested_forms:
+- form: David
+  source: bible
+  count: 1339
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: David
+    verses: 1046
+    dice: 0.944
+    candidates_fr:
+    - david (0.94, 877)
+    - saül (0.21, 136)
+    - roi (0.13, 164)
+    candidates_en:
+    - david (0.95, 818)
+    - saul (0.18, 111)
+    - king (0.14, 163)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

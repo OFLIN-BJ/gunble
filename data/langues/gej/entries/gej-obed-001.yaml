@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-obed-001
+language: gej
+headword: Obɛd
+headword_ascii: obed
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Obed
+  definition_en: Obed
+attested_forms:
+- form: Obɛd
+  source: bible
+  count: 32
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.85
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Obɛd
+    verses: 24
+    dice: 0.846
+    candidates_fr:
+    - obed (0.85, 22)
+    - salmon (0.21, 3)
+    - édom (0.16, 10)
+    candidates_en:
+    - obed (0.84, 21)
+    - salmon (0.21, 3)
+    - gittite (0.19, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

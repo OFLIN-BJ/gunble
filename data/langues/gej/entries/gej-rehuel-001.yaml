@@ -1,0 +1,46 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-rehuel-001
+language: gej
+headword: Rehuɛl
+headword_ascii: rehuel
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Reuel
+attested_forms:
+- form: Rehuɛl
+  source: bible
+  count: 3
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.67
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Rehuɛl
+    verses: 3
+    dice: 0.667
+    candidates_fr:
+    - reuel (0.67, 2)
+    - fils (0.00, 3)
+    candidates_en:
+    - reuel (0.50, 3)
+    - sons (0.01, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

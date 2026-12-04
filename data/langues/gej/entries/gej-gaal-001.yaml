@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-gaal-001
+language: gej
+headword: Gaal
+headword_ascii: gaal
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Gaal
+  definition_en: Gaal
+attested_forms:
+- form: Gaal
+  source: bible
+  count: 11
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Gaal
+    verses: 11
+    dice: 0.952
+    candidates_fr:
+    - gaal (0.95, 10)
+    - zebul (0.50, 4)
+    - ébed (0.43, 5)
+    candidates_en:
+    - gaal (0.90, 9)
+    - zebul (0.50, 4)
+    - ebed (0.43, 5)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

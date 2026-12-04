@@ -1,0 +1,51 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-ewo-003
+language: gej
+headword: èwɔ
+headword_ascii: ewo
+pos: null
+senses:
+- id: 1
+  definition_fr: farine
+  definition_en: flour
+  domain: nourriture
+attested_forms:
+- form: èwɔ
+  source: bible
+  count: 82
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.83
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: èwɔ
+    verses: 79
+    dice: 0.831
+    candidates_fr:
+    - farine (0.83, 59)
+    - fleur (0.65, 48)
+    - pétrie (0.55, 30)
+    candidates_en:
+    - flour (0.79, 46)
+    - mingled (0.52, 30)
+    - fine (0.37, 31)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej
+- nourriture

@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-askalon-001
+language: gej
+headword: Àskalɔ̀n
+headword_ascii: askalon
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Askalon
+  definition_en: Ashkelon
+attested_forms:
+- form: Àskalɔ̀n
+  source: bible
+  count: 9
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.8
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Àskalɔ̀n
+    verses: 8
+    dice: 0.8
+    candidates_fr:
+    - askalon (0.80, 8)
+    - ékron (0.36, 5)
+    - gaza (0.27, 4)
+    candidates_en:
+    - ashkelon (0.62, 5)
+    - askelon (0.55, 3)
+    - ekron (0.36, 5)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

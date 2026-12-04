@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-sara-001
+language: gej
+headword: Sarà
+headword_ascii: sara
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Sara
+  definition_en: Sarah
+attested_forms:
+- form: Sarà
+  source: bible
+  count: 41
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Sarà
+    verses: 37
+    dice: 0.959
+    candidates_fr:
+    - sara (0.96, 35)
+    - enfanté (0.14, 5)
+    - abraham (0.14, 19)
+    candidates_en:
+    - sarah (0.91, 32)
+    - sara (0.20, 4)
+    - abraham (0.15, 19)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

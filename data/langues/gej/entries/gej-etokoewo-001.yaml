@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-etokoewo-001
+language: gej
+headword: ètokɔ̃ɛwo
+headword_ascii: etokoewo
+pos: null
+senses:
+- id: 1
+  definition_fr: collines
+  definition_en: hills
+attested_forms:
+- form: ètokɔ̃ɛwo
+  source: bible
+  count: 32
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.6
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: ètokɔ̃ɛwo
+    verses: 32
+    dice: 0.605
+    candidates_fr:
+    - collines (0.61, 23)
+    - montagnes (0.21, 21)
+    - ruisseaux (0.12, 3)
+    candidates_en:
+    - hills (0.46, 19)
+    - mountains (0.21, 18)
+    - valleys (0.11, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

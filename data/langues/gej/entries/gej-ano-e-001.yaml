@@ -1,0 +1,39 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-ano-e-001
+language: gej
+headword: aŋɔɣe
+headword_ascii: ano e
+pos: nom
+senses:
+- id: 1
+  definition_fr: gej pique-bœuf
+attested_forms:
+- form: aŋɔɣe
+  source: wiktionnaire
+  count: 0
+provenance:
+  origin: wiktionnaire
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.7
+  open_questions:
+  - 'Définition du Wiktionnaire : à confirmer par un locuteur.'
+  evidence:
+  - sense: 1
+    corpus: wiktionnaire-gej
+    verdict: confirme
+    form: aŋɔɣe
+    candidates_fr:
+    - gej pique-bœuf
+metadata:
+  contributor: Jules TODJINOU
+  source: Wiktionnaire (CC BY-SA)
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

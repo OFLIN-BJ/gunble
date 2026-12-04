@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-woenegoa-001
+language: gej
+headword: woènègɔ̃a
+headword_ascii: woenegoa
+pos: null
+senses:
+- id: 1
+  definition_fr: quatorzième
+  definition_en: fourteenth
+attested_forms:
+- form: woènègɔ̃a
+  source: bible
+  count: 17
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.89
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: woènègɔ̃a
+    verses: 17
+    dice: 0.889
+    candidates_fr:
+    - quatorzième (0.89, 16)
+    - soirs (0.36, 5)
+    - pâque (0.15, 7)
+    candidates_en:
+    - fourteenth (0.92, 17)
+    - passover (0.16, 7)
+    - month (0.14, 12)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej

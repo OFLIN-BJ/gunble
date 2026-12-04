@@ -1,0 +1,51 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-ave-001
+language: gej
+headword: àve
+headword_ascii: ave
+pos: null
+senses:
+- id: 1
+  definition_fr: forêt
+  definition_en: forest
+  domain: nature
+attested_forms:
+- form: àve
+  source: bible
+  count: 44
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.5
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: àve
+    verses: 42
+    dice: 0.5
+    candidates_fr:
+    - forêt (0.50, 23)
+    - buisson (0.30, 8)
+    - verger (0.17, 4)
+    candidates_en:
+    - forest (0.45, 16)
+    - bush (0.26, 6)
+    - briers (0.12, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej
+- nature

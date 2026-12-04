@@ -1,0 +1,51 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-lilikpo-001
+language: gej
+headword: lilikpo
+headword_ascii: lilikpo
+pos: null
+senses:
+- id: 1
+  definition_fr: nuée
+  definition_en: cloud
+  domain: nature
+attested_forms:
+- form: lilikpo
+  source: bible
+  count: 52
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.43
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: lilikpo
+    verses: 51
+    dice: 0.43
+    candidates_fr:
+    - nuée (0.43, 26)
+    - nuage (0.19, 5)
+    - nuées (0.17, 6)
+    candidates_en:
+    - cloud (0.45, 31)
+    - clouds (0.19, 8)
+    - thick (0.17, 7)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej
+- nature

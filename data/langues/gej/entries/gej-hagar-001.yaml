@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Mina (gej)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: gej-hagar-001
+language: gej
+headword: Hagàr
+headword_ascii: hagar
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Agar
+  definition_en: Hagar
+attested_forms:
+- form: Hagàr
+  source: bible
+  count: 16
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.89
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-gej
+    sense: 1
+    verdict: a_verifier
+    form: Hagàr
+    verses: 14
+    dice: 0.889
+    candidates_fr:
+    - agar (0.89, 12)
+    - égyptienne (0.44, 4)
+    - saraï (0.22, 3)
+    candidates_en:
+    - hagar (0.87, 10)
+    - agar (0.27, 2)
+    - sarai (0.23, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Mina de l''Alliance biblique du Togo (https://www.bible.com/fr/bible/2236/GEN.1.GEN) : formes et fréquences
+    seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- gej
