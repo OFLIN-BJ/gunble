@@ -10,10 +10,11 @@ pos: null
 senses:
 - id: 1
   definition_fr: frères
+  definition_en: brethren
   domain: famille
 attested_forms:
 - form: tebìí
-  source: bible-sim
+  source: bible
   count: 171
 provenance:
   origin: alignement
@@ -23,7 +24,7 @@ provenance:
   open_questions:
   - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
   evidence:
-  - corpus: bible-sim-tbz
+  - corpus: bible-tbz
     sense: 1
     verdict: a_verifier
     form: tebìí
@@ -37,6 +38,10 @@ provenance:
     - brethren (0.37, 107)
     - twelve (0.19, 24)
     - joseph (0.09, 15)
+  - corpus: traduction
+    sense: 1
+    verdict: a_verifier
+    note: 'Sens anglais déduit de l''autre langue : dictionnaire gun relu, sinon Louis Segond ↔ King James.'
 metadata:
   contributor: Jules TODJINOU
   source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'

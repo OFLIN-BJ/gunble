@@ -10,10 +10,11 @@ pos: null
 senses:
 - id: 1
   definition_fr: sauterelles
+  definition_en: locusts
   domain: animaux
 attested_forms:
 - form: twee
-  source: bible-sim
+  source: bible
   count: 56
 provenance:
   origin: alignement
@@ -23,7 +24,7 @@ provenance:
   open_questions:
   - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
   evidence:
-  - corpus: bible-sim-bba
+  - corpus: bible-bba
     sense: 1
     verdict: a_verifier
     form: twee
@@ -37,6 +38,10 @@ provenance:
     - locusts (0.32, 6)
     - grasshoppers (0.32, 6)
     - cankerworm (0.18, 3)
+  - corpus: traduction
+    sense: 1
+    verdict: a_verifier
+    note: 'Sens anglais déduit de l''autre langue : dictionnaire gun relu, sinon Louis Segond ↔ King James.'
 metadata:
   contributor: Jules TODJINOU
   source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'

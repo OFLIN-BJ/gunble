@@ -1,0 +1,54 @@
+# MOT SANS DÉFINITION, relevé dans la Bible Bariba de la SIM par GunbleLangue (scripts/langue_bible.py).
+# Tu connais ce mot ? Remplis definition_fr (et si tu peux definition_en, pos, domain, phonetic), puis propose une
+# pull request. Les candidats ci-dessous (mots français et anglais des mêmes versets) ne sont que des indices.
+# Une fois definition_fr rempli, le mot entre au dictionnaire comme « proposé » et ce fichier n'est plus réécrit.
+
+id: bba-edomu-001
+language: bba
+headword: Edɔmu
+headword_ascii: edomu
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: ''
+  definition_en: ''
+  domain: null
+  examples: []
+attested_forms:
+- form: Edɔmu
+  source: bible
+  count: 28
+provenance:
+  origin: releve
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0
+  open_questions:
+  - Sens à trouver par un locuteur.
+  evidence:
+  - corpus: bible-bba
+    sense: 1
+    verdict: indice
+    form: Edɔmu
+    verses: 26
+    candidates_fr:
+    - obed (0.32, 6)
+    - doëg (0.30, 3)
+    - édomite (0.30, 3)
+    candidates_en:
+    - obed (0.36, 6)
+    - edom (0.27, 9)
+    - elipheleh (0.27, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+  reviewers: []
+status: a_definir
+tags:
+- bba
+- sans-definition
+- nom-propre
+phonetic: null

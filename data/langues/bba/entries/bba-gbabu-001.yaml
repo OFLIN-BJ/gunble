@@ -10,10 +10,11 @@ pos: null
 senses:
 - id: 1
   definition_fr: mouches
+  definition_en: flies
   domain: animaux
 attested_forms:
 - form: gbabu
-  source: bible-sim
+  source: bible
   count: 29
 provenance:
   origin: alignement
@@ -23,7 +24,7 @@ provenance:
   open_questions:
   - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
   evidence:
-  - corpus: bible-sim-bba
+  - corpus: bible-bba
     sense: 1
     verdict: a_verifier
     form: gbabu
@@ -37,6 +38,10 @@ provenance:
     - wilderness (0.10, 8)
     - journey (0.08, 2)
     - blessed (0.02, 2)
+  - corpus: traduction
+    sense: 1
+    verdict: a_verifier
+    note: 'Sens anglais déduit de l''autre langue : dictionnaire gun relu, sinon Louis Segond ↔ King James.'
 metadata:
   contributor: Jules TODJINOU
   source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'

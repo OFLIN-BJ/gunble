@@ -1,0 +1,62 @@
+# MOT SANS DÉFINITION, relevé dans la Bible Ditammari de la SIM par GunbleLangue (scripts/langue_bible.py).
+# Tu connais ce mot ? Remplis definition_fr (et si tu peux definition_en, pos, domain, phonetic), puis propose une
+# pull request. Les candidats ci-dessous (mots français et anglais des mêmes versets) ne sont que des indices.
+# Une fois definition_fr rempli, le mot entre au dictionnaire comme « proposé » et ce fichier n'est plus réécrit.
+
+id: tbz-beti-002
+language: tbz
+headword: bɛti
+headword_ascii: beti
+pos: null
+senses:
+- id: 1
+  definition_fr: ''
+  definition_en: ''
+  domain: null
+  examples: []
+attested_forms:
+- form: bɛti
+  source: bible
+  count: 171
+- form: bɛ̀ti
+  source: bible
+  count: 142
+- form: bɛ̀tì
+  source: bible
+  count: 37
+- form: bɛtì
+  source: bible
+  count: 30
+provenance:
+  origin: releve
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0
+  open_questions:
+  - Sens à trouver par un locuteur.
+  evidence:
+  - corpus: bible-tbz
+    sense: 1
+    verdict: indice
+    form: bɛti
+    verses: 158
+    candidates_fr:
+    - beth (0.70, 78)
+    - schémesch (0.19, 15)
+    - horon (0.12, 9)
+    candidates_en:
+    - beth (0.50, 76)
+    - shemesh (0.18, 14)
+    - horon (0.13, 9)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+  reviewers: []
+status: a_definir
+tags:
+- tbz
+- sans-definition
+phonetic: null

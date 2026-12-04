@@ -1,0 +1,53 @@
+# MOT SANS DÉFINITION, relevé dans la Bible Ditammari de la SIM par GunbleLangue (scripts/langue_bible.py).
+# Tu connais ce mot ? Remplis definition_fr (et si tu peux definition_en, pos, domain, phonetic), puis propose une
+# pull request. Les candidats ci-dessous (mots français et anglais des mêmes versets) ne sont que des indices.
+# Une fois definition_fr rempli, le mot entre au dictionnaire comme « proposé » et ce fichier n'est plus réécrit.
+
+id: tbz-diyentebanni-001
+language: tbz
+headword: diyentɛ́banni
+headword_ascii: diyentebanni
+pos: null
+senses:
+- id: 1
+  definition_fr: ''
+  definition_en: ''
+  domain: null
+  examples: []
+attested_forms:
+- form: diyentɛ́banni
+  source: bible
+  count: 62
+provenance:
+  origin: releve
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0
+  open_questions:
+  - Sens à trouver par un locuteur.
+  evidence:
+  - corpus: bible-tbz
+    sense: 1
+    verdict: indice
+    form: diyentɛ́banni
+    verses: 59
+    candidates_fr:
+    - pâque (0.75, 44)
+    - fête (0.17, 11)
+    - levain (0.12, 7)
+    candidates_en:
+    - passover (0.72, 40)
+    - unleavened (0.15, 7)
+    - feast (0.15, 11)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+  reviewers: []
+status: a_definir
+tags:
+- tbz
+- sans-definition
+phonetic: null

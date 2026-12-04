@@ -13,7 +13,7 @@ senses:
   definition_en: tables
 attested_forms:
 - form: bɛsi
-  source: bible-sim
+  source: bible
   count: 105
 provenance:
   origin: alignement
@@ -23,7 +23,7 @@ provenance:
   open_questions:
   - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
   evidence:
-  - corpus: bible-sim-bba
+  - corpus: bible-bba
     sense: 1
     verdict: a_verifier
     form: bɛsi
@@ -37,6 +37,10 @@ provenance:
     - tables (0.64, 18)
     - boards (0.27, 5)
     - sockets (0.21, 4)
+  - corpus: traduction
+    sense: 1
+    verdict: a_verifier
+    note: 'Sens français déduit de l''autre langue : dictionnaire gun relu, sinon Louis Segond ↔ King James.'
 metadata:
   contributor: Jules TODJINOU
   source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'

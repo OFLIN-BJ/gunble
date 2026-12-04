@@ -10,9 +10,10 @@ pos: null
 senses:
 - id: 1
   definition_fr: esclave
+  definition_en: slave
 attested_forms:
 - form: kudaakù
-  source: bible-sim
+  source: bible
   count: 89
 provenance:
   origin: alignement
@@ -22,7 +23,7 @@ provenance:
   open_questions:
   - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
   evidence:
-  - corpus: bible-sim-tbz
+  - corpus: bible-tbz
     sense: 1
     verdict: a_verifier
     form: kudaakù
@@ -36,6 +37,10 @@ provenance:
     - free (0.17, 9)
     - bondwoman (0.14, 5)
     - sarai (0.13, 5)
+  - corpus: traduction
+    sense: 1
+    verdict: a_verifier
+    note: 'Sens anglais déduit de l''autre langue : dictionnaire gun relu, sinon Louis Segond ↔ King James.'
 metadata:
   contributor: Jules TODJINOU
   source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'

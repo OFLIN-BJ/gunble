@@ -1,0 +1,53 @@
+# MOT SANS DÉFINITION, relevé dans la Bible Bariba de la SIM par GunbleLangue (scripts/langue_bible.py).
+# Tu connais ce mot ? Remplis definition_fr (et si tu peux definition_en, pos, domain, phonetic), puis propose une
+# pull request. Les candidats ci-dessous (mots français et anglais des mêmes versets) ne sont que des indices.
+# Une fois definition_fr rempli, le mot entre au dictionnaire comme « proposé » et ce fichier n'est plus réécrit.
+
+id: bba-kubeno-001
+language: bba
+headword: kubenɔ
+headword_ascii: kubeno
+pos: null
+senses:
+- id: 1
+  definition_fr: ''
+  definition_en: ''
+  domain: null
+  examples: []
+attested_forms:
+- form: kubenɔ
+  source: bible
+  count: 6
+provenance:
+  origin: releve
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0
+  open_questions:
+  - Sens à trouver par un locuteur.
+  evidence:
+  - corpus: bible-bba
+    sense: 1
+    verdict: indice
+    form: kubenɔ
+    verses: 6
+    candidates_fr:
+    - vert (0.50, 4)
+    - offrait (0.21, 2)
+    - arbre (0.17, 4)
+    candidates_en:
+    - green (0.25, 4)
+    - sacrificed (0.17, 2)
+    - hill (0.08, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+  reviewers: []
+status: a_definir
+tags:
+- bba
+- sans-definition
+phonetic: null

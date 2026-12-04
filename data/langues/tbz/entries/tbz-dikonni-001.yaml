@@ -13,7 +13,7 @@ senses:
   definition_en: famine
 attested_forms:
 - form: dikònnì
-  source: bible-sim
+  source: bible
   count: 154
 provenance:
   origin: alignement
@@ -23,7 +23,7 @@ provenance:
   open_questions:
   - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
   evidence:
-  - corpus: bible-sim-tbz
+  - corpus: bible-tbz
     sense: 1
     verdict: a_verifier
     form: dikònnì
@@ -37,6 +37,10 @@ provenance:
     - famine (0.59, 58)
     - hunger (0.24, 18)
     - pestilence (0.24, 20)
+  - corpus: traduction
+    sense: 1
+    verdict: a_verifier
+    note: 'Sens français déduit de l''autre langue : dictionnaire gun relu, sinon Louis Segond ↔ King James.'
 metadata:
   contributor: Jules TODJINOU
   source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'

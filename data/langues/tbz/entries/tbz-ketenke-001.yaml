@@ -14,7 +14,7 @@ senses:
   domain: nature
 attested_forms:
 - form: kɛtenkɛ̀
-  source: bible-sim
+  source: bible
   count: 1247
 provenance:
   origin: alignement
@@ -24,7 +24,7 @@ provenance:
   open_questions:
   - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
   evidence:
-  - corpus: bible-sim-tbz
+  - corpus: bible-tbz
     sense: 1
     verdict: a_verifier
     form: kɛtenkɛ̀

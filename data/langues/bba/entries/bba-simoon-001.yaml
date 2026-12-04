@@ -1,0 +1,54 @@
+# MOT SANS DÉFINITION, relevé dans la Bible Bariba de la SIM par GunbleLangue (scripts/langue_bible.py).
+# Tu connais ce mot ? Remplis definition_fr (et si tu peux definition_en, pos, domain, phonetic), puis propose une
+# pull request. Les candidats ci-dessous (mots français et anglais des mêmes versets) ne sont que des indices.
+# Une fois definition_fr rempli, le mot entre au dictionnaire comme « proposé » et ce fichier n'est plus réécrit.
+
+id: bba-simoon-001
+language: bba
+headword: Simɔɔn
+headword_ascii: simoon
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: ''
+  definition_en: ''
+  domain: null
+  examples: []
+attested_forms:
+- form: Simɔɔn
+  source: bible
+  count: 12
+provenance:
+  origin: releve
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0
+  open_questions:
+  - Sens à trouver par un locuteur.
+  evidence:
+  - corpus: bible-bba
+    sense: 1
+    verdict: indice
+    form: Simɔɔn
+    verses: 11
+    candidates_fr:
+    - simon (0.27, 9)
+    - iscariot (0.21, 2)
+    - béthanie (0.19, 2)
+    candidates_en:
+    - simon (0.27, 9)
+    - iscariot (0.21, 2)
+    - bethany (0.20, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+  reviewers: []
+status: a_definir
+tags:
+- bba
+- sans-definition
+- nom-propre
+phonetic: null

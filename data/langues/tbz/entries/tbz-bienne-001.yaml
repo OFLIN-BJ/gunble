@@ -1,0 +1,53 @@
+# MOT SANS DÉFINITION, relevé dans la Bible Ditammari de la SIM par GunbleLangue (scripts/langue_bible.py).
+# Tu connais ce mot ? Remplis definition_fr (et si tu peux definition_en, pos, domain, phonetic), puis propose une
+# pull request. Les candidats ci-dessous (mots français et anglais des mêmes versets) ne sont que des indices.
+# Une fois definition_fr rempli, le mot entre au dictionnaire comme « proposé » et ce fichier n'est plus réécrit.
+
+id: tbz-bienne-001
+language: tbz
+headword: biennɛ̀
+headword_ascii: bienne
+pos: null
+senses:
+- id: 1
+  definition_fr: ''
+  definition_en: ''
+  domain: null
+  examples: []
+attested_forms:
+- form: biennɛ̀
+  source: bible
+  count: 19
+provenance:
+  origin: releve
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0
+  open_questions:
+  - Sens à trouver par un locuteur.
+  evidence:
+  - corpus: bible-tbz
+    sense: 1
+    verdict: indice
+    form: biennɛ̀
+    verses: 18
+    candidates_fr:
+    - instruments (0.33, 8)
+    - guitthith (0.29, 3)
+    - chantres (0.25, 11)
+    candidates_en:
+    - instruments (0.17, 3)
+    - harp (0.16, 2)
+    - sing (0.05, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+  reviewers: []
+status: a_definir
+tags:
+- tbz
+- sans-definition
+phonetic: null

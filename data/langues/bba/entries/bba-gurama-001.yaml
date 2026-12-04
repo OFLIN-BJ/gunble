@@ -1,0 +1,53 @@
+# MOT SANS DÉFINITION, relevé dans la Bible Bariba de la SIM par GunbleLangue (scripts/langue_bible.py).
+# Tu connais ce mot ? Remplis definition_fr (et si tu peux definition_en, pos, domain, phonetic), puis propose une
+# pull request. Les candidats ci-dessous (mots français et anglais des mêmes versets) ne sont que des indices.
+# Une fois definition_fr rempli, le mot entre au dictionnaire comme « proposé » et ce fichier n'est plus réécrit.
+
+id: bba-gurama-001
+language: bba
+headword: gurama
+headword_ascii: gurama
+pos: null
+senses:
+- id: 1
+  definition_fr: ''
+  definition_en: ''
+  domain: null
+  examples: []
+attested_forms:
+- form: gurama
+  source: bible
+  count: 25
+provenance:
+  origin: releve
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0
+  open_questions:
+  - Sens à trouver par un locuteur.
+  evidence:
+  - corpus: bible-bba
+    sense: 1
+    verdict: indice
+    form: gurama
+    verses: 24
+    candidates_fr:
+    - enlevés (0.20, 3)
+    - enduiras (0.20, 2)
+    - chaux (0.19, 2)
+    candidates_en:
+    - plaister (0.19, 2)
+    - cyrus (0.18, 3)
+    - sheshbazzar (0.18, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+  reviewers: []
+status: a_definir
+tags:
+- bba
+- sans-definition
+phonetic: null

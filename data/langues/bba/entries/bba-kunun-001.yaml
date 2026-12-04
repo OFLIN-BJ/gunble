@@ -13,7 +13,7 @@ senses:
   definition_en: tabernacles
 attested_forms:
 - form: kunun
-  source: bible-sim
+  source: bible
   count: 20
 provenance:
   origin: alignement
@@ -23,7 +23,7 @@ provenance:
   open_questions:
   - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
   evidence:
-  - corpus: bible-sim-bba
+  - corpus: bible-bba
     sense: 1
     verdict: a_verifier
     form: kunun
@@ -37,6 +37,10 @@ provenance:
     - tabernacles (0.51, 9)
     - weeks (0.27, 3)
     - feast (0.24, 10)
+  - corpus: traduction
+    sense: 1
+    verdict: a_verifier
+    note: 'Sens français déduit de l''autre langue : dictionnaire gun relu, sinon Louis Segond ↔ King James.'
 metadata:
   contributor: Jules TODJINOU
   source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'

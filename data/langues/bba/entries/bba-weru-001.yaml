@@ -10,10 +10,11 @@ pos: null
 senses:
 - id: 1
   definition_fr: nez
+  definition_en: nose
   domain: corps
 attested_forms:
 - form: wɛ̃ru
-  source: bible-sim
+  source: bible
   count: 14
 provenance:
   origin: alignement
@@ -23,7 +24,7 @@ provenance:
   open_questions:
   - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
   evidence:
-  - corpus: bible-sim-bba
+  - corpus: bible-bba
     sense: 1
     verdict: a_verifier
     form: wɛ̃ru
@@ -37,6 +38,10 @@ provenance:
     - nose (0.36, 2)
     - ears (0.04, 2)
     - waters (0.02, 2)
+  - corpus: traduction
+    sense: 1
+    verdict: a_verifier
+    note: 'Sens anglais déduit de l''autre langue : dictionnaire gun relu, sinon Louis Segond ↔ King James.'
 metadata:
   contributor: Jules TODJINOU
   source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'

@@ -5,7 +5,7 @@ verset avec Louis Segond (français) et la King James (anglais), toutes deux du 
     python scripts/langue_bible.py bba --bible M:/bible/data/BBA
     python scripts/langue_bible.py tbz --bible M:/bible/data/TBZ --lsg M:/bible/data/LSG --kjv M:/bible/data/KJV
 
-Le texte biblique reste en local (dépôt privé M:\\bible : licence de la SIM, sans modification ni usage commercial).
+Le texte biblique reste en local (dépôt privé M:\\bible : chaque Bible a ses droits, SIM, Alliance biblique…).
 Seules des données dérivées sont écrites ici, jamais un verset :
 
     data/langues/<code>/formes.tsv      chaque mot de la Bible : forme, clé sans tons, fréquence, nom propre
@@ -33,6 +33,7 @@ from difflib import SequenceMatcher
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+EDITEUR = "la SIM"          # éditeur de la Bible source (--editeur), pour les mentions
 MOT = re.compile(r"(?:[^\W\d_]|[\u0300-\u036f])+(?:['’](?:[^\W\d_]|[\u0300-\u036f])+)*")
 
 # variantes typographiques des Bibles de la SIM : ɑ et ɡ s'écrivent a et g au Bénin
@@ -165,6 +166,9 @@ def ecrire_entrees(code: str, nom: str, liste: list, source: str) -> int:
     gardes, ecrits, aujourdhui = set(), 0, date.today().isoformat()
     for e in liste:
         p, ancien = existants.get((sans_tons(e["mot"]), e["sens"][0]["fr"].lower()), (None, None))
+        if p is None and vide(existants.get((sans_tons(e["mot"]), ""), (None, None))[1]):
+            p, ancien = existants[(sans_tons(e["mot"]), "")]           # la fiche « à définir » devient l'entrée proposée
+            ancien = None
         if ancien and ancien.get("status") != "proposed":
             gardes.add(p)              # corrigé ou relu : on n'y touche plus
             continue
@@ -177,7 +181,7 @@ def ecrire_entrees(code: str, nom: str, liste: list, source: str) -> int:
         gardes.add(p)
         sens = [{"id": i + 1, "definition_fr": s["fr"], **({"definition_en": s["en"]} if s.get("en") else {}),
                  **({"domain": s["domaine"]} if s.get("domaine") else {})} for i, s in enumerate(e["sens"])]
-        formes = [{"form": e["mot"], "source": "bible-sim", "count": e["frequence"]}] if e["frequence"] else []
+        formes = [{"form": e["mot"], "source": "bible", "count": e["frequence"]}] if e["frequence"] else []
         if e["origine"] == "wiktionnaire":
             formes.append({"form": e["mot"], "source": "wiktionnaire", "count": 0})
         doc = {"id": p.stem, "language": code, "headword": e["mot"], "headword_ascii": slug(e["mot"]).replace("-", " "),
@@ -188,7 +192,7 @@ def ecrire_entrees(code: str, nom: str, liste: list, source: str) -> int:
                               if e["origine"] == "alignement" else ["Définition du Wiktionnaire : à confirmer par un locuteur."],
                               "evidence": e["evidence"]},
                "metadata": {"contributor": "Jules TODJINOU",
-                            "source": f"Bible {nom} de la SIM ({source}) : formes et fréquences seulement" if e["frequence"]
+                            "source": f"Bible {nom} de {EDITEUR} ({source}) : formes et fréquences seulement" if e["frequence"]
                             else "Wiktionnaire (CC BY-SA)",
                             "created_at": (ancien or {}).get("metadata", {}).get("created_at", aujourdhui),
                             "updated_at": aujourdhui, "version": 1},
@@ -208,6 +212,192 @@ def ecrire_entrees(code: str, nom: str, liste: list, source: str) -> int:
     return ecrits
 
 
+def vide(d) -> bool:
+    """Fiche « à définir » que personne n'a encore remplie."""
+    return bool(d) and d.get("status") == "a_definir" and not any((s.get("definition_fr") or "").strip()
+                                                                  for s in d.get("senses") or [])
+
+
+ENTETE_VIDE = """# MOT SANS DÉFINITION, relevé dans la Bible {nom} de {editeur} par GunbleLangue (scripts/langue_bible.py).
+# Tu connais ce mot ? Remplis definition_fr (et si tu peux definition_en, pos, domain, phonetic), puis propose une
+# pull request. Les candidats ci-dessous (mots français et anglais des mêmes versets) ne sont que des indices.
+# Une fois definition_fr rempli, le mot entre au dictionnaire comme « proposé » et ce fichier n'est plus réécrit.
+
+"""
+
+
+def ecrire_vides(code: str, nom: str, groupes: dict, al_fr: dict, al_en: dict, versets: Counter, source: str) -> tuple:
+    """Une fiche « a_definir » pour chaque mot de la Bible qui n'a encore aucune entrée. Renvoie (écrites, retirées)."""
+    dossier = ROOT / "data" / "langues" / code / "entries"
+    charge = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
+    couverts, vides = set(), {}
+    for p in sorted(dossier.glob("*.yaml")):
+        d = yaml.load(p.read_text(encoding="utf-8"), charge) or {}
+        k = sans_tons(d.get("headword") or "")
+        if vide(d):
+            vides[k] = (p, d)
+        else:
+            couverts.add(k)
+    pris = {p.stem for p in dossier.glob("*.yaml")}
+    ecrites, aujourdhui = 0, date.today().isoformat()
+    for k, graphies in sorted(groupes.items()):
+        if k in couverts or not k:
+            continue
+        p, ancien = vides.pop(k, (None, None))
+        mot = graphies[0][0]
+        if p is None:
+            n = 1
+            while f"{code}-{slug(mot)}-{n:03d}" in pris:
+                n += 1
+            p = dossier / f"{code}-{slug(mot)}-{n:03d}.yaml"
+            pris.add(p.stem)
+        forme = graphies[0][2]
+        propre = any(np for _, _, _, np in graphies)
+        indice = {"corpus": f"bible-{code}", "sense": 1, "verdict": "indice", "form": mot, "verses": versets[forme],
+                  "candidates_fr": [f"{x} ({s:.2f}, {n})" for x, s, n in al_fr.get(forme, [])[:3]],
+                  "candidates_en": [f"{x} ({s:.2f}, {n})" for x, s, n in al_en.get(forme, [])[:3]]}
+        doc = {"id": p.stem, "language": code, "headword": mot, "headword_ascii": slug(mot).replace("-", " "),
+               "pos": "nom_propre" if propre else None,
+               "senses": [{"id": 1, "definition_fr": "", "definition_en": "", "domain": None, "examples": []}],
+               "attested_forms": [{"form": g, "source": "bible", "count": n} for g, n, _, _ in graphies],
+               "provenance": {"origin": "releve", "generator": "GunbleLangue", "assistant": "Claude Opus 5.5 (assistant pilote)",
+                              "confidence": 0, "open_questions": ["Sens à trouver par un locuteur."],
+                              "evidence": [indice] if indice["candidates_fr"] or indice["candidates_en"] else []},
+               "metadata": {"contributor": "Jules TODJINOU",
+                            "source": f"Bible {nom} de {EDITEUR} ({source}) : formes et fréquences seulement",
+                            "created_at": (ancien or {}).get("metadata", {}).get("created_at", aujourdhui),
+                            "updated_at": aujourdhui, "version": 1, "reviewers": []},
+               "status": "a_definir", "tags": [code, "sans-definition"] + (["nom-propre"] if propre else []), "phonetic": None}
+        if ancien:
+            doc["metadata"]["updated_at"] = ancien.get("metadata", {}).get("updated_at", aujourdhui)
+            if doc == ancien:
+                continue
+            doc["metadata"]["updated_at"] = aujourdhui
+        p.write_text(ENTETE_VIDE.format(nom=nom, editeur=EDITEUR) + yaml.safe_dump(doc, allow_unicode=True, sort_keys=False, width=120),
+                     encoding="utf-8", newline="\n")
+        ecrites += 1
+    for p, _ in vides.values():      # mot couvert entre-temps par une entrée : la fiche vide n'a plus lieu d'être
+        p.unlink()
+    return ecrites, len(vides)
+
+
+def dossiers(code: str, nom: str, freq: Counter, groupes: dict, al_fr: dict, inv_fr: dict, source: str):
+    """Les mêmes dossiers que le gun (data/phonology, grammar, phrases, listes, avis, proposals), propres à la langue.
+    Les fichiers écrits à la main ne sont jamais touchés ; seuls ceux marqués GÉNÉRÉ sont refaits."""
+    import unicodedata as ud
+    base = ROOT / "data" / "langues" / code
+
+    def ecrire(chemin: str, texte: str, genere: bool):
+        f = base / chemin
+        f.parent.mkdir(parents=True, exist_ok=True)
+        if f.exists() and (not genere or "GÉNÉRÉ" not in f.read_text(encoding="utf-8")[:300]):
+            return
+        f.write_text(texte, encoding="utf-8", newline="\n")
+
+    # phonologie : lettres et diacritiques relevés dans la Bible
+    lettres, marques = Counter(), Counter()
+    for k, n in freq.items():
+        for c in ud.normalize("NFD", k):
+            (marques if ud.combining(c) else lettres)[c] += n
+    total = sum(lettres.values())
+    noms_marques = {"\u0300": "grave (ton bas)", "\u0301": "aigu (ton haut)", "\u0303": "tilde (nasale)",
+                    "\u0302": "circonflexe", "\u030c": "caron", "\u0304": "macron"}
+    ecrire("phonology/alphabet.md",
+           f"<!-- GÉNÉRÉ par GunbleLangue (scripts/langue_bible.py) : relevé automatique, à relire. -->\n"
+           f"# Lettres du {nom.lower()} dans la Bible de {EDITEUR}\n\n"
+           f"Relevé sur {nombre(sum(freq.values()))} mots. Gunble ramène « ɑ » et « ɡ » (typographie de certaines Bibles) à a et g.\n\n"
+           "| Lettre | Fréquence |\n|---|---|\n" +
+           "".join(f"| {c} | {n / total:.2%} |\n" for c, n in sorted(lettres.items(), key=lambda x: -x[1]) if c.isalpha()) +
+           "\n## Diacritiques\n\n| Signe | Nom | Occurrences |\n|---|---|---|\n" +
+           "".join(f"| ◌{c} | {noms_marques.get(c, ud.name(c, '?').lower())} | {nombre(n)} |\n" for c, n in marques.most_common()) +
+           "\nÀ compléter par un locuteur : voyelles, consonnes, tons, nasales, ordre alphabétique (comme data/phonology/ du gun).\n",
+           True)
+    # grammaire : les mots les plus fréquents (mots grammaticaux probables), point de départ
+    top = sorted(((k, n) for k, n in freq.items() if n >= 500), key=lambda x: -x[1])[:60]
+    ecrire("grammar/mots-frequents.md",
+           f"<!-- GÉNÉRÉ par GunbleLangue : relevé automatique, à relire. -->\n# Mots les plus fréquents du {nom.lower()}\n\n"
+           "Les mots qui reviennent le plus dans la Bible sont souvent grammaticaux (pronoms, marques de temps, liaisons). "
+           "Les candidats français sont ceux des mêmes versets : des indices, pas des traductions.\n\n"
+           "| Mot | Fréquence | Candidats français |\n|---|---|---|\n" +
+           "".join(f"| {k} | {nombre(n)} | {', '.join(x for x, _, _ in al_fr.get(k, [])[:3])} |\n" for k, n in top), True)
+    ecrire("grammar/grammaire.md",
+           f"# Éléments de grammaire du {nom.lower()}\n\nÀ écrire par des locuteurs, sur le modèle de data/grammar/grammaire-goun.md :\n"
+           "structure de la phrase, pronoms, temps et aspects, négation, pluriel, noms et classes, nombres.\n"
+           "Voir grammar/mots-frequents.md pour les mots grammaticaux probables.\n", False)
+    # listes : Swadesh, avec le meilleur candidat de la Bible pour chaque mot
+    sw = yaml.safe_load((ROOT / "data" / "listes" / "swadesh.yaml").read_text(encoding="utf-8"))
+    lignes = []
+    for m in sw["mots"]:
+        fr, en = m.split("|")[0].split(",")[0].strip(), m.split("|")[1].split(",")[0].strip()
+        c = inv_fr.get(fr.lower())
+        cand = f"{c[0][0]} ({c[0][1]:.2f}, {c[0][2]})" if c else ""
+        lignes.append(f'  - {{fr: "{fr}", en: "{en}", {code}: "", candidat: "{cand}"}}\n')
+    ecrire("listes/swadesh.yaml",
+           f"# GÉNÉRÉ par GunbleLangue : liste de Swadesh ({len(lignes)} mots de base) pour le {nom.lower()}.\n"
+           f"# « candidat » : le mot de la Bible le plus lié au mot français (indice). Remplir « {code} » après vérification,\n"
+           "# puis retirer « GÉNÉRÉ » de la première ligne pour que le fichier ne soit plus refait.\n\n"
+           f"liste: swadesh\nlangue: {code}\nmots:\n" + "".join(lignes), True)
+    for d, texte in (("phrases", "Expressions et phrases, une par fichier YAML, au format de data/phrases/ du gun "
+                                 "(id, type, la phrase, sa traduction, mot à mot)."),
+                     ("avis", "Avis et décisions des relecteurs, au format de data/avis/ du gun."),
+                     ("proposals", "Lots de propositions à relire, au format de data/proposals/ du gun.")):
+        ecrire(f"{d}/README.md", f"# {d}\n\n{texte}\n", False)
+    ecrire("README.md",
+           f"# {nom} ({code})\n\nMême organisation que le gun (data/), pour le {nom.lower()} :\n\n"
+           "| Dossier | Contenu |\n|---|---|\n"
+           "| entries/ | une entrée YAML par mot ; `a_definir` : mot de la Bible encore sans sens, à remplir |\n"
+           "| phonology/ | lettres, diacritiques, tons |\n| grammar/ | grammaire, mots fréquents |\n"
+           "| phrases/ | expressions et phrases |\n| listes/ | Swadesh et listes de mots à collecter |\n"
+           "| avis/, proposals/ | décisions des relecteurs, lots à relire |\n"
+           "| formes.tsv, alignement.tsv | tous les mots de la Bible, et leurs candidats français et anglais |\n"
+           "| wiktionnaire.json | mots relevés au Wiktionnaire |\n\n"
+           f"Source : Bible {nom} de {EDITEUR} ({source}), sous droits : son texte n'est jamais publié ici, seulement des formes, "
+           "des fréquences et des correspondances. Les domaines sont ceux du gun (data/domains/).\n\n"
+           "Contribuer : ouvrir un fichier de entries/, remplir le sens, proposer une pull request ; ou répondre dans "
+           "l'application Gunble (Vérifier, Questions).\n", False)
+
+
+def nombre(n: int) -> str:
+    return f"{n:,}".replace(",", " ")
+
+
+def correspondances_gun() -> tuple:
+    """Paires français / anglais du dictionnaire gun (data/entries), les relues l'emportant."""
+    charge = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
+    rang = {"validated": 3, "review": 2, "proposed": 1}
+    fe, ef = {}, {}
+    docs = [yaml.load(p.read_text(encoding="utf-8"), charge) or {} for p in sorted((ROOT / "data" / "entries").glob("*.yaml"))]
+    for d in sorted(docs, key=lambda d: rang.get(d.get("status"), 0)):
+        for s in d.get("senses") or []:
+            fr, en = (s.get("definition_fr") or "").strip(), (s.get("definition_en") or "").strip()
+            if fr and en:
+                fe[fr.lower()], ef[en.lower()] = en, fr
+    return fe, ef
+
+
+def traduire(texte: str, dico: dict, al: dict, inv: dict) -> str:
+    """« papa, père » -> « father » : le dictionnaire gun d'abord, puis Louis Segond <-> King James (mot à mot,
+    correspondance réciproque seulement)."""
+    t = texte.strip()
+    if t.lower() in dico:
+        return dico[t.lower()]
+    sortie = []
+    for morceau in re.split(r"[;,]", t):
+        q = morceau.strip().lower()
+        if not q:
+            continue
+        if q in dico:
+            sortie.append(dico[q])
+            continue
+        q = re.sub(r"^(le|la|les|l'|un|une|the|a|an|to) ", "", q)
+        if " " in q or "(" in q:
+            continue
+        c = al.get(q)
+        if c and c[0][1] >= 0.4 and c[0][2] >= 3 and inv.get(c[0][0]) and inv[c[0][0]][0][0] == q:
+            sortie.append(c[0][0])
+    return ", ".join(dict.fromkeys(sortie))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("code")
@@ -215,7 +405,10 @@ def main():
     ap.add_argument("--lsg", type=Path, default=Path("M:/bible/data/LSG"))
     ap.add_argument("--kjv", type=Path, default=Path("M:/bible/data/KJV"))
     ap.add_argument("--nom", default="")
+    ap.add_argument("--editeur", default="la SIM", help="éditeur de la Bible, pour les mentions (« l'Alliance biblique du Togo »)")
     a = ap.parse_args()
+    global EDITEUR
+    EDITEUR = a.editeur
     sys.stdout.reconfigure(encoding="utf-8")
     sortie = ROOT / "data" / "langues" / a.code
     sortie.mkdir(parents=True, exist_ok=True)
@@ -355,6 +548,27 @@ def main():
 
     liste = sorted(entrees.values(), key=lambda e: (e["categorie"] == "nom_propre", sans_tons(e["mot"])))
 
+    # un sens connu dans une seule langue : on cherche l'autre (père -> father)
+    gun_fe, gun_ef = correspondances_gun()
+    refs_fe = communs(lsg, kjv)
+    al_fe, al_ef = aligner(tok_fr, tok_en, refs_fe, min_n=3, top=3), aligner(tok_en, tok_fr, refs_fe, min_n=3, top=3)
+    for e in liste:
+        for s in e["sens"]:
+            if e["categorie"] == "nom_propre":
+                continue
+            if s.get("fr") and not s.get("en"):
+                en = traduire(s["fr"], gun_fe, al_fe, al_ef)
+                if en:
+                    s["en"] = en
+                    e["traduit"] = "anglais"
+            elif s.get("en") and (not s.get("fr") or s["fr"] == s["en"]):
+                fr = traduire(s["en"], gun_ef, al_ef, al_fe)
+                if fr:
+                    s["fr"] = fr
+                    e["traduit"] = "français"
+            if not s.get("fr"):
+                s["fr"] = s.get("en", "")       # sans traduction trouvée : l'anglais en attendant
+
     def candidats(al, k):
         return [f"{x} ({d:.2f}, {n})" for x, d, n in al.get(k, [])[:3]]
 
@@ -362,15 +576,26 @@ def main():
         ev = []
         if "preuve" in e:
             k = e["preuve"]["forme"]
-            ev.append({"corpus": f"bible-sim-{a.code}", "sense": 1, "verdict": "a_verifier", "form": e["mot"],
+            ev.append({"corpus": f"bible-{a.code}", "sense": 1, "verdict": "a_verifier", "form": e["mot"],
                        "verses": versets[k], "dice": e["preuve"]["dice"],
                        "candidates_fr": candidats(al_fr, k), "candidates_en": candidats(al_en, k)})
         if "wiktionnaire" in e:
             ev.append({"sense": 1, **e["wiktionnaire"]})
+        if "traduit" in e:
+            ev.append({"corpus": "traduction", "sense": 1, "verdict": "a_verifier",
+                       "note": f"Sens {e['traduit']} déduit de l'autre langue : dictionnaire gun relu, sinon Louis Segond ↔ King James."})
         e["evidence"] = ev
         e["confiance"] = round(min(0.9, e["preuve"]["dice"]) if "preuve" in e else 0.7, 2)
         e["origine"] = "alignement" if "preuve" in e else "wiktionnaire"
     n_yaml = ecrire_entrees(a.code, a.nom, liste, meta_bible.get("source", ""))
+    # tous les autres mots de la Bible : une fiche à remplir chacun
+    groupes = defaultdict(list)
+    for k in freq:
+        groupes[sans_tons(k)].append((jolie(k), freq[k], k, k in nom))
+    for g in groupes.values():
+        g.sort(key=lambda x: (-x[1], x[0]))
+    n_vides, n_retires = ecrire_vides(a.code, a.nom, groupes, al_fr, al_en, versets, meta_bible.get("source", ""))
+    dossiers(a.code, a.nom, freq, groupes, al_fr, inv_fr, meta_bible.get("source", ""))
 
     # --- écriture ----------------------------------------------------------------------------------------------------------
     with open(sortie / "formes.tsv", "w", encoding="utf-8", newline="\n") as f:
@@ -386,10 +611,11 @@ def main():
                         " ".join(f"{t}:{d:.2f}:{n}" for t, d, n in al_en.get(k, []))])
     (sortie / "entrees.json").unlink(missing_ok=True)       # ancien format
     meta = {"langue": a.code, "nom": a.nom, "date": date.today().isoformat(),
-            "source": meta_bible.get("source"), "licence_source": "Bible de la SIM, CC BY-NC-ND : texte jamais publié, "
+            "source": meta_bible.get("source"), "editeur": EDITEUR, "licence_source": f"Bible de {EDITEUR}, sous droits : texte jamais publié, "
             "seulement des formes, fréquences et correspondances", "versets": len(bib), "versets_alignes_fr": len(refs_fr),
             "versets_alignes_en": len(refs_en), "formes": len(freq), "noms_propres": sum(e["categorie"] == "nom_propre" for e in liste),
-            "entrees": len(liste), "fichiers_ecrits": n_yaml,
+            "entrees": len(liste), "fichiers_ecrits": n_yaml, "fiches_a_definir_ecrites": n_vides,
+            "fiches_a_definir_retirees": n_retires,
             "par_domaine": dict(Counter(s.get("domaine") or "autre" for e in liste for s in e["sens"] if e["categorie"] != "nom_propre"))}
     (sortie / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
     print(f"[OK] {a.code} : {len(freq)} formes, {meta['noms_propres']} noms propres, {len(liste) - meta['noms_propres']} mots "

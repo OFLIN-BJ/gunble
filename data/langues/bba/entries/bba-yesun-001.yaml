@@ -1,0 +1,54 @@
+# MOT SANS DÉFINITION, relevé dans la Bible Bariba de la SIM par GunbleLangue (scripts/langue_bible.py).
+# Tu connais ce mot ? Remplis definition_fr (et si tu peux definition_en, pos, domain, phonetic), puis propose une
+# pull request. Les candidats ci-dessous (mots français et anglais des mêmes versets) ne sont que des indices.
+# Une fois definition_fr rempli, le mot entre au dictionnaire comme « proposé » et ce fichier n'est plus réécrit.
+
+id: bba-yesun-001
+language: bba
+headword: Yesun
+headword_ascii: yesun
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: ''
+  definition_en: ''
+  domain: null
+  examples: []
+attested_forms:
+- form: Yesun
+  source: bible
+  count: 279
+provenance:
+  origin: releve
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0
+  open_questions:
+  - Sens à trouver par un locuteur.
+  evidence:
+  - corpus: bible-bba
+    sense: 1
+    verdict: indice
+    form: Yesun
+    verses: 271
+    candidates_fr:
+    - église (0.34, 45)
+    - jésus (0.19, 104)
+    - églises (0.16, 18)
+    candidates_en:
+    - church (0.32, 43)
+    - jesus (0.17, 80)
+    - churches (0.16, 18)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+  reviewers: []
+status: a_definir
+tags:
+- bba
+- sans-definition
+- nom-propre
+phonetic: null

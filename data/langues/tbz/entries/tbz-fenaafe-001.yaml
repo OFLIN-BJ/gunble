@@ -10,10 +10,11 @@ pos: null
 senses:
 - id: 1
   definition_fr: bœuf
+  definition_en: ox
   domain: animaux
 attested_forms:
 - form: fɛnààfɛ̀
-  source: bible-sim
+  source: bible
   count: 48
 provenance:
   origin: alignement
@@ -23,7 +24,7 @@ provenance:
   open_questions:
   - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
   evidence:
-  - corpus: bible-sim-tbz
+  - corpus: bible-tbz
     sense: 1
     verdict: a_verifier
     form: fɛnààfɛ̀
@@ -37,6 +38,10 @@ provenance:
     - ox (0.31, 9)
     - cow (0.19, 3)
     - heifer (0.19, 4)
+  - corpus: traduction
+    sense: 1
+    verdict: a_verifier
+    note: 'Sens anglais déduit de l''autre langue : dictionnaire gun relu, sinon Louis Segond ↔ King James.'
 metadata:
   contributor: Jules TODJINOU
   source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'

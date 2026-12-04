@@ -10,9 +10,10 @@ pos: null
 senses:
 - id: 1
   definition_fr: propitiatoire
+  definition_en: seat
 attested_forms:
 - form: wukiritia
-  source: bible-sim
+  source: bible
   count: 18
 provenance:
   origin: alignement
@@ -22,7 +23,7 @@ provenance:
   open_questions:
   - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
   evidence:
-  - corpus: bible-sim-bba
+  - corpus: bible-bba
     sense: 1
     verdict: a_verifier
     form: wukiritia
@@ -36,6 +37,10 @@ provenance:
     - seat (0.36, 8)
     - staves (0.21, 3)
     - vail (0.19, 3)
+  - corpus: traduction
+    sense: 1
+    verdict: a_verifier
+    note: 'Sens anglais déduit de l''autre langue : dictionnaire gun relu, sinon Louis Segond ↔ King James.'
 metadata:
   contributor: Jules TODJINOU
   source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'

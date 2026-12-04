@@ -1,0 +1,214 @@
+# GÉNÉRÉ par GunbleLangue : liste de Swadesh (207 mots de base) pour le ditammari.
+# « candidat » : le mot de la Bible le plus lié au mot français (indice). Remplir « tbz » après vérification,
+# puis retirer « GÉNÉRÉ » de la première ligne pour que le fichier ne soit plus refait.
+
+liste: swadesh
+langue: tbz
+mots:
+  - {fr: "je", en: "i", tbz: "", candidat: ""}
+  - {fr: "tu", en: "thou", tbz: "", candidat: ""}
+  - {fr: "il", en: "he", tbz: "", candidat: ""}
+  - {fr: "nous", en: "we", tbz: "", candidat: ""}
+  - {fr: "vous", en: "ye", tbz: "", candidat: ""}
+  - {fr: "ils", en: "they", tbz: "", candidat: ""}
+  - {fr: "ceci", en: "this", tbz: "", candidat: ""}
+  - {fr: "cela", en: "that", tbz: "", candidat: ""}
+  - {fr: "ici", en: "here", tbz: "", candidat: "diɛ (0.44, 91)"}
+  - {fr: "là", en: "there", tbz: "", candidat: "dɛ (0.16, 356)"}
+  - {fr: "qui", en: "who", tbz: "", candidat: ""}
+  - {fr: "quoi", en: "what", tbz: "", candidat: ""}
+  - {fr: "où", en: "where", tbz: "", candidat: ""}
+  - {fr: "quand", en: "when", tbz: "", candidat: ""}
+  - {fr: "comment", en: "how", tbz: "", candidat: ""}
+  - {fr: "ne pas", en: "not", tbz: "", candidat: ""}
+  - {fr: "tout", en: "all", tbz: "", candidat: ""}
+  - {fr: "beaucoup", en: "many", tbz: "", candidat: "pɛ́u (0.30, 75)"}
+  - {fr: "quelques", en: "some", tbz: "", candidat: "bɛ̀mabɛ̀ (0.33, 41)"}
+  - {fr: "peu", en: "few", tbz: "", candidat: ""}
+  - {fr: "autre", en: "other", tbz: "", candidat: ""}
+  - {fr: "un", en: "one", tbz: "", candidat: ""}
+  - {fr: "deux", en: "two", tbz: "", candidat: "bɛ̀dɛ́bɛ̀ (0.27, 112)"}
+  - {fr: "trois", en: "three", tbz: "", candidat: "yɛ̀tããti (0.36, 78)"}
+  - {fr: "quatre", en: "four", tbz: "", candidat: "sikɔupísìnàà (0.18, 26)"}
+  - {fr: "cinq", en: "five", tbz: "", candidat: "bɛ̀nùmmù (0.32, 37)"}
+  - {fr: "grand", en: "great", tbz: "", candidat: "dɛu (0.09, 21)"}
+  - {fr: "long", en: "long", tbz: "", candidat: "mɛdibii (0.19, 6)"}
+  - {fr: "large", en: "wide", tbz: "", candidat: "pɛ̃kɛ̀ (0.19, 2)"}
+  - {fr: "épais", en: "thick", tbz: "", candidat: "bakɛ (0.18, 4)"}
+  - {fr: "lourd", en: "heavy", tbz: "", candidat: "pɛ̃ɛ̃tɛ́ (0.01, 2)"}
+  - {fr: "petit", en: "small", tbz: "", candidat: "dɛbirɛ (0.11, 18)"}
+  - {fr: "court", en: "short", tbz: "", candidat: "fieti (0.24, 2)"}
+  - {fr: "étroit", en: "narrow", tbz: "", candidat: "wɛ̃ti (0.10, 2)"}
+  - {fr: "mince", en: "thin", tbz: "", candidat: ""}
+  - {fr: "femme", en: "woman", tbz: "", candidat: "pokù (0.42, 181)"}
+  - {fr: "homme (mâle)", en: "male", tbz: "", candidat: ""}
+  - {fr: "homme (être humain)", en: "man", tbz: "", candidat: ""}
+  - {fr: "enfant", en: "child", tbz: "", candidat: "dɛbirɛ (0.40, 78)"}
+  - {fr: "épouse", en: "wife", tbz: "", candidat: "wènwe (0.08, 3)"}
+  - {fr: "mari", en: "husband", tbz: "", candidat: "dɔù (0.62, 63)"}
+  - {fr: "mère", en: "mother", tbz: "", candidat: "yɔ̃ (0.79, 215)"}
+  - {fr: "père", en: "father", tbz: "", candidat: "cicɛ (0.78, 588)"}
+  - {fr: "animal", en: "beast", tbz: "", candidat: "kuwanwankù (0.25, 6)"}
+  - {fr: "poisson", en: "fish", tbz: "", candidat: "tɛyĩǹtɛ̀ (0.40, 3)"}
+  - {fr: "oiseau", en: "bird", tbz: "", candidat: "tɛnɔ̀tɛ̀ (0.63, 16)"}
+  - {fr: "chien", en: "dog", tbz: "", candidat: "tɛmɔtɛ̀ (0.67, 6)"}
+  - {fr: "pou", en: "louse", tbz: "", candidat: ""}
+  - {fr: "serpent", en: "serpent", tbz: "", candidat: "fɛwààfɛ̀ (0.62, 17)"}
+  - {fr: "ver", en: "worm", tbz: "", candidat: "dibɛù (0.67, 2)"}
+  - {fr: "arbre", en: "tree", tbz: "", candidat: "mutie (0.20, 22)"}
+  - {fr: "forêt", en: "forest", tbz: "", candidat: "kutúúkù (0.34, 11)"}
+  - {fr: "bâton", en: "staff", tbz: "", candidat: "kupààti (0.30, 8)"}
+  - {fr: "fruit", en: "fruit", tbz: "", candidat: "yɛbɛ (0.19, 19)"}
+  - {fr: "graine", en: "seed", tbz: "", candidat: ""}
+  - {fr: "feuille", en: "leaf", tbz: "", candidat: "kɔ̃mɛ (0.01, 2)"}
+  - {fr: "racine", en: "root", tbz: "", candidat: "cĩ̀ɛ̃ (0.19, 3)"}
+  - {fr: "écorce", en: "bark", tbz: "", candidat: ""}
+  - {fr: "fleur", en: "flower", tbz: "", candidat: "nsààmù (0.52, 18)"}
+  - {fr: "herbe", en: "grass", tbz: "", candidat: "timútì (0.48, 28)"}
+  - {fr: "corde", en: "cord", tbz: "", candidat: "kuhɔ̃ũ (0.15, 2)"}
+  - {fr: "peau", en: "skin", tbz: "", candidat: "pɛ̃̀kɛ̀ (0.28, 12)"}
+  - {fr: "viande", en: "flesh", tbz: "", candidat: "imaa (0.37, 13)"}
+  - {fr: "sang", en: "blood", tbz: "", candidat: "mɛyĩ̀ĩ̀ (0.41, 91)"}
+  - {fr: "os", en: "bone", tbz: "", candidat: "kṹɔ̃̀ (0.64, 35)"}
+  - {fr: "graisse", en: "fat", tbz: "", candidat: "mɛkùɔ̀ (0.30, 38)"}
+  - {fr: "œuf", en: "egg", tbz: "", candidat: ""}
+  - {fr: "corne", en: "horn", tbz: "", candidat: "yɛkpɛ̀ɛ̀tɛ̀ (0.48, 7)"}
+  - {fr: "queue", en: "tail", tbz: "", candidat: "kuyóú (0.71, 5)"}
+  - {fr: "plume", en: "feather", tbz: "", candidat: "dɔ́ (0.00, 2)"}
+  - {fr: "cheveu", en: "hair", tbz: "", candidat: "kuyùrìkù (0.57, 2)"}
+  - {fr: "tête", en: "head", tbz: "", candidat: "yuu (0.40, 95)"}
+  - {fr: "oreille", en: "ear", tbz: "", candidat: "kéntɛ́ (0.23, 22)"}
+  - {fr: "œil", en: "eye", tbz: "", candidat: "nɔ̀nfɛ̀ (0.25, 12)"}
+  - {fr: "nez", en: "nose", tbz: "", candidat: "yɛwũɔ̃̀ (0.36, 2)"}
+  - {fr: "bouche", en: "mouth", tbz: "", candidat: "nùù (0.28, 80)"}
+  - {fr: "dent", en: "tooth", tbz: "", candidat: "kpɛri (0.02, 2)"}
+  - {fr: "langue", en: "tongue", tbz: "", candidat: "nɔ́ndiɛ́ (0.13, 10)"}
+  - {fr: "ongle", en: "nail", tbz: "", candidat: "fɔ̃̀níí (0.13, 2)"}
+  - {fr: "pied", en: "foot", tbz: "", candidat: "naàcɛ̀tɛ̀ (0.25, 16)"}
+  - {fr: "jambe", en: "leg", tbz: "", candidat: ""}
+  - {fr: "genou", en: "knee", tbz: "", candidat: "dɔuo (0.33, 2)"}
+  - {fr: "main", en: "hand", tbz: "", candidat: "nɔ̀ùtɛ̀ (0.36, 168)"}
+  - {fr: "aile", en: "wing", tbz: "", candidat: "káá (0.27, 2)"}
+  - {fr: "ventre", en: "belly", tbz: "", candidat: "pɔutì (0.35, 15)"}
+  - {fr: "entrailles", en: "bowels", tbz: "", candidat: "tinautì (0.24, 10)"}
+  - {fr: "cou", en: "neck", tbz: "", candidat: "fɔ̃̀níí (0.31, 12)"}
+  - {fr: "dos", en: "back", tbz: "", candidat: "bùtínnɛ́ (0.18, 10)"}
+  - {fr: "sein", en: "breast", tbz: "", candidat: "pɔutì (0.24, 17)"}
+  - {fr: "cœur", en: "heart", tbz: "", candidat: "yɛ̀mmɛ̀ (0.36, 334)"}
+  - {fr: "foie", en: "liver", tbz: "", candidat: "yɛɔ̃ (1.00, 10)"}
+  - {fr: "boire", en: "drink", tbz: "", candidat: "yã̀ (0.39, 40)"}
+  - {fr: "manger", en: "eat", tbz: "", candidat: "kɛ́di (0.16, 17)"}
+  - {fr: "mordre", en: "bite", tbz: "", candidat: "mbɛ̀ (0.00, 2)"}
+  - {fr: "sucer", en: "suck", tbz: "", candidat: ""}
+  - {fr: "cracher", en: "spit", tbz: "", candidat: ""}
+  - {fr: "vomir", en: "vomit", tbz: "", candidat: ""}
+  - {fr: "souffler", en: "blow", tbz: "", candidat: "kuyaakùu (0.22, 3)"}
+  - {fr: "respirer", en: "breathe", tbz: "", candidat: "dò (0.00, 2)"}
+  - {fr: "rire", en: "laugh", tbz: "", candidat: "mudaá (0.36, 5)"}
+  - {fr: "voir", en: "see", tbz: "", candidat: "yà (0.09, 61)"}
+  - {fr: "entendre", en: "hear", tbz: "", candidat: "yɛto (0.15, 10)"}
+  - {fr: "savoir", en: "know", tbz: "", candidat: "yàákɛ́ (0.07, 3)"}
+  - {fr: "penser", en: "think", tbz: "", candidat: "dɛ̀ɛ (0.01, 4)"}
+  - {fr: "sentir", en: "smell", tbz: "", candidat: "kunɔ́ú (0.21, 2)"}
+  - {fr: "craindre", en: "fear", tbz: "", candidat: "ndémɛ̀ (0.17, 3)"}
+  - {fr: "dormir", en: "sleep", tbz: "", candidat: "kàa (0.00, 2)"}
+  - {fr: "vivre", en: "live", tbz: "", candidat: "nfòù (0.15, 11)"}
+  - {fr: "mourir", en: "die", tbz: "", candidat: "kùɔ (0.17, 61)"}
+  - {fr: "tuer", en: "kill", tbz: "", candidat: "onìtàa (0.13, 2)"}
+  - {fr: "se battre", en: "fight", tbz: "", candidat: ""}
+  - {fr: "chasser (gibier)", en: "hunt", tbz: "", candidat: ""}
+  - {fr: "frapper", en: "smite", tbz: "", candidat: "ndicàù (0.12, 2)"}
+  - {fr: "couper", en: "cut", tbz: "", candidat: "kɛ́bennɛ́nɛ̀ (0.36, 2)"}
+  - {fr: "fendre", en: "cleave", tbz: "", candidat: ""}
+  - {fr: "poignarder", en: "stab", tbz: "", candidat: ""}
+  - {fr: "gratter", en: "scrape", tbz: "", candidat: ""}
+  - {fr: "creuser", en: "dig", tbz: "", candidat: ""}
+  - {fr: "nager", en: "swim", tbz: "", candidat: "kɛ́séntɛ́ (0.11, 2)"}
+  - {fr: "voler (oiseau)", en: "fly", tbz: "", candidat: ""}
+  - {fr: "marcher", en: "walk", tbz: "", candidat: "inaá (0.07, 2)"}
+  - {fr: "venir", en: "come", tbz: "", candidat: "kpaaní (0.10, 13)"}
+  - {fr: "s'étendre", en: "lie", tbz: "", candidat: ""}
+  - {fr: "s'asseoir", en: "sit", tbz: "", candidat: ""}
+  - {fr: "se tenir debout", en: "stand", tbz: "", candidat: ""}
+  - {fr: "tourner", en: "turn", tbz: "", candidat: "sĩ̀mbɛ̀ (0.21, 2)"}
+  - {fr: "tomber", en: "fall", tbz: "", candidat: "kéétɛ́ (0.06, 3)"}
+  - {fr: "donner", en: "give", tbz: "", candidat: "nkɛ́ĩkú (0.13, 10)"}
+  - {fr: "tenir", en: "hold", tbz: "", candidat: "nkɛ́cónnɛ́ (0.13, 2)"}
+  - {fr: "serrer", en: "squeeze", tbz: "", candidat: "m (0.00, 2)"}
+  - {fr: "frotter", en: "rub", tbz: "", candidat: ""}
+  - {fr: "laver", en: "wash", tbz: "", candidat: "kɛ́nhɔu (0.40, 2)"}
+  - {fr: "essuyer", en: "wipe", tbz: "", candidat: ""}
+  - {fr: "tirer", en: "pull", tbz: "", candidat: "mbɛnitinɔ̀mbɛ̀ (0.29, 2)"}
+  - {fr: "pousser", en: "push", tbz: "", candidat: "mù (0.01, 2)"}
+  - {fr: "jeter", en: "throw", tbz: "", candidat: "nínkóo (0.20, 4)"}
+  - {fr: "lier", en: "bind", tbz: "", candidat: "mɛfĩmmɛ (0.24, 6)"}
+  - {fr: "coudre", en: "sew", tbz: "", candidat: ""}
+  - {fr: "compter", en: "count", tbz: "", candidat: "yaàbíi (0.27, 3)"}
+  - {fr: "dire", en: "say", tbz: "", candidat: "tɔ̃ (0.13, 30)"}
+  - {fr: "chanter", en: "sing", tbz: "", candidat: "dìèmmɛ̀ (0.07, 2)"}
+  - {fr: "jouer", en: "play", tbz: "", candidat: "nkukùtìdùkù (0.31, 2)"}
+  - {fr: "flotter", en: "float", tbz: "", candidat: ""}
+  - {fr: "couler", en: "flow", tbz: "", candidat: "mpũɔ̃̀ (0.16, 2)"}
+  - {fr: "geler", en: "freeze", tbz: "", candidat: ""}
+  - {fr: "gonfler", en: "swell", tbz: "", candidat: ""}
+  - {fr: "soleil", en: "sun", tbz: "", candidat: "diyiè (0.18, 88)"}
+  - {fr: "lune", en: "moon", tbz: "", candidat: "otã̀nkù (0.37, 31)"}
+  - {fr: "étoile", en: "star", tbz: "", candidat: "tɛwã̀tɛ̀ (0.64, 8)"}
+  - {fr: "eau", en: "water", tbz: "", candidat: "mɛniɛ (0.45, 173)"}
+  - {fr: "pluie", en: "rain", tbz: "", candidat: "fɛtaafɛ̀ (0.49, 47)"}
+  - {fr: "rivière", en: "river", tbz: "", candidat: "kukó (0.01, 2)"}
+  - {fr: "lac", en: "lake", tbz: "", candidat: "kudabɛkù (0.08, 2)"}
+  - {fr: "mer", en: "sea", tbz: "", candidat: "dàmɛ́ɛ̀rì (0.70, 214)"}
+  - {fr: "sel", en: "salt", tbz: "", candidat: "mukɔ́kúɔ́ (0.54, 13)"}
+  - {fr: "pierre", en: "stone", tbz: "", candidat: "piɛri (0.50, 98)"}
+  - {fr: "sable", en: "sand", tbz: "", candidat: "mubirímú (0.82, 18)"}
+  - {fr: "poussière", en: "dust", tbz: "", candidat: "mutã́ã́ (0.49, 40)"}
+  - {fr: "terre (sol)", en: "earth", tbz: "", candidat: ""}
+  - {fr: "nuage", en: "cloud", tbz: "", candidat: "diwɛtirì (0.18, 5)"}
+  - {fr: "brouillard", en: "mist", tbz: "", candidat: ""}
+  - {fr: "ciel", en: "heaven", tbz: "", candidat: "kɛĩ́nkɛ̀ (0.42, 162)"}
+  - {fr: "vent", en: "wind", tbz: "", candidat: "kuyaakù (0.64, 74)"}
+  - {fr: "neige", en: "snow", tbz: "", candidat: "mupã̀ã (0.33, 5)"}
+  - {fr: "glace", en: "ice", tbz: "", candidat: "ɔ̃ɔ̃ (0.00, 2)"}
+  - {fr: "fumée", en: "smoke", tbz: "", candidat: "kuyukú (0.72, 17)"}
+  - {fr: "feu", en: "fire", tbz: "", candidat: "muhãã́ (0.52, 159)"}
+  - {fr: "cendre", en: "ashes", tbz: "", candidat: "mutápɛí (0.75, 21)"}
+  - {fr: "brûler", en: "burn", tbz: "", candidat: "dìfɛ̃́ɛ̃̀ (0.14, 2)"}
+  - {fr: "route", en: "way", tbz: "", candidat: "kétɛ́ (0.11, 6)"}
+  - {fr: "montagne", en: "mountain", tbz: "", candidat: "tãrì (0.47, 125)"}
+  - {fr: "rouge", en: "red", tbz: "", candidat: "tipèntì (0.63, 21)"}
+  - {fr: "vert", en: "green", tbz: "", candidat: "nsùòò (0.24, 2)"}
+  - {fr: "jaune", en: "yellow", tbz: "", candidat: ""}
+  - {fr: "blanc", en: "white", tbz: "", candidat: "ntɛfɔ̃̀tɛ̀ (0.29, 6)"}
+  - {fr: "noir", en: "black", tbz: "", candidat: "nyàùyàù (0.50, 4)"}
+  - {fr: "nuit", en: "night", tbz: "", candidat: "kɛyènkɛ̀ (0.68, 157)"}
+  - {fr: "jour", en: "day", tbz: "", candidat: "yiè (0.51, 451)"}
+  - {fr: "an", en: "year", tbz: "", candidat: "yɛpedapàà (0.45, 13)"}
+  - {fr: "chaud", en: "hot", tbz: "", candidat: "tonnì (0.44, 2)"}
+  - {fr: "froid", en: "cold", tbz: "", candidat: "muséé (0.50, 7)"}
+  - {fr: "plein", en: "full", tbz: "", candidat: "ncuokɛ̀ (0.14, 6)"}
+  - {fr: "nouveau", en: "new", tbz: "", candidat: "wɛ̃tɛ (0.16, 38)"}
+  - {fr: "vieux", en: "old", tbz: "", candidat: "kòtɛ́mu (0.26, 6)"}
+  - {fr: "bon", en: "good", tbz: "", candidat: "sɛ̀ì (0.15, 21)"}
+  - {fr: "mauvais", en: "bad", tbz: "", candidat: "yɛimɛ (0.15, 8)"}
+  - {fr: "pourri", en: "rotten", tbz: "", candidat: ""}
+  - {fr: "sale", en: "dirty", tbz: "", candidat: ""}
+  - {fr: "droit (rectiligne)", en: "straight", tbz: "", candidat: ""}
+  - {fr: "rond", en: "round", tbz: "", candidat: ""}
+  - {fr: "tranchant", en: "sharp", tbz: "", candidat: "nsùɔ́ (0.31, 8)"}
+  - {fr: "émoussé", en: "dull", tbz: "", candidat: ""}
+  - {fr: "lisse", en: "smooth", tbz: "", candidat: ""}
+  - {fr: "mouillé", en: "wet", tbz: "", candidat: ""}
+  - {fr: "sec", en: "dry", tbz: "", candidat: "dɛkperɛ̀ (0.22, 5)"}
+  - {fr: "juste (correct)", en: "right", tbz: "", candidat: ""}
+  - {fr: "près", en: "near", tbz: "", candidat: "takɛ́ (0.20, 38)"}
+  - {fr: "loin", en: "far", tbz: "", candidat: "dɛdɛ́tirɛ̀ (0.12, 13)"}
+  - {fr: "droite (côté)", en: "right hand", tbz: "", candidat: ""}
+  - {fr: "gauche", en: "left", tbz: "", candidat: "kucã̀nku (0.50, 25)"}
+  - {fr: "à", en: "at", tbz: "", candidat: ""}
+  - {fr: "dans", en: "in", tbz: "", candidat: ""}
+  - {fr: "avec", en: "with", tbz: "", candidat: ""}
+  - {fr: "et", en: "and", tbz: "", candidat: ""}
+  - {fr: "si", en: "if", tbz: "", candidat: ""}
+  - {fr: "parce que", en: "because", tbz: "", candidat: ""}
+  - {fr: "nom", en: "name", tbz: "", candidat: "yètìrì (0.41, 226)"}

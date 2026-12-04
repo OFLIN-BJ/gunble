@@ -12,7 +12,7 @@ senses:
   definition_fr: Cananéens
 attested_forms:
 - form: Kananiba
-  source: bible-sim
+  source: bible
   count: 32
 provenance:
   origin: alignement
@@ -22,7 +22,7 @@ provenance:
   open_questions:
   - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
   evidence:
-  - corpus: bible-sim-bba
+  - corpus: bible-bba
     sense: 1
     verdict: a_verifier
     form: Kananiba

@@ -3,7 +3,8 @@
  "nom": "Ditammari",
  "date": "2026-12-04",
  "source": "https://ebible.org/details.php?id=tbzsim",
- "licence_source": "Bible de la SIM, CC BY-NC-ND : texte jamais publié, seulement des formes, fréquences et correspondances",
+ "editeur": "la SIM",
+ "licence_source": "Bible de la SIM, sous droits : texte jamais publié, seulement des formes, fréquences et correspondances",
  "versets": 30873,
  "versets_alignes_fr": 26677,
  "versets_alignes_en": 25383,
@@ -11,6 +12,8 @@
  "noms_propres": 832,
  "entrees": 1081,
  "fichiers_ecrits": 1081,
+ "fiches_a_definir_ecrites": 16103,
+ "fiches_a_definir_retirees": 0,
  "par_domaine": {
   "autre": 127,
   "temps": 12,

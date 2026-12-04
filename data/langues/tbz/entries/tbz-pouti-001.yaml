@@ -10,10 +10,11 @@ pos: null
 senses:
 - id: 1
   definition_fr: ventre
+  definition_en: belly
   domain: corps
 attested_forms:
 - form: pɔutì
-  source: bible-sim
+  source: bible
   count: 55
 provenance:
   origin: alignement
@@ -23,7 +24,7 @@ provenance:
   open_questions:
   - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
   evidence:
-  - corpus: bible-sim-tbz
+  - corpus: bible-tbz
     sense: 1
     verdict: a_verifier
     form: pɔutì
@@ -37,6 +38,10 @@ provenance:
     - womb (0.39, 20)
     - belly (0.32, 12)
     - bowels (0.11, 4)
+  - corpus: traduction
+    sense: 1
+    verdict: a_verifier
+    note: 'Sens anglais déduit de l''autre langue : dictionnaire gun relu, sinon Louis Segond ↔ King James.'
 metadata:
   contributor: Jules TODJINOU
   source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'

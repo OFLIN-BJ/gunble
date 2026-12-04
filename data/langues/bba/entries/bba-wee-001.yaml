@@ -14,7 +14,7 @@ senses:
   domain: animaux
 attested_forms:
 - form: wɛɛ
-  source: bible-sim
+  source: bible
   count: 15
 provenance:
   origin: alignement
@@ -24,7 +24,7 @@ provenance:
   open_questions:
   - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
   evidence:
-  - corpus: bible-sim-bba
+  - corpus: bible-bba
     sense: 1
     verdict: a_verifier
     form: wɛɛ
@@ -38,6 +38,10 @@ provenance:
     - serpents (0.57, 6)
     - observed (0.24, 2)
     - enchantments (0.22, 2)
+  - corpus: traduction
+    sense: 1
+    verdict: a_verifier
+    note: 'Sens français déduit de l''autre langue : dictionnaire gun relu, sinon Louis Segond ↔ King James.'
 metadata:
   contributor: Jules TODJINOU
   source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'

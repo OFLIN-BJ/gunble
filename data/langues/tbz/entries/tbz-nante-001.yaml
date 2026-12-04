@@ -10,10 +10,11 @@ pos: null
 senses:
 - id: 1
   definition_fr: frère
+  definition_en: brother
   domain: famille
 attested_forms:
 - form: nantɛ̀
-  source: bible-sim
+  source: bible
   count: 118
 provenance:
   origin: alignement
@@ -23,7 +24,7 @@ provenance:
   open_questions:
   - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
   evidence:
-  - corpus: bible-sim-tbz
+  - corpus: bible-tbz
     sense: 1
     verdict: a_verifier
     form: nantɛ̀
@@ -37,6 +38,10 @@ provenance:
     - brother (0.40, 76)
     - sister (0.16, 14)
     - james (0.13, 9)
+  - corpus: traduction
+    sense: 1
+    verdict: a_verifier
+    note: 'Sens anglais déduit de l''autre langue : dictionnaire gun relu, sinon Louis Segond ↔ King James.'
 metadata:
   contributor: Jules TODJINOU
   source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'

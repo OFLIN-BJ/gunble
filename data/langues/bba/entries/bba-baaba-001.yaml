@@ -10,9 +10,10 @@ pos: nom
 senses:
 - id: 1
   definition_fr: papa, père
+  definition_en: father
 attested_forms:
 - form: baaba
-  source: bible-sim
+  source: bible
   count: 326
 - form: baaba
   source: wiktionnaire
@@ -31,6 +32,10 @@ provenance:
     form: baaba
     candidates_fr:
     - papa, père
+  - corpus: traduction
+    sense: 1
+    verdict: a_verifier
+    note: 'Sens anglais déduit de l''autre langue : dictionnaire gun relu, sinon Louis Segond ↔ King James.'
 metadata:
   contributor: Jules TODJINOU
   source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'

@@ -1,0 +1,62 @@
+# MOT SANS DÉFINITION, relevé dans la Bible Ditammari de la SIM par GunbleLangue (scripts/langue_bible.py).
+# Tu connais ce mot ? Remplis definition_fr (et si tu peux definition_en, pos, domain, phonetic), puis propose une
+# pull request. Les candidats ci-dessous (mots français et anglais des mêmes versets) ne sont que des indices.
+# Une fois definition_fr rempli, le mot entre au dictionnaire comme « proposé » et ce fichier n'est plus réécrit.
+
+id: tbz-tunneme-001
+language: tbz
+headword: tũ̀nnɛmɛ̀
+headword_ascii: tunneme
+pos: null
+senses:
+- id: 1
+  definition_fr: ''
+  definition_en: ''
+  domain: null
+  examples: []
+attested_forms:
+- form: tũ̀nnɛmɛ̀
+  source: bible
+  count: 11
+- form: tũnnɛmɛ̀
+  source: bible
+  count: 2
+- form: tũ̀nnɛ̀mɛ̀
+  source: bible
+  count: 2
+- form: tũnnɛ̀mɛ̀
+  source: bible
+  count: 1
+provenance:
+  origin: releve
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0
+  open_questions:
+  - Sens à trouver par un locuteur.
+  evidence:
+  - corpus: bible-tbz
+    sense: 1
+    verdict: indice
+    form: tũ̀nnɛmɛ̀
+    verses: 11
+    candidates_fr:
+    - meschullam (0.19, 2)
+    - voies (0.03, 2)
+    - fils (0.00, 3)
+    candidates_en:
+    - meshullam (0.18, 2)
+    - ways (0.02, 2)
+    - son (0.00, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+  reviewers: []
+status: a_definir
+tags:
+- tbz
+- sans-definition
+phonetic: null

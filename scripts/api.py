@@ -227,7 +227,13 @@ def publier_langue(code: str):
     import csv
     src, out = ROOT / "data" / "langues" / code, OUT / code
     r = regles(code)
-    entrees = [entree(d) for d in charger(f"langues/{code}/entries")]   # même format que le gun
+    entrees = []
+    for d in charger(f"langues/{code}/entries"):                         # même format que le gun
+        if d.get("status") == "a_definir":
+            if not any((s.get("definition_fr") or "").strip() for s in d.get("senses") or []):
+                continue                      # fiche encore vide : le mot reste dans formes.json (« sans définition »)
+            d = {**d, "status": "proposed"}  # remplie par un contributeur : proposée, à relire
+        entrees.append(entree(d))
     communaute = appliquer_communaute(entrees, ROOT / "data" / "communaute" / code / "etat.json")
     couverts = {cle_langue(e["mot"], r) for e in entrees}
     with open(src / "formes.tsv", encoding="utf-8", newline="") as f:
@@ -250,7 +256,7 @@ def publier_langue(code: str):
     fichiers, empreinte = {}, hashlib.sha256()
     for nom, contenu in (("dictionnaire.json", {"entrees": entrees, "expressions": [], "communaute": communaute}),
                          ("a-collecter.json", collecter), ("a-expliquer.json", expliquer),
-                         ("formes.json", {"sources": {"bible": f"Bible {meta_src.get('nom') or code} (SIM) : formes et fréquences seulement"},
+                         ("formes.json", {"sources": {"bible": f"Bible {meta_src.get('nom') or code} ({meta_src.get('editeur', 'la SIM')}) : formes et fréquences seulement"},
                                           "colonnes": ["mot", "bible", "cantiques", "nom_propre"], "formes": formes})):
         b = json.dumps(contenu, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
         (out / nom).write_bytes(b)
@@ -265,7 +271,7 @@ def publier_langue(code: str):
             "entrees": len(entrees), "relues": sum(e["statut"] in ("review", "validated") for e in entrees), "expressions": 0,
             "a_collecter": len(collecter), "a_expliquer": len(expliquer), "formes_sans_definition": len(formes),
             "licence": "CC BY-SA 4.0",
-            "attribution": "Gunble, Jules TODJINOU et contributeurs ; correspondances tirées de la Bible de la SIM (formes "
+            "attribution": f"Gunble, Jules TODJINOU et contributeurs ; correspondances tirées de la Bible de {meta_src.get('editeur', 'la SIM')} (formes "
                            "seulement), de Louis Segond 1910 et de la King James ; Wiktionnaire",
             "projet": "https://github.com/OFLIN-BJ/gunble", "fichiers": fichiers}
     meta_path.write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")

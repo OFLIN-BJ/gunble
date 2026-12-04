@@ -1,0 +1,214 @@
+# GÉNÉRÉ par GunbleLangue : liste de Swadesh (207 mots de base) pour le bariba.
+# « candidat » : le mot de la Bible le plus lié au mot français (indice). Remplir « bba » après vérification,
+# puis retirer « GÉNÉRÉ » de la première ligne pour que le fichier ne soit plus refait.
+
+liste: swadesh
+langue: bba
+mots:
+  - {fr: "je", en: "i", bba: "", candidat: ""}
+  - {fr: "tu", en: "thou", bba: "", candidat: ""}
+  - {fr: "il", en: "he", bba: "", candidat: ""}
+  - {fr: "nous", en: "we", bba: "", candidat: ""}
+  - {fr: "vous", en: "ye", bba: "", candidat: ""}
+  - {fr: "ils", en: "they", bba: "", candidat: ""}
+  - {fr: "ceci", en: "this", bba: "", candidat: ""}
+  - {fr: "cela", en: "that", bba: "", candidat: ""}
+  - {fr: "ici", en: "here", bba: "", candidat: "mini (0.39, 76)"}
+  - {fr: "là", en: "there", bba: "", candidat: "miya (0.16, 84)"}
+  - {fr: "qui", en: "who", bba: "", candidat: ""}
+  - {fr: "quoi", en: "what", bba: "", candidat: ""}
+  - {fr: "où", en: "where", bba: "", candidat: ""}
+  - {fr: "quand", en: "when", bba: "", candidat: ""}
+  - {fr: "comment", en: "how", bba: "", candidat: ""}
+  - {fr: "ne pas", en: "not", bba: "", candidat: ""}
+  - {fr: "tout", en: "all", bba: "", candidat: ""}
+  - {fr: "beaucoup", en: "many", bba: "", candidat: "dabinu (0.28, 59)"}
+  - {fr: "quelques", en: "some", bba: "", candidat: "gaba (0.27, 37)"}
+  - {fr: "peu", en: "few", bba: "", candidat: ""}
+  - {fr: "autre", en: "other", bba: "", candidat: ""}
+  - {fr: "un", en: "one", bba: "", candidat: ""}
+  - {fr: "deux", en: "two", bba: "", candidat: "yiru (0.56, 302)"}
+  - {fr: "trois", en: "three", bba: "", candidat: "ita (0.64, 163)"}
+  - {fr: "quatre", en: "four", bba: "", candidat: "nnɛ (0.54, 86)"}
+  - {fr: "cinq", en: "five", bba: "", candidat: "nɔɔbu (0.55, 78)"}
+  - {fr: "grand", en: "great", bba: "", candidat: "kpã (0.12, 28)"}
+  - {fr: "long", en: "long", bba: "", candidat: "fɛnɛntin (0.12, 2)"}
+  - {fr: "large", en: "wide", bba: "", candidat: "yasu (0.20, 2)"}
+  - {fr: "épais", en: "thick", bba: "", candidat: "sɛduru (0.14, 2)"}
+  - {fr: "lourd", en: "heavy", bba: "", candidat: "bunum (0.16, 2)"}
+  - {fr: "petit", en: "small", bba: "", candidat: "piibu (0.19, 11)"}
+  - {fr: "court", en: "short", bba: "", candidat: "gerubu (0.08, 2)"}
+  - {fr: "étroit", en: "narrow", bba: "", candidat: "tura (0.01, 2)"}
+  - {fr: "mince", en: "thin", bba: "", candidat: ""}
+  - {fr: "femme", en: "woman", bba: "", candidat: "kurɔ (0.64, 381)"}
+  - {fr: "homme (mâle)", en: "male", bba: "", candidat: ""}
+  - {fr: "homme (être humain)", en: "man", bba: "", candidat: ""}
+  - {fr: "enfant", en: "child", bba: "", candidat: "bii (0.11, 83)"}
+  - {fr: "épouse", en: "wife", bba: "", candidat: "kpao (0.31, 7)"}
+  - {fr: "mari", en: "husband", bba: "", candidat: "durɔn (0.23, 9)"}
+  - {fr: "mère", en: "mother", bba: "", candidat: "mɛro (0.59, 128)"}
+  - {fr: "père", en: "father", bba: "", candidat: "tundo (0.46, 201)"}
+  - {fr: "animal", en: "beast", bba: "", candidat: "saberu (0.15, 4)"}
+  - {fr: "poisson", en: "fish", bba: "", candidat: "yonasi (0.29, 4)"}
+  - {fr: "oiseau", en: "bird", bba: "", candidat: "gunɔ (0.47, 17)"}
+  - {fr: "chien", en: "dog", bba: "", candidat: "bɔ̃ɔ (0.11, 5)"}
+  - {fr: "pou", en: "louse", bba: "", candidat: ""}
+  - {fr: "serpent", en: "serpent", bba: "", candidat: "waa (0.61, 21)"}
+  - {fr: "ver", en: "worm", bba: "", candidat: "u (0.00, 2)"}
+  - {fr: "arbre", en: "tree", bba: "", candidat: "dãru (0.25, 11)"}
+  - {fr: "forêt", en: "forest", bba: "", candidat: "sipɛrɛ (0.11, 2)"}
+  - {fr: "bâton", en: "staff", bba: "", candidat: "dɛka (0.30, 11)"}
+  - {fr: "fruit", en: "fruit", bba: "", candidat: "binu (0.24, 22)"}
+  - {fr: "graine", en: "seed", bba: "", candidat: ""}
+  - {fr: "feuille", en: "leaf", bba: "", candidat: "wuru (0.24, 3)"}
+  - {fr: "racine", en: "root", bba: "", candidat: "gbini (0.31, 6)"}
+  - {fr: "écorce", en: "bark", bba: "", candidat: ""}
+  - {fr: "fleur", en: "flower", bba: "", candidat: "burina (0.47, 13)"}
+  - {fr: "herbe", en: "grass", bba: "", candidat: "yaka (0.37, 16)"}
+  - {fr: "corde", en: "cord", bba: "", candidat: "tɔn (0.00, 2)"}
+  - {fr: "peau", en: "skin", bba: "", candidat: "gɔna (0.30, 12)"}
+  - {fr: "viande", en: "flesh", bba: "", candidat: "wekeru (0.26, 3)"}
+  - {fr: "sang", en: "blood", bba: "", candidat: "yɛm (0.83, 188)"}
+  - {fr: "os", en: "bone", bba: "", candidat: "kukunu (0.56, 28)"}
+  - {fr: "graisse", en: "fat", bba: "", candidat: "gum (0.29, 34)"}
+  - {fr: "œuf", en: "egg", bba: "", candidat: ""}
+  - {fr: "corne", en: "horn", bba: "", candidat: "kɔbu (0.45, 5)"}
+  - {fr: "queue", en: "tail", bba: "", candidat: "siru (0.80, 6)"}
+  - {fr: "plume", en: "feather", bba: "", candidat: "na (0.00, 2)"}
+  - {fr: "cheveu", en: "hair", bba: "", candidat: "borimɔ (0.67, 2)"}
+  - {fr: "tête", en: "head", bba: "", candidat: "wiru (0.25, 56)"}
+  - {fr: "oreille", en: "ear", bba: "", candidat: "kpĩiyɔ (0.25, 14)"}
+  - {fr: "œil", en: "eye", bba: "", candidat: "yakɔ (0.16, 5)"}
+  - {fr: "nez", en: "nose", bba: "", candidat: "wɛ̃ru (0.53, 4)"}
+  - {fr: "bouche", en: "mouth", bba: "", candidat: "nɔɔ (0.14, 84)"}
+  - {fr: "dent", en: "tooth", bba: "", candidat: "bakanu (0.05, 2)"}
+  - {fr: "langue", en: "tongue", bba: "", candidat: "barum (0.37, 33)"}
+  - {fr: "ongle", en: "nail", bba: "", candidat: "gunɔ (0.08, 2)"}
+  - {fr: "pied", en: "foot", bba: "", candidat: "naasu (0.21, 16)"}
+  - {fr: "jambe", en: "leg", bba: "", candidat: ""}
+  - {fr: "genou", en: "knee", bba: "", candidat: "dũuru (0.40, 2)"}
+  - {fr: "main", en: "hand", bba: "", candidat: "nɔmu (0.22, 99)"}
+  - {fr: "aile", en: "wing", bba: "", candidat: "girarinɛ (0.80, 2)"}
+  - {fr: "ventre", en: "belly", bba: "", candidat: "nukurun (0.30, 7)"}
+  - {fr: "entrailles", en: "bowels", bba: "", candidat: "bɔsɔ (0.19, 6)"}
+  - {fr: "cou", en: "neck", bba: "", candidat: "wĩirɔ (0.34, 9)"}
+  - {fr: "dos", en: "back", bba: "", candidat: "biruku (0.28, 5)"}
+  - {fr: "sein", en: "breast", bba: "", candidat: "nukurun (0.16, 7)"}
+  - {fr: "cœur", en: "heart", bba: "", candidat: "gɔ̃ru (0.36, 173)"}
+  - {fr: "foie", en: "liver", bba: "", candidat: "woru (0.93, 7)"}
+  - {fr: "boire", en: "drink", bba: "", candidat: "nɔra (0.23, 22)"}
+  - {fr: "manger", en: "eat", bba: "", candidat: "dĩanu (0.10, 19)"}
+  - {fr: "mordre", en: "bite", bba: "", candidat: "waa (0.08, 2)"}
+  - {fr: "sucer", en: "suck", bba: "", candidat: ""}
+  - {fr: "cracher", en: "spit", bba: "", candidat: ""}
+  - {fr: "vomir", en: "vomit", bba: "", candidat: ""}
+  - {fr: "souffler", en: "blow", bba: "", candidat: "swee (0.17, 2)"}
+  - {fr: "respirer", en: "breathe", bba: "", candidat: "dera (0.01, 2)"}
+  - {fr: "rire", en: "laugh", bba: "", candidat: "yɛ̃ɛsu (0.80, 6)"}
+  - {fr: "voir", en: "see", bba: "", candidat: "mɛɛrim (0.07, 5)"}
+  - {fr: "entendre", en: "hear", bba: "", candidat: "nɔ (0.13, 31)"}
+  - {fr: "savoir", en: "know", bba: "", candidat: "maakagiin (0.07, 2)"}
+  - {fr: "penser", en: "think", bba: "", candidat: "tubusianu (0.14, 2)"}
+  - {fr: "sentir", en: "smell", bba: "", candidat: "a (0.00, 2)"}
+  - {fr: "craindre", en: "fear", bba: "", candidat: "nasia (0.15, 4)"}
+  - {fr: "dormir", en: "sleep", bba: "", candidat: "dweeya (0.22, 2)"}
+  - {fr: "vivre", en: "live", bba: "", candidat: "kankam (0.09, 3)"}
+  - {fr: "mourir", en: "die", bba: "", candidat: "go (0.19, 90)"}
+  - {fr: "tuer", en: "kill", bba: "", candidat: "bokura (0.12, 2)"}
+  - {fr: "se battre", en: "fight", bba: "", candidat: ""}
+  - {fr: "chasser (gibier)", en: "hunt", bba: "", candidat: ""}
+  - {fr: "frapper", en: "smite", bba: "", candidat: "kɛnɛ (0.11, 2)"}
+  - {fr: "couper", en: "cut", bba: "", candidat: "hanuni (0.40, 2)"}
+  - {fr: "fendre", en: "cleave", bba: "", candidat: ""}
+  - {fr: "poignarder", en: "stab", bba: "", candidat: ""}
+  - {fr: "gratter", en: "scrape", bba: "", candidat: ""}
+  - {fr: "creuser", en: "dig", bba: "", candidat: ""}
+  - {fr: "nager", en: "swim", bba: "", candidat: "kɛ̃ɛri (0.67, 2)"}
+  - {fr: "voler (oiseau)", en: "fly", bba: "", candidat: ""}
+  - {fr: "marcher", en: "walk", bba: "", candidat: "sĩimɔ (0.14, 12)"}
+  - {fr: "venir", en: "come", bba: "", candidat: "sisi (0.09, 13)"}
+  - {fr: "s'étendre", en: "lie", bba: "", candidat: ""}
+  - {fr: "s'asseoir", en: "sit", bba: "", candidat: ""}
+  - {fr: "se tenir debout", en: "stand", bba: "", candidat: ""}
+  - {fr: "tourner", en: "turn", bba: "", candidat: "berika (0.21, 4)"}
+  - {fr: "tomber", en: "fall", bba: "", candidat: "sura (0.08, 6)"}
+  - {fr: "donner", en: "give", bba: "", candidat: "mwɛɛru (0.17, 23)"}
+  - {fr: "tenir", en: "hold", bba: "", candidat: "yɔ̃rasia (0.07, 2)"}
+  - {fr: "serrer", en: "squeeze", bba: "", candidat: ""}
+  - {fr: "frotter", en: "rub", bba: "", candidat: ""}
+  - {fr: "laver", en: "wash", bba: "", candidat: "kpakia (0.38, 3)"}
+  - {fr: "essuyer", en: "wipe", bba: "", candidat: ""}
+  - {fr: "tirer", en: "pull", bba: "", candidat: "wɛɛ (0.25, 3)"}
+  - {fr: "pousser", en: "push", bba: "", candidat: "nim (0.01, 2)"}
+  - {fr: "jeter", en: "throw", bba: "", candidat: "pirisɔm (0.04, 2)"}
+  - {fr: "lier", en: "bind", bba: "", candidat: "dalila (0.26, 3)"}
+  - {fr: "coudre", en: "sew", bba: "", candidat: ""}
+  - {fr: "compter", en: "count", bba: "", candidat: "dabiasia (0.20, 2)"}
+  - {fr: "dire", en: "say", bba: "", candidat: "gɔria (0.15, 23)"}
+  - {fr: "chanter", en: "sing", bba: "", candidat: "sa (0.00, 2)"}
+  - {fr: "jouer", en: "play", bba: "", candidat: "soberu (0.24, 2)"}
+  - {fr: "flotter", en: "float", bba: "", candidat: ""}
+  - {fr: "couler", en: "flow", bba: "", candidat: "kokumɔ (0.14, 3)"}
+  - {fr: "geler", en: "freeze", bba: "", candidat: ""}
+  - {fr: "gonfler", en: "swell", bba: "", candidat: ""}
+  - {fr: "soleil", en: "sun", bba: "", candidat: "suru (0.16, 25)"}
+  - {fr: "lune", en: "moon", bba: "", candidat: "suru (0.28, 32)"}
+  - {fr: "étoile", en: "star", bba: "", candidat: "kpera (0.69, 9)"}
+  - {fr: "eau", en: "water", bba: "", candidat: "nim (0.39, 190)"}
+  - {fr: "pluie", en: "rain", bba: "", candidat: "gura (0.28, 53)"}
+  - {fr: "rivière", en: "river", bba: "", candidat: ""}
+  - {fr: "lac", en: "lake", bba: "", candidat: "daa (0.01, 2)"}
+  - {fr: "mer", en: "sea", bba: "", candidat: "wɔ̃ku (0.46, 101)"}
+  - {fr: "sel", en: "salt", bba: "", candidat: "bɔru (0.76, 11)"}
+  - {fr: "pierre", en: "stone", bba: "", candidat: "piɛɛ (0.67, 127)"}
+  - {fr: "sable", en: "sand", bba: "", candidat: "yani (0.84, 18)"}
+  - {fr: "poussière", en: "dust", bba: "", candidat: "tua (0.70, 44)"}
+  - {fr: "terre (sol)", en: "earth", bba: "", candidat: ""}
+  - {fr: "nuage", en: "cloud", bba: "", candidat: "guru (0.05, 5)"}
+  - {fr: "brouillard", en: "mist", bba: "", candidat: ""}
+  - {fr: "ciel", en: "heaven", bba: "", candidat: "wɔllun (0.30, 76)"}
+  - {fr: "vent", en: "wind", bba: "", candidat: "woo (0.44, 68)"}
+  - {fr: "neige", en: "snow", bba: "", candidat: "buriri (0.25, 3)"}
+  - {fr: "glace", en: "ice", bba: "", candidat: "kperu (0.07, 2)"}
+  - {fr: "fumée", en: "smoke", bba: "", candidat: "wiisu (0.75, 18)"}
+  - {fr: "feu", en: "fire", bba: "", candidat: "dɔ̃ɔ (0.63, 281)"}
+  - {fr: "cendre", en: "ashes", bba: "", candidat: "torom (0.77, 24)"}
+  - {fr: "brûler", en: "burn", bba: "", candidat: "turare (0.09, 6)"}
+  - {fr: "route", en: "way", bba: "", candidat: "swaaɔ (0.14, 7)"}
+  - {fr: "montagne", en: "mountain", bba: "", candidat: "guu (0.49, 91)"}
+  - {fr: "rouge", en: "red", bba: "", candidat: "yarin (0.32, 5)"}
+  - {fr: "vert", en: "green", bba: "", candidat: "kubenɔ (0.50, 4)"}
+  - {fr: "jaune", en: "yellow", bba: "", candidat: ""}
+  - {fr: "blanc", en: "white", bba: "", candidat: "kpiki (0.28, 4)"}
+  - {fr: "noir", en: "black", bba: "", candidat: "tĩri (0.67, 5)"}
+  - {fr: "nuit", en: "night", bba: "", candidat: "wɔ̃kuru (0.51, 104)"}
+  - {fr: "jour", en: "day", bba: "", candidat: "tɔ̃ɔ (0.38, 266)"}
+  - {fr: "an", en: "year", bba: "", candidat: "tiagiru (0.35, 4)"}
+  - {fr: "chaud", en: "hot", bba: "", candidat: "wooru (0.14, 2)"}
+  - {fr: "froid", en: "cold", bba: "", candidat: "pura (0.44, 4)"}
+  - {fr: "plein", en: "full", bba: "", candidat: "gbãara (0.24, 8)"}
+  - {fr: "nouveau", en: "new", bba: "", candidat: "kpam (0.22, 55)"}
+  - {fr: "vieux", en: "old", bba: "", candidat: "tɔkɔ (0.42, 17)"}
+  - {fr: "bon", en: "good", bba: "", candidat: "geo (0.22, 28)"}
+  - {fr: "mauvais", en: "bad", bba: "", candidat: "kɔ̃sunu (0.17, 9)"}
+  - {fr: "pourri", en: "rotten", bba: "", candidat: ""}
+  - {fr: "sale", en: "dirty", bba: "", candidat: ""}
+  - {fr: "droit (rectiligne)", en: "straight", bba: "", candidat: ""}
+  - {fr: "rond", en: "round", bba: "", candidat: ""}
+  - {fr: "tranchant", en: "sharp", bba: "", candidat: "siseran (0.15, 2)"}
+  - {fr: "émoussé", en: "dull", bba: "", candidat: ""}
+  - {fr: "lisse", en: "smooth", bba: "", candidat: ""}
+  - {fr: "mouillé", en: "wet", bba: "", candidat: ""}
+  - {fr: "sec", en: "dry", bba: "", candidat: "gberasia (0.26, 4)"}
+  - {fr: "juste (correct)", en: "right", bba: "", candidat: ""}
+  - {fr: "près", en: "near", bba: "", candidat: "bɔkuɔ (0.38, 81)"}
+  - {fr: "loin", en: "far", bba: "", candidat: "toma (0.26, 32)"}
+  - {fr: "droite (côté)", en: "right hand", bba: "", candidat: ""}
+  - {fr: "gauche", en: "left", bba: "", candidat: "dwarɔ (0.51, 20)"}
+  - {fr: "à", en: "at", bba: "", candidat: ""}
+  - {fr: "dans", en: "in", bba: "", candidat: ""}
+  - {fr: "avec", en: "with", bba: "", candidat: ""}
+  - {fr: "et", en: "and", bba: "", candidat: ""}
+  - {fr: "si", en: "if", bba: "", candidat: ""}
+  - {fr: "parce que", en: "because", bba: "", candidat: ""}
+  - {fr: "nom", en: "name", bba: "", candidat: "yĩsiru (0.61, 271)"}

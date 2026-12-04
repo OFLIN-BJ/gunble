@@ -10,10 +10,11 @@ pos: null
 senses:
 - id: 1
   definition_fr: oreilles
+  definition_en: ears
   domain: corps
 attested_forms:
 - form: yɛto
-  source: bible-sim
+  source: bible
   count: 27
 provenance:
   origin: alignement
@@ -23,7 +24,7 @@ provenance:
   open_questions:
   - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
   evidence:
-  - corpus: bible-sim-tbz
+  - corpus: bible-tbz
     sense: 1
     verdict: a_verifier
     form: yɛto
@@ -37,6 +38,10 @@ provenance:
     - churches (0.23, 7)
     - ears (0.19, 14)
     - overcometh (0.19, 3)
+  - corpus: traduction
+    sense: 1
+    verdict: a_verifier
+    note: 'Sens anglais déduit de l''autre langue : dictionnaire gun relu, sinon Louis Segond ↔ King James.'
 metadata:
   contributor: Jules TODJINOU
   source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
