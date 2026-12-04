@@ -47,7 +47,7 @@ def charger(dossier: str):
         yield yaml.load(p.read_text(encoding="utf-8"), LOADER) or {}
 
 
-def appliquer_communaute(entrees: list) -> dict:
+def appliquer_communaute(entrees: list, f: Path = ROOT / "data" / "communaute" / "etat.json") -> dict:
     """Décisions de la communauté OFLIN (data/communaute/etat.json, écrit chaque nuit par oflin.py).
 
     - un mot validé par les locuteurs passe `validated` ; un mot relu par un relecteur passe `review` ;
@@ -56,7 +56,6 @@ def appliquer_communaute(entrees: list) -> dict:
     - le bloc `communaute` donne à l'application l'état de chaque vote : mots en attente à faire vérifier,
       et de quoi dire à chacun où en sont ses réponses.
     """
-    f = ROOT / "data" / "communaute" / "etat.json"
     if not f.exists():
         return {"mots": {}, "nouveaux": []}
     c = json.loads(f.read_text(encoding="utf-8"))
@@ -200,5 +199,82 @@ def main():
           f"{len(expressions)} expressions, {sum(f['octets'] for f in fichiers.values()) // 1024} Ko")
 
 
+# --- autres langues (bariba, ditammari…) : data/langues/<code>/ -> dist/v1/<code>/ -------------------------------------
+
+def regles(code: str) -> list:
+    """Lettres confondues dans la recherche de cette langue, comme dans l'application (dist/v1/app.json)."""
+    for l in json.loads((OUT / "app.json").read_text(encoding="utf-8")).get("langues", []):
+        if l.get("code") == code and l.get("recherche"):
+            return [tuple(x) for x in l["recherche"]]
+    return [("ɛ", "e"), ("ɔ", "o"), ("ŋ", "n"), ("'", ""), ("’", "")]
+
+
+def cle_langue(s: str, r: list) -> str:
+    import unicodedata
+    s = "".join(c for c in unicodedata.normalize("NFD", s.lower()) if unicodedata.category(c) != "Mn")
+    for a, b in r:
+        s = s.replace(a, b)
+    return s.strip()
+
+
+def publier_langue(code: str):
+    """Dictionnaire d'une autre langue : mots proposés par GunbleLangue (scripts/langue_bible.py) et le Wiktionnaire,
+    décisions de la communauté (data/communaute/<code>/etat.json), mots de la Bible encore sans définition.
+    Mêmes fichiers que le gun : l'application les reçoit quand on choisit la langue."""
+    import csv
+    src, out = ROOT / "data" / "langues" / code, OUT / code
+    r = regles(code)
+    entrees = []
+    for nom in ("entrees.json", "wiktionnaire.json"):
+        if (src / nom).exists():
+            for e in json.loads((src / nom).read_text(encoding="utf-8")):
+                entrees.append({k: v for k, v in e.items() if k != "preuve"})
+    communaute = appliquer_communaute(entrees, ROOT / "data" / "communaute" / code / "etat.json")
+    couverts = {cle_langue(e["mot"], r) for e in entrees}
+    with open(src / "formes.tsv", encoding="utf-8", newline="") as f:
+        lignes = list(csv.DictReader(f, delimiter="\t"))
+    groupes = {}
+    for l in lignes:
+        k = cle_langue(l["forme"], r)
+        if k and k not in couverts:
+            g = groupes.setdefault(k, [l["forme"], 0, l["nom_propre"] == "1"])
+            g[1] += int(l["frequence"])
+    formes = sorted(([m, n, 0, 1] if np else [m, n, 0] for m, n, np in groupes.values()), key=lambda x: (-x[1], x[0]))
+    fr_couverts = {s["fr"].lower() for e in entrees for s in e["sens"]}
+    page = json.loads((ROOT / "page" / "data.json").read_text(encoding="utf-8"))
+    collecter = [{"fr": c["fr"], "en": c["en"], "categorie": c["pos"], "domaine": c["dom"]} for c in page["collect"]
+                 if c["fr"].lower() not in fr_couverts]
+    # mots fréquents sans définition : sans exemple (le texte de la Bible n'est pas publié)
+    expliquer = [{"mot": x[0], "articles": 0, "exemples": []} for x in formes if len(x) == 3][:300]
+    meta_src = json.loads((src / "meta.json").read_text(encoding="utf-8"))
+    out.mkdir(parents=True, exist_ok=True)
+    fichiers, empreinte = {}, hashlib.sha256()
+    for nom, contenu in (("dictionnaire.json", {"entrees": entrees, "expressions": [], "communaute": communaute}),
+                         ("a-collecter.json", collecter), ("a-expliquer.json", expliquer),
+                         ("formes.json", {"sources": {"bible": f"Bible {meta_src.get('nom') or code} (SIM) : formes et fréquences seulement"},
+                                          "colonnes": ["mot", "bible", "cantiques", "nom_propre"], "formes": formes})):
+        b = json.dumps(contenu, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+        (out / nom).write_bytes(b)
+        h = hashlib.sha256(b).hexdigest()
+        fichiers[nom] = {"octets": len(b), "sha256": h}
+        empreinte.update(h.encode())
+    version = empreinte.hexdigest()[:12]
+    meta_path = out / "meta.json"
+    ancien = json.loads(meta_path.read_text(encoding="utf-8")) if meta_path.exists() else {}
+    meta = {"api": 1, "langue": code, "version": version,
+            "date": ancien.get("date") if ancien.get("version") == version else date.today().isoformat(),
+            "entrees": len(entrees), "relues": sum(e["statut"] in ("review", "validated") for e in entrees), "expressions": 0,
+            "a_collecter": len(collecter), "a_expliquer": len(expliquer), "formes_sans_definition": len(formes),
+            "licence": "CC BY-SA 4.0",
+            "attribution": "Gunble, Jules TODJINOU et contributeurs ; correspondances tirées de la Bible de la SIM (formes "
+                           "seulement), de Louis Segond 1910 et de la King James ; Wiktionnaire",
+            "projet": "https://github.com/OFLIN-BJ/gunble", "fichiers": fichiers}
+    meta_path.write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
+    print(f"[OK] dist/v1/{code} version {version} : {len(entrees)} entrées, {len(formes)} mots sans définition, "
+          f"{sum(f['octets'] for f in fichiers.values()) // 1024} Ko")
+
+
 if __name__ == "__main__":
     main()
+    for d in sorted((ROOT / "data" / "langues").glob("*/entrees.json")):
+        publier_langue(d.parent.name)

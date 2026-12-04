@@ -47,9 +47,13 @@ def _sans_accents(s: str) -> str:
     return "".join(c for c in unicodedata.normalize("NFD", s.lower()) if unicodedata.category(c) != "Mn")
 
 
+REGLES_GUN = [("ɛ", "e"), ("ɔ", "o"), ("ɖ", "d"), ("ŋ", "n"), ("x", "h"), ("'", ""), ("’", "")]
+regles = REGLES_GUN      # celles de la langue en cours (dist/v1/app.json « recherche »), comme Recherche.regles
+
+
 def cle_gun(s: str) -> str:
     s = _sans_accents(s)
-    for a, b in (("ɛ", "e"), ("ɔ", "o"), ("ɖ", "d"), ("ŋ", "n"), ("x", "h"), ("'", ""), ("’", "")):
+    for a, b in regles:
         s = s.replace(a, b)
     return s.strip(" \t\n\r\f\v")
 
@@ -211,7 +215,17 @@ def par_langue(rep: list, codes: set) -> dict:
     return groupes
 
 
+def regles_de(code: str) -> list:
+    f = ROOT / "dist" / "v1" / "app.json"
+    for l in (json.loads(f.read_text(encoding="utf-8")).get("langues", []) if f.exists() else []):
+        if l.get("code") == code and l.get("recherche"):
+            return [tuple(x) for x in l["recherche"]]
+    return REGLES_GUN
+
+
 def ecrire(dossier: Path, contributeurs: int, rep: list, gens: list):
+    global regles
+    regles = REGLES_GUN if dossier == SORTIE else regles_de(dossier.name)
     contenu, remarques = decider(gens, rep)
     contenu = {"regles": {"proposer": PROPOSER, "valider": VALIDER, "accord": ACCORD, "contester": CONTESTER},
                "contributeurs": contributeurs, "reponses": len(rep), **contenu}

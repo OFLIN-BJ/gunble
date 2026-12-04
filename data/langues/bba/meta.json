@@ -1,0 +1,24 @@
+{
+ "langue": "bba",
+ "nom": "Bariba",
+ "date": "2026-12-04",
+ "source": "https://ebible.org/details.php?id=bba",
+ "licence_source": "Bible de la SIM, CC BY-NC-ND : texte jamais publié, seulement des formes, fréquences et correspondances",
+ "versets": 30583,
+ "versets_alignes_fr": 21399,
+ "versets_alignes_en": 20534,
+ "formes": 13541,
+ "noms_propres": 749,
+ "entrees": 951,
+ "par_domaine": {
+  "autre": 102,
+  "nourriture": 11,
+  "temps": 11,
+  "famille": 10,
+  "animaux": 26,
+  "corps": 11,
+  "nature": 12,
+  "maison": 7,
+  "nombres": 12
+ }
+}

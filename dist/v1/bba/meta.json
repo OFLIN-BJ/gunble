@@ -1,0 +1,33 @@
+{
+  "api": 1,
+  "langue": "bba",
+  "version": "ccfb1d49eafc",
+  "date": "2026-12-04",
+  "entrees": 962,
+  "relues": 0,
+  "expressions": 0,
+  "a_collecter": 74,
+  "a_expliquer": 300,
+  "formes_sans_definition": 11905,
+  "licence": "CC BY-SA 4.0",
+  "attribution": "Gunble, Jules TODJINOU et contributeurs ; correspondances tirées de la Bible de la SIM (formes seulement), de Louis Segond 1910 et de la King James ; Wiktionnaire",
+  "projet": "https://github.com/OFLIN-BJ/gunble",
+  "fichiers": {
+    "dictionnaire.json": {
+      "octets": 152926,
+      "sha256": "a027b75986643e320acdeafeeddf51fcf85574e719f3ea1117f2f5fb61dec3bb"
+    },
+    "a-collecter.json": {
+      "octets": 5329,
+      "sha256": "32fa706d873fdde185473c5633e87cc42b16e39ce95702cf16d748e1af2ab7c8"
+    },
+    "a-expliquer.json": {
+      "octets": 12761,
+      "sha256": "12d6a38c2de6d22d8fb055631f1d62ffa11d629f27df38a9efb7573faff656a7"
+    },
+    "formes.json": {
+      "octets": 206270,
+      "sha256": "3813d30133b3018c0eb066e2941f182651d22d124f702da063ac4c6d85fe2621"
+    }
+  }
+}

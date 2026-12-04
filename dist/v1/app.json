@@ -1,5 +1,5 @@
 {
- "version": 1,
+ "version": 2,
  "langues": [
   {
    "code": "guw",
@@ -13,13 +13,20 @@
    "local": "Baatɔnum",
    "dossier": "bba",
    "accroche": "LE BARIBA DANS TA POCHE",
-   "prete": false,
+   "prete": true,
    "lettres": [
     "ɛ",
-    "ɔ",
-    "ŋ"
+    "ɔ"
    ],
    "recherche": [
+    [
+     "ɑ",
+     "a"
+    ],
+    [
+     "ɡ",
+     "g"
+    ],
     [
      "ɛ",
      "e"
@@ -48,13 +55,20 @@
    "local": "Ditammari",
    "dossier": "tbz",
    "accroche": "LE DITAMMARI DANS TA POCHE",
-   "prete": false,
+   "prete": true,
    "lettres": [
     "ɛ",
-    "ɔ",
-    "ŋ"
+    "ɔ"
    ],
    "recherche": [
+    [
+     "ɑ",
+     "a"
+    ],
+    [
+     "ɡ",
+     "g"
+    ],
     [
      "ɛ",
      "e"

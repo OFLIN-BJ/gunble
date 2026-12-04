@@ -46,8 +46,9 @@ jobs:
             commit -q -m "Relevé OFLIN du $(date -u +%F)"
           git pull -q --rebase origin main
           git push -q origin HEAD:main
-          for f in meta.json dictionnaire.json; do
-            curl -s -o /dev/null "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/dist/v1/$f" || true
+          # chaque fichier publié qui a changé, toutes langues
+          for f in $(git diff --name-only HEAD~1 HEAD -- dist/v1); do
+            curl -s -o /dev/null "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/$f" || true
           done
       # GitHub coupe les tâches de nuit d'un dépôt resté 60 jours sans commit.
       # Les réactiver chaque nuit remet ce compteur à zéro : l'anti-pause ne s'arrête jamais.
