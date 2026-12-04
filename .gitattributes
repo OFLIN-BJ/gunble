@@ -1,1 +1,4 @@
 dist/** -text
+# scellé octet par octet : jamais de CRLF
+dist/v1/app.json -text
+dist/v1/app.json.sig -text
