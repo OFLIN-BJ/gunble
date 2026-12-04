@@ -8,6 +8,7 @@ N'affiche jamais d'identifiant d'appareil ni de clé.
 import json
 import os
 import sys
+import urllib.error
 import urllib.request
 from collections import Counter
 
@@ -25,8 +26,13 @@ def lire(table, colonnes, pas=1000):
                      # ancienne clé service_role (un JWT) : aussi en Authorization ; la clé sb_secret_ n'en veut pas
                      **({"Authorization": f"Bearer {CLE}"} if CLE.startswith("eyJ") else {})},
         )
-        with urllib.request.urlopen(req, timeout=60) as r:
-            lot = json.load(r)
+        req.add_header("User-Agent", "GunbleOFLIN")
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                lot = json.load(r)
+        except urllib.error.HTTPError as e:
+            # la réponse de Supabase dit pourquoi (droits, clé…), sans jamais contenir la clé
+            sys.exit(f"[ARRÊT] {table} : HTTP {e.code} {e.read().decode('utf-8', 'replace')[:300]}")
         lignes += lot
         if len(lot) < pas:
             return lignes
