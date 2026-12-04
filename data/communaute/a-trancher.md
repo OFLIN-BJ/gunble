@@ -2,49 +2,51 @@
 
 Écrit chaque nuit par GunbleOFLIN (`scripts/oflin.py`). Ne pas modifier : les décisions se prennent dans l'application avec un téléphone relecteur (Juste / Faux), ou dans `data/avis/decisions.yaml`.
 
-## Mots du dictionnaire contestés (20)
+## Mots du dictionnaire contestés (21)
 
 - `goun-adogo-001` : 0 pour, 1 contre
-  - Jules TODJINOU — sens : estomac, ventre
+  - Jules — sens : estomac, ventre
 - `goun-afintin-001` : 0 pour, 1 contre
-  - Jules TODJINOU — sens : moutarde de néré
+  - Jules — sens : moutarde de néré
 - `goun-agban-002` : 0 pour, 1 contre
-  - Jules TODJINOU — sens : assiette, biens
+  - Jules — sens : assiette, biens
 - `goun-ago-001` : 0 pour, 1 contre
-  - Jules TODJINOU — sens : fête, célébration, cérémonie
+  - Jules — sens : fête, célébration, cérémonie
 - `goun-akpa-001` : 0 pour, 1 contre
-  - Jules TODJINOU — sens : côté, plaie
+  - Jules — sens : côté, plaie
 - `goun-alikpa-001` : 0 pour, 1 contre
-  - Jules TODJINOU — sens : rue, a côté de la rue
+  - Jules — sens : rue, a côté de la rue
 - `goun-awu-001` : 0 pour, 1 contre
-  - Jules TODJINOU — sens : vêtement, habit, chemise
+  - Jules — sens : vêtement, habit, chemise
 - `goun-hoto-001` : 0 pour, 1 contre
-  - Jules TODJINOU — sens : joueurs, praticien ; exemple : bọọlu hotọ
+  - Jules — sens : joueurs, praticien ; exemple : bọọlu hotọ
 - `goun-jei-001` : 0 pour, 1 contre
-  - Jules TODJINOU — sens : partir, prendre congé de ; exemple : yin jei
+  - Jules — sens : partir, prendre congé de ; exemple : yin jei
 - `goun-ji-002` : 0 pour, 1 contre
-  - Jules TODJINOU — sens : chanter, fredonner ; exemple : ji han
+  - Jules — sens : chanter, fredonner ; exemple : ji han
 - `goun-jloje-001` : 0 pour, 1 contre
-  - Jules TODJINOU — sens : droit (ce qui à quoi on a droit), droiture, intégrité ; exemple : hiẹ do jlọjɛ.
+  - Jules — sens : droit (ce qui à quoi on a droit), droiture, intégrité ; exemple : hiẹ do jlọjɛ.
 jlọjɛ watɔ
 - `goun-kan-001` : 0 pour, 1 contre
-  - Jules TODJINOU — sens : se renseigner, demander ; exemple : hiẹ ni kanbiọ
+  - Jules — sens : se renseigner, demander ; exemple : hiẹ ni kanbiọ
 - `goun-kan-003` : 0 pour, 1 contre
-  - Jules TODJINOU — sens : écrire ; exemple : yin we kantɔ
+  - Jules — sens : écrire ; exemple : yin we kantɔ
 - `goun-kpon-001` : 0 pour, 1 contre
-  - Jules TODJINOU — sens : jamais ; exemple : kpɔn gbede
+  - Jules — sens : jamais ; exemple : kpɔn gbede
 - `goun-linlin-001` : 0 pour, 1 contre
-  - Jules TODJINOU — sens : nouvelle, information, actualité, pensée ; exemple : linlin dagbe
+  - Jules — sens : nouvelle, information, actualité, pensée ; exemple : linlin dagbe
 - `goun-linlinhiato-001` : 0 pour, 1 contre
-  - Jules TODJINOU — sens : présentateur (de journal), medium
+  - Jules — sens : présentateur (de journal), medium
 - `goun-linlinwekanto-001` : 0 pour, 1 contre
-  - Jules TODJINOU — sens : journaliste, écrivain
+  - Jules — sens : journaliste, écrivain
 - `goun-nukunhunhun-001` : 0 pour, 1 contre
-  - Jules TODJINOU — sens : civilisation, évolution, développement (litt. « yeux ouverts » ?)
+  - Jules — sens : civilisation, évolution, développement (litt. « yeux ouverts » ?)
 - `goun-nuplonmewe-001` : 0 pour, 1 contre
-  - Jules TODJINOU — sens : manuel scolaire, livre, documents
+  - Jules — sens : manuel scolaire, livre, documents
 - `goun-otanwe-001` : 0 pour, 1 contre
-  - Jules TODJINOU — sens : roman (livre), documents
+  - Jules — sens : roman (livre), documents
+- `goun-sadlaki-001` : 0 pour, 1 contre
+  - Jules — sens : Chadrack (nom propre biblique)
 
 ## Mots nouveaux contestés (0)
 

@@ -1,20 +1,20 @@
 {
   "api": 1,
-  "version": "4b8d7b6c870e",
+  "version": "a30f3ba807bc",
   "date": "2026-12-04",
-  "entrees": 1792,
-  "relues": 1013,
+  "entrees": 1794,
+  "relues": 1089,
   "expressions": 41,
   "a_collecter": 75,
   "a_expliquer": 300,
-  "formes_sans_definition": 14056,
+  "formes_sans_definition": 14053,
   "licence": "CC BY-SA 4.0",
   "attribution": "Gunble, Jules TODJINOU et contributeurs ; ECC-Cantiques, Wiktionnaire, Wikipédia en gun",
   "projet": "https://github.com/OFLIN-BJ/gunble",
   "fichiers": {
     "dictionnaire.json": {
-      "octets": 610615,
-      "sha256": "3029dc3c90f8bf498bed8c23b4f9ef223560241a1f9e6689a5c06be2e96bd0dd"
+      "octets": 612832,
+      "sha256": "59591f2e8b848e704ab34aa935ed0c8302234766ce39a1f97971db9a74220e00"
     },
     "a-collecter.json": {
       "octets": 5403,
@@ -25,8 +25,8 @@
       "sha256": "361cdc7afbb3356389df149f360a7a2ea2718494f0ffecfa2916d4f61254d521"
     },
     "formes.json": {
-      "octets": 237320,
-      "sha256": "8f09dfe84a25961a41ed435c1612540aa10864b0edad6b2c3b22a6153d6c1e38"
+      "octets": 237273,
+      "sha256": "acb5c1fbfb184817434aceaf84cca8f9dd9c66bca5fd050d52e4a33a3cb4b24f"
     }
   }
 }

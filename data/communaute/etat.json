@@ -7,14 +7,22 @@
   "contester": 2
  },
  "contributeurs": 1,
- "reponses": 270,
+ "reponses": 353,
  "mots": {
   "goun-aalon-001": {
    "etat": "relu",
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
+   ]
+  },
+  "goun-abimeleki-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
    ]
   },
   "goun-ablaham-001": {
@@ -22,7 +30,23 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
+   ]
+  },
+  "goun-ablam-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-abneli-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
    ]
   },
   "goun-aboe-001": {
@@ -30,7 +54,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-abohusun-001": {
@@ -38,7 +62,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-absalomi-001": {
@@ -46,7 +70,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-ada-002": {
@@ -54,7 +78,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-adadoji-001": {
@@ -62,7 +86,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-adajahu-001": {
@@ -70,7 +94,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-adi-002": {
@@ -78,7 +102,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-adogo-001": {
@@ -91,7 +115,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-afafa-001": {
@@ -99,7 +123,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-afanume-001": {
@@ -107,7 +131,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-afintin-001": {
@@ -120,7 +144,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-afodaiten-001": {
@@ -128,7 +152,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-afogodo-001": {
@@ -136,7 +160,16 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
+   ]
+  },
+  "goun-afopa-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "aime": 1,
+   "relu_par": [
+    "Jules"
    ]
   },
   "goun-afopatito-001": {
@@ -144,15 +177,25 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-afovi-001": {
    "etat": "relu",
    "pour": 1,
    "contre": 0,
+   "aime": 1,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
+   ]
+  },
+  "goun-aga-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "aime": 1,
+   "relu_par": [
+    "Jules"
    ]
   },
   "goun-agahome-001": {
@@ -160,7 +203,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-aganma-001": {
@@ -168,7 +211,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-agasa-001": {
@@ -176,7 +219,25 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
+   ]
+  },
+  "goun-agba-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "aime": 1,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-agbado-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "aime": 1,
+   "relu_par": [
+    "Jules"
    ]
   },
   "goun-agban-002": {
@@ -189,7 +250,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-ago-001": {
@@ -202,7 +263,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-ahabi-001": {
@@ -210,7 +271,15 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
+   ]
+  },
+  "goun-ahazia-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
    ]
   },
   "goun-ahi-001": {
@@ -218,7 +287,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-ahime-001": {
@@ -226,7 +295,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-ai-001": {
@@ -234,7 +303,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-aidowhedo-001": {
@@ -242,7 +311,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-aigbano-001": {
@@ -250,7 +319,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-aihundato-001": {
@@ -258,7 +327,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-ajinnaku-001": {
@@ -266,7 +335,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-ajo-001": {
@@ -274,7 +343,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-ajo-002": {
@@ -282,7 +351,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-ajowato-001": {
@@ -290,7 +359,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-ako-001": {
@@ -298,7 +367,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-akogbe-001": {
@@ -306,7 +375,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-akokoe-001": {
@@ -314,7 +383,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-akpa-001": {
@@ -327,7 +396,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-akwekwe-001": {
@@ -335,7 +404,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-aliklan-001": {
@@ -343,7 +412,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-alikpa-001": {
@@ -356,7 +425,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-alin-001": {
@@ -364,7 +433,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-alonuzon-001": {
@@ -372,7 +441,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-alonuzonwiwa-001": {
@@ -380,7 +449,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-alotlo-001": {
@@ -388,7 +457,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-alovi-001": {
@@ -396,7 +465,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-alunlunsun-001": {
@@ -404,7 +473,15 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
+   ]
+  },
+  "goun-amaleki-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
    ]
   },
   "goun-amasin-001": {
@@ -412,7 +489,15 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
+   ]
+  },
+  "goun-amazia-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
    ]
   },
   "goun-amivee-001": {
@@ -420,7 +505,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-ammoni-001": {
@@ -428,7 +513,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-amo-001": {
@@ -436,7 +521,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-amolinu-001": {
@@ -444,7 +529,15 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
+   ]
+  },
+  "goun-amoni-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
    ]
   },
   "goun-anosin-001": {
@@ -452,7 +545,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-apotin-001": {
@@ -460,7 +553,15 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
+   ]
+  },
+  "goun-asa-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
    ]
   },
   "goun-ase-001": {
@@ -468,7 +569,31 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
+   ]
+  },
+  "goun-aseli-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-asia-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-asilia-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
    ]
   },
   "goun-aton-002": {
@@ -476,7 +601,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-avo-001": {
@@ -484,7 +609,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-avoyanto-001": {
@@ -492,7 +617,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-avunvi-001": {
@@ -500,7 +625,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-awu-001": {
@@ -513,7 +638,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-ayeye-001": {
@@ -521,7 +646,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-ayi-001": {
@@ -529,7 +654,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-ayimaten-001": {
@@ -537,7 +662,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-ayimatengan-001": {
@@ -545,7 +670,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-ayo-001": {
@@ -553,7 +678,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-ayo-002": {
@@ -561,7 +686,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-ayonu-001": {
@@ -569,7 +694,15 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
+   ]
+  },
+  "goun-azalia-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
    ]
   },
   "goun-azin-002": {
@@ -577,7 +710,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-azon-002": {
@@ -585,7 +718,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-azonjiawu-001": {
@@ -593,7 +726,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-azonkue-001": {
@@ -601,7 +734,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-azonwanu-001": {
@@ -609,7 +742,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-azonwhe-001": {
@@ -617,7 +750,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-azonyonento-001": {
@@ -625,7 +758,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-azui-001": {
@@ -633,7 +766,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-baali-001": {
@@ -641,7 +774,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-babiloni-001": {
@@ -649,7 +782,23 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
+   ]
+  },
+  "goun-balaami-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-balaki-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
    ]
   },
   "goun-baptem-001": {
@@ -657,7 +806,15 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
+   ]
+  },
+  "goun-basani-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
    ]
   },
   "goun-bato-001": {
@@ -665,7 +822,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-benjamini-001": {
@@ -673,7 +830,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-bese-001": {
@@ -681,7 +838,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-boluhiho-001": {
@@ -689,7 +846,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-bosio-001": {
@@ -697,7 +854,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-da-001": {
@@ -705,7 +862,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-da-002": {
@@ -713,7 +870,23 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
+   ]
+  },
+  "goun-damasku-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-dani-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
    ]
   },
   "goun-danieli-001": {
@@ -721,7 +894,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-davidi-001": {
@@ -729,7 +902,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-davunso-001": {
@@ -737,7 +910,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-degon-001": {
@@ -745,7 +918,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-detan-001": {
@@ -753,7 +926,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-devizonwato-001": {
@@ -761,7 +934,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-dogbo-001": {
@@ -769,7 +942,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-doho-001": {
@@ -777,7 +950,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-dotoxwe-001": {
@@ -785,7 +958,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-duwe-001": {
@@ -793,7 +966,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-edomi-001": {
@@ -801,7 +974,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-eflaimi-001": {
@@ -809,7 +982,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-egipti-001": {
@@ -817,7 +990,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-egiptinu-001": {
@@ -825,7 +998,15 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
+   ]
+  },
+  "goun-eleazali-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
    ]
   },
   "goun-eli-001": {
@@ -833,7 +1014,23 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
+   ]
+  },
+  "goun-elija-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-elisa-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
    ]
   },
   "goun-enegodo-001": {
@@ -841,7 +1038,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-esau-001": {
@@ -849,7 +1046,15 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
+   ]
+  },
+  "goun-esteli-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
    ]
   },
   "goun-falesi-001": {
@@ -857,7 +1062,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-falo-001": {
@@ -865,7 +1070,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-fenyen-001": {
@@ -873,7 +1078,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-fevi-001": {
@@ -881,7 +1086,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-fie-002": {
@@ -889,7 +1094,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-filistini-001": {
@@ -897,7 +1102,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-flese-001": {
@@ -905,7 +1110,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-gadi-001": {
@@ -913,15 +1118,24 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
+   ]
+  },
+  "goun-galili-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
    ]
   },
   "goun-galoto-001": {
    "etat": "relu",
    "pour": 1,
    "contre": 0,
+   "aime": 1,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-ganhiho-001": {
@@ -929,7 +1143,23 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
+   ]
+  },
+  "goun-ganhunupo-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-gati-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
    ]
   },
   "goun-gba-001": {
@@ -937,7 +1167,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-gba-002": {
@@ -945,7 +1175,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-gbangba-001": {
@@ -953,7 +1183,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-gbanja-001": {
@@ -961,7 +1191,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-gbe-002": {
@@ -969,7 +1199,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-gbee-001": {
@@ -977,7 +1207,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-gbeyanto-001": {
@@ -985,7 +1215,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-gble-001": {
@@ -993,7 +1223,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-gbo-003": {
@@ -1001,7 +1231,23 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
+   ]
+  },
+  "goun-gibea-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-gideoni-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
    ]
   },
   "goun-gileadi-001": {
@@ -1009,7 +1255,15 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
+   ]
+  },
+  "goun-gilgali-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
    ]
   },
   "goun-gle-001": {
@@ -1017,7 +1271,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-glensi-001": {
@@ -1025,7 +1279,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-glensigbe-001": {
@@ -1033,7 +1287,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-gletoho-001": {
@@ -1041,7 +1295,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-gobi-001": {
@@ -1049,7 +1303,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-godo-002": {
@@ -1057,7 +1311,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-gungbe-001": {
@@ -1065,7 +1319,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-hagbe-001": {
@@ -1073,7 +1327,15 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
+   ]
+  },
+  "goun-hamani-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
    ]
   },
   "goun-hanjinuokanno-001": {
@@ -1081,7 +1343,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-haokpolo-001": {
@@ -1089,7 +1351,31 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
+   ]
+  },
+  "goun-hebloni-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-heblu-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-helodi-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
    ]
   },
   "goun-hezekia-001": {
@@ -1097,7 +1383,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-hia-001": {
@@ -1105,7 +1391,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-hlonhlon-001": {
@@ -1113,7 +1399,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-ho-002": {
@@ -1121,7 +1407,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-ho-003": {
@@ -1129,7 +1415,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-hodide-001": {
@@ -1137,7 +1423,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-hodoto-001": {
@@ -1145,7 +1431,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-hogbe-001": {
@@ -1153,7 +1439,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-homedagbe-001": {
@@ -1161,7 +1447,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-homesi-001": {
@@ -1169,7 +1455,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-hongbo-001": {
@@ -1177,7 +1463,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-honhungan-001": {
@@ -1185,7 +1471,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-honme-001": {
@@ -1193,7 +1479,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-hoto-001": {
@@ -1206,7 +1492,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-hwe-001": {
@@ -1214,7 +1500,15 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
+   ]
+  },
+  "goun-isaia-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
    ]
   },
   "goun-isaki-001": {
@@ -1222,7 +1516,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-islaeli-001": {
@@ -1230,7 +1524,23 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
+   ]
+  },
+  "goun-ismaeli-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-issakali-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
    ]
   },
   "goun-jakobu-001": {
@@ -1238,7 +1548,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-je-001": {
@@ -1246,7 +1556,15 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
+   ]
+  },
+  "goun-jehoiada-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
    ]
   },
   "goun-jehosafati-001": {
@@ -1254,7 +1572,15 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
+   ]
+  },
+  "goun-jehu-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
    ]
   },
   "goun-jei-001": {
@@ -1267,7 +1593,15 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
+   ]
+  },
+  "goun-jeliko-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
    ]
   },
   "goun-jeloboami-001": {
@@ -1275,7 +1609,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-jelusalem-001": {
@@ -1283,7 +1617,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-ji-002": {
@@ -1296,7 +1630,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-jijizan-001": {
@@ -1304,7 +1638,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-jijo-001": {
@@ -1312,7 +1646,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-jinukun-001": {
@@ -1320,7 +1654,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-jipa-001": {
@@ -1328,7 +1662,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-jiya-001": {
@@ -1336,7 +1670,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-jle-002": {
@@ -1344,7 +1678,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-jloje-001": {
@@ -1357,7 +1691,23 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
+   ]
+  },
+  "goun-joasi-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-job-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
    ]
   },
   "goun-jodani-001": {
@@ -1365,7 +1715,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-johanu-001": {
@@ -1373,7 +1723,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-joja-001": {
@@ -1381,7 +1731,15 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
+   ]
+  },
+  "goun-jolami-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
    ]
   },
   "goun-jonatani-001": {
@@ -1389,7 +1747,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-jono-001": {
@@ -1397,7 +1755,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-josefu-001": {
@@ -1405,7 +1763,15 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
+   ]
+  },
+  "goun-josia-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
    ]
   },
   "goun-josua-001": {
@@ -1413,7 +1779,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-jowamo-001": {
@@ -1421,7 +1787,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-ju-001": {
@@ -1429,7 +1795,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-juda-001": {
@@ -1437,7 +1803,23 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
+   ]
+  },
+  "goun-jude-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-kaldeanu-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
    ]
   },
   "goun-kan-001": {
@@ -1450,7 +1832,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-kan-003": {
@@ -1458,12 +1840,20 @@
    "pour": 0,
    "contre": 1
   },
+  "goun-kananinu-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
   "goun-kanbio-001": {
    "etat": "relu",
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-kanseezon-001": {
@@ -1471,7 +1861,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-kenani-001": {
@@ -1479,7 +1869,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-klo-001": {
@@ -1487,7 +1877,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-klo-002": {
@@ -1495,7 +1885,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-ko-002": {
@@ -1503,7 +1893,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-kpakpa-001": {
@@ -1511,7 +1901,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-kpe-001": {
@@ -1519,7 +1909,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-kpodo-001": {
@@ -1527,7 +1917,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-kpon-001": {
@@ -1540,7 +1930,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-kunkan-001": {
@@ -1548,7 +1938,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-kunnudenu-001": {
@@ -1556,7 +1946,31 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
+   ]
+  },
+  "goun-labani-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-laheli-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-lama-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
    ]
   },
   "goun-lan-001": {
@@ -1564,7 +1978,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-lanme-001": {
@@ -1572,7 +1986,15 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
+   ]
+  },
+  "goun-lebanoni-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
    ]
   },
   "goun-ledogbedevome-001": {
@@ -1580,7 +2002,15 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
+   ]
+  },
+  "goun-lehoboami-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
    ]
   },
   "goun-lesi-001": {
@@ -1588,7 +2018,15 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
+   ]
+  },
+  "goun-leubeni-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
    ]
   },
   "goun-levi-001": {
@@ -1596,7 +2034,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-levinu-001": {
@@ -1604,7 +2042,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-likun-001": {
@@ -1612,7 +2050,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-linlin-001": {
@@ -1635,7 +2073,15 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
+   ]
+  },
+  "goun-malia-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
    ]
   },
   "goun-manasse-001": {
@@ -1643,7 +2089,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-medato-001": {
@@ -1651,7 +2097,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-medekannuje-001": {
@@ -1659,7 +2105,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-mee-001": {
@@ -1667,7 +2113,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-meplonto-001": {
@@ -1675,7 +2121,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-mi-002": {
@@ -1683,7 +2129,15 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
+   ]
+  },
+  "goun-midiani-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
    ]
   },
   "goun-mile-001": {
@@ -1691,7 +2145,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-mile-002": {
@@ -1699,7 +2153,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-moabi-001": {
@@ -1707,7 +2161,15 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
+   ]
+  },
+  "goun-moldekai-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
    ]
   },
   "goun-molikun-001": {
@@ -1715,7 +2177,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-mose-001": {
@@ -1723,7 +2185,31 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
+   ]
+  },
+  "goun-naboti-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-naftali-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-natani-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
    ]
   },
   "goun-nebukadnezali-001": {
@@ -1731,7 +2217,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-ninome-001": {
@@ -1739,7 +2225,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-nise-001": {
@@ -1747,7 +2233,15 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
+   ]
+  },
+  "goun-noa-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
    ]
   },
   "goun-nukonto-001": {
@@ -1755,7 +2249,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-nukunbianameto-001": {
@@ -1763,7 +2257,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-nukunhunhun-001": {
@@ -1776,7 +2270,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-nunina-001": {
@@ -1784,7 +2278,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-nuplonmewe-001": {
@@ -1797,7 +2291,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-odanflo-001": {
@@ -1805,7 +2299,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-ogangbakun-001": {
@@ -1813,7 +2307,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-osensisa-001": {
@@ -1821,7 +2315,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-otangblo-001": {
@@ -1829,7 +2323,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-otanwe-001": {
@@ -1842,7 +2336,15 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
+   ]
+  },
+  "goun-pilati-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
    ]
   },
   "goun-pita-001": {
@@ -1850,7 +2352,20 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
+   ]
+  },
+  "goun-sadlaki-001": {
+   "etat": "discute",
+   "pour": 0,
+   "contre": 1
+  },
+  "goun-sala-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
    ]
   },
   "goun-samalia-001": {
@@ -1858,7 +2373,15 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
+   ]
+  },
+  "goun-samsoni-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
    ]
   },
   "goun-samueli-001": {
@@ -1866,7 +2389,15 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
+   ]
+  },
+  "goun-satani-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
    ]
   },
   "goun-sauli-001": {
@@ -1874,7 +2405,71 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
+   ]
+  },
+  "goun-sekemi-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-selah-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-silia-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-silianu-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-simei-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-simeoni-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-simoni-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-sodomi-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
    ]
   },
   "goun-solomoni-001": {
@@ -1882,7 +2477,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-sunzanhiawe-001": {
@@ -1890,7 +2485,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-tadudu-001": {
@@ -1898,7 +2493,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-takue-001": {
@@ -1906,7 +2501,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-tiata-001": {
@@ -1914,7 +2509,15 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
+   ]
+  },
+  "goun-tile-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
    ]
   },
   "goun-tohodido-001": {
@@ -1922,7 +2525,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-towhan-001": {
@@ -1930,7 +2533,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-wehomevi-001": {
@@ -1938,7 +2541,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-weke-001": {
@@ -1946,7 +2549,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-whehuto-001": {
@@ -1954,7 +2557,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-yedenanuto-001": {
@@ -1962,7 +2565,15 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
+   ]
+  },
+  "goun-zadoki-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
    ]
   },
   "goun-zangbeto-001": {
@@ -1970,7 +2581,31 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
+   ]
+  },
+  "goun-zebuluni-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-zedekia-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-zekalia-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
    ]
   },
   "goun-zendido-001": {
@@ -1978,7 +2613,7 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   },
   "goun-zioni-001": {
@@ -1986,26 +2621,11 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ]
   }
  },
  "nouveaux": [
-  {
-   "cle": "a moins que=adavo",
-   "id": "goun-oflin-4979f4cbfd",
-   "gun": "à moins que",
-   "fr": "adavo",
-   "etat": "relu",
-   "pour": 1,
-   "contre": 0,
-   "relu_par": [
-    "Jules TODJINOU"
-   ],
-   "exemple": "adavo hiẹ wa jlọjẹ",
-   "date": "2026-12-04",
-   "par": "Jules TODJINOU"
-  },
   {
    "cle": "adade=une partie",
    "id": "goun-oflin-6b240528a8",
@@ -2015,11 +2635,11 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ],
    "exemple": "adade na ton hiẹ ton",
    "date": "2026-12-04",
-   "par": "Jules TODJINOU"
+   "par": "Jules"
   },
   {
    "cle": "awha=le crie",
@@ -2030,11 +2650,11 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ],
    "exemple": "awha gbe se",
    "date": "2026-12-04",
-   "par": "Jules TODJINOU"
+   "par": "Jules"
   },
   {
    "cle": "awhanfunten=champ de bataille",
@@ -2045,11 +2665,11 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ],
    "exemple": "ye kou to awhanfuntɛn",
    "date": "2026-12-04",
-   "par": "Jules TODJINOU"
+   "par": "Jules"
   },
   {
    "cle": "awubla=detresse",
@@ -2060,11 +2680,11 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ],
    "exemple": "awubla gbẹtọ lẹ",
    "date": "2026-12-04",
-   "par": "Jules TODJINOU"
+   "par": "Jules"
   },
   {
    "cle": "ayajije=la joie",
@@ -2075,11 +2695,11 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ],
    "exemple": "Ayajijɛ ni ton miton",
    "date": "2026-12-04",
-   "par": "Jules TODJINOU"
+   "par": "Jules"
   },
   {
    "cle": "basi=fait",
@@ -2090,10 +2710,10 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ],
    "date": "2026-12-04",
-   "par": "Jules TODJINOU"
+   "par": "Jules"
   },
   {
    "cle": "dali=a propos de, par l'intervalle de...",
@@ -2104,10 +2724,10 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ],
    "date": "2026-12-04",
-   "par": "Jules TODJINOU"
+   "par": "Jules"
   },
   {
    "cle": "hugan=plus que",
@@ -2118,10 +2738,10 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ],
    "date": "2026-12-04",
-   "par": "Jules TODJINOU"
+   "par": "Jules"
   },
   {
    "cle": "jiji=naissance",
@@ -2132,10 +2752,10 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ],
    "date": "2026-12-03",
-   "par": "Jules TODJINOU"
+   "par": "Jules"
   },
   {
    "cle": "juli=jules",
@@ -2146,10 +2766,52 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ],
    "date": "2026-12-04",
-   "par": "Jules TODJINOU"
+   "par": "Jules"
+  },
+  {
+   "cle": "julia=julie",
+   "id": "goun-oflin-9e80f69177",
+   "gun": "julia",
+   "fr": "Julie",
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ],
+   "date": "2026-12-04",
+   "par": "Jules"
+  },
+  {
+   "cle": "juliu=julius",
+   "id": "goun-oflin-b4c7645e64",
+   "gun": "juliu",
+   "fr": "Julius",
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ],
+   "date": "2026-12-04",
+   "par": "Jules"
+  },
+  {
+   "cle": "julusalem=jerusalem",
+   "id": "goun-oflin-5f599f2ab5",
+   "gun": "julusalɛm",
+   "fr": "Jérusalem",
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ],
+   "date": "2026-12-04",
+   "par": "Jules"
   },
   {
    "cle": "lezun=devienir",
@@ -2160,10 +2822,10 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ],
    "date": "2026-12-04",
-   "par": "Jules TODJINOU"
+   "par": "Jules"
   },
   {
    "cle": "ohia=vision, point de vue",
@@ -2174,11 +2836,11 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ],
    "exemple": "ohia ton",
    "date": "2026-12-04",
-   "par": "Jules TODJINOU"
+   "par": "Jules"
   },
   {
    "cle": "tindo=procession, propriete, ce qu'on procede",
@@ -2189,10 +2851,10 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ],
    "date": "2026-12-03",
-   "par": "Jules TODJINOU"
+   "par": "Jules"
   },
   {
    "cle": "whenue=moment",
@@ -2203,10 +2865,10 @@
    "pour": 1,
    "contre": 0,
    "relu_par": [
-    "Jules TODJINOU"
+    "Jules"
    ],
    "date": "2026-12-04",
-   "par": "Jules TODJINOU"
+   "par": "Jules"
   }
  ]
 }
