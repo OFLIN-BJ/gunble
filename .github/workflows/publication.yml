@@ -1,0 +1,27 @@
+name: Publication
+
+# Un envoi qui change dist/ (dictionnaires de toutes les langues) : on vide le cache de jsDelivr pour ces fichiers,
+# meta.json en dernier. Sans cela, un téléphone peut recevoir un meta.json neuf et un dictionnaire ancien : l'empreinte
+# ne correspond plus et la mise à jour échoue. (Le relevé de nuit GunbleOFLIN purge déjà ce qu'il publie.)
+on:
+  push:
+    branches: [main]
+    paths: ["dist/**"]
+
+permissions:
+  contents: read
+
+jobs:
+  purger:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - name: Vider le cache de jsDelivr
+        env: { AVANT: "${{ github.event.before }}" }
+        run: |
+          git cat-file -e "$AVANT" 2>/dev/null || AVANT="$GITHUB_SHA~1"
+          changes=$(git diff --name-only "$AVANT" "$GITHUB_SHA" -- dist | sort | awk '/meta\.json$/ {m = m $0 "\n"; next} {print} END {printf "%s", m}')
+          for f in $changes; do
+            curl -fsS -o /dev/null "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/$f" && echo "purgé : $f"
+          done

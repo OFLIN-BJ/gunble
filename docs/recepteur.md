@@ -18,7 +18,7 @@ des briques qu'elle connaît déjà, et un bouton ne peut faire que les actions 
 |---|---|
 | `version` | nombre entier qui augmente à chaque publication (fait par `sceller.py`) |
 | `langues` | `code` (ISO 639-3), `nom`, `local`, `dossier` (sous `dist/v1/`), `accroche`, `prete`, `lettres` (clavier), `recherche` (lettres confondues, dans l'ordre : `[["ɛ","e"], …]`) |
-| `textes` | `accueil.texte` (avec `{mots}`, `{sans_definition}`, `{langue}`), `accueil.bouton` |
+| `textes` | `accueil.texte` (avec `{mots}`, `{sans_definition}`, `{langue}`), `accueil.bouton`, `reglages.apropos` et `reglages.donnees` (avec `{version}`, `{langue}`) |
 | `annonces` | `id`, `titre`, `texte`, `bouton`, `jusqua` (aaaa-mm-jj), `pages` (`accueil`, `reglages`, `profil`), `langues` ; fermée d'une croix, une annonce ne revient pas |
 | `emplacements` | briques ajoutées à `accueil`, `reglages` ou `profil` |
 | `pages` | `{ "id": { "titre": …, "briques": [ … ] } }`, ouvertes par une action `page` |

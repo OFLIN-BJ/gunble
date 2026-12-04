@@ -1,5 +1,5 @@
 {
- "version": 2,
+ "version": 3,
  "langues": [
   {
    "code": "guw",
@@ -92,9 +92,31 @@
    ]
   }
  ],
- "textes": {},
+ "textes": {
+  "reglages.apropos": "Gunble {version}, projet open source et gratuit, porté par Jules TODJINOU, sous OFLIN (Organisation privée du Fonds Linguistique et de l'Identité Nationale)."
+ },
  "annonces": [],
- "emplacements": {},
+ "emplacements": {
+  "reglages": [
+   {
+    "type": "titre",
+    "texte": "Contact et collaboration"
+   },
+   {
+    "type": "texte",
+    "texte": "Gunble est un projet open source, gratuit pour tous. Langues, données, application : tu veux t'en servir, collaborer ou ajouter ta langue ? Écris-nous."
+   },
+   {
+    "type": "bouton",
+    "texte": "Écrire à OFLIN",
+    "couleur": "vert",
+    "action": {
+     "type": "lien",
+     "url": "mailto:julestodjinou1@gmail.com?subject=Gunble%20%E2%80%94%20collaboration"
+    }
+   }
+  ]
+ },
  "pages": {},
  "version_app": null
 }
