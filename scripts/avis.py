@@ -123,7 +123,7 @@ def appliquer(entry: dict, reponses: dict, decisions: dict, warnings: list) -> N
 
 
 def importer_app(fichier: Path):
-    """Fichier envoyé par l'application Android : un locuteur, ses réponses, collectes et explications."""
+    """Fichier envoyé par l'application Android : un locuteur, ses réponses, collectes, explications et nouveaux mots."""
     d = json.loads(fichier.read_text(encoding="utf-8"))
     nom = str(d.get("locuteur") or "").strip()
     if d.get("app") != "gunble" or not nom:
@@ -132,12 +132,12 @@ def importer_app(fichier: Path):
     out = AVIS / f"app-{slug}.yaml"
     ancien = yaml.safe_load(out.read_text(encoding="utf-8")) if out.exists() else {}
     blocs = {}
-    for bloc, cle in (("reponses", "entree"), ("collecte", "fr"), ("explications", "mot")):
+    for bloc, cle in (("reponses", "entree"), ("collecte", "fr"), ("explications", "mot"), ("ajouts", "cle")):
         rows = {r[cle]: r for r in (ancien or {}).get(bloc) or []}
         for r in d.get(bloc) or []:
             if isinstance(r, dict) and r.get(cle) and r.get("verdict") in ("juste", "faux", "corrige", "propose", "sais_pas", "pas_gun"):
                 rows[r[cle]] = {k: str(v)[:500] for k, v in r.items()
-                                if k in ("entree", "mot", "fr", "gun", "verdict", "sens", "exemple", "note", "date")}
+                                if k in ("entree", "cle", "mot", "fr", "gun", "verdict", "sens", "exemple", "note", "date")}
         blocs[bloc] = sorted((r for r in rows.values() if r.get("date")), key=lambda r: r["date"])
     AVIS.mkdir(parents=True, exist_ok=True)
     flow = lambda o: "  - {" + ", ".join(f"{k}: {json.dumps(v, ensure_ascii=False)}" for k, v in o.items()) + "}\n"

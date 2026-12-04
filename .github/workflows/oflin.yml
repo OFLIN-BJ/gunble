@@ -1,0 +1,29 @@
+name: OFLIN
+
+# Chaque nuit : relève les réponses envoyées par l'application dans la base Supabase.
+# Ce passage quotidien empêche aussi Supabase de mettre le projet gratuit en pause (au bout d'une semaine sans activité).
+#
+# Secrets du dépôt :
+#   SUPABASE_URL           adresse du projet (https://xxxx.supabase.co)
+#   SUPABASE_CLE_SECRETE   clé secrète (sb_secret_…), qui ne sert qu'ici
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  relever:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Relever la base
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_CLE_SECRETE: ${{ secrets.SUPABASE_CLE_SECRETE }}
+        run: python scripts/oflin.py
