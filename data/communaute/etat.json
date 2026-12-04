@@ -10,714 +10,1113 @@
  "reponses": 150,
  "mots": {
   "goun-aalon-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-ablaham-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-aboe-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-abohusun-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-absalomi-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-ada-002": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-adadoji-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-adajahu-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-adi-002": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-adogo-001": {
-   "etat": "en_cours",
+   "etat": "discute",
    "pour": 0,
    "contre": 1
   },
   "goun-adovi-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-afafa-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-afanume-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-afintin-001": {
-   "etat": "en_cours",
+   "etat": "discute",
    "pour": 0,
    "contre": 1
   },
   "goun-afoayiten-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-afodaiten-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-afogodo-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-afopatito-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-afovi-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-agahome-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-aganma-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-agasa-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-agban-002": {
-   "etat": "en_cours",
+   "etat": "discute",
    "pour": 0,
    "contre": 1
   },
   "goun-agbegbe-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-ago-001": {
-   "etat": "en_cours",
+   "etat": "discute",
    "pour": 0,
    "contre": 1
   },
   "goun-agonke-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-ahabi-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-ahi-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-ahime-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-ai-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-aidowhedo-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-aigbano-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-aihundato-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-ajinnaku-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-ajo-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-ajo-002": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-ajowato-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-ako-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-akogbe-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-akokoe-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-akpa-001": {
-   "etat": "en_cours",
+   "etat": "discute",
    "pour": 0,
    "contre": 1
   },
   "goun-akuesedoten-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-akwekwe-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-aliklan-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-alikpa-001": {
-   "etat": "en_cours",
+   "etat": "discute",
    "pour": 0,
    "contre": 1
   },
   "goun-alikpliten-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-alin-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-alonuzon-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-alonuzonwiwa-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-alotlo-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-alovi-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-alunlunsun-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-amasin-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-amivee-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-ammoni-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-amo-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-amolinu-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-anosin-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-awulepame-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-ayo-002": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-ayonu-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-baali-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-babiloni-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-benjamini-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-boluhiho-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-danieli-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-davidi-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-davunso-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-edomi-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-eflaimi-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-egipti-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-egiptinu-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-eli-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-esau-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-falesi-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-falo-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-filistini-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-gadi-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-gileadi-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-glensi-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-glensigbe-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-gungbe-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-hezekia-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-hodide-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-hogbe-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-isaki-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-islaeli-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-jakobu-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-jehosafati-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-jelemia-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-jeloboami-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-jelusalem-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-jijizan-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-jijo-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-joabi-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-jodani-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-johanu-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-joja-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-jonatani-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-josefu-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-josua-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-jowamo-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-ju-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-juda-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-kanseezon-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-kenani-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-levi-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-levinu-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-linlin-001": {
-   "etat": "en_cours",
+   "etat": "discute",
    "pour": 0,
    "contre": 1
   },
   "goun-manasse-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-moabi-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-mose-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-nebukadnezali-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-ninome-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-nise-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-nukunhunhun-001": {
-   "etat": "en_cours",
+   "etat": "discute",
    "pour": 0,
    "contre": 1
   },
   "goun-numotolanme-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-nunina-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-odanflo-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-ogangbakun-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-osensisa-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-otangblo-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-otanwe-001": {
-   "etat": "en_cours",
+   "etat": "discute",
    "pour": 0,
    "contre": 1
   },
   "goun-paulu-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-pita-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-samalia-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-samueli-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-sauli-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-solomoni-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-sunzanhiawe-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-tadudu-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-takue-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-tiata-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-tohodido-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-towhan-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-wehomevi-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-weke-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-whehuto-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-yedenanuto-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-zangbeto-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-zendido-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   "goun-zioni-001": {
-   "etat": "en_cours",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   }
  },
  "nouveaux": [
@@ -726,72 +1125,96 @@
    "id": "goun-oflin-92c475b459",
    "gun": "basi",
    "fr": "fait",
-   "etat": "en_attente",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   {
    "cle": "dali=a propos de, par l'intervalle de...",
    "id": "goun-oflin-691f41addc",
    "gun": "dali",
    "fr": "a propos de, par l'intervalle de...",
-   "etat": "en_attente",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   {
    "cle": "hugan=plus que",
    "id": "goun-oflin-42ce813670",
    "gun": "hugan",
    "fr": "plus que",
-   "etat": "en_attente",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   {
    "cle": "jiji=naissance",
    "id": "goun-oflin-49689560c2",
    "gun": "jiji",
    "fr": "naissance",
-   "etat": "en_attente",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   {
    "cle": "juli=jules",
    "id": "goun-oflin-e9e9735386",
    "gun": "juli",
    "fr": "Jules",
-   "etat": "en_attente",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   {
    "cle": "lezun=devienir",
    "id": "goun-oflin-ddcdd168cf",
    "gun": "lẹzun",
    "fr": "devienir",
-   "etat": "en_attente",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   {
    "cle": "tindo=procession, propriete, ce qu'on procede",
    "id": "goun-oflin-53c6fd5bd2",
    "gun": "tindo",
    "fr": "procession, propriété, ce qu'on procède",
-   "etat": "en_attente",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   },
   {
    "cle": "whenue=moment",
    "id": "goun-oflin-642eb07f42",
    "gun": "whenue",
    "fr": "moment",
-   "etat": "en_attente",
+   "etat": "relu",
    "pour": 1,
-   "contre": 0
+   "contre": 0,
+   "relu_par": [
+    "Jules TODJINOU"
+   ]
   }
  ]
 }
