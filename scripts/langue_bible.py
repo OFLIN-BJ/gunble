@@ -32,6 +32,8 @@ from datetime import date
 from difflib import SequenceMatcher
 from pathlib import Path
 
+from phonetique import phonetique
+
 ROOT = Path(__file__).resolve().parent.parent
 EDITEUR = "la SIM"          # éditeur de la Bible source (--editeur), pour les mentions
 MOT = re.compile(r"(?:[^\W\d_]|[\u0300-\u036f])+(?:['’](?:[^\W\d_]|[\u0300-\u036f])+)*")
@@ -188,8 +190,9 @@ def ecrire_entrees(code: str, nom: str, liste: list, source: str) -> int:
                "pos": e["categorie"], "senses": sens, "attested_forms": formes,
                "provenance": {"origin": e["origine"], "generator": "GunbleLangue", "assistant": "Claude Opus 5.5 (assistant pilote)",
                               "confidence": e["confiance"],
-                              "open_questions": ["Sens tiré d'un alignement statistique avec Louis Segond et la King James : à confirmer."]
-                              if e["origine"] == "alignement" else ["Définition du Wiktionnaire : à confirmer par un locuteur."],
+                              "open_questions": (["Sens tiré d'un alignement statistique avec Louis Segond et la King James : à confirmer."]
+                                                 if e["origine"] == "alignement" else ["Définition du Wiktionnaire : à confirmer par un locuteur."])
+                              + ([PRONONCIATION] if e["categorie"] != "nom_propre" else []),
                               "evidence": e["evidence"]},
                "metadata": {"contributor": "Jules TODJINOU",
                             "source": f"Bible {nom} de {EDITEUR} ({source}) : formes et fréquences seulement" if e["frequence"]
@@ -197,6 +200,8 @@ def ecrire_entrees(code: str, nom: str, liste: list, source: str) -> int:
                             "created_at": (ancien or {}).get("metadata", {}).get("created_at", aujourdhui),
                             "updated_at": aujourdhui, "version": 1},
                "status": "proposed", "tags": [code] + sorted({s["domaine"] for s in e["sens"] if s.get("domaine")})}
+        if e["categorie"] != "nom_propre" and phonetique(e["mot"]):
+            doc["phonetic"] = phonetique(e["mot"])
         if ancien:
             # même contenu : on ne touche pas au fichier (pas de date qui bouge pour rien)
             doc["metadata"]["updated_at"] = ancien.get("metadata", {}).get("updated_at", aujourdhui)
@@ -210,6 +215,9 @@ def ecrire_entrees(code: str, nom: str, liste: list, source: str) -> int:
         if p not in gardes and d.get("status") == "proposed":
             p.unlink()               # plus proposé par l'outil, et jamais relu
     return ecrits
+
+
+PRONONCIATION = "Prononciation (phonetic) déduite de l'écriture par scripts/phonetique.py : tons pas toujours notés, à vérifier."
 
 
 def vide(d) -> bool:
@@ -261,13 +269,14 @@ def ecrire_vides(code: str, nom: str, groupes: dict, al_fr: dict, al_en: dict, v
                "senses": [{"id": 1, "definition_fr": "", "definition_en": "", "domain": None, "examples": []}],
                "attested_forms": [{"form": g, "source": "bible", "count": n} for g, n, _, _ in graphies],
                "provenance": {"origin": "releve", "generator": "GunbleLangue", "assistant": "Claude Opus 5.5 (assistant pilote)",
-                              "confidence": 0, "open_questions": ["Sens à trouver par un locuteur."],
+                              "confidence": 0, "open_questions": ["Sens à trouver par un locuteur."] + ([] if propre else [PRONONCIATION]),
                               "evidence": [indice] if indice["candidates_fr"] or indice["candidates_en"] else []},
                "metadata": {"contributor": "Jules TODJINOU",
                             "source": f"Bible {nom} de {EDITEUR} ({source}) : formes et fréquences seulement",
                             "created_at": (ancien or {}).get("metadata", {}).get("created_at", aujourdhui),
                             "updated_at": aujourdhui, "version": 1, "reviewers": []},
-               "status": "a_definir", "tags": [code, "sans-definition"] + (["nom-propre"] if propre else []), "phonetic": None}
+               "status": "a_definir", "tags": [code, "sans-definition"] + (["nom-propre"] if propre else []),
+               "phonetic": None if propre else phonetique(mot) or None}
         if ancien:
             doc["metadata"]["updated_at"] = ancien.get("metadata", {}).get("updated_at", aujourdhui)
             if doc == ancien:

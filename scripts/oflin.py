@@ -110,9 +110,29 @@ def decider(gens: list, rep: list) -> dict:
     mots = defaultdict(lambda: {"pour": set(), "contre": set(), "aime": set(), "relecteur": None, "remarques": []})
     nouveaux = defaultdict(lambda: {"pour": set(), "contre": set(), "relecteur": None, "gun": Counter(), "fr": Counter(),
                                     "exemple": Counter(), "remarques": [], "date": None, "par": None})
+    # « Revoir » : autres définitions et exemples proposés depuis une fiche ; chaque proposition a ses J'aime
+    props = defaultdict(dict)                        # mot -> id -> proposition
+    aimes = defaultdict(lambda: defaultdict(set))    # mot -> id -> téléphones
     for r in sorted(rep, key=lambda r: r["date_reponse"]):
         a, v, b = r["appareil"], r["verdict"], r["bloc"]
         qui = pseudo.get(a) or "anonyme"
+        if b == "revoir":
+            # cle = <id du mot>~<horodatage> : une ligne par proposition, aucune n'en écrase une autre
+            mot = r["cle"].split("~")[0]
+            sens, ex, trad = (r["sens"] or "").strip(), (r["exemple"] or "").strip(), (r["note"] or "").strip()
+            if v != "propose" or not (cle_fr(sens) or cle_gun(ex)):
+                continue
+            k = hashlib.sha1(f"{mot}|{cle_fr(sens)}|{cle_gun(ex)}".encode()).hexdigest()[:8]
+            pr = props[mot].setdefault(k, {"id": k, "sens": sens, "exemple": ex, "traduction": trad, "date": r["date_reponse"][:10],
+                                           "par": pseudo.get(a) or None, "auteurs": set()})
+            if trad and not pr["traduction"]:
+                pr["traduction"] = trad
+            pr["auteurs"].add(a)
+            continue
+        if b == "aime" and "#" in r["cle"]:
+            mot, k = r["cle"].split("#", 1)
+            aimes[mot][k].add(a)
+            continue
         if b in ("reponses", "aime"):
             # J'aime sur une définition : une voix pour, et un compteur à part
             m = mots[r["cle"]]
@@ -168,7 +188,18 @@ def decider(gens: list, rep: list) -> dict:
                 e[c] = m[c]
         sortie_nouveaux.append(e)
     remarques = {k: m["remarques"] for k, m in list(mots.items()) + list(nouveaux.items()) if m["remarques"]}
-    return {"mots": sortie_mots, "nouveaux": sortie_nouveaux}, remarques
+    sortie_props = {}
+    for mot, d in sorted(props.items()):
+        liste = []
+        for k, pr in d.items():
+            o = {c: pr[c] for c in ("id", "sens", "exemple", "traduction", "date", "par") if pr[c]}
+            o["aime"] = len(pr["auteurs"] | aimes[mot][k])     # l'auteur aime sa proposition
+            liste.append(o)
+        sortie_props[mot] = sorted(liste, key=lambda o: (-o["aime"], o["date"], o["id"]))
+    sortie = {"mots": sortie_mots, "nouveaux": sortie_nouveaux}
+    if sortie_props:
+        sortie["propositions"] = sortie_props
+    return sortie, remarques
 
 
 def a_trancher(etat_: dict, remarques: dict) -> str:
@@ -193,6 +224,13 @@ def a_trancher(etat_: dict, remarques: dict) -> str:
         for n in liste:
             lignes.append(f"- **{n['gun']}** = {n['fr']} : {n['pour']} pour, {n['contre']} contre ({n['etat']})")
             remarque(n["cle"])
+    props = etat_.get("propositions") or {}
+    lignes += ["", f"## Fiches revues : autres définitions et exemples ({sum(map(len, props.values()))})", ""]
+    for mot, liste in props.items():
+        lignes.append(f"- `{mot}`")
+        for o in liste:
+            t = " ; ".join(f"{c} : {o[c]}" for c in ("sens", "exemple", "traduction") if o.get(c))
+            lignes.append(f"  - {o['aime']} j'aime — {t} ({o.get('par') or 'anonyme'}, {o['date']})")
     return "\n".join(lignes) + "\n"
 
 

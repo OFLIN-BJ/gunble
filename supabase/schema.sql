@@ -21,7 +21,7 @@ create table if not exists public.contributeurs (
 create table if not exists public.contributions (
   id           bigint generated always as identity primary key,
   appareil     uuid not null references public.contributeurs (appareil) on delete cascade,
-  bloc         text not null,   -- reponses, collecte, explications, ajouts, aime (contrainte plus bas)
+  bloc         text not null,   -- reponses, collecte, explications, ajouts, aime, revoir (contrainte plus bas)
   cle          text not null check (length(cle) between 1 and 200),
   mot          text not null default '' check (length(mot) <= 200),
   verdict      text not null check (verdict in ('juste', 'faux', 'corrige', 'propose', 'sais_pas', 'pas_gun')),
@@ -34,10 +34,11 @@ create table if not exists public.contributions (
   unique (appareil, bloc, cle)
 );
 create index if not exists contributions_recu on public.contributions (recu);
--- « aime » : le bouton J'aime d'une définition (une voix pour, un compteur à part)
+-- « aime » : le bouton J'aime d'une définition (une voix pour, un compteur à part), ou d'une proposition (cle <mot>#<id>)
+-- « revoir » : une autre définition ou un exemple proposé depuis une fiche (cle <mot>~<horodatage> : une ligne par proposition)
 alter table public.contributions drop constraint if exists contributions_bloc_check;
 alter table public.contributions add constraint contributions_bloc_check
-  check (bloc in ('reponses', 'collecte', 'explications', 'ajouts', 'aime'));
+  check (bloc in ('reponses', 'collecte', 'explications', 'ajouts', 'aime', 'revoir'));
 
 alter table public.contributeurs enable row level security;
 alter table public.contributions enable row level security;

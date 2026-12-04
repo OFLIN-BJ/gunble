@@ -48,12 +48,18 @@ def charger(dossier: str):
         yield yaml.load(p.read_text(encoding="utf-8"), LOADER) or {}
 
 
+PROMOUVOIR, EXEMPLE = 3, 2     # J'aime qu'il faut à une autre définition pour passer devant, à un exemple pour entrer
+
+
 def appliquer_communaute(entrees: list, f: Path = ROOT / "data" / "communaute" / "etat.json") -> dict:
     """Décisions de la communauté OFLIN (data/communaute/etat.json, écrit chaque nuit par oflin.py).
 
     - un mot validé par les locuteurs passe `validated` ; un mot relu par un relecteur passe `review` ;
     - un mot contesté garde son statut et porte `discute: true` ;
     - les mots nouveaux proposés ou validés entrent dans le dictionnaire (`origine: oflin`) ;
+    - « Revoir » : une autre définition proposée depuis la fiche prend la place de l'actuelle quand elle est plus aimée
+      qu'elle (PROMOUVOIR J'aime au moins) ; l'ancienne reste affichée (`revu.avant`). Un exemple proposé entre dans la
+      fiche à partir de EXEMPLE J'aime. Toutes les propositions restent visibles, datées, avec leurs J'aime ;
     - le bloc `communaute` donne à l'application l'état de chaque vote : mots en attente à faire vérifier,
       et de quoi dire à chacun où en sont ses réponses.
     """
@@ -71,6 +77,24 @@ def appliquer_communaute(entrees: list, f: Path = ROOT / "data" / "communaute" /
             o["relu_par"] = sorted(set(o.get("relu_par") or []) | set(v.get("relu_par") or []))
         elif v["etat"] == "discute":
             o["discute"] = True
+    props = c.get("propositions") or {}
+    for o in entrees:
+        liste = props.get(o["id"])
+        if not liste or not o.get("sens"):
+            continue
+        actuel = (c["mots"].get(o["id"]) or {}).get("aime", 0)
+        s = o["sens"][0]
+        meilleure = next((p for p in liste if p.get("sens")), None)
+        if meilleure and meilleure["aime"] >= PROMOUVOIR and meilleure["aime"] > actuel and meilleure["sens"] != s.get("fr"):
+            o["revu"] = {"avant": s.get("fr", ""), "date": meilleure["date"], "aime": meilleure["aime"],
+                         **({"par": meilleure["par"]} if meilleure.get("par") else {})}
+            s["fr"] = meilleure["sens"]
+            s.pop("en", None)        # le sens anglais était celui de l'ancienne définition
+        for p in liste:
+            if p.get("exemple") and p["aime"] >= EXEMPLE and all(x.get("gun") != p["exemple"] for x in s.get("exemples", [])):
+                s.setdefault("exemples", []).append(
+                    {"gun": p["exemple"], **({"fr": p["traduction"]} if p.get("traduction") else {}),
+                     "source": f"proposé par {p.get('par') or 'un locuteur'}, {p['date']}"})
     statut = {"propose": "proposed", "valide": "validated", "relu": "review"}
     for n in c["nouveaux"]:
         if n["etat"] not in statut:
@@ -86,7 +110,8 @@ def appliquer_communaute(entrees: list, f: Path = ROOT / "data" / "communaute" /
     return {"date": c.get("date"), "regles": c["regles"], "contributeurs": c["contributeurs"],
             "mots": {k: [v["etat"], v["pour"], v["contre"], v.get("aime", 0)] for k, v in c["mots"].items()},
             "nouveaux": [{k: n[k] for k in ("cle", "id", "gun", "fr", "exemple", "etat", "pour", "contre", "date", "par") if k in n}
-                         for n in c["nouveaux"]]}
+                         for n in c["nouveaux"]],
+            "propositions": props}
 
 
 def formes_sans_definition(entrees: list) -> dict:
