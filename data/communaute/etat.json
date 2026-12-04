@@ -1,0 +1,797 @@
+{
+ "date": "2026-12-04",
+ "regles": {
+  "proposer": 2,
+  "valider": 3,
+  "accord": 0.8,
+  "contester": 2
+ },
+ "contributeurs": 1,
+ "reponses": 150,
+ "mots": {
+  "goun-aalon-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-ablaham-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-aboe-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-abohusun-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-absalomi-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-ada-002": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-adadoji-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-adajahu-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-adi-002": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-adogo-001": {
+   "etat": "en_cours",
+   "pour": 0,
+   "contre": 1
+  },
+  "goun-adovi-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-afafa-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-afanume-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-afintin-001": {
+   "etat": "en_cours",
+   "pour": 0,
+   "contre": 1
+  },
+  "goun-afoayiten-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-afodaiten-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-afogodo-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-afopatito-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-afovi-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-agahome-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-aganma-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-agasa-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-agban-002": {
+   "etat": "en_cours",
+   "pour": 0,
+   "contre": 1
+  },
+  "goun-agbegbe-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-ago-001": {
+   "etat": "en_cours",
+   "pour": 0,
+   "contre": 1
+  },
+  "goun-agonke-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-ahabi-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-ahi-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-ahime-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-ai-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-aidowhedo-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-aigbano-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-aihundato-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-ajinnaku-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-ajo-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-ajo-002": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-ajowato-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-ako-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-akogbe-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-akokoe-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-akpa-001": {
+   "etat": "en_cours",
+   "pour": 0,
+   "contre": 1
+  },
+  "goun-akuesedoten-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-akwekwe-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-aliklan-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-alikpa-001": {
+   "etat": "en_cours",
+   "pour": 0,
+   "contre": 1
+  },
+  "goun-alikpliten-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-alin-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-alonuzon-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-alonuzonwiwa-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-alotlo-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-alovi-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-alunlunsun-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-amasin-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-amivee-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-ammoni-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-amo-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-amolinu-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-anosin-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-awulepame-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-ayo-002": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-ayonu-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-baali-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-babiloni-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-benjamini-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-boluhiho-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-danieli-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-davidi-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-davunso-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-edomi-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-eflaimi-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-egipti-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-egiptinu-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-eli-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-esau-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-falesi-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-falo-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-filistini-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-gadi-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-gileadi-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-glensi-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-glensigbe-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-gungbe-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-hezekia-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-hodide-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-hogbe-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-isaki-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-islaeli-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-jakobu-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-jehosafati-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-jelemia-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-jeloboami-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-jelusalem-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-jijizan-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-jijo-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-joabi-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-jodani-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-johanu-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-joja-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-jonatani-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-josefu-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-josua-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-jowamo-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-ju-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-juda-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-kanseezon-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-kenani-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-levi-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-levinu-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-linlin-001": {
+   "etat": "en_cours",
+   "pour": 0,
+   "contre": 1
+  },
+  "goun-manasse-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-moabi-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-mose-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-nebukadnezali-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-ninome-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-nise-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-nukunhunhun-001": {
+   "etat": "en_cours",
+   "pour": 0,
+   "contre": 1
+  },
+  "goun-numotolanme-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-nunina-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-odanflo-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-ogangbakun-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-osensisa-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-otangblo-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-otanwe-001": {
+   "etat": "en_cours",
+   "pour": 0,
+   "contre": 1
+  },
+  "goun-paulu-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-pita-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-samalia-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-samueli-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-sauli-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-solomoni-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-sunzanhiawe-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-tadudu-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-takue-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-tiata-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-tohodido-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-towhan-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-wehomevi-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-weke-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-whehuto-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-yedenanuto-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-zangbeto-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-zendido-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  },
+  "goun-zioni-001": {
+   "etat": "en_cours",
+   "pour": 1,
+   "contre": 0
+  }
+ },
+ "nouveaux": [
+  {
+   "cle": "basi=fait",
+   "id": "goun-oflin-92c475b459",
+   "gun": "basi",
+   "fr": "fait",
+   "etat": "en_attente",
+   "pour": 1,
+   "contre": 0
+  },
+  {
+   "cle": "dali=a propos de, par l'intervalle de...",
+   "id": "goun-oflin-691f41addc",
+   "gun": "dali",
+   "fr": "a propos de, par l'intervalle de...",
+   "etat": "en_attente",
+   "pour": 1,
+   "contre": 0
+  },
+  {
+   "cle": "hugan=plus que",
+   "id": "goun-oflin-42ce813670",
+   "gun": "hugan",
+   "fr": "plus que",
+   "etat": "en_attente",
+   "pour": 1,
+   "contre": 0
+  },
+  {
+   "cle": "jiji=naissance",
+   "id": "goun-oflin-49689560c2",
+   "gun": "jiji",
+   "fr": "naissance",
+   "etat": "en_attente",
+   "pour": 1,
+   "contre": 0
+  },
+  {
+   "cle": "juli=jules",
+   "id": "goun-oflin-e9e9735386",
+   "gun": "juli",
+   "fr": "Jules",
+   "etat": "en_attente",
+   "pour": 1,
+   "contre": 0
+  },
+  {
+   "cle": "lezun=devienir",
+   "id": "goun-oflin-ddcdd168cf",
+   "gun": "lẹzun",
+   "fr": "devienir",
+   "etat": "en_attente",
+   "pour": 1,
+   "contre": 0
+  },
+  {
+   "cle": "tindo=procession, propriete, ce qu'on procede",
+   "id": "goun-oflin-53c6fd5bd2",
+   "gun": "tindo",
+   "fr": "procession, propriété, ce qu'on procède",
+   "etat": "en_attente",
+   "pour": 1,
+   "contre": 0
+  },
+  {
+   "cle": "whenue=moment",
+   "id": "goun-oflin-642eb07f42",
+   "gun": "whenue",
+   "fr": "moment",
+   "etat": "en_attente",
+   "pour": 1,
+   "contre": 0
+  }
+ ]
+}
