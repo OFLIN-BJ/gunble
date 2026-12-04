@@ -38,6 +38,8 @@ create index if not exists contributions_recu on public.contributions (recu);
 alter table public.contributeurs enable row level security;
 alter table public.contributions enable row level security;
 revoke all on public.contributeurs, public.contributions from anon, authenticated;
+-- la clé secrète (rôle service_role) lit tout ; les nouveaux projets Supabase ne le lui accordent plus d'office
+grant select, insert, update, delete on public.contributeurs, public.contributions to service_role;
 
 -- Envoi d'un lot de réponses (400 au plus). Une réponse déjà reçue est remplacée par la nouvelle.
 create or replace function public.envoyer(
