@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-asee-002
+language: tbz
+headword: Asɛɛ
+headword_ascii: asee
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Aser
+  definition_en: Asher
+attested_forms:
+- form: Asɛɛ
+  source: bible-sim
+  count: 49
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Asɛɛ
+    verses: 45
+    dice: 0.921
+    candidates_fr:
+    - aser (0.92, 29)
+    - nephthali (0.23, 8)
+    - dan (0.12, 5)
+    candidates_en:
+    - asher (0.90, 28)
+    - naphtali (0.25, 8)
+    - zebulun (0.12, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

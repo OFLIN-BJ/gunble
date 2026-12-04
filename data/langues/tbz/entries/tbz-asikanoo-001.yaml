@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-asikanoo-001
+language: tbz
+headword: Asikanɔɔ
+headword_ascii: asikanoo
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Askalon
+  definition_en: Ashkelon
+attested_forms:
+- form: Asikanɔɔ
+  source: bible-sim
+  count: 13
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Asikanɔɔ
+    verses: 12
+    dice: 1.0
+    candidates_fr:
+    - askalon (1.00, 11)
+    - ékron (0.41, 6)
+    - gaza (0.38, 6)
+    candidates_en:
+    - ashkelon (0.78, 7)
+    - askelon (0.43, 3)
+    - ekron (0.41, 6)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

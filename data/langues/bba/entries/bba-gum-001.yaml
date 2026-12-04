@@ -1,0 +1,50 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-gum-001
+language: bba
+headword: gum
+headword_ascii: gum
+pos: null
+senses:
+- id: 1
+  definition_fr: huile
+  definition_en: oil
+  domain: nourriture
+attested_forms:
+- form: gum
+  source: bible-sim
+  count: 352
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.66
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: gum
+    verses: 319
+    dice: 0.662
+    candidates_fr:
+    - huile (0.66, 99)
+    - graisse (0.29, 34)
+    - farine (0.19, 21)
+    candidates_en:
+    - oil (0.61, 86)
+    - fat (0.29, 37)
+    - offering (0.17, 38)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba
+- nourriture

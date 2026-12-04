@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-detekpere-001
+language: tbz
+headword: dɛtekperɛ̀
+headword_ascii: detekpere
+pos: null
+senses:
+- id: 1
+  definition_fr: acacia
+  definition_en: shittim
+attested_forms:
+- form: dɛtekperɛ̀
+  source: bible-sim
+  count: 67
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.74
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: dɛtekperɛ̀
+    verses: 63
+    dice: 0.738
+    candidates_fr:
+    - acacia (0.74, 24)
+    - cèdres (0.26, 8)
+    - bois (0.25, 25)
+    candidates_en:
+    - shittim (0.67, 23)
+    - wood (0.36, 25)
+    - cedars (0.27, 8)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

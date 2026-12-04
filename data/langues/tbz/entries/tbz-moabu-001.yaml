@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-moabu-001
+language: tbz
+headword: Mɔabu
+headword_ascii: moabu
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Moab
+  definition_en: Moab
+attested_forms:
+- form: Mɔabu
+  source: bible-sim
+  count: 148
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.86
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Mɔabu
+    verses: 138
+    dice: 0.858
+    candidates_fr:
+    - moab (0.86, 112)
+    - balak (0.14, 12)
+    - édom (0.12, 12)
+    candidates_en:
+    - moab (0.87, 110)
+    - balak (0.13, 11)
+    - moabites (0.11, 8)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

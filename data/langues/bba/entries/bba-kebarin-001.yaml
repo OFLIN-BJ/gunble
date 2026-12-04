@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-kebarin-001
+language: bba
+headword: Kebarin
+headword_ascii: kebarin
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Kebar
+  definition_en: Chebar
+attested_forms:
+- form: Kebarin
+  source: bible-sim
+  count: 5
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.67
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: Kebarin
+    verses: 5
+    dice: 0.667
+    candidates_fr:
+    - kebar (0.67, 2)
+    - fleuve (0.05, 2)
+    - près (0.02, 2)
+    candidates_en:
+    - chebar (0.67, 2)
+    - river (0.04, 2)
+    - saw (0.01, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba

@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-safeti-001
+language: tbz
+headword: Safɛti
+headword_ascii: safeti
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Japhet
+  definition_en: Japheth
+attested_forms:
+- form: Safɛti
+  source: bible-sim
+  count: 9
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Safɛti
+    verses: 9
+    dice: 0.941
+    candidates_fr:
+    - japhet (0.94, 8)
+    - sem (0.64, 7)
+    - cham (0.56, 5)
+    candidates_en:
+    - japheth (0.94, 8)
+    - shem (0.67, 7)
+    - ham (0.53, 5)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

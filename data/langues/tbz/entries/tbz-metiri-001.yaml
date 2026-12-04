@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-metiri-001
+language: tbz
+headword: mɛ́tìrì
+headword_ascii: metiri
+pos: null
+senses:
+- id: 1
+  definition_fr: coudées
+  definition_en: cubits
+attested_forms:
+- form: mɛ́tìrì
+  source: bible-sim
+  count: 206
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.85
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: mɛ́tìrì
+    verses: 131
+    dice: 0.848
+    candidates_fr:
+    - coudées (0.85, 56)
+    - largeur (0.56, 32)
+    - longueur (0.48, 27)
+    candidates_en:
+    - cubits (0.83, 54)
+    - breadth (0.53, 31)
+    - length (0.47, 27)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

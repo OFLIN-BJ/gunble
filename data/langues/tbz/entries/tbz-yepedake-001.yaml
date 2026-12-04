@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-yepedake-001
+language: tbz
+headword: yɛpedakɛ̀
+headword_ascii: yepedake
+pos: null
+senses:
+- id: 1
+  definition_fr: béliers
+  definition_en: rams
+attested_forms:
+- form: yɛpedakɛ̀
+  source: bible-sim
+  count: 49
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.76
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: yɛpedakɛ̀
+    verses: 49
+    dice: 0.756
+    candidates_fr:
+    - béliers (0.76, 34)
+    - agneaux (0.51, 27)
+    - taureaux (0.47, 20)
+    candidates_en:
+    - rams (0.70, 23)
+    - bullocks (0.48, 12)
+    - lambs (0.45, 16)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

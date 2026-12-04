@@ -1,0 +1,50 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-ita-001
+language: bba
+headword: ita
+headword_ascii: ita
+pos: null
+senses:
+- id: 1
+  definition_fr: trois
+  definition_en: three
+  domain: nombres
+attested_forms:
+- form: ita
+  source: bible-sim
+  count: 469
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.64
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: ita
+    verses: 421
+    dice: 0.643
+    candidates_fr:
+    - trois (0.64, 163)
+    - huit (0.15, 21)
+    - ans (0.14, 32)
+    candidates_en:
+    - three (0.62, 150)
+    - eight (0.13, 17)
+    - years (0.13, 34)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba
+- nombres

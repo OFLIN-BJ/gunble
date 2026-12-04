@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-sinonkpee-001
+language: tbz
+headword: sinɔ́nkpeé
+headword_ascii: sinonkpee
+pos: null
+senses:
+- id: 1
+  definition_fr: pigeons
+  definition_en: pigeons
+attested_forms:
+- form: sinɔ́nkpeé
+  source: bible-sim
+  count: 10
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.78
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: sinɔ́nkpeé
+    verses: 10
+    dice: 0.783
+    candidates_fr:
+    - pigeons (0.78, 9)
+    - vendeurs (0.57, 4)
+    - tourterelles (0.53, 5)
+    candidates_en:
+    - pigeons (0.50, 4)
+    - turtledoves (0.46, 3)
+    - doves (0.42, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-nabaadi-001
+language: tbz
+headword: Nabaadi
+headword_ascii: nabaadi
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Nabal
+  definition_en: Nabal
+attested_forms:
+- form: Nabaadi
+  source: bible-sim
+  count: 19
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.86
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Nabaadi
+    verses: 16
+    dice: 0.857
+    candidates_fr:
+    - nabal (0.86, 15)
+    - abigaïl (0.44, 7)
+    - achinoam (0.27, 3)
+    candidates_en:
+    - nabal (0.82, 14)
+    - abigail (0.45, 7)
+    - jezreelitess (0.30, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

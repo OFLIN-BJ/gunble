@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-tereru-001
+language: bba
+headword: tɛrɛru
+headword_ascii: tereru
+pos: null
+senses:
+- id: 1
+  definition_fr: bouclier
+  definition_en: shield
+attested_forms:
+- form: tɛrɛru
+  source: bible-sim
+  count: 28
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.74
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: tɛrɛru
+    verses: 28
+    dice: 0.739
+    candidates_fr:
+    - bouclier (0.74, 17)
+    - secours (0.11, 5)
+    - confie (0.11, 3)
+    candidates_en:
+    - shield (0.57, 12)
+    - buckler (0.16, 2)
+    - help (0.11, 5)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba

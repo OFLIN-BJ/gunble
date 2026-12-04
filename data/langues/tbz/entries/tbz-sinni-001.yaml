@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-sinni-001
+language: tbz
+headword: Sinni
+headword_ascii: sinni
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Sin
+  definition_en: Zin
+attested_forms:
+- form: Sinni
+  source: bible-sim
+  count: 14
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.71
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Sinni
+    verses: 13
+    dice: 0.706
+    candidates_fr:
+    - sin (0.71, 6)
+    - tsin (0.56, 5)
+    - no (0.25, 2)
+    candidates_en:
+    - zin (0.56, 5)
+    - meribah (0.24, 2)
+    - kadesh (0.22, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

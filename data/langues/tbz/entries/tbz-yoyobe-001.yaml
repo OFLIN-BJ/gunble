@@ -1,0 +1,50 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-yoyobe-001
+language: tbz
+headword: yòyóbɛ̀
+headword_ascii: yoyobe
+pos: null
+senses:
+- id: 1
+  definition_fr: chameaux
+  definition_en: camels
+  domain: animaux
+attested_forms:
+- form: yòyóbɛ̀
+  source: bible-sim
+  count: 42
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: yòyóbɛ̀
+    verses: 41
+    dice: 0.943
+    candidates_fr:
+    - chameaux (0.94, 25)
+    - ânes (0.28, 9)
+    - ânesses (0.22, 4)
+    candidates_en:
+    - camels (0.86, 22)
+    - asses (0.29, 10)
+    - maidservants (0.14, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz
+- animaux

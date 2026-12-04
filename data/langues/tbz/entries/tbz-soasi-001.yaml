@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-soasi-001
+language: tbz
+headword: Soasi
+headword_ascii: soasi
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Joas
+  definition_en: Joash
+attested_forms:
+- form: Soasi
+  source: bible-sim
+  count: 45
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.79
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Soasi
+    verses: 39
+    dice: 0.789
+    candidates_fr:
+    - joas (0.79, 28)
+    - joachaz (0.35, 9)
+    - amatsia (0.31, 10)
+    candidates_en:
+    - joash (0.74, 23)
+    - jehoahaz (0.37, 9)
+    - amaziah (0.32, 10)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

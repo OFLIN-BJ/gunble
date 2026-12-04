@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-odi-001
+language: tbz
+headword: Ɔdi
+headword_ascii: odi
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Hor
+  definition_en: Hor
+attested_forms:
+- form: Ɔdi
+  source: bible-sim
+  count: 16
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Ɔdi
+    verses: 16
+    dice: 0.96
+    candidates_fr:
+    - hor (0.96, 12)
+    - guidgad (0.27, 2)
+    - campèrent (0.11, 4)
+    candidates_en:
+    - hor (0.96, 12)
+    - hagidgad (0.27, 2)
+    - mount (0.11, 11)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

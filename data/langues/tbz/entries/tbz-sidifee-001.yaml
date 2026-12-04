@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-sidifee-001
+language: tbz
+headword: Sidifɛ̃ɛ̃
+headword_ascii: sidifee
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Silvain
+  definition_en: Silvanus
+attested_forms:
+- form: Sidifɛ̃ɛ̃
+  source: bible-sim
+  count: 4
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Sidifɛ̃ɛ̃
+    verses: 4
+    dice: 1.0
+    candidates_fr:
+    - silvain (1.00, 4)
+    - thessaloniciens (0.67, 2)
+    - timothée (0.22, 3)
+    candidates_en:
+    - silvanus (1.00, 4)
+    - thessalonians (0.57, 2)
+    - timotheus (0.29, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

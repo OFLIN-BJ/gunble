@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-itase-001
+language: bba
+headword: itase
+headword_ascii: itase
+pos: null
+senses:
+- id: 1
+  definition_fr: troisième
+  definition_en: third
+attested_forms:
+- form: itase
+  source: bible-sim
+  count: 161
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.64
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: itase
+    verses: 139
+    dice: 0.636
+    candidates_fr:
+    - troisième (0.64, 55)
+    - huitième (0.26, 14)
+    - tiers (0.15, 8)
+    candidates_en:
+    - third (0.63, 58)
+    - eighth (0.24, 12)
+    - thirteenth (0.15, 7)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba

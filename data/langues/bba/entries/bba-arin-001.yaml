@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-arin-001
+language: bba
+headword: Arin
+headword_ascii: arin
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Ar
+  definition_en: Ar
+attested_forms:
+- form: Arin
+  source: bible-sim
+  count: 5
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.73
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: Arin
+    verses: 5
+    dice: 0.727
+    candidates_fr:
+    - ar (0.73, 4)
+    - frontière (0.11, 2)
+    - moab (0.05, 3)
+    candidates_en:
+    - ar (0.73, 4)
+    - moabites (0.21, 2)
+    - moab (0.03, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba

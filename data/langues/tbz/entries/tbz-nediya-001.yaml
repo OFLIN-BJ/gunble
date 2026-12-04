@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-nediya-001
+language: tbz
+headword: Nɛdiya
+headword_ascii: nediya
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Nérija
+  definition_en: Neriah
+attested_forms:
+- form: Nɛdiya
+  source: bible-sim
+  count: 10
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Nɛdiya
+    verses: 10
+    dice: 1.0
+    candidates_fr:
+    - nérija (1.00, 10)
+    - baruc (0.56, 9)
+    - dictée (0.38, 3)
+    candidates_en:
+    - neriah (1.00, 10)
+    - baruch (0.56, 9)
+    - evidence (0.25, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

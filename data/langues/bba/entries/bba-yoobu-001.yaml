@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-yoobu-001
+language: bba
+headword: Yoobu
+headword_ascii: yoobu
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Job
+  definition_en: Job
+attested_forms:
+- form: Yoobu
+  source: bible-sim
+  count: 79
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.69
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: Yoobu
+    verses: 77
+    dice: 0.686
+    candidates_fr:
+    - job (0.69, 35)
+    - éliphaz (0.15, 5)
+    - théman (0.14, 5)
+    candidates_en:
+    - job (0.67, 38)
+    - temanite (0.14, 5)
+    - eliphaz (0.13, 5)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba

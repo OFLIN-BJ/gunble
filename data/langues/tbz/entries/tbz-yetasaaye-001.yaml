@@ -1,0 +1,47 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-yetasaaye-001
+language: tbz
+headword: yɛtã́sààyɛ̀
+headword_ascii: yetasaaye
+pos: null
+senses:
+- id: 1
+  definition_fr: précieuses
+attested_forms:
+- form: yɛtã́sààyɛ̀
+  source: bible-sim
+  count: 43
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.62
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: yɛtã́sààyɛ̀
+    verses: 38
+    dice: 0.618
+    candidates_fr:
+    - précieuses (0.62, 17)
+    - pierres (0.33, 27)
+    - onyx (0.28, 6)
+    candidates_en:
+    - precious (0.35, 17)
+    - stones (0.31, 25)
+    - onyx (0.28, 6)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-damoti-001
+language: tbz
+headword: Damɔti
+headword_ascii: damoti
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Ramoth
+  definition_en: Ramoth
+attested_forms:
+- form: Damɔti
+  source: bible-sim
+  count: 25
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Damɔti
+    verses: 25
+    dice: 0.957
+    candidates_fr:
+    - ramoth (0.96, 22)
+    - galaad (0.35, 21)
+    - renoncer (0.28, 4)
+    candidates_en:
+    - ramoth (0.94, 15)
+    - gilead (0.28, 14)
+    - joram (0.18, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

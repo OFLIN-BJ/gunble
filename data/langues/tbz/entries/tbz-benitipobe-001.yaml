@@ -1,0 +1,50 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-benitipobe-001
+language: tbz
+headword: bɛnitipòbɛ̀
+headword_ascii: benitipobe
+pos: null
+senses:
+- id: 1
+  definition_fr: femmes
+  definition_en: women
+  domain: famille
+attested_forms:
+- form: bɛnitipòbɛ̀
+  source: bible-sim
+  count: 234
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.61
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: bɛnitipòbɛ̀
+    verses: 222
+    dice: 0.609
+    candidates_fr:
+    - femmes (0.61, 134)
+    - filles (0.14, 26)
+    - étrangères (0.09, 9)
+    candidates_en:
+    - women (0.59, 98)
+    - wives (0.21, 29)
+    - daughters (0.12, 22)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz
+- famille

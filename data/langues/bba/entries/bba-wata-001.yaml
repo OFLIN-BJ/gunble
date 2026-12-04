@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-wata-001
+language: bba
+headword: wata
+headword_ascii: wata
+pos: null
+senses:
+- id: 1
+  definition_fr: soixante
+  definition_en: threescore
+attested_forms:
+- form: wata
+  source: bible-sim
+  count: 153
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: wata
+    verses: 147
+    dice: 0.94
+    candidates_fr:
+    - soixante (0.94, 70)
+    - dix (0.27, 36)
+    - cent (0.19, 22)
+    candidates_en:
+    - threescore (0.67, 38)
+    - seventy (0.43, 20)
+    - sixty (0.24, 10)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba

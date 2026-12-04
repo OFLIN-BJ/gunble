@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-lefin-001
+language: bba
+headword: Lefin
+headword_ascii: lefin
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Lévi
+  definition_en: Levi
+attested_forms:
+- form: Lefin
+  source: bible-sim
+  count: 56
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.63
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: Lefin
+    verses: 55
+    dice: 0.633
+    candidates_fr:
+    - lévi (0.63, 25)
+    - merari (0.21, 5)
+    - machli (0.15, 3)
+    candidates_en:
+    - levi (0.61, 23)
+    - merari (0.21, 5)
+    - gershon (0.15, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba

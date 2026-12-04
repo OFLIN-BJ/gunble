@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-sineyei-001
+language: tbz
+headword: sinɛ́yɛ̃ĩ
+headword_ascii: sineyei
+pos: null
+senses:
+- id: 1
+  definition_fr: soif
+  definition_en: thirst
+attested_forms:
+- form: sinɛ́yɛ̃ĩ
+  source: bible-sim
+  count: 46
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.89
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: sinɛ́yɛ̃ĩ
+    verses: 43
+    dice: 0.889
+    candidates_fr:
+    - soif (0.89, 36)
+    - faim (0.31, 15)
+    - boit (0.11, 3)
+    candidates_en:
+    - thirst (0.63, 19)
+    - thirsty (0.31, 8)
+    - athirst (0.20, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

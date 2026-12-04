@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-asaa-001
+language: tbz
+headword: Asaa
+headword_ascii: asaa
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Asa
+  definition_en: Asa
+attested_forms:
+- form: Asaa
+  source: bible-sim
+  count: 70
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.89
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Asaa
+    verses: 63
+    dice: 0.891
+    candidates_fr:
+    - asa (0.89, 45)
+    - baescha (0.26, 9)
+    - hatsar (0.20, 6)
+    candidates_en:
+    - asa (0.89, 36)
+    - baasha (0.31, 9)
+    - hazar (0.24, 6)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

@@ -1,0 +1,50 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-yani-001
+language: bba
+headword: yani
+headword_ascii: yani
+pos: null
+senses:
+- id: 1
+  definition_fr: sable
+  definition_en: sand
+  domain: nature
+attested_forms:
+- form: yani
+  source: bible-sim
+  count: 34
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.84
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: yani
+    verses: 34
+    dice: 0.837
+    candidates_fr:
+    - sable (0.84, 18)
+    - grains (0.21, 3)
+    - compter (0.18, 3)
+    candidates_en:
+    - sand (0.76, 17)
+    - shore (0.22, 4)
+    - multiply (0.11, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba
+- nature

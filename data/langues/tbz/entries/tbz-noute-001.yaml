@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-noute-001
+language: tbz
+headword: nɔ̀ùtɛ̀
+headword_ascii: noute
+pos: null
+senses:
+- id: 1
+  definition_fr: main
+  domain: corps
+attested_forms:
+- form: nɔ̀ùtɛ̀
+  source: bible-sim
+  count: 268
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.36
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: nɔ̀ùtɛ̀
+    verses: 262
+    dice: 0.359
+    candidates_fr:
+    - main (0.36, 168)
+    - droite (0.21, 43)
+    - étendit (0.11, 14)
+    candidates_en:
+    - hand (0.27, 167)
+    - right (0.16, 38)
+    - stretch (0.12, 15)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz
+- corps

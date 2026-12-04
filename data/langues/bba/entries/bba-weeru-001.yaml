@@ -1,0 +1,50 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-weeru-001
+language: bba
+headword: weeru
+headword_ascii: weeru
+pos: null
+senses:
+- id: 1
+  definition_fr: quarante
+  definition_en: forty
+  domain: nombres
+attested_forms:
+- form: weeru
+  source: bible-sim
+  count: 162
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.83
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: weeru
+    verses: 147
+    dice: 0.83
+    candidates_fr:
+    - quarante (0.83, 56)
+    - ans (0.19, 29)
+    - trente (0.13, 10)
+    candidates_en:
+    - forty (0.82, 55)
+    - years (0.17, 31)
+    - reign (0.11, 10)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba
+- nombres

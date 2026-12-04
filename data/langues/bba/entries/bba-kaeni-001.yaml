@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-kaeni-001
+language: bba
+headword: Kaɛni
+headword_ascii: kaeni
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Caïn
+  definition_en: Cain
+attested_forms:
+- form: Kaɛni
+  source: bible-sim
+  count: 17
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: Kaɛni
+    verses: 15
+    dice: 0.903
+    candidates_fr:
+    - caïn (0.90, 14)
+    - connut (0.27, 3)
+    - abel (0.18, 3)
+    candidates_en:
+    - cain (0.94, 15)
+    - sevenfold (0.21, 2)
+    - abel (0.18, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba

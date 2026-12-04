@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-peoo-001
+language: tbz
+headword: Peɔɔ
+headword_ascii: peoo
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Peor
+  definition_en: peor
+attested_forms:
+- form: Peɔɔ
+  source: bible-sim
+  count: 11
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Peɔɔ
+    verses: 11
+    dice: 0.909
+    candidates_fr:
+    - peor (0.91, 10)
+    - baal (0.12, 5)
+    - allés (0.09, 2)
+    candidates_en:
+    - peor (0.91, 10)
+    - joined (0.13, 3)
+    - baal (0.12, 5)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

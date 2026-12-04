@@ -1,0 +1,50 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-sipisitaati-001
+language: tbz
+headword: sipísìtããti
+headword_ascii: sipisitaati
+pos: null
+senses:
+- id: 1
+  definition_fr: trente
+  definition_en: thirty
+  domain: nombres
+attested_forms:
+- form: sipísìtããti
+  source: bible-sim
+  count: 111
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.62
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: sipísìtããti
+    verses: 103
+    dice: 0.616
+    candidates_fr:
+    - trente (0.62, 57)
+    - cent (0.17, 27)
+    - talent (0.11, 5)
+    candidates_en:
+    - thirty (0.58, 50)
+    - thirtieth (0.14, 6)
+    - hundred (0.13, 27)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz
+- nombres

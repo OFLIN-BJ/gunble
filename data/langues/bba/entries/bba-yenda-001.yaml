@@ -1,0 +1,50 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-yenda-001
+language: bba
+headword: yɛnda
+headword_ascii: yenda
+pos: null
+senses:
+- id: 1
+  definition_fr: vingt
+  definition_en: twenty
+  domain: nombres
+attested_forms:
+- form: yɛnda
+  source: bible-sim
+  count: 163
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.56
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: yɛnda
+    verses: 151
+    dice: 0.557
+    candidates_fr:
+    - vingt (0.56, 68)
+    - régna (0.23, 24)
+    - devint (0.22, 19)
+    candidates_en:
+    - twenty (0.55, 55)
+    - twentieth (0.24, 12)
+    - reign (0.22, 21)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba
+- nombres

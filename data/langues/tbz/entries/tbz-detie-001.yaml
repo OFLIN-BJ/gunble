@@ -1,0 +1,50 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-detie-001
+language: tbz
+headword: dɛtie
+headword_ascii: detie
+pos: null
+senses:
+- id: 1
+  definition_fr: arbres
+  definition_en: trees
+  domain: nature
+attested_forms:
+- form: dɛtie
+  source: bible-sim
+  count: 225
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.36
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: dɛtie
+    verses: 200
+    dice: 0.363
+    candidates_fr:
+    - arbres (0.36, 45)
+    - vignes (0.27, 30)
+    - vigne (0.24, 33)
+    candidates_en:
+    - trees (0.41, 56)
+    - vineyards (0.23, 24)
+    - tree (0.22, 34)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz
+- nature

@@ -1,0 +1,50 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-woo-001
+language: bba
+headword: woo
+headword_ascii: woo
+pos: null
+senses:
+- id: 1
+  definition_fr: vent
+  definition_en: wind
+  domain: nature
+attested_forms:
+- form: woo
+  source: bible-sim
+  count: 326
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.44
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: woo
+    verses: 293
+    dice: 0.443
+    candidates_fr:
+    - vent (0.44, 68)
+    - tempête (0.21, 27)
+    - glorifier (0.14, 17)
+    candidates_en:
+    - wind (0.40, 60)
+    - whirlwind (0.13, 15)
+    - tempest (0.11, 13)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba
+- nature

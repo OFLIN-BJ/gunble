@@ -1,0 +1,46 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-kayuusi-001
+language: tbz
+headword: Kayuusi
+headword_ascii: kayuusi
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Gaïus
+  definition_en: Gaius
+attested_forms:
+- form: Kayuusi
+  source: bible-sim
+  count: 4
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.86
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Kayuusi
+    verses: 4
+    dice: 0.857
+    candidates_fr:
+    - gaïus (0.86, 3)
+    candidates_en:
+    - gaius (1.00, 4)
+    - aristarchus (0.44, 2)
+    - whole (0.02, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-timontee-001
+language: tbz
+headword: Timɔntee
+headword_ascii: timontee
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Timothée
+  definition_en: Timotheus
+attested_forms:
+- form: Timɔntee
+  source: bible-sim
+  count: 29
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.86
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Timɔntee
+    verses: 29
+    dice: 0.863
+    candidates_fr:
+    - timothée (0.86, 22)
+    - silvain (0.19, 3)
+    - silas (0.14, 3)
+    candidates_en:
+    - timotheus (0.74, 17)
+    - timothy (0.33, 6)
+    - thessalonians (0.19, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

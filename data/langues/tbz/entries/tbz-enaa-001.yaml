@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-enaa-001
+language: tbz
+headword: Enaa
+headword_ascii: enaa
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Héna
+  definition_en: Hena
+attested_forms:
+- form: Enaa
+  source: bible-sim
+  count: 3
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Enaa
+    verses: 3
+    dice: 1.0
+    candidates_fr:
+    - héna (1.00, 3)
+    - ivva (1.00, 3)
+    - arpad (0.67, 3)
+    candidates_en:
+    - hena (1.00, 3)
+    - ivah (1.00, 3)
+    - sepharvaim (0.67, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

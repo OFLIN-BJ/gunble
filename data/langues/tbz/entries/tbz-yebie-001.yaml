@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-yebie-001
+language: tbz
+headword: yɛbie
+headword_ascii: yebie
+pos: null
+senses:
+- id: 1
+  definition_fr: ans
+  definition_en: years
+attested_forms:
+- form: yɛbie
+  source: bible-sim
+  count: 505
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.86
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: yɛbie
+    verses: 440
+    dice: 0.858
+    candidates_fr:
+    - ans (0.86, 276)
+    - vingt (0.26, 78)
+    - régna (0.25, 60)
+    candidates_en:
+    - years (0.88, 313)
+    - old (0.31, 99)
+    - reigned (0.24, 57)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

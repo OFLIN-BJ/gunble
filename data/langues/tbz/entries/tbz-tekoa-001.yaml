@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-tekoa-001
+language: tbz
+headword: Tekoa
+headword_ascii: tekoa
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Tekoa
+  definition_en: Tekoa
+attested_forms:
+- form: Tekoa
+  source: bible-sim
+  count: 9
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.78
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Tekoa
+    verses: 9
+    dice: 0.778
+    candidates_fr:
+    - tekoa (0.78, 7)
+    - ikkesch (0.55, 3)
+    - ira (0.14, 3)
+    candidates_en:
+    - tekoa (0.62, 4)
+    - ikkesh (0.55, 3)
+    - tekoite (0.55, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

@@ -1,0 +1,47 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-yeo-001
+language: tbz
+headword: yɛɔ̃
+headword_ascii: yeo
+pos: null
+senses:
+- id: 1
+  definition_fr: foie
+attested_forms:
+- form: yɛɔ̃
+  source: bible-sim
+  count: 12
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: yɛɔ̃
+    verses: 12
+    dice: 1.0
+    candidates_fr:
+    - foie (1.00, 10)
+    - rognons (0.95, 9)
+    - lobe (0.72, 9)
+    candidates_en:
+    - caul (1.00, 9)
+    - liver (0.95, 9)
+    - kidneys (0.90, 9)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

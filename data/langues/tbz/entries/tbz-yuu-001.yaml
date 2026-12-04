@@ -1,0 +1,50 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-yuu-001
+language: tbz
+headword: yuu
+headword_ascii: yuu
+pos: null
+senses:
+- id: 1
+  definition_fr: tête
+  definition_en: head
+  domain: corps
+attested_forms:
+- form: yuu
+  source: bible-sim
+  count: 184
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.4
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: yuu
+    verses: 180
+    dice: 0.4
+    candidates_fr:
+    - tête (0.40, 95)
+    - posera (0.12, 10)
+    - huile (0.11, 17)
+    candidates_en:
+    - head (0.44, 89)
+    - oil (0.11, 15)
+    - anointed (0.09, 10)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz
+- corps

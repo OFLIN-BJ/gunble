@@ -1,0 +1,50 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-yo-001
+language: tbz
+headword: yɔ̃
+headword_ascii: yo
+pos: null
+senses:
+- id: 1
+  definition_fr: mère
+  definition_en: mother
+  domain: famille
+attested_forms:
+- form: yɔ̃
+  source: bible-sim
+  count: 348
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.79
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: yɔ̃
+    verses: 315
+    dice: 0.792
+    candidates_fr:
+    - mère (0.79, 215)
+    - appelait (0.15, 25)
+    - père (0.14, 78)
+    candidates_en:
+    - mother (0.78, 205)
+    - father (0.14, 78)
+    - reign (0.12, 24)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz
+- famille

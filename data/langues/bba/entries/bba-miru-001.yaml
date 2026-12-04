@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-miru-001
+language: bba
+headword: miru
+headword_ascii: miru
+pos: null
+senses:
+- id: 1
+  definition_fr: myrrhe
+  definition_en: myrrh
+attested_forms:
+- form: miru
+  source: bible-sim
+  count: 13
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.83
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: miru
+    verses: 13
+    dice: 0.833
+    candidates_fr:
+    - myrrhe (0.83, 10)
+    - aloès (0.40, 3)
+    - aromates (0.32, 5)
+    candidates_en:
+    - myrrh (0.76, 8)
+    - frankincense (0.36, 4)
+    - cinnamon (0.33, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba

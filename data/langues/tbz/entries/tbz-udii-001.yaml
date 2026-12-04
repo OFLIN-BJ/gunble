@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-udii-001
+language: tbz
+headword: Udii
+headword_ascii: udii
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Urie
+  definition_en: Uriah
+attested_forms:
+- form: Udii
+  source: bible-sim
+  count: 28
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.83
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Udii
+    verses: 27
+    dice: 0.833
+    candidates_fr:
+    - urie (0.83, 25)
+    - héthien (0.45, 10)
+    - achaz (0.09, 3)
+    candidates_en:
+    - uriah (0.78, 19)
+    - hittite (0.41, 10)
+    - urijah (0.23, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

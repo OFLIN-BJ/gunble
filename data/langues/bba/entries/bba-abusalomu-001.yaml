@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-abusalomu-001
+language: bba
+headword: Abusalɔmu
+headword_ascii: abusalomu
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Absalom
+  definition_en: Absalom
+attested_forms:
+- form: Abusalɔmu
+  source: bible-sim
+  count: 67
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.66
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: Abusalɔmu
+    verses: 63
+    dice: 0.659
+    candidates_fr:
+    - absalom (0.66, 28)
+    - achitophel (0.31, 7)
+    - huschaï (0.19, 4)
+    candidates_en:
+    - absalom (0.64, 27)
+    - ahithophel (0.31, 7)
+    - hushai (0.19, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba

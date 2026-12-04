@@ -1,0 +1,50 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-ciete-001
+language: tbz
+headword: cĩ́ɛ̃̀tɛ̀
+headword_ascii: ciete
+pos: null
+senses:
+- id: 1
+  definition_fr: maison
+  definition_en: house
+  domain: maison
+attested_forms:
+- form: cĩ́ɛ̃̀tɛ̀
+  source: bible-sim
+  count: 1026
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.45
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: cĩ́ɛ̃̀tɛ̀
+    verses: 953
+    dice: 0.451
+    candidates_fr:
+    - maison (0.45, 495)
+    - chez (0.12, 65)
+    - sanctuaire (0.09, 44)
+    candidates_en:
+    - house (0.43, 459)
+    - s (0.12, 127)
+    - sanctuary (0.08, 37)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz
+- maison

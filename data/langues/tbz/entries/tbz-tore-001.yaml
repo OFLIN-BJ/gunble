@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-tore-001
+language: tbz
+headword: tɔ̃rɛ̀
+headword_ascii: tore
+pos: null
+senses:
+- id: 1
+  definition_fr: apôtres
+  definition_en: apostles
+attested_forms:
+- form: tɔ̃rɛ̀
+  source: bible-sim
+  count: 85
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.64
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: tɔ̃rɛ̀
+    verses: 83
+    dice: 0.639
+    candidates_fr:
+    - apôtres (0.64, 46)
+    - anges (0.17, 14)
+    - église (0.06, 5)
+    candidates_en:
+    - apostles (0.65, 45)
+    - angels (0.19, 15)
+    - church (0.07, 5)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

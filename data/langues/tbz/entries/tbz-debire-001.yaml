@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-debire-001
+language: tbz
+headword: dɛbirɛ
+headword_ascii: debire
+pos: null
+senses:
+- id: 1
+  definition_fr: enfant
+  domain: famille
+attested_forms:
+- form: dɛbirɛ
+  source: bible-sim
+  count: 310
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.4
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: dɛbirɛ
+    verses: 270
+    dice: 0.401
+    candidates_fr:
+    - enfant (0.40, 78)
+    - petit (0.11, 18)
+    - mère (0.10, 25)
+    candidates_en:
+    - child (0.36, 71)
+    - son (0.12, 92)
+    - mother (0.09, 23)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz
+- famille

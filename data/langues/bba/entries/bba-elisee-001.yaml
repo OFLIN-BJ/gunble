@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-elisee-001
+language: bba
+headword: Elisee
+headword_ascii: elisee
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Élisée
+  definition_en: Elisha
+attested_forms:
+- form: Elisee
+  source: bible-sim
+  count: 110
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.78
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: Elisee
+    verses: 93
+    dice: 0.777
+    candidates_fr:
+    - élisée (0.78, 61)
+    - guéhazi (0.23, 12)
+    - élie (0.12, 10)
+    candidates_en:
+    - elisha (0.61, 40)
+    - gehazi (0.18, 9)
+    - elijah (0.14, 10)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba

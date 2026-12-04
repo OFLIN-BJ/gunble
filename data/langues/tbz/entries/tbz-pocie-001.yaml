@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-pocie-001
+language: tbz
+headword: pocĩɛ̃̀
+headword_ascii: pocie
+pos: null
+senses:
+- id: 1
+  definition_fr: concubines
+  definition_en: concubines
+attested_forms:
+- form: pocĩɛ̃̀
+  source: bible-sim
+  count: 14
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.84
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: pocĩɛ̃̀
+    verses: 13
+    dice: 0.842
+    candidates_fr:
+    - concubines (0.84, 8)
+    - laissées (0.36, 2)
+    - garder (0.15, 3)
+    candidates_en:
+    - concubines (0.88, 7)
+    - absalom (0.12, 3)
+    - women (0.04, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

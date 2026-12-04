@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-sammarimube-001
+language: tbz
+headword: sãmmarímúbɛ̀
+headword_ascii: sammarimube
+pos: null
+senses:
+- id: 1
+  definition_fr: ânes
+  definition_en: asses
+attested_forms:
+- form: sãmmarímúbɛ̀
+  source: bible-sim
+  count: 50
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.72
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: sãmmarímúbɛ̀
+    verses: 50
+    dice: 0.716
+    candidates_fr:
+    - ânes (0.72, 29)
+    - ânesses (0.34, 9)
+    - chameaux (0.29, 10)
+    candidates_en:
+    - asses (0.78, 33)
+    - camels (0.26, 9)
+    - oxen (0.21, 10)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

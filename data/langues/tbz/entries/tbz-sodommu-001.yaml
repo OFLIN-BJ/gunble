@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-sodommu-001
+language: tbz
+headword: Sodɔmmu
+headword_ascii: sodommu
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Sodome
+  definition_en: Sodom
+attested_forms:
+- form: Sodɔmmu
+  source: bible-sim
+  count: 43
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Sodɔmmu
+    verses: 43
+    dice: 0.904
+    candidates_fr:
+    - sodome (0.90, 33)
+    - gomorrhe (0.65, 18)
+    - adma (0.16, 3)
+    candidates_en:
+    - sodom (0.89, 33)
+    - gomorrah (0.62, 16)
+    - admah (0.16, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

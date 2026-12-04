@@ -1,208 +1,89 @@
-[
- {
-  "id": "bba-wikt-84c363b4",
-  "mot": "Gambaru",
+{
+ "Gambaru": {
+  "categorie": "noun",
+  "en": [
+   "Hausa people",
+   "Hausa language"
+  ],
+  "fr": []
+ },
+ "agogo": {
+  "categorie": "noun",
+  "en": [
+   "watch; clock"
+  ],
+  "fr": []
+ },
+ "baaba": {
   "categorie": "nom",
-  "statut": "proposed",
-  "sens": [
-   {
-    "fr": "Haoussa (peuple) ; langue haoussa",
-    "en": "Hausa people; Hausa language"
-   }
-  ],
-  "frequence": 0,
-  "sources": [
-   "wiktionnaire"
-  ],
-  "confirme_par": [
-   "wiktionnaire"
+  "en": [],
+  "fr": [
+   "papa, père"
   ]
  },
- {
-  "id": "bba-wikt-0dce3296",
-  "mot": "agogo",
+ "baatɔnum": {
   "categorie": "nom",
-  "statut": "proposed",
-  "sens": [
-   {
-    "fr": "montre ; horloge",
-    "en": "watch; clock"
-   }
-  ],
-  "frequence": 0,
-  "sources": [
-   "wiktionnaire"
-  ],
-  "confirme_par": [
-   "wiktionnaire"
+  "en": [],
+  "fr": [
+   "bba baatonum"
   ]
  },
- {
-  "id": "bba-wikt-21cc0ea2",
-  "mot": "baaba",
-  "categorie": "nom",
-  "statut": "proposed",
-  "sens": [
-   {
-    "fr": "papa, père"
-   }
+ "barɔ": {
+  "categorie": "noun",
+  "en": [
+   "griot, storyteller, chanter"
   ],
-  "frequence": 0,
-  "sources": [
-   "wiktionnaire"
-  ],
-  "confirme_par": [
-   "wiktionnaire"
-  ]
+  "fr": []
  },
- {
-  "id": "bba-wikt-b864c2de",
-  "mot": "baatɔnum",
-  "categorie": "nom",
-  "statut": "proposed",
-  "sens": [
-   {
-    "fr": "le bariba (langue)"
-   }
+ "bɔ̃ɔ": {
+  "categorie": "noun",
+  "en": [
+   "bank of river, canal",
+   "dog",
+   "adviser; close associate, disciple"
   ],
-  "frequence": 0,
-  "sources": [
-   "wiktionnaire"
-  ],
-  "confirme_par": [
-   "wiktionnaire"
-  ]
+  "fr": []
  },
- {
-  "id": "bba-wikt-b11f34c1",
-  "mot": "barɔ",
-  "categorie": "nom",
-  "statut": "proposed",
-  "sens": [
-   {
-    "fr": "griot, conteur, chanteur",
-    "en": "griot, storyteller, chanter"
-   }
+ "bɛɛrɛ": {
+  "categorie": "noun",
+  "en": [
+   "older sibling of the same sex"
   ],
-  "frequence": 0,
-  "sources": [
-   "wiktionnaire"
-  ],
-  "confirme_par": [
-   "wiktionnaire"
-  ]
+  "fr": []
  },
- {
-  "id": "bba-wikt-9f02b429",
-  "mot": "bɔ̃ɔ",
-  "categorie": "nom",
-  "statut": "proposed",
-  "sens": [
-   {
-    "fr": "rive, canal ; chien ; conseiller ; proche, disciple",
-    "en": "bank of river, canal; dog; adviser; close associate, disciple"
-   }
+ "diki": {
+  "categorie": "noun",
+  "en": [
+   "mirror, window"
   ],
-  "frequence": 0,
-  "sources": [
-   "wiktionnaire"
-  ],
-  "confirme_par": [
-   "wiktionnaire"
-  ]
+  "fr": []
  },
- {
-  "id": "bba-wikt-0f88a78d",
-  "mot": "bɛɛrɛ",
-  "categorie": "nom",
-  "statut": "proposed",
-  "sens": [
-   {
-    "fr": "aîné(e) du même sexe",
-    "en": "older sibling of the same sex"
-   }
+ "gora": {
+  "categorie": "noun",
+  "en": [
+   "brown horse; ginger horse"
   ],
-  "frequence": 0,
-  "sources": [
-   "wiktionnaire"
-  ],
-  "confirme_par": [
-   "wiktionnaire"
-  ]
+  "fr": []
  },
- {
-  "id": "bba-wikt-34350cbf",
-  "mot": "diki",
-  "categorie": "nom",
-  "statut": "proposed",
-  "sens": [
-   {
-    "fr": "miroir, fenêtre",
-    "en": "mirror, window"
-   }
+ "nim": {
+  "categorie": "noun",
+  "en": [
+   "water"
   ],
-  "frequence": 0,
-  "sources": [
-   "wiktionnaire"
-  ],
-  "confirme_par": [
-   "wiktionnaire"
-  ]
+  "fr": []
  },
- {
-  "id": "bba-wikt-2a9df0c8",
-  "mot": "gora",
-  "categorie": "nom",
-  "statut": "proposed",
-  "sens": [
-   {
-    "fr": "cheval brun ; cheval alezan",
-    "en": "brown horse; ginger horse"
-   }
+ "sibi": {
+  "categorie": "noun",
+  "en": [
+   "spoon"
   ],
-  "frequence": 0,
-  "sources": [
-   "wiktionnaire"
-  ],
-  "confirme_par": [
-   "wiktionnaire"
-  ]
+  "fr": []
  },
- {
-  "id": "bba-wikt-053d5353",
-  "mot": "sibi",
+ "tɔnu": {
   "categorie": "nom",
-  "statut": "proposed",
-  "sens": [
-   {
-    "fr": "cuillère",
-    "en": "spoon"
-   }
-  ],
-  "frequence": 0,
-  "sources": [
-   "wiktionnaire"
-  ],
-  "confirme_par": [
-   "wiktionnaire"
-  ]
- },
- {
-  "id": "bba-wikt-06af83c4",
-  "mot": "tɔnu",
-  "categorie": "nom",
-  "statut": "proposed",
-  "sens": [
-   {
-    "fr": "Personne, homme, être humain"
-   }
-  ],
-  "frequence": 0,
-  "sources": [
-   "wiktionnaire"
-  ],
-  "confirme_par": [
-   "wiktionnaire"
+  "en": [],
+  "fr": [
+   "Personne, homme, être humain"
   ]
  }
-]
+}

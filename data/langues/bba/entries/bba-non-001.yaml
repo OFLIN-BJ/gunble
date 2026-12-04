@@ -1,0 +1,47 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-non-001
+language: bba
+headword: nɔn
+headword_ascii: non
+pos: null
+senses:
+- id: 1
+  definition_fr: fois
+attested_forms:
+- form: nɔn
+  source: bible-sim
+  count: 221
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.65
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: nɔn
+    verses: 198
+    dice: 0.645
+    candidates_fr:
+    - fois (0.64, 99)
+    - seconde (0.15, 14)
+    - trois (0.12, 25)
+    candidates_en:
+    - times (0.28, 30)
+    - once (0.22, 19)
+    - thrice (0.16, 12)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba

@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-yoyakimu-001
+language: bba
+headword: Yoyakimu
+headword_ascii: yoyakimu
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Jojakim
+  definition_en: Jehoiakim
+attested_forms:
+- form: Yoyakimu
+  source: bible-sim
+  count: 33
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.82
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: Yoyakimu
+    verses: 31
+    dice: 0.816
+    candidates_fr:
+    - jojakim (0.82, 20)
+    - josias (0.26, 7)
+    - néco (0.22, 3)
+    candidates_en:
+    - jehoiakim (0.79, 19)
+    - josiah (0.29, 7)
+    - necho (0.17, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba

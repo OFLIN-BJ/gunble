@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-osiasi-001
+language: tbz
+headword: Osiasi
+headword_ascii: osiasi
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Ozias
+  definition_en: Uzziah
+attested_forms:
+- form: Osiasi
+  source: bible-sim
+  count: 20
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.77
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Osiasi
+    verses: 19
+    dice: 0.766
+    candidates_fr:
+    - ozias (0.77, 18)
+    - jotham (0.19, 4)
+    - pékach (0.14, 2)
+    candidates_en:
+    - uzziah (0.78, 16)
+    - jotham (0.16, 3)
+    - pekah (0.14, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

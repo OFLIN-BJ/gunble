@@ -1,0 +1,50 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-naasu-001
+language: bba
+headword: naasu
+headword_ascii: naasu
+pos: null
+senses:
+- id: 1
+  definition_fr: pieds
+  definition_en: feet
+  domain: corps
+attested_forms:
+- form: naasu
+  source: bible-sim
+  count: 137
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.43
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: naasu
+    verses: 134
+    dice: 0.426
+    candidates_fr:
+    - pieds (0.43, 53)
+    - pied (0.21, 16)
+    - reptiles (0.10, 5)
+    candidates_en:
+    - feet (0.40, 48)
+    - foot (0.21, 14)
+    - washed (0.11, 6)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba
+- corps

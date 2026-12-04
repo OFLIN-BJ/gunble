@@ -1,0 +1,50 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-dibodaa-001
+language: tbz
+headword: dibɔdaà
+headword_ascii: dibodaa
+pos: null
+senses:
+- id: 1
+  definition_fr: bouc
+  definition_en: goat
+  domain: animaux
+attested_forms:
+- form: dibɔdaà
+  source: bible-sim
+  count: 34
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.87
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: dibɔdaà
+    verses: 34
+    dice: 0.87
+    candidates_fr:
+    - bouc (0.87, 30)
+    - perpétuel (0.33, 10)
+    - libation (0.33, 9)
+    candidates_en:
+    - goat (0.62, 14)
+    - kid (0.27, 6)
+    - blemish (0.20, 6)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz
+- animaux

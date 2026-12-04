@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-wono-001
+language: bba
+headword: wɔnɔ
+headword_ascii: wono
+pos: null
+senses:
+- id: 1
+  definition_fr: frère
+  domain: famille
+attested_forms:
+- form: wɔnɔ
+  source: bible-sim
+  count: 135
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.39
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: wɔnɔ
+    verses: 125
+    dice: 0.386
+    candidates_fr:
+    - frère (0.39, 60)
+    - sœur (0.20, 16)
+    - nudité (0.12, 8)
+    candidates_en:
+    - brother (0.39, 62)
+    - sister (0.18, 15)
+    - younger (0.15, 9)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba
+- famille

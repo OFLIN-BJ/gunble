@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-basanin-001
+language: bba
+headword: Basanin
+headword_ascii: basanin
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Basan
+  definition_en: Bashan
+attested_forms:
+- form: Basanin
+  source: bible-sim
+  count: 34
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.71
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: Basanin
+    verses: 32
+    dice: 0.711
+    candidates_fr:
+    - basan (0.71, 16)
+    - og (0.60, 9)
+    - édréï (0.35, 4)
+    candidates_en:
+    - bashan (0.67, 14)
+    - og (0.62, 9)
+    - edrei (0.36, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba

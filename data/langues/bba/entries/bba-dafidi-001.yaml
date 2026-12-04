@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-dafidi-001
+language: bba
+headword: Dafidi
+headword_ascii: dafidi
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: David
+  definition_en: David
+attested_forms:
+- form: Dafidi
+  source: bible-sim
+  count: 739
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.76
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: Dafidi
+    verses: 671
+    dice: 0.758
+    candidates_fr:
+    - david (0.76, 392)
+    - saül (0.27, 88)
+    - roi (0.09, 79)
+    candidates_en:
+    - david (0.75, 371)
+    - saul (0.25, 79)
+    - jonathan (0.10, 25)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba

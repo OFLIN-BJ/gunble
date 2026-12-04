@@ -1,0 +1,44 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-akisibu-001
+language: tbz
+headword: Akisibu
+headword_ascii: akisibu
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Aczib
+  definition_en: Achzib
+attested_forms:
+- form: Akisibu
+  source: bible-sim
+  count: 4
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Akisibu
+    verses: 4
+    dice: 1.0
+    candidates_fr:
+    - aczib (1.00, 4)
+    candidates_en:
+    - achzib (1.00, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-too-001
+language: bba
+headword: tɔ̃ɔ
+headword_ascii: too
+pos: null
+senses:
+- id: 1
+  definition_fr: jour
+  domain: temps
+attested_forms:
+- form: tɔ̃ɔ
+  source: bible-sim
+  count: 873
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.38
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: tɔ̃ɔ
+    verses: 757
+    dice: 0.379
+    candidates_fr:
+    - jour (0.38, 266)
+    - sabbat (0.26, 78)
+    - fête (0.20, 57)
+    candidates_en:
+    - day (0.35, 266)
+    - sabbath (0.28, 82)
+    - feast (0.21, 61)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba
+- temps

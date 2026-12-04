@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-diwuotonni-001
+language: tbz
+headword: diwũɔ̃tɔ̀nnì
+headword_ascii: diwuotonni
+pos: null
+senses:
+- id: 1
+  definition_fr: autel
+  definition_en: altar
+attested_forms:
+- form: diwũɔ̃tɔ̀nnì
+  source: bible-sim
+  count: 234
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.69
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: diwũɔ̃tɔ̀nnì
+    verses: 216
+    dice: 0.686
+    candidates_fr:
+    - autel (0.69, 150)
+    - holocaustes (0.20, 26)
+    - cornes (0.11, 12)
+    candidates_en:
+    - altar (0.68, 142)
+    - burnt (0.17, 34)
+    - offering (0.13, 33)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

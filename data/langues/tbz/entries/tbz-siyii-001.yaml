@@ -1,0 +1,50 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-siyii-001
+language: tbz
+headword: siyĩĩ
+headword_ascii: siyii
+pos: null
+senses:
+- id: 1
+  definition_fr: poissons
+  definition_en: fishes
+  domain: animaux
+attested_forms:
+- form: siyĩĩ
+  source: bible-sim
+  count: 54
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.87
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: siyĩĩ
+    verses: 53
+    dice: 0.871
+    candidates_fr:
+    - poissons (0.87, 37)
+    - rompit (0.16, 5)
+    - oiseaux (0.14, 9)
+    candidates_en:
+    - fishes (0.68, 23)
+    - fish (0.44, 14)
+    - loaves (0.28, 10)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz
+- animaux

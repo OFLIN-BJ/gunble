@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-disoowuo-001
+language: tbz
+headword: disɔɔwũɔ̃̀
+headword_ascii: disoowuo
+pos: null
+senses:
+- id: 1
+  definition_fr: airain
+  definition_en: brass
+attested_forms:
+- form: disɔɔwũɔ̃̀
+  source: bible-sim
+  count: 151
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.78
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: disɔɔwũɔ̃̀
+    verses: 136
+    dice: 0.782
+    candidates_fr:
+    - airain (0.78, 61)
+    - fer (0.27, 18)
+    - ustensiles (0.14, 10)
+    candidates_en:
+    - brass (0.69, 45)
+    - brasen (0.28, 12)
+    - iron (0.27, 17)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

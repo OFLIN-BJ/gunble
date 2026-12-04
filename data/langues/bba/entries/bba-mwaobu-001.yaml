@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-mwaobu-001
+language: bba
+headword: mwaɔbu
+headword_ascii: mwaobu
+pos: null
+senses:
+- id: 1
+  definition_fr: publicains
+  definition_en: publicans
+attested_forms:
+- form: mwaɔbu
+  source: bible-sim
+  count: 14
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.88
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: mwaɔbu
+    verses: 13
+    dice: 0.88
+    candidates_fr:
+    - publicains (0.88, 11)
+    - mauvaise (0.32, 8)
+    - mangeur (0.31, 2)
+    candidates_en:
+    - publicans (0.88, 11)
+    - sinners (0.33, 8)
+    - gluttonous (0.31, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba

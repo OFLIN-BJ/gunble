@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-noobuse-001
+language: bba
+headword: nɔɔbuse
+headword_ascii: noobuse
+pos: null
+senses:
+- id: 1
+  definition_fr: cinquième
+  definition_en: fifth
+attested_forms:
+- form: nɔɔbuse
+  source: bible-sim
+  count: 46
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.64
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: nɔɔbuse
+    verses: 43
+    dice: 0.644
+    candidates_fr:
+    - cinquième (0.64, 19)
+    - quinzième (0.40, 7)
+    - mois (0.13, 11)
+    candidates_en:
+    - fifth (0.63, 18)
+    - fifteenth (0.40, 7)
+    - month (0.17, 11)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba

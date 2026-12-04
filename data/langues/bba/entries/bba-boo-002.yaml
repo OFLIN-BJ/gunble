@@ -1,0 +1,45 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-boo-002
+language: bba
+headword: bɔ̃ɔ
+headword_ascii: boo
+pos: nom
+senses:
+- id: 1
+  definition_fr: rive, canal ; chien ; conseiller ; proche, disciple
+  definition_en: bank of river, canal; dog; adviser; close associate, disciple
+attested_forms:
+- form: bɔ̃ɔ
+  source: bible-sim
+  count: 113
+- form: bɔ̃ɔ
+  source: wiktionnaire
+  count: 0
+provenance:
+  origin: wiktionnaire
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.7
+  open_questions:
+  - 'Définition du Wiktionnaire : à confirmer par un locuteur.'
+  evidence:
+  - sense: 1
+    corpus: wiktionnaire-bba
+    verdict: confirme
+    form: bɔ̃ɔ
+    candidates_en:
+    - bank of river, canal
+    - dog
+    - adviser; close associate, disciple
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba

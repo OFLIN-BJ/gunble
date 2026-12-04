@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-kudabeku-001
+language: tbz
+headword: kudabɛkù
+headword_ascii: kudabeku
+pos: null
+senses:
+- id: 1
+  definition_fr: barque
+  definition_en: ship
+attested_forms:
+- form: kudabɛkù
+  source: bible-sim
+  count: 48
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.85
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: kudabɛkù
+    verses: 48
+    dice: 0.848
+    candidates_fr:
+    - barque (0.85, 39)
+    - monta (0.13, 10)
+    - aussitôt (0.13, 8)
+    candidates_en:
+    - ship (0.64, 36)
+    - straightway (0.12, 5)
+    - ships (0.10, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

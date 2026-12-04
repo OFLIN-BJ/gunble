@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-imida-001
+language: tbz
+headword: Imida
+headword_ascii: imida
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Jimla
+  definition_en: Imla
+attested_forms:
+- form: Imida
+  source: bible-sim
+  count: 5
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.89
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Imida
+    verses: 5
+    dice: 0.889
+    candidates_fr:
+    - jimla (0.89, 4)
+    - michée (0.19, 4)
+    - eunuque (0.18, 2)
+    candidates_en:
+    - imla (0.80, 2)
+    - micaiah (0.33, 2)
+    - son (0.00, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

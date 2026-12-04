@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-anameedi-001
+language: tbz
+headword: Anamɛɛdi
+headword_ascii: anameedi
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Hanameel
+  definition_en: Hanameel
+attested_forms:
+- form: Anamɛɛdi
+  source: bible-sim
+  count: 4
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Anamɛɛdi
+    verses: 4
+    dice: 1.0
+    candidates_fr:
+    - hanameel (1.00, 4)
+    - oncle (0.42, 4)
+    - anathoth (0.33, 3)
+    candidates_en:
+    - hanameel (1.00, 4)
+    - uncle (0.42, 4)
+    - anathoth (0.40, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

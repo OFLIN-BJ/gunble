@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-inommu-001
+language: tbz
+headword: Inɔmmu
+headword_ascii: inommu
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Hinnom
+  definition_en: Hinnom
+attested_forms:
+- form: Inɔmmu
+  source: bible-sim
+  count: 13
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Inɔmmu
+    verses: 11
+    dice: 1.0
+    candidates_fr:
+    - hinnom (1.00, 11)
+    - topheth (0.42, 4)
+    - ben (0.30, 7)
+    candidates_en:
+    - hinnom (1.00, 11)
+    - tophet (0.32, 3)
+    - molech (0.21, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

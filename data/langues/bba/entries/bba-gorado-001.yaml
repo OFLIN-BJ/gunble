@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-gorado-001
+language: bba
+headword: gɔrado
+headword_ascii: gorado
+pos: null
+senses:
+- id: 1
+  definition_fr: ange
+  definition_en: angel
+attested_forms:
+- form: gɔrado
+  source: bible-sim
+  count: 239
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.82
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: gɔrado
+    verses: 226
+    dice: 0.818
+    candidates_fr:
+    - ange (0.82, 124)
+    - anges (0.12, 14)
+    - trompette (0.09, 10)
+    candidates_en:
+    - angel (0.83, 124)
+    - angels (0.12, 14)
+    - heaven (0.08, 23)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba

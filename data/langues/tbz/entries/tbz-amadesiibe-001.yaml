@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-amadesiibe-001
+language: tbz
+headword: Amadesiibɛ
+headword_ascii: amadesiibe
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Amalek
+  definition_en: Amalekites
+attested_forms:
+- form: Amadesiibɛ
+  source: bible-sim
+  count: 41
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.67
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Amadesiibɛ
+    verses: 39
+    dice: 0.667
+    candidates_fr:
+    - amalek (0.67, 21)
+    - amalécites (0.47, 12)
+    - amalécite (0.10, 2)
+    candidates_en:
+    - amalekites (0.63, 18)
+    - amalek (0.49, 13)
+    - midianites (0.11, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

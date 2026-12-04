@@ -1,0 +1,50 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-menaamie-001
+language: tbz
+headword: mɛnaamiɛ̀
+headword_ascii: menaamie
+pos: null
+senses:
+- id: 1
+  definition_fr: lait
+  definition_en: milk
+  domain: nourriture
+attested_forms:
+- form: mɛnaamiɛ̀
+  source: bible-sim
+  count: 30
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.74
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: mɛnaamiɛ̀
+    verses: 29
+    dice: 0.743
+    candidates_fr:
+    - lait (0.74, 26)
+    - coulent (0.65, 16)
+    - miel (0.46, 19)
+    candidates_en:
+    - milk (0.74, 25)
+    - floweth (0.56, 10)
+    - honey (0.52, 19)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz
+- nourriture

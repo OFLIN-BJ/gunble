@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-rutu-001
+language: bba
+headword: Rutu
+headword_ascii: rutu
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Ruth
+  definition_en: Ruth
+attested_forms:
+- form: Rutu
+  source: bible-sim
+  count: 28
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.67
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: Rutu
+    verses: 25
+    dice: 0.667
+    candidates_fr:
+    - ruth (0.67, 11)
+    - boaz (0.41, 9)
+    - moabite (0.29, 4)
+    candidates_en:
+    - ruth (0.55, 8)
+    - boaz (0.34, 7)
+    - moabitess (0.32, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba

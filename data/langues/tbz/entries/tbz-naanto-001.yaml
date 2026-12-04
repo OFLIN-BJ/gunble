@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-naanto-001
+language: tbz
+headword: náaǹtò
+headword_ascii: naanto
+pos: null
+senses:
+- id: 1
+  definition_fr: prophète
+  definition_en: prophet
+attested_forms:
+- form: náaǹtò
+  source: bible-sim
+  count: 222
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.71
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: náaǹtò
+    verses: 212
+    dice: 0.707
+    candidates_fr:
+    - prophète (0.71, 129)
+    - ésaïe (0.18, 22)
+    - accomplît (0.11, 11)
+    candidates_en:
+    - prophet (0.70, 126)
+    - esaias (0.14, 14)
+    - seer (0.10, 10)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

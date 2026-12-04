@@ -1,0 +1,50 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-diwetiri-001
+language: tbz
+headword: diwɛtirì
+headword_ascii: diwetiri
+pos: null
+senses:
+- id: 1
+  definition_fr: nuée
+  definition_en: cloud
+  domain: nature
+attested_forms:
+- form: diwɛtirì
+  source: bible-sim
+  count: 62
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.67
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: diwɛtirì
+    verses: 58
+    dice: 0.667
+    candidates_fr:
+    - nuée (0.67, 38)
+    - partaient (0.25, 7)
+    - colonne (0.22, 7)
+    candidates_en:
+    - cloud (0.61, 40)
+    - pillar (0.19, 7)
+    - journeyed (0.15, 6)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz
+- nature

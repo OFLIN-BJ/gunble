@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-mowisi-001
+language: bba
+headword: Mɔwisi
+headword_ascii: mowisi
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Moïse
+  definition_en: Moses
+attested_forms:
+- form: Mɔwisi
+  source: bible-sim
+  count: 751
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.87
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: Mɔwisi
+    verses: 719
+    dice: 0.872
+    candidates_fr:
+    - moïse (0.87, 341)
+    - parla (0.23, 53)
+    - aaron (0.19, 50)
+    candidates_en:
+    - moses (0.85, 313)
+    - spake (0.21, 72)
+    - aaron (0.17, 41)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba

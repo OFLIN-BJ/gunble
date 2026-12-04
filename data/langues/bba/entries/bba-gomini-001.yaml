@@ -1,0 +1,50 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-gomini-001
+language: bba
+headword: gɔmini
+headword_ascii: gomini
+pos: null
+senses:
+- id: 1
+  definition_fr: veuve
+  definition_en: widow
+  domain: famille
+attested_forms:
+- form: gɔmini
+  source: bible-sim
+  count: 46
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.56
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: gɔmini
+    verses: 45
+    dice: 0.56
+    candidates_fr:
+    - veuve (0.56, 21)
+    - défunt (0.15, 3)
+    - épousera (0.15, 3)
+    candidates_en:
+    - widow (0.51, 18)
+    - marry (0.17, 4)
+    - widows (0.15, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba
+- famille

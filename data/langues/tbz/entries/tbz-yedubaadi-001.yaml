@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-yedubaadi-001
+language: tbz
+headword: Yedubaadi
+headword_ascii: yedubaadi
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Jerubbaal
+  definition_en: Jerubbaal
+attested_forms:
+- form: Yedubaadi
+  source: bible-sim
+  count: 12
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.88
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Yedubaadi
+    verses: 12
+    dice: 0.88
+    candidates_fr:
+    - jerubbaal (0.88, 11)
+    - abimélec (0.16, 6)
+    - sichem (0.12, 4)
+    candidates_en:
+    - jerubbaal (0.88, 11)
+    - sincerely (0.27, 2)
+    - abimelech (0.17, 6)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-beinkembaribe-001
+language: tbz
+headword: bɛĩ́nkɛ̀mbàrìbɛ̀
+headword_ascii: beinkembaribe
+pos: null
+senses:
+- id: 1
+  definition_fr: chérubins
+  definition_en: cherubims
+attested_forms:
+- form: bɛĩ́nkɛ̀mbàrìbɛ̀
+  source: bible-sim
+  count: 43
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.81
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: bɛĩ́nkɛ̀mbàrìbɛ̀
+    verses: 43
+    dice: 0.805
+    candidates_fr:
+    - chérubins (0.80, 33)
+    - roues (0.25, 7)
+    - ailes (0.23, 11)
+    candidates_en:
+    - cherubims (0.77, 30)
+    - cherub (0.28, 7)
+    - wings (0.27, 11)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

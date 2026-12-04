@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-sosakimmu-001
+language: tbz
+headword: Sosakimmu
+headword_ascii: sosakimmu
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Jojakim
+  definition_en: Jehoiakim
+attested_forms:
+- form: Sosakimmu
+  source: bible-sim
+  count: 32
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.87
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Sosakimmu
+    verses: 32
+    dice: 0.873
+    candidates_fr:
+    - jojakim (0.87, 24)
+    - josias (0.28, 8)
+    - jeconia (0.26, 4)
+    candidates_en:
+    - jehoiakim (0.89, 24)
+    - josiah (0.30, 8)
+    - jeconiah (0.21, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

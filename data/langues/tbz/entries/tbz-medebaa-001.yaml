@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-medebaa-001
+language: tbz
+headword: Mɛdebaa
+headword_ascii: medebaa
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Médeba
+  definition_en: Medeba
+attested_forms:
+- form: Mɛdebaa
+  source: bible-sim
+  count: 3
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.75
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Mɛdebaa
+    verses: 3
+    dice: 0.75
+    candidates_fr:
+    - médeba (0.75, 3)
+    - aroër (0.22, 2)
+    - bords (0.18, 2)
+    candidates_en:
+    - medeba (0.75, 3)
+    - bank (0.27, 2)
+    - aroer (0.24, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

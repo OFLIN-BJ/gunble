@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-sudee-001
+language: tbz
+headword: Sudee
+headword_ascii: sudee
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Judée
+  definition_en: Judæa
+attested_forms:
+- form: Sudee
+  source: bible-sim
+  count: 48
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Sudee
+    verses: 47
+    dice: 0.911
+    candidates_fr:
+    - judée (0.91, 41)
+    - galilée (0.25, 14)
+    - assistance (0.12, 3)
+    candidates_en:
+    - judæa (0.74, 29)
+    - judaea (0.41, 12)
+    - galilee (0.24, 14)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

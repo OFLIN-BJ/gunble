@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-padosi-001
+language: tbz
+headword: Padosi
+headword_ascii: padosi
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Pareosch
+  definition_en: Parosh
+attested_forms:
+- form: Padosi
+  source: bible-sim
+  count: 3
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Padosi
+    verses: 3
+    dice: 1.0
+    candidates_fr:
+    - pareosch (1.00, 3)
+    - cent (0.02, 2)
+    - fils (0.00, 3)
+    candidates_en:
+    - parosh (0.80, 2)
+    - hundred (0.01, 2)
+    - sons (0.01, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

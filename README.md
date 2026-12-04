@@ -167,6 +167,8 @@ Projet initié et mené par **Jules TODJINOU** — julestodjinou1@gmail.com
 | **GunbleAPI** | `scripts/api.py` | Produit l'API JSON publique (`dist/v1/`), sans les extraits de la Bible gun |
 | **GunbleOFLIN** | `scripts/oflin.py` | Chaque nuit : relève les réponses de l'application (base Supabase), décide par accord entre locuteurs du statut des mots, republie le dictionnaire |
 | **GunbleSceau** | `scripts/sceller.py` | Vérifie et scelle `dist/v1/app.json`, le récepteur de l'application : langues, annonces, boutons et pages sans nouvel APK ([docs/recepteur.md](docs/recepteur.md)) |
+| **GunbleLangue** | `scripts/langue_bible.py` | Autres langues (bariba, ditammari…) : aligne leur Bible avec Louis Segond et la King James, écrit une entrée YAML par mot dans `data/langues/<code>/entries/` (même format que le gun) ; `api.py` les compile dans `dist/v1/<code>/` |
+| **GunbleWiktionnaire (langues)** | `scripts/wiktionnaire_langue.py` | Relève les mots d'une langue sur le Wiktionnaire français et anglais (`data/langues/<code>/wiktionnaire.json`) |
 | **GunbleStats** | `scripts/stats.py` | Fait le point : volume, statuts, domaines, preuves, couverture des corpus ([STATS.md](STATS.md)) |
 
 Chaque entrée proposée indique l'outil qui l'a produite (`provenance.generator`) et l'assistant

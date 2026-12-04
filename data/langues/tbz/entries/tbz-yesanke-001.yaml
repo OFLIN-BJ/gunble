@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-yesanke-001
+language: tbz
+headword: yɛsãǹkɛ̀
+headword_ascii: yesanke
+pos: null
+senses:
+- id: 1
+  definition_fr: colonnes
+  definition_en: pillars
+attested_forms:
+- form: yɛsãǹkɛ̀
+  source: bible-sim
+  count: 71
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.64
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: yɛsãǹkɛ̀
+    verses: 65
+    dice: 0.643
+    candidates_fr:
+    - colonnes (0.64, 27)
+    - bases (0.38, 13)
+    - planches (0.19, 7)
+    candidates_en:
+    - pillars (0.61, 26)
+    - sockets (0.28, 9)
+    - bases (0.19, 5)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

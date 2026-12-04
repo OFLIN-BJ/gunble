@@ -1,0 +1,50 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-menaa-001
+language: tbz
+headword: mɛnaà
+headword_ascii: menaa
+pos: null
+senses:
+- id: 1
+  definition_fr: vin
+  definition_en: wine
+  domain: nourriture
+attested_forms:
+- form: mɛnaà
+  source: bible-sim
+  count: 228
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.57
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: mɛnaà
+    verses: 211
+    dice: 0.572
+    candidates_fr:
+    - vin (0.57, 93)
+    - libations (0.24, 25)
+    - moût (0.20, 21)
+    candidates_en:
+    - wine (0.65, 103)
+    - drink (0.30, 61)
+    - oil (0.16, 22)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz
+- nourriture

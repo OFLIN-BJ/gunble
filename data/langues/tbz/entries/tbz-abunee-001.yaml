@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-abunee-001
+language: tbz
+headword: Abunɛɛ
+headword_ascii: abunee
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Abner
+  definition_en: Abner
+attested_forms:
+- form: Abunɛɛ
+  source: bible-sim
+  count: 52
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Abunɛɛ
+    verses: 48
+    dice: 0.933
+    candidates_fr:
+    - abner (0.93, 42)
+    - ner (0.43, 12)
+    - asaël (0.24, 7)
+    candidates_en:
+    - abner (0.95, 43)
+    - ner (0.42, 12)
+    - asahel (0.27, 8)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

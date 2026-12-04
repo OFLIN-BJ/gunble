@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-niube-001
+language: tbz
+headword: nìùbɛ̀
+headword_ascii: niube
+pos: null
+senses:
+- id: 1
+  definition_fr: sacrificateurs
+  definition_en: priests
+attested_forms:
+- form: nìùbɛ̀
+  source: bible-sim
+  count: 405
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.85
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: nìùbɛ̀
+    verses: 386
+    dice: 0.848
+    candidates_fr:
+    - sacrificateurs (0.85, 256)
+    - principaux (0.30, 59)
+    - lévites (0.27, 67)
+    candidates_en:
+    - priests (0.83, 253)
+    - chief (0.27, 73)
+    - levites (0.27, 65)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

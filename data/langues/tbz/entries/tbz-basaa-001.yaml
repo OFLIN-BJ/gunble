@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-basaa-001
+language: tbz
+headword: Basãã
+headword_ascii: basaa
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Basan
+  definition_en: Bashan
+attested_forms:
+- form: Basãã
+  source: bible-sim
+  count: 53
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Basãã
+    verses: 51
+    dice: 0.976
+    candidates_fr:
+    - basan (0.98, 40)
+    - og (0.55, 16)
+    - édréï (0.29, 7)
+    candidates_en:
+    - bashan (0.99, 37)
+    - og (0.58, 16)
+    - edrei (0.31, 7)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

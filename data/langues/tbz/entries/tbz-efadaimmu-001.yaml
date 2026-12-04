@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-efadaimmu-001
+language: tbz
+headword: Efadaimmu
+headword_ascii: efadaimmu
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Éphraïm
+  definition_en: Ephraim
+attested_forms:
+- form: Efadaimmu
+  source: bible-sim
+  count: 144
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.82
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Efadaimmu
+    verses: 133
+    dice: 0.822
+    candidates_fr:
+    - éphraïm (0.82, 104)
+    - manassé (0.26, 29)
+    - montagne (0.13, 28)
+    candidates_en:
+    - ephraim (0.83, 97)
+    - manasseh (0.24, 25)
+    - mount (0.18, 28)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

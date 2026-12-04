@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-dokebu-001
+language: bba
+headword: dokebu
+headword_ascii: dokebu
+pos: null
+senses:
+- id: 1
+  definition_fr: foi
+  definition_en: faith
+attested_forms:
+- form: dokebu
+  source: bible-sim
+  count: 125
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.61
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: dokebu
+    verses: 118
+    dice: 0.607
+    candidates_fr:
+    - foi (0.61, 91)
+    - charité (0.17, 12)
+    - incrédulité (0.11, 6)
+    candidates_en:
+    - faith (0.62, 93)
+    - charity (0.12, 7)
+    - unbelief (0.11, 6)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba

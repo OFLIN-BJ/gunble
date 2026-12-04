@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-aiya-001
+language: tbz
+headword: Aiya
+headword_ascii: aiya
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Achija
+  definition_en: Ahijah
+attested_forms:
+- form: Aiya
+  source: bible-sim
+  count: 21
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Aiya
+    verses: 20
+    dice: 0.944
+    candidates_fr:
+    - achija (0.94, 17)
+    - silo (0.30, 8)
+    - nebath (0.26, 5)
+    candidates_en:
+    - ahijah (0.88, 15)
+    - shilonite (0.45, 5)
+    - nebat (0.27, 5)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

@@ -1,0 +1,50 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-pee-001
+language: bba
+headword: pɛ̃ɛ
+headword_ascii: pee
+pos: null
+senses:
+- id: 1
+  definition_fr: pains
+  definition_en: bread
+  domain: nourriture
+attested_forms:
+- form: pɛ̃ɛ
+  source: bible-sim
+  count: 228
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.7
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: pɛ̃ɛ
+    verses: 196
+    dice: 0.696
+    candidates_fr:
+    - pains (0.70, 64)
+    - levain (0.47, 38)
+    - pain (0.29, 39)
+    candidates_en:
+    - bread (0.44, 72)
+    - unleavened (0.39, 29)
+    - loaves (0.20, 13)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba
+- nourriture

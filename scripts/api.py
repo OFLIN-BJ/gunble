@@ -30,7 +30,8 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "dist" / "v1"
 LOADER = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
-SOURCES = {"ecc-cantiques": "cantiques", "bible-bwl23": "bible-1923", "wiktionnaire-gun": "wiktionnaire", "wikipedia-gun": "wikipedia"}
+SOURCES = {"ecc-cantiques": "cantiques", "bible-bwl23": "bible-1923", "wiktionnaire-gun": "wiktionnaire", "wikipedia-gun": "wikipedia",
+           "bible-sim": "bible"}
 
 
 def libre(x: dict) -> bool:
@@ -43,7 +44,7 @@ def exemple(x: dict) -> dict:
 
 
 def charger(dossier: str):
-    for p in sorted((ROOT / "data" / dossier).glob("*.yaml")):
+    for p in sorted((ROOT / "data" / dossier).glob("*.yaml")):   # dossier : « entries », « langues/bba/entries »…
         yield yaml.load(p.read_text(encoding="utf-8"), LOADER) or {}
 
 
@@ -121,37 +122,39 @@ def tsv(chemin: str):
         yield from csv.DictReader(f, delimiter="\t")
 
 
-def main():
-    entrees = []
-    for d in charger("entries"):
-        prov = d.get("provenance") or {}
-        sens = []
-        for s in d.get("senses") or []:
-            o = {"fr": s.get("definition_fr", "")}
-            if s.get("definition_en"):
-                o["en"] = s["definition_en"]
-            if s.get("domain"):
-                o["domaine"] = s["domain"]
-            ex = [exemple(x) for x in s.get("examples") or [] if libre(x)][:3]
-            if ex:
-                o["exemples"] = ex
-            sens.append(o)
-        att = d.get("attested_forms") or []
-        o = {"id": d["id"], "mot": d["headword"], "categorie": d.get("pos"), "statut": d.get("status"), "sens": sens,
-             "frequence": sum(int(a.get("count", 0)) for a in att),
-             "sources": sorted({SOURCES.get(a.get("source"), a.get("source")) for a in att})}
-        formes = sorted({a["form"] for a in att} - {d["headword"]})
-        if formes:
-            o["variantes"] = formes
-        if d.get("phonetic"):
-            o["prononciation"] = d["phonetic"]
-        relu = (d.get("metadata") or {}).get("reviewers")
-        if relu:
-            o["relu_par"] = relu
-        if any(e.get("corpus") == "wiktionnaire-gun" and e.get("verdict") == "confirme" for e in prov.get("evidence") or []):
-            o["confirme_par"] = ["wiktionnaire"]
-        entrees.append(o)
+def entree(d: dict) -> dict:
+    """Une entrée YAML (data/entries/ ou data/langues/<code>/entries/) telle que l'application la lit."""
+    prov = d.get("provenance") or {}
+    sens = []
+    for s in d.get("senses") or []:
+        o = {"fr": s.get("definition_fr", "")}
+        if s.get("definition_en"):
+            o["en"] = s["definition_en"]
+        if s.get("domain"):
+            o["domaine"] = s["domain"]
+        ex = [exemple(x) for x in s.get("examples") or [] if libre(x)][:3]
+        if ex:
+            o["exemples"] = ex
+        sens.append(o)
+    att = d.get("attested_forms") or []
+    o = {"id": d["id"], "mot": d["headword"], "categorie": d.get("pos"), "statut": d.get("status"), "sens": sens,
+         "frequence": sum(int(a.get("count", 0)) for a in att),
+         "sources": sorted({SOURCES.get(a.get("source"), a.get("source")) for a in att})}
+    formes = sorted({a["form"] for a in att} - {d["headword"]})
+    if formes:
+        o["variantes"] = formes
+    if d.get("phonetic"):
+        o["prononciation"] = d["phonetic"]
+    relu = (d.get("metadata") or {}).get("reviewers")
+    if relu:
+        o["relu_par"] = relu
+    if any(str(e.get("corpus", "")).startswith("wiktionnaire") and e.get("verdict") == "confirme" for e in prov.get("evidence") or []):
+        o["confirme_par"] = ["wiktionnaire"]
+    return o
 
+
+def main():
+    entrees = [entree(d) for d in charger("entries")]
     communaute = appliquer_communaute(entrees)
 
     expressions = []
@@ -218,17 +221,13 @@ def cle_langue(s: str, r: list) -> str:
 
 
 def publier_langue(code: str):
-    """Dictionnaire d'une autre langue : mots proposés par GunbleLangue (scripts/langue_bible.py) et le Wiktionnaire,
+    """Dictionnaire d'une autre langue : entrées YAML (data/langues/<code>/entries/, écrites par GunbleLangue et relues),
     décisions de la communauté (data/communaute/<code>/etat.json), mots de la Bible encore sans définition.
     Mêmes fichiers que le gun : l'application les reçoit quand on choisit la langue."""
     import csv
     src, out = ROOT / "data" / "langues" / code, OUT / code
     r = regles(code)
-    entrees = []
-    for nom in ("entrees.json", "wiktionnaire.json"):
-        if (src / nom).exists():
-            for e in json.loads((src / nom).read_text(encoding="utf-8")):
-                entrees.append({k: v for k, v in e.items() if k != "preuve"})
+    entrees = [entree(d) for d in charger(f"langues/{code}/entries")]   # même format que le gun
     communaute = appliquer_communaute(entrees, ROOT / "data" / "communaute" / code / "etat.json")
     couverts = {cle_langue(e["mot"], r) for e in entrees}
     with open(src / "formes.tsv", encoding="utf-8", newline="") as f:
@@ -276,5 +275,5 @@ def publier_langue(code: str):
 
 if __name__ == "__main__":
     main()
-    for d in sorted((ROOT / "data" / "langues").glob("*/entrees.json")):
+    for d in sorted((ROOT / "data" / "langues").glob("*/entries")):
         publier_langue(d.parent.name)

@@ -1,0 +1,47 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-diewe-001
+language: tbz
+headword: diɛwè
+headword_ascii: diewe
+pos: null
+senses:
+- id: 1
+  definition_fr: souverain
+attested_forms:
+- form: diɛwè
+  source: bible-sim
+  count: 151
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.6
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: diɛwè
+    verses: 149
+    dice: 0.603
+    candidates_fr:
+    - souverain (0.60, 66)
+    - sacrificateur (0.29, 70)
+    - césar (0.11, 9)
+    candidates_en:
+    - priest (0.27, 71)
+    - high (0.26, 60)
+    - cæsar (0.09, 7)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

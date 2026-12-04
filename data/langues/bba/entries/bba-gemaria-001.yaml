@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-gemaria-001
+language: bba
+headword: Gemaria
+headword_ascii: gemaria
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Guemaria
+  definition_en: Gemariah
+attested_forms:
+- form: Gemaria
+  source: bible-sim
+  count: 4
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.86
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: Gemaria
+    verses: 4
+    dice: 0.857
+    candidates_fr:
+    - guemaria (0.86, 3)
+    - delaja (0.57, 2)
+    - elnathan (0.57, 2)
+    candidates_en:
+    - gemariah (0.86, 3)
+    - delaiah (0.67, 2)
+    - elnathan (0.57, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba

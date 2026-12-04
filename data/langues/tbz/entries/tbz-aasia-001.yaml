@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-aasia-001
+language: tbz
+headword: Aasia
+headword_ascii: aasia
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Achazia
+  definition_en: Ahaziah
+attested_forms:
+- form: Aasia
+  source: bible-sim
+  count: 40
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.87
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Aasia
+    verses: 34
+    dice: 0.871
+    candidates_fr:
+    - achazia (0.87, 27)
+    - joram (0.38, 13)
+    - achab (0.19, 11)
+    candidates_en:
+    - ahaziah (0.84, 21)
+    - joram (0.40, 9)
+    - jehoram (0.30, 7)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

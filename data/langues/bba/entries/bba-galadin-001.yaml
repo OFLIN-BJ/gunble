@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-galadin-001
+language: bba
+headword: Galadin
+headword_ascii: galadin
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Galaad
+  definition_en: Gilead
+attested_forms:
+- form: Galadin
+  source: bible-sim
+  count: 74
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.68
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: Galadin
+    verses: 74
+    dice: 0.676
+    candidates_fr:
+    - galaad (0.68, 47)
+    - ramoth (0.47, 16)
+    - makir (0.21, 7)
+    candidates_en:
+    - gilead (0.67, 40)
+    - ramoth (0.34, 9)
+    - machir (0.24, 7)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba

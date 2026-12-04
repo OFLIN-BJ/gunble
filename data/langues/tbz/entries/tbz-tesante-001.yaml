@@ -1,0 +1,50 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-tesante-001
+language: tbz
+headword: tɛsãntɛ̀
+headword_ascii: tesante
+pos: null
+senses:
+- id: 1
+  definition_fr: cheval
+  definition_en: horse
+  domain: animaux
+attested_forms:
+- form: tɛsãntɛ̀
+  source: bible-sim
+  count: 18
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.49
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: tɛsãntɛ̀
+    verses: 18
+    dice: 0.488
+    candidates_fr:
+    - cheval (0.49, 10)
+    - cavalier (0.27, 3)
+    - sortait (0.11, 2)
+    candidates_en:
+    - horse (0.45, 11)
+    - rider (0.21, 2)
+    - chariot (0.07, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz
+- animaux

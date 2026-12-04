@@ -1,0 +1,50 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-yewei-001
+language: tbz
+headword: yɛ̀wɛi
+headword_ascii: yewei
+pos: null
+senses:
+- id: 1
+  definition_fr: neuf
+  definition_en: nine
+  domain: nombres
+attested_forms:
+- form: yɛ̀wɛi
+  source: bible-sim
+  count: 18
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.46
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: yɛ̀wɛi
+    verses: 18
+    dice: 0.464
+    candidates_fr:
+    - neuf (0.46, 16)
+    - joaddan (0.22, 2)
+    - aïn (0.21, 2)
+    candidates_en:
+    - nine (0.47, 13)
+    - jehoaddan (0.24, 2)
+    - ain (0.22, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz
+- nombres

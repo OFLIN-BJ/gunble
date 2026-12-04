@@ -1,0 +1,50 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-kinenu-001
+language: bba
+headword: kinɛnu
+headword_ascii: kinenu
+pos: null
+senses:
+- id: 1
+  definition_fr: taureaux
+  definition_en: rams
+  domain: animaux
+attested_forms:
+- form: kinɛnu
+  source: bible-sim
+  count: 82
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.45
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: kinɛnu
+    verses: 55
+    dice: 0.452
+    candidates_fr:
+    - béliers (0.56, 19)
+    - taureaux (0.45, 14)
+    - boucs (0.32, 11)
+    candidates_en:
+    - rams (0.55, 18)
+    - bullocks (0.42, 12)
+    - lambs (0.34, 12)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba
+- animaux

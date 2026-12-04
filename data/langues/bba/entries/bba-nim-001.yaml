@@ -1,0 +1,56 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-nim-001
+language: bba
+headword: nim
+headword_ascii: nim
+pos: null
+senses:
+- id: 1
+  definition_fr: eau
+  definition_en: water
+  domain: nature
+attested_forms:
+- form: nim
+  source: bible-sim
+  count: 1224
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.39
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: nim
+    verses: 990
+    dice: 0.392
+    candidates_fr:
+    - mer (0.40, 195)
+    - eau (0.39, 190)
+    - eaux (0.34, 157)
+    candidates_en:
+    - water (0.41, 194)
+    - sea (0.40, 187)
+    - waters (0.33, 147)
+  - sense: 1
+    corpus: wiktionnaire-bba
+    verdict: confirme
+    form: nim
+    candidates_en:
+    - water
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba
+- nature

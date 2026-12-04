@@ -1,0 +1,47 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-ou-001
+language: tbz
+headword: ɔ́ú
+headword_ascii: ou
+pos: null
+senses:
+- id: 1
+  definition_fr: lavera
+attested_forms:
+- form: ɔ́ú
+  source: bible-sim
+  count: 39
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.76
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: ɔ́ú
+    verses: 37
+    dice: 0.758
+    candidates_fr:
+    - lavera (0.76, 25)
+    - soir (0.26, 20)
+    - impur (0.25, 18)
+    candidates_en:
+    - bathe (0.62, 16)
+    - wash (0.54, 29)
+    - clothes (0.40, 24)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

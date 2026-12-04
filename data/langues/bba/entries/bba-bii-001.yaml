@@ -1,0 +1,50 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-bii-001
+language: bba
+headword: bii
+headword_ascii: bii
+pos: null
+senses:
+- id: 1
+  definition_fr: fils
+  definition_en: son
+  domain: famille
+attested_forms:
+- form: bii
+  source: bible-sim
+  count: 2600
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.6
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: bii
+    verses: 2172
+    dice: 0.604
+    candidates_fr:
+    - fils (0.60, 1013)
+    - homme (0.16, 214)
+    - fille (0.15, 122)
+    candidates_en:
+    - son (0.67, 851)
+    - sons (0.16, 153)
+    - man (0.15, 229)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba
+- famille

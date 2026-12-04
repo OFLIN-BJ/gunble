@@ -1,0 +1,50 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-yie-001
+language: tbz
+headword: yiè
+headword_ascii: yie
+pos: null
+senses:
+- id: 1
+  definition_fr: jour
+  definition_en: day
+  domain: temps
+attested_forms:
+- form: yiè
+  source: bible-sim
+  count: 868
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.51
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: yiè
+    verses: 765
+    dice: 0.506
+    candidates_fr:
+    - jour (0.51, 451)
+    - sabbat (0.17, 64)
+    - septième (0.12, 46)
+    candidates_en:
+    - day (0.44, 416)
+    - sabbath (0.19, 69)
+    - days (0.11, 74)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz
+- temps

@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-dwaru-001
+language: bba
+headword: dwaru
+headword_ascii: dwaru
+pos: null
+senses:
+- id: 1
+  definition_fr: midi
+  definition_en: south
+attested_forms:
+- form: dwaru
+  source: bible-sim
+  count: 137
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.63
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: dwaru
+    verses: 132
+    dice: 0.63
+    candidates_fr:
+    - midi (0.63, 58)
+    - nord (0.24, 14)
+    - occident (0.16, 10)
+    candidates_en:
+    - south (0.69, 55)
+    - southward (0.24, 11)
+    - north (0.22, 18)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba

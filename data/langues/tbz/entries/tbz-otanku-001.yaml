@@ -1,0 +1,50 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-otanku-001
+language: tbz
+headword: otã̀nkù
+headword_ascii: otanku
+pos: null
+senses:
+- id: 1
+  definition_fr: lune
+  definition_en: month
+  domain: nature
+attested_forms:
+- form: otã̀nkù
+  source: bible-sim
+  count: 154
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.37
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: otã̀nkù
+    verses: 153
+    dice: 0.373
+    candidates_fr:
+    - mois (0.47, 75)
+    - lune (0.37, 31)
+    - soleil (0.17, 23)
+    candidates_en:
+    - month (0.55, 74)
+    - moon (0.37, 30)
+    - sun (0.19, 23)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz
+- nature

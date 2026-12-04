@@ -1,0 +1,50 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-benni-001
+language: tbz
+headword: benni
+headword_ascii: benni
+pos: null
+senses:
+- id: 1
+  definition_fr: année
+  definition_en: year
+  domain: temps
+attested_forms:
+- form: benni
+  source: bible-sim
+  count: 174
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.67
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: benni
+    verses: 163
+    dice: 0.671
+    candidates_fr:
+    - année (0.67, 114)
+    - règne (0.24, 27)
+    - régna (0.21, 26)
+    candidates_en:
+    - year (0.64, 114)
+    - reign (0.33, 41)
+    - month (0.17, 23)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz
+- temps

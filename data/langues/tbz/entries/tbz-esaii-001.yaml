@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-esaii-001
+language: tbz
+headword: Esaii
+headword_ascii: esaii
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Ésaïe
+  definition_en: Isaiah
+attested_forms:
+- form: Esaii
+  source: bible-sim
+  count: 58
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.88
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Esaii
+    verses: 58
+    dice: 0.879
+    candidates_fr:
+    - ésaïe (0.88, 51)
+    - amots (0.38, 13)
+    - ézéchias (0.22, 19)
+    candidates_en:
+    - isaiah (0.64, 28)
+    - esaias (0.48, 18)
+    - amoz (0.38, 13)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

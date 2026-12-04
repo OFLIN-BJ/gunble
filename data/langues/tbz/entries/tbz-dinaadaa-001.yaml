@@ -1,0 +1,50 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-dinaadaa-001
+language: tbz
+headword: dinaadaà
+headword_ascii: dinaadaa
+pos: null
+senses:
+- id: 1
+  definition_fr: taureau
+  definition_en: bullock
+  domain: animaux
+attested_forms:
+- form: dinaadaà
+  source: bible-sim
+  count: 56
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.65
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: dinaadaà
+    verses: 56
+    dice: 0.649
+    candidates_fr:
+    - taureau (0.65, 36)
+    - bélier (0.31, 16)
+    - expiatoire (0.23, 10)
+    candidates_en:
+    - bullock (0.58, 30)
+    - ram (0.24, 11)
+    - blemish (0.15, 6)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz
+- animaux

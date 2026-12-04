@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-sitaa-001
+language: tbz
+headword: sitãã́
+headword_ascii: sitaa
+pos: null
+senses:
+- id: 1
+  definition_fr: collines
+  definition_en: hills
+attested_forms:
+- form: sitãã́
+  source: bible-sim
+  count: 36
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.69
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: sitãã́
+    verses: 36
+    dice: 0.691
+    candidates_fr:
+    - collines (0.69, 28)
+    - montagnes (0.26, 27)
+    - colline (0.18, 6)
+    candidates_en:
+    - hills (0.50, 22)
+    - mountains (0.27, 24)
+    - hill (0.17, 8)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

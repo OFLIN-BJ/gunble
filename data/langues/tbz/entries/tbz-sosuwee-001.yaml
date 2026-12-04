@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-sosuwee-001
+language: tbz
+headword: Sosuwee
+headword_ascii: sosuwee
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Josué
+  definition_en: Joshua
+attested_forms:
+- form: Sosuwee
+  source: bible-sim
+  count: 217
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.89
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Sosuwee
+    verses: 205
+    dice: 0.893
+    candidates_fr:
+    - josué (0.89, 162)
+    - nun (0.22, 21)
+    - jéricho (0.09, 10)
+    candidates_en:
+    - joshua (0.84, 142)
+    - nun (0.21, 20)
+    - jeshua (0.14, 13)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

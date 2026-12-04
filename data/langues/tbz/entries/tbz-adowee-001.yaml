@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-adowee-001
+language: tbz
+headword: Adowɛɛ
+headword_ascii: adowee
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Aroër
+  definition_en: Aroer
+attested_forms:
+- form: Adowɛɛ
+  source: bible-sim
+  count: 17
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Adowɛɛ
+    verses: 17
+    dice: 0.933
+    candidates_fr:
+    - aroër (0.93, 14)
+    - arnon (0.42, 8)
+    - bords (0.29, 5)
+    candidates_en:
+    - aroer (0.90, 13)
+    - arnon (0.42, 8)
+    - bank (0.30, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

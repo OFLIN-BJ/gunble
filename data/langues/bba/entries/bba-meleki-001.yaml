@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-meleki-001
+language: bba
+headword: Mɛlɛki
+headword_ascii: meleki
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Mélec
+  definition_en: melech
+attested_forms:
+- form: Mɛlɛki
+  source: bible-sim
+  count: 9
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: Mɛlɛki
+    verses: 9
+    dice: 0.933
+    candidates_fr:
+    - mélec (0.93, 7)
+    - ébed (0.53, 5)
+    - éthiopien (0.40, 3)
+    candidates_en:
+    - melech (0.93, 7)
+    - ebed (0.53, 5)
+    - dungeon (0.46, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba

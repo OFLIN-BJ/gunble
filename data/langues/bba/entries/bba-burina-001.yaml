@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-burina-001
+language: bba
+headword: burina
+headword_ascii: burina
+pos: null
+senses:
+- id: 1
+  definition_fr: pétrie
+  definition_en: flour
+attested_forms:
+- form: burina
+  source: bible-sim
+  count: 32
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.65
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: burina
+    verses: 32
+    dice: 0.645
+    candidates_fr:
+    - pétrie (0.65, 10)
+    - farine (0.51, 14)
+    - fleur (0.47, 13)
+    candidates_en:
+    - flour (0.64, 14)
+    - mingled (0.54, 13)
+    - deals (0.33, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba

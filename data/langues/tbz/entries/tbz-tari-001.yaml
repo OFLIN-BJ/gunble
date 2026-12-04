@@ -1,0 +1,50 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-tari-001
+language: tbz
+headword: tãrì
+headword_ascii: tari
+pos: null
+senses:
+- id: 1
+  definition_fr: montagne
+  definition_en: mount
+  domain: nature
+attested_forms:
+- form: tãrì
+  source: bible-sim
+  count: 246
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.47
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: tãrì
+    verses: 229
+    dice: 0.472
+    candidates_fr:
+    - montagne (0.47, 125)
+    - sion (0.17, 30)
+    - sommet (0.14, 19)
+    candidates_en:
+    - mount (0.56, 106)
+    - zion (0.15, 23)
+    - sinai (0.13, 14)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz
+- nature

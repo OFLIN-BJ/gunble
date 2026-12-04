@@ -3,16 +3,15 @@
 
     python scripts/wiktionnaire_langue.py bba --fr bariba --en Baatonum
 
-Écrit data/langues/<code>/wiktionnaire.json (CC BY-SA, comme le Wiktionnaire) ; api.py le publie avec les autres mots.
-Un mot déjà proposé par l'alignement biblique et confirmé ici porte « confirme_par ». Une requête toutes les 2 secondes.
+Écrit data/langues/<code>/wiktionnaire.json (relevé brut, CC BY-SA) ; scripts/langue_bible.py en fait une preuve de plus
+pour un mot déjà proposé, ou une entrée YAML. Les traductions relues à la main vont dans wiktionnaire-fr.json.
+Une requête toutes les 2 secondes.
 """
 import argparse
-import hashlib
 import json
 import re
 import sys
 import time
-import unicodedata
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -83,32 +82,11 @@ def main():
                 m["en"] += defs
                 m["categorie"] = m["categorie"] or nat
 
-    natures = {"noun": "nom", "verb": "verbe", "adjective": "adjectif", "adverb": "adverbe", "proper noun": "nom_propre",
-               "nom propre": "nom_propre"}
-    entrees = json.loads((dossier / "entrees.json").read_text(encoding="utf-8"))
-    cle = lambda s: unicodedata.normalize("NFC", "".join(c for c in unicodedata.normalize("NFD", s.lower()) if not unicodedata.combining(c)))
-    deja = {cle(e["mot"]): e for e in entrees}
-    sortie, confirmes = [], 0
-    # traductions relues à la main, pour les mots définis seulement en anglais (ou mal rendus)
-    trad = dossier / "wiktionnaire-fr.json"
-    trad = {k: v for k, v in json.loads(trad.read_text(encoding="utf-8")).items() if k != "_"} if trad.exists() else {}
-    for titre, m in sorted(mots.items()):
-        fr = trad.get(titre) or "; ".join(m["fr"][:3])
-        en = "; ".join(m["en"][:3])
-        e = deja.get(cle(titre))
-        if e and fr and any(cle(s["fr"]) in cle(fr) for s in e["sens"]):
-            e["confirme_par"] = ["wiktionnaire"]
-            confirmes += 1
-            continue
-        sens = {"fr": fr or en, **({"en": en} if en else {})}   # pas de français : l'anglais en attendant
-        sortie.append({"id": f"{a.code}-wikt-" + hashlib.sha1(titre.encode()).hexdigest()[:8], "mot": titre,
-                       "categorie": natures.get(m["categorie"] or "", m["categorie"]), "statut": "proposed", "sens": [sens],
-                       "frequence": 0, "sources": ["wiktionnaire"], "confirme_par": ["wiktionnaire"]})
-    (dossier / "entrees.json").write_text(json.dumps(entrees, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
-    (dossier / "wiktionnaire.json").write_text(json.dumps(sortie, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
-    print(f"[OK] {a.code} : {len(mots)} mots au Wiktionnaire, {confirmes} confirment l'alignement, {len(sortie)} ajoutés")
-    for e in sortie:
-        print("  ", e["mot"], "=", e["sens"][0]["fr"][:70])
+    # relevé brut (CC BY-SA) : scripts/langue_bible.py en fait des entrées YAML ou des preuves
+    (dossier / "wiktionnaire.json").write_text(json.dumps(mots, ensure_ascii=False, indent=1, sort_keys=True) + "\n",
+                                                encoding="utf-8", newline="\n")
+    print(f"[OK] {a.code} : {len(mots)} mots relevés au Wiktionnaire -> data/langues/{a.code}/wiktionnaire.json")
+    print("     Relancer ensuite scripts/langue_bible.py pour les entrées YAML.")
 
 
 if __name__ == "__main__":

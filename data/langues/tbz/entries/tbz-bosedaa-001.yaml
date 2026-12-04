@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-bosedaa-001
+language: tbz
+headword: Bosedaa
+headword_ascii: bosedaa
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Botsra
+  definition_en: Bozrah
+attested_forms:
+- form: Bosedaa
+  source: bible-sim
+  count: 8
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Bosedaa
+    verses: 8
+    dice: 1.0
+    candidates_fr:
+    - botsra (1.00, 6)
+    - édom (0.08, 3)
+    - villes (0.01, 2)
+    candidates_en:
+    - bozrah (0.92, 6)
+    - edom (0.06, 2)
+    - mighty (0.02, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

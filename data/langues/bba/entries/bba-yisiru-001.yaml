@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-yisiru-001
+language: bba
+headword: yĩsiru
+headword_ascii: yisiru
+pos: null
+senses:
+- id: 1
+  definition_fr: nom
+  definition_en: name
+attested_forms:
+- form: yĩsiru
+  source: bible-sim
+  count: 547
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.61
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: yĩsiru
+    verses: 519
+    dice: 0.608
+    candidates_fr:
+    - nom (0.61, 271)
+    - appela (0.10, 23)
+    - donna (0.08, 23)
+    candidates_en:
+    - name (0.57, 258)
+    - called (0.18, 68)
+    - call (0.08, 20)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba

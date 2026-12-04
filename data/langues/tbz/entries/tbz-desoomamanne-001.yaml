@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-desoomamanne-001
+language: tbz
+headword: dɛsɔɔmámánnɛ̀
+headword_ascii: desoomamanne
+pos: null
+senses:
+- id: 1
+  definition_fr: anneaux
+  definition_en: rings
+attested_forms:
+- form: dɛsɔɔmámánnɛ̀
+  source: bible-sim
+  count: 17
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.63
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: dɛsɔɔmámánnɛ̀
+    verses: 17
+    dice: 0.627
+    candidates_fr:
+    - anneaux (0.63, 16)
+    - coins (0.24, 4)
+    - pectoral (0.22, 4)
+    candidates_en:
+    - rings (0.62, 14)
+    - corners (0.27, 6)
+    - breastplate (0.20, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

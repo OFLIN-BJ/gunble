@@ -1,0 +1,50 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-keyenke-001
+language: tbz
+headword: kɛyènkɛ̀
+headword_ascii: keyenke
+pos: null
+senses:
+- id: 1
+  definition_fr: nuit
+  definition_en: night
+  domain: temps
+attested_forms:
+- form: kɛyènkɛ̀
+  source: bible-sim
+  count: 226
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.68
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: kɛyènkɛ̀
+    verses: 219
+    dice: 0.681
+    candidates_fr:
+    - nuit (0.68, 157)
+    - pendant (0.12, 36)
+    - jour (0.10, 63)
+    candidates_en:
+    - night (0.71, 150)
+    - midnight (0.12, 12)
+    - light (0.09, 17)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz
+- temps

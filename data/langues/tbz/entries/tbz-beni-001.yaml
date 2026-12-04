@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-beni-001
+language: tbz
+headword: bɛ̀ni
+headword_ascii: beni
+pos: null
+senses:
+- id: 1
+  definition_fr: huit
+  domain: nombres
+attested_forms:
+- form: bɛ̀ni
+  source: bible-sim
+  count: 27
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.37
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: bɛ̀ni
+    verses: 27
+    dice: 0.366
+    candidates_fr:
+    - huit (0.37, 15)
+    - mâles (0.08, 2)
+    - cent (0.06, 7)
+    candidates_en:
+    - eight (0.36, 12)
+    - eighteen (0.34, 5)
+    - males (0.09, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz
+- nombres

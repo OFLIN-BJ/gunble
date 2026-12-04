@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-kebate-001
+language: tbz
+headword: kɛ́bátɛ́
+headword_ascii: kebate
+pos: null
+senses:
+- id: 1
+  definition_fr: campèrent
+  definition_en: pitched
+attested_forms:
+- form: kɛ́bátɛ́
+  source: bible-sim
+  count: 86
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.79
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: kɛ́bátɛ́
+    verses: 86
+    dice: 0.786
+    candidates_fr:
+    - campèrent (0.79, 55)
+    - partirent (0.54, 46)
+    - abarim (0.12, 5)
+    candidates_en:
+    - pitched (0.61, 44)
+    - encamped (0.31, 16)
+    - removed (0.27, 21)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

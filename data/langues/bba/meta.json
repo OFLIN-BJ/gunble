@@ -9,9 +9,10 @@
  "versets_alignes_en": 20534,
  "formes": 13541,
  "noms_propres": 749,
- "entrees": 951,
+ "entrees": 962,
+ "fichiers_ecrits": 0,
  "par_domaine": {
-  "autre": 102,
+  "autre": 113,
   "nourriture": 11,
   "temps": 11,
   "famille": 10,

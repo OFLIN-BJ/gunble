@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-nimkusu-001
+language: bba
+headword: nimkusu
+headword_ascii: nimkusu
+pos: null
+senses:
+- id: 1
+  definition_fr: navires
+  definition_en: ships
+attested_forms:
+- form: nimkusu
+  source: bible-sim
+  count: 20
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.71
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: nimkusu
+    verses: 20
+    dice: 0.706
+    candidates_fr:
+    - navires (0.71, 12)
+    - kittim (0.19, 2)
+    - ophir (0.18, 2)
+    candidates_en:
+    - ships (0.65, 12)
+    - chittim (0.22, 2)
+    - sea (0.06, 7)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba

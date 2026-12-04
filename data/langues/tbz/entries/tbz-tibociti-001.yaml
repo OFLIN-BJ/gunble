@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-tibociti-001
+language: tbz
+headword: tibɔcìtì
+headword_ascii: tibociti
+pos: null
+senses:
+- id: 1
+  definition_fr: chèvre
+  domain: animaux
+attested_forms:
+- form: tibɔcìtì
+  source: bible-sim
+  count: 7
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.55
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: tibɔcìtì
+    verses: 7
+    dice: 0.545
+    candidates_fr:
+    - chèvre (0.55, 6)
+    - poil (0.38, 6)
+    - étoffes (0.32, 3)
+    candidates_en:
+    - hair (0.20, 6)
+    - goats (0.19, 6)
+    - eleven (0.15, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz
+- animaux

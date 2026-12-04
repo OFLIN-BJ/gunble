@@ -1,0 +1,50 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-sisei-001
+language: tbz
+headword: sisɛ̃ĩ́
+headword_ascii: sisei
+pos: null
+senses:
+- id: 1
+  definition_fr: chevaux
+  definition_en: horses
+  domain: animaux
+attested_forms:
+- form: sisɛ̃ĩ́
+  source: bible-sim
+  count: 91
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.63
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: sisɛ̃ĩ́
+    verses: 83
+    dice: 0.63
+    candidates_fr:
+    - chevaux (0.63, 57)
+    - chars (0.31, 27)
+    - cavaliers (0.28, 17)
+    candidates_en:
+    - horses (0.60, 49)
+    - chariots (0.31, 24)
+    - horsemen (0.29, 17)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz
+- animaux

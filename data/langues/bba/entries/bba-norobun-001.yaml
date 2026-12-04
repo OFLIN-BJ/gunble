@@ -1,0 +1,50 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-norobun-001
+language: bba
+headword: nɔrɔbun
+headword_ascii: norobun
+pos: null
+senses:
+- id: 1
+  definition_fr: mille
+  definition_en: thousand
+  domain: nombres
+attested_forms:
+- form: nɔrɔbun
+  source: bible-sim
+  count: 374
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.79
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: nɔrɔbun
+    verses: 293
+    dice: 0.791
+    candidates_fr:
+    - mille (0.79, 121)
+    - cent (0.23, 32)
+    - vingt (0.19, 27)
+    candidates_en:
+    - thousand (0.78, 112)
+    - hundred (0.25, 43)
+    - twenty (0.18, 21)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba
+- nombres

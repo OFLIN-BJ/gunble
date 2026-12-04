@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-yobabu-001
+language: bba
+headword: Yobabu
+headword_ascii: yobabu
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Jobab
+  definition_en: Jobab
+attested_forms:
+- form: Yobabu
+  source: bible-sim
+  count: 9
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: Yobabu
+    verses: 9
+    dice: 1.0
+    candidates_fr:
+    - jobab (1.00, 5)
+    - havila (0.44, 2)
+    - ophir (0.29, 2)
+    candidates_en:
+    - jobab (0.80, 4)
+    - stead (0.06, 2)
+    - reigned (0.03, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba

@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-tidiboti-001
+language: tbz
+headword: tidibotì
+headword_ascii: tidiboti
+pos: null
+senses:
+- id: 1
+  definition_fr: semence
+  domain: nourriture
+attested_forms:
+- form: tidibotì
+  source: bible-sim
+  count: 16
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.38
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: tidibotì
+    verses: 14
+    dice: 0.377
+    candidates_fr:
+    - semence (0.38, 10)
+    - ivraie (0.26, 3)
+    - homer (0.20, 2)
+    candidates_en:
+    - tares (0.27, 3)
+    - homer (0.20, 2)
+    - sown (0.15, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz
+- nourriture

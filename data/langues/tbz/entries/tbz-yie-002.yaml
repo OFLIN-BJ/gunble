@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-yie-002
+language: tbz
+headword: yíe
+headword_ascii: yie
+pos: null
+senses:
+- id: 1
+  definition_fr: aujourd
+  domain: temps
+attested_forms:
+- form: yíe
+  source: bible-sim
+  count: 290
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.61
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: yíe
+    verses: 275
+    dice: 0.615
+    candidates_fr:
+    - aujourd (0.61, 130)
+    - hui (0.61, 130)
+    - prescris (0.11, 14)
+    candidates_en:
+    - day (0.21, 158)
+    - command (0.11, 16)
+    - commandments (0.08, 15)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz
+- temps

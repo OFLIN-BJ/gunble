@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-nefutadii-001
+language: tbz
+headword: Nɛfutadii
+headword_ascii: nefutadii
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Nephthali
+  definition_en: Naphtali
+attested_forms:
+- form: Nɛfutadii
+  source: bible-sim
+  count: 51
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Nɛfutadii
+    verses: 47
+    dice: 0.958
+    candidates_fr:
+    - nephthali (0.96, 34)
+    - zabulon (0.25, 9)
+    - aser (0.25, 8)
+    candidates_en:
+    - naphtali (0.92, 30)
+    - asher (0.26, 8)
+    - kedesh (0.19, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

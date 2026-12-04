@@ -1,0 +1,39 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-baatonum-001
+language: bba
+headword: baatɔnum
+headword_ascii: baatonum
+pos: nom
+senses:
+- id: 1
+  definition_fr: le bariba (langue)
+attested_forms:
+- form: baatɔnum
+  source: wiktionnaire
+  count: 0
+provenance:
+  origin: wiktionnaire
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.7
+  open_questions:
+  - 'Définition du Wiktionnaire : à confirmer par un locuteur.'
+  evidence:
+  - sense: 1
+    corpus: wiktionnaire-bba
+    verdict: confirme
+    form: baatɔnum
+    candidates_fr:
+    - bba baatonum
+metadata:
+  contributor: Jules TODJINOU
+  source: Wiktionnaire (CC BY-SA)
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba

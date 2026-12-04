@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-badaki-001
+language: tbz
+headword: Badaki
+headword_ascii: badaki
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Balak
+  definition_en: Balak
+attested_forms:
+- form: Badaki
+  source: bible-sim
+  count: 27
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.72
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Badaki
+    verses: 26
+    dice: 0.725
+    candidates_fr:
+    - balak (0.72, 25)
+    - balaam (0.45, 20)
+    - tsippor (0.36, 6)
+    candidates_en:
+    - balak (0.70, 23)
+    - balaam (0.42, 17)
+    - zippor (0.36, 6)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

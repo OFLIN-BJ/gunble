@@ -1,0 +1,50 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-doo-001
+language: bba
+headword: dɔ̃ɔ
+headword_ascii: doo
+pos: null
+senses:
+- id: 1
+  definition_fr: feu
+  definition_en: fire
+  domain: nature
+attested_forms:
+- form: dɔ̃ɔ
+  source: bible-sim
+  count: 1050
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.63
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: dɔ̃ɔ
+    verses: 873
+    dice: 0.628
+    candidates_fr:
+    - feu (0.63, 281)
+    - holocauste (0.26, 87)
+    - autel (0.18, 70)
+    candidates_en:
+    - fire (0.64, 280)
+    - burnt (0.44, 163)
+    - offering (0.27, 109)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba
+- nature

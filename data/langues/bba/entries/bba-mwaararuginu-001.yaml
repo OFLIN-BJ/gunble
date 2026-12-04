@@ -1,0 +1,47 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-mwaararuginu-001
+language: bba
+headword: mwaararuginu
+headword_ascii: mwaararuginu
+pos: null
+senses:
+- id: 1
+  definition_fr: holocaustes
+attested_forms:
+- form: mwaararuginu
+  source: bible-sim
+  count: 106
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.66
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: mwaararuginu
+    verses: 105
+    dice: 0.661
+    candidates_fr:
+    - holocaustes (0.66, 41)
+    - sacrifices (0.28, 25)
+    - offrit (0.20, 9)
+    candidates_en:
+    - offerings (0.45, 40)
+    - burnt (0.45, 56)
+    - sacrifices (0.24, 13)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba

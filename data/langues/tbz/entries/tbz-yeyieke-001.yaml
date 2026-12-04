@@ -1,0 +1,50 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-yeyieke-001
+language: tbz
+headword: yɛ̀yiekɛ̀
+headword_ascii: yeyieke
+pos: null
+senses:
+- id: 1
+  definition_fr: sept
+  definition_en: seven
+  domain: nombres
+attested_forms:
+- form: yɛ̀yiekɛ̀
+  source: bible-sim
+  count: 167
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.58
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: yɛ̀yiekɛ̀
+    verses: 152
+    dice: 0.583
+    candidates_fr:
+    - sept (0.58, 130)
+    - jours (0.24, 81)
+    - fête (0.19, 21)
+    candidates_en:
+    - seven (0.59, 124)
+    - feast (0.20, 23)
+    - days (0.19, 78)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz
+- nombres

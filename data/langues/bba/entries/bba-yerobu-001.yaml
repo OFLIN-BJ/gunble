@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-yerobu-001
+language: bba
+headword: yɛ̃robu
+headword_ascii: yerobu
+pos: null
+senses:
+- id: 1
+  definition_fr: scribes
+  definition_en: scribes
+attested_forms:
+- form: yɛ̃robu
+  source: bible-sim
+  count: 103
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.66
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: yɛ̃robu
+    verses: 103
+    dice: 0.655
+    candidates_fr:
+    - scribes (0.66, 38)
+    - pharisiens (0.28, 21)
+    - principaux (0.18, 12)
+    candidates_en:
+    - scribes (0.63, 39)
+    - pharisees (0.28, 21)
+    - chief (0.17, 23)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba

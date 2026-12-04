@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-edommu-001
+language: tbz
+headword: Edɔmmu
+headword_ascii: edommu
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Édom
+  definition_en: Edom
+attested_forms:
+- form: Edɔmmu
+  source: bible-sim
+  count: 115
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.78
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Edɔmmu
+    verses: 107
+    dice: 0.779
+    candidates_fr:
+    - édom (0.78, 60)
+    - ésaü (0.11, 8)
+    - théman (0.11, 5)
+    candidates_en:
+    - edom (0.71, 49)
+    - teman (0.12, 5)
+    - esau (0.12, 8)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

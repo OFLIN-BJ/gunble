@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-efadata-001
+language: tbz
+headword: Efadata
+headword_ascii: efadata
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Éphrata
+  definition_en: Ephratah
+attested_forms:
+- form: Efadata
+  source: bible-sim
+  count: 11
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.88
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Efadata
+    verses: 10
+    dice: 0.875
+    candidates_fr:
+    - éphrata (0.88, 7)
+    - enterrée (0.29, 2)
+    - bethléhem (0.20, 5)
+    candidates_en:
+    - ephratah (0.67, 4)
+    - ephrath (0.50, 3)
+    - lehem (0.19, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-moru-001
+language: bba
+headword: mɔru
+headword_ascii: moru
+pos: null
+senses:
+- id: 1
+  definition_fr: colère
+  definition_en: anger
+attested_forms:
+- form: mɔru
+  source: bible-sim
+  count: 699
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.62
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: mɔru
+    verses: 651
+    dice: 0.62
+    candidates_fr:
+    - colère (0.62, 230)
+    - fureur (0.29, 85)
+    - contre (0.17, 110)
+    candidates_en:
+    - anger (0.44, 133)
+    - wrath (0.39, 116)
+    - kindled (0.17, 41)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba

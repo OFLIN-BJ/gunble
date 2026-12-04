@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-ido-001
+language: tbz
+headword: Ido
+headword_ascii: ido
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Iddo
+  definition_en: Iddo
+attested_forms:
+- form: Ido
+  source: bible-sim
+  count: 10
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.67
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Ido
+    verses: 10
+    dice: 0.667
+    candidates_fr:
+    - iddo (0.67, 3)
+    - aggée (0.36, 2)
+    - zacharie (0.13, 3)
+    candidates_en:
+    - iddo (0.80, 4)
+    - haggai (0.36, 2)
+    - zechariah (0.22, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

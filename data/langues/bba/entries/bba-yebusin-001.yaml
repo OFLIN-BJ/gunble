@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-yebusin-001
+language: bba
+headword: Yebusin
+headword_ascii: yebusin
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Jébusien
+  definition_en: Jebusite
+attested_forms:
+- form: Yebusin
+  source: bible-sim
+  count: 8
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.89
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: Yebusin
+    verses: 8
+    dice: 0.889
+    candidates_fr:
+    - jébusien (0.89, 4)
+    - ornan (0.53, 4)
+    - aire (0.28, 4)
+    candidates_en:
+    - jebusite (0.62, 5)
+    - ornan (0.53, 4)
+    - threshingfloor (0.44, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba

@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-yebore-001
+language: tbz
+headword: yɛbòrɛ̀
+headword_ascii: yebore
+pos: null
+senses:
+- id: 1
+  definition_fr: portes
+  domain: maison
+attested_forms:
+- form: yɛbòrɛ̀
+  source: bible-sim
+  count: 114
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.45
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: yɛbòrɛ̀
+    verses: 104
+    dice: 0.454
+    candidates_fr:
+    - portes (0.45, 47)
+    - portiers (0.27, 12)
+    - fermées (0.14, 6)
+    candidates_en:
+    - gates (0.38, 31)
+    - doors (0.27, 16)
+    - porters (0.27, 12)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz
+- maison

@@ -1,0 +1,50 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-wokuru-002
+language: bba
+headword: wɔkuru
+headword_ascii: wokuru
+pos: null
+senses:
+- id: 1
+  definition_fr: dix
+  definition_en: ten
+  domain: nombres
+attested_forms:
+- form: wɔkuru
+  source: bible-sim
+  count: 227
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.58
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: wɔkuru
+    verses: 214
+    dice: 0.584
+    candidates_fr:
+    - dix (0.58, 94)
+    - dîme (0.30, 25)
+    - soixante (0.20, 21)
+    candidates_en:
+    - ten (0.57, 76)
+    - tithe (0.14, 10)
+    - tithes (0.14, 10)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba
+- nombres

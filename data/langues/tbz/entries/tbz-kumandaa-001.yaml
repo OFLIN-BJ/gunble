@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-kumandaa-001
+language: tbz
+headword: kùmàndáà
+headword_ascii: kumandaa
+pos: null
+senses:
+- id: 1
+  definition_fr: gouverneur
+  definition_en: governor
+attested_forms:
+- form: kùmàndáà
+  source: bible-sim
+  count: 59
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.67
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: kùmàndáà
+    verses: 55
+    dice: 0.674
+    candidates_fr:
+    - gouverneur (0.67, 30)
+    - collègues (0.22, 6)
+    - boznaï (0.16, 4)
+    candidates_en:
+    - governor (0.53, 25)
+    - companions (0.19, 6)
+    - boznai (0.17, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

@@ -1,0 +1,50 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-dicincinni-001
+language: tbz
+headword: dicĩ̀ncĩ̀nnì
+headword_ascii: dicincinni
+pos: null
+senses:
+- id: 1
+  definition_fr: poitrine
+  definition_en: breast
+  domain: corps
+attested_forms:
+- form: dicĩ̀ncĩ̀nnì
+  source: bible-sim
+  count: 10
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.59
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: dicĩ̀ncĩ̀nnì
+    verses: 10
+    dice: 0.593
+    candidates_fr:
+    - poitrine (0.59, 8)
+    - élévation (0.28, 4)
+    - épaule (0.26, 5)
+    candidates_en:
+    - breast (0.70, 8)
+    - wave (0.50, 7)
+    - heave (0.35, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz
+- corps

@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-sina-001
+language: bba
+headword: sina
+headword_ascii: sina
+pos: null
+senses:
+- id: 1
+  definition_fr: roi
+  definition_en: king
+attested_forms:
+- form: sina
+  source: bible-sim
+  count: 2413
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.62
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: sina
+    verses: 2038
+    dice: 0.621
+    candidates_fr:
+    - roi (0.62, 820)
+    - israël (0.15, 213)
+    - juda (0.14, 131)
+    candidates_en:
+    - king (0.62, 767)
+    - s (0.16, 184)
+    - israel (0.14, 194)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba

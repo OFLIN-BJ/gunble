@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-bannabaasi-001
+language: tbz
+headword: Bannabaasi
+headword_ascii: bannabaasi
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Barnabas
+  definition_en: Barnabas
+attested_forms:
+- form: Bannabaasi
+  source: bible-sim
+  count: 35
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.79
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Bannabaasi
+    verses: 34
+    dice: 0.788
+    candidates_fr:
+    - barnabas (0.79, 26)
+    - icone (0.20, 4)
+    - saul (0.17, 5)
+    candidates_en:
+    - barnabas (0.77, 24)
+    - antioch (0.15, 4)
+    - iconium (0.15, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

@@ -10,6 +10,7 @@
  "formes": 21798,
  "noms_propres": 832,
  "entrees": 1081,
+ "fichiers_ecrits": 1081,
  "par_domaine": {
   "autre": 127,
   "temps": 12,

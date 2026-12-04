@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-sammuyeeri-001
+language: tbz
+headword: Sammuyɛɛri
+headword_ascii: sammuyeeri
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Samuel
+  definition_en: Samuel
+attested_forms:
+- form: Sammuyɛɛri
+  source: bible-sim
+  count: 85
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.79
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Sammuyɛɛri
+    verses: 79
+    dice: 0.792
+    candidates_fr:
+    - samuel (0.79, 63)
+    - saül (0.12, 19)
+    - éli (0.11, 5)
+    candidates_en:
+    - samuel (0.76, 60)
+    - saul (0.11, 17)
+    - eli (0.11, 5)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

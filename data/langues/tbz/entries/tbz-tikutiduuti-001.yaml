@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-tikutiduuti-001
+language: tbz
+headword: tikùtìdùùtì
+headword_ascii: tikutiduuti
+pos: null
+senses:
+- id: 1
+  definition_fr: harpes
+  definition_en: harps
+attested_forms:
+- form: tikùtìdùùtì
+  source: bible-sim
+  count: 23
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.69
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: tikùtìdùùtì
+    verses: 23
+    dice: 0.69
+    candidates_fr:
+    - harpes (0.69, 10)
+    - luths (0.54, 7)
+    - cymbales (0.31, 4)
+    candidates_en:
+    - harps (0.73, 11)
+    - psalteries (0.58, 7)
+    - cymbals (0.32, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

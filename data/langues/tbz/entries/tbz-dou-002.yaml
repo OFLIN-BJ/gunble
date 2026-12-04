@@ -1,0 +1,50 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-dou-002
+language: tbz
+headword: dɔ́ù
+headword_ascii: dou
+pos: null
+senses:
+- id: 1
+  definition_fr: lit
+  definition_en: bed
+  domain: maison
+attested_forms:
+- form: dɔ́ù
+  source: bible-sim
+  count: 54
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.62
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: dɔ́ù
+    verses: 54
+    dice: 0.622
+    candidates_fr:
+    - lit (0.62, 37)
+    - paralytique (0.21, 6)
+    - couchera (0.14, 4)
+    candidates_en:
+    - bed (0.62, 35)
+    - palsy (0.18, 5)
+    - whereon (0.18, 6)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz
+- maison

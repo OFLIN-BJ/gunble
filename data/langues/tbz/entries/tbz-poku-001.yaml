@@ -1,0 +1,50 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-poku-001
+language: tbz
+headword: pokù
+headword_ascii: poku
+pos: null
+senses:
+- id: 1
+  definition_fr: femme
+  definition_en: wife
+  domain: famille
+attested_forms:
+- form: pokù
+  source: bible-sim
+  count: 306
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.42
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: pokù
+    verses: 289
+    dice: 0.419
+    candidates_fr:
+    - femme (0.42, 181)
+    - mari (0.10, 18)
+    - sara (0.09, 13)
+    candidates_en:
+    - wife (0.64, 179)
+    - s (0.09, 71)
+    - adultery (0.09, 13)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz
+- famille

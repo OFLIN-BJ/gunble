@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-yoramu-001
+language: bba
+headword: Yoramu
+headword_ascii: yoramu
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Joram
+  definition_en: Jehoram
+attested_forms:
+- form: Yoramu
+  source: bible-sim
+  count: 50
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.87
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: Yoramu
+    verses: 40
+    dice: 0.873
+    candidates_fr:
+    - joram (0.87, 24)
+    - achazia (0.24, 6)
+    - josaphat (0.18, 7)
+    candidates_en:
+    - jehoram (0.65, 14)
+    - joram (0.61, 11)
+    - ahaziah (0.25, 5)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba

@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-yodammu-001
+language: tbz
+headword: Yodammu
+headword_ascii: yodammu
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Joram
+  definition_en: Joram
+attested_forms:
+- form: Yodammu
+  source: bible-sim
+  count: 45
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.77
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Yodammu
+    verses: 37
+    dice: 0.771
+    candidates_fr:
+    - joram (0.77, 27)
+    - achazia (0.31, 10)
+    - hazaël (0.23, 6)
+    candidates_en:
+    - joram (0.60, 15)
+    - jehoram (0.59, 15)
+    - ahaziah (0.33, 9)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

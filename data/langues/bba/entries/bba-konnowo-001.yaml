@@ -1,0 +1,50 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-konnowo-001
+language: bba
+headword: kɔnnɔwɔ
+headword_ascii: konnowo
+pos: null
+senses:
+- id: 1
+  definition_fr: porte
+  definition_en: door
+  domain: maison
+attested_forms:
+- form: kɔnnɔwɔ
+  source: bible-sim
+  count: 194
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.38
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: kɔnnɔwɔ
+    verses: 188
+    dice: 0.375
+    candidates_fr:
+    - entrée (0.41, 51)
+    - porte (0.37, 71)
+    - assignation (0.23, 24)
+    candidates_en:
+    - door (0.44, 53)
+    - gate (0.39, 51)
+    - tabernacle (0.24, 34)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba
+- maison

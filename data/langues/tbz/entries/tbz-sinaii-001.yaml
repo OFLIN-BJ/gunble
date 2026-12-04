@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-sinaii-001
+language: tbz
+headword: Sinaii
+headword_ascii: sinaii
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Sinaï
+  definition_en: Sinai
+attested_forms:
+- form: Sinaii
+  source: bible-sim
+  count: 37
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Sinaii
+    verses: 36
+    dice: 0.931
+    candidates_fr:
+    - sinaï (0.93, 27)
+    - ébranla (0.13, 2)
+    - sortie (0.11, 3)
+    candidates_en:
+    - sinai (0.88, 23)
+    - mount (0.16, 18)
+    - agar (0.14, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

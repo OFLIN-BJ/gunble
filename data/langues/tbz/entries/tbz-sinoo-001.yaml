@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-sinoo-001
+language: tbz
+headword: sinɔɔ
+headword_ascii: sinoo
+pos: null
+senses:
+- id: 1
+  definition_fr: oiseaux
+  domain: animaux
+attested_forms:
+- form: sinɔɔ
+  source: bible-sim
+  count: 50
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.57
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: sinɔɔ
+    verses: 50
+    dice: 0.571
+    candidates_fr:
+    - oiseaux (0.57, 36)
+    - poissons (0.24, 10)
+    - reptiles (0.20, 7)
+    candidates_en:
+    - fowls (0.37, 16)
+    - air (0.34, 13)
+    - birds (0.33, 11)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz
+- animaux

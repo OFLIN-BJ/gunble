@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-kuyeinku-001
+language: tbz
+headword: kuyɛìnkù
+headword_ascii: kuyeinku
+pos: null
+senses:
+- id: 1
+  definition_fr: insensé
+  definition_en: fool
+attested_forms:
+- form: kuyɛìnkù
+  source: bible-sim
+  count: 101
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.64
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: kuyɛìnkù
+    verses: 98
+    dice: 0.64
+    candidates_fr:
+    - insensé (0.64, 57)
+    - folie (0.26, 18)
+    - insensés (0.23, 16)
+    candidates_en:
+    - fool (0.64, 46)
+    - folly (0.23, 13)
+    - fools (0.21, 13)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

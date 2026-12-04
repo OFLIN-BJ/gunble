@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-nebusarada-001
+language: bba
+headword: Nɛbusarada
+headword_ascii: nebusarada
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Nebuzaradan
+  definition_en: adan
+attested_forms:
+- form: Nɛbusarada
+  source: bible-sim
+  count: 16
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.74
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: Nɛbusarada
+    verses: 14
+    dice: 0.737
+    candidates_fr:
+    - nebuzaradan (0.74, 7)
+    - gardes (0.34, 9)
+    - achikam (0.22, 3)
+    candidates_en:
+    - adan (0.74, 7)
+    - nebuzar (0.74, 7)
+    - guard (0.53, 9)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba

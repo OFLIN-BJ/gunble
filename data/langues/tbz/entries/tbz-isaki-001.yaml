@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-isaki-001
+language: tbz
+headword: Isaki
+headword_ascii: isaki
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Isaac
+  definition_en: Isaac
+attested_forms:
+- form: Isaki
+  source: bible-sim
+  count: 107
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.84
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Isaki
+    verses: 103
+    dice: 0.837
+    candidates_fr:
+    - isaac (0.84, 77)
+    - abraham (0.36, 48)
+    - jacob (0.19, 38)
+    candidates_en:
+    - isaac (0.83, 74)
+    - abraham (0.36, 47)
+    - jacob (0.20, 36)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-yesu-001
+language: bba
+headword: Yesu
+headword_ascii: yesu
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Jésus
+  definition_en: Jesus
+attested_forms:
+- form: Yesu
+  source: bible-sim
+  count: 1368
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.79
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: Yesu
+    verses: 1301
+    dice: 0.788
+    candidates_fr:
+    - jésus (0.79, 737)
+    - christ (0.24, 168)
+    - dit (0.16, 282)
+    candidates_en:
+    - jesus (0.73, 638)
+    - christ (0.25, 178)
+    - disciples (0.13, 78)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba

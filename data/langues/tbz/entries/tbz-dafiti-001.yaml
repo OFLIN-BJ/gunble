@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-dafiti-001
+language: tbz
+headword: Dafiti
+headword_ascii: dafiti
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: David
+  definition_en: David
+attested_forms:
+- form: Dafiti
+  source: bible-sim
+  count: 779
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.82
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Dafiti
+    verses: 725
+    dice: 0.821
+    candidates_fr:
+    - david (0.82, 556)
+    - saül (0.21, 88)
+    - chef (0.12, 50)
+    candidates_en:
+    - david (0.80, 493)
+    - saul (0.17, 68)
+    - son (0.11, 107)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

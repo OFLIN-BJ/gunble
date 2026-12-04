@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-beteedi-001
+language: tbz
+headword: Betɛɛdi
+headword_ascii: beteedi
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Béthel
+  definition_en: el
+attested_forms:
+- form: Betɛɛdi
+  source: bible-sim
+  count: 62
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.9
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Betɛɛdi
+    verses: 56
+    dice: 0.922
+    candidates_fr:
+    - béthel (0.92, 47)
+    - aï (0.17, 5)
+    - luz (0.11, 3)
+    candidates_en:
+    - el (0.86, 44)
+    - beth (0.41, 44)
+    - luz (0.12, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

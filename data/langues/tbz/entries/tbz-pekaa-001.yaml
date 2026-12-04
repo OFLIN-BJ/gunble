@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-pekaa-001
+language: tbz
+headword: Pekaa
+headword_ascii: pekaa
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Pékach
+  definition_en: Pekah
+attested_forms:
+- form: Pekaa
+  source: bible-sim
+  count: 12
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.87
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Pekaa
+    verses: 12
+    dice: 0.87
+    candidates_fr:
+    - pékach (0.87, 10)
+    - remalia (0.80, 10)
+    - retsin (0.38, 4)
+    candidates_en:
+    - pekah (0.91, 10)
+    - remaliah (0.78, 9)
+    - rezin (0.32, 3)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

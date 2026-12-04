@@ -1,0 +1,50 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-dou-001
+language: tbz
+headword: dɔù
+headword_ascii: dou
+pos: null
+senses:
+- id: 1
+  definition_fr: mari
+  definition_en: husband
+  domain: famille
+attested_forms:
+- form: dɔù
+  source: bible-sim
+  count: 131
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.62
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: dɔù
+    verses: 118
+    dice: 0.621
+    candidates_fr:
+    - mari (0.62, 63)
+    - adultère (0.14, 10)
+    - commettras (0.12, 7)
+    candidates_en:
+    - husband (0.61, 57)
+    - adultery (0.17, 11)
+    - commit (0.12, 9)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz
+- famille

@@ -1,0 +1,44 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-keidaa-001
+language: tbz
+headword: Keidaa
+headword_ascii: keidaa
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Keïla
+attested_forms:
+- form: Keidaa
+  source: bible-sim
+  count: 11
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.7
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Keidaa
+    verses: 10
+    dice: 0.7
+    candidates_fr:
+    - keïla (0.70, 7)
+    - philistins (0.03, 3)
+    - saül (0.02, 3)
+    candidates_en: []
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

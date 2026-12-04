@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-sebaa-001
+language: tbz
+headword: Sebaa
+headword_ascii: sebaa
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Séba
+  definition_en: sheba
+attested_forms:
+- form: Sebaa
+  source: bible-sim
+  count: 36
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.62
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Sebaa
+    verses: 34
+    dice: 0.625
+    candidates_fr:
+    - séba (0.62, 15)
+    - bicri (0.43, 8)
+    - schéba (0.29, 10)
+    candidates_en:
+    - sheba (0.55, 24)
+    - bichri (0.43, 8)
+    - queen (0.21, 8)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

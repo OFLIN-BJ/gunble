@@ -1,0 +1,50 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Bariba (bba)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: bba-seri-001
+language: bba
+headword: seri
+headword_ascii: seri
+pos: null
+senses:
+- id: 1
+  definition_fr: cheveux
+  definition_en: hair
+  domain: corps
+attested_forms:
+- form: seri
+  source: bible-sim
+  count: 68
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.65
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-bba
+    sense: 1
+    verdict: a_verifier
+    form: seri
+    verses: 63
+    dice: 0.65
+    candidates_fr:
+    - cheveux (0.65, 26)
+    - chevelure (0.23, 6)
+    - barbe (0.16, 5)
+    candidates_en:
+    - hair (0.47, 18)
+    - head (0.19, 23)
+    - locks (0.19, 5)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Bariba de la SIM (https://ebible.org/details.php?id=bba) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- bba
+- corps

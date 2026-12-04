@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-tomaa-001
+language: tbz
+headword: Tomaa
+headword_ascii: tomaa
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Thomas
+  definition_en: Thomas
+attested_forms:
+- form: Tomaa
+  source: bible-sim
+  count: 10
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.86
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Tomaa
+    verses: 10
+    dice: 0.857
+    candidates_fr:
+    - thomas (0.86, 9)
+    - alphée (0.40, 3)
+    - matthieu (0.40, 3)
+    candidates_en:
+    - thomas (0.82, 9)
+    - matthew (0.40, 3)
+    - thaddaeus (0.33, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-sidoo-001
+language: tbz
+headword: Sidoo
+headword_ascii: sidoo
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Silo
+  definition_en: Shiloh
+attested_forms:
+- form: Sidoo
+  source: bible-sim
+  count: 32
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.82
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Sidoo
+    verses: 32
+    dice: 0.824
+    candidates_fr:
+    - silo (0.82, 28)
+    - achija (0.27, 7)
+    - annuel (0.12, 2)
+    candidates_en:
+    - shiloh (0.75, 24)
+    - ahijah (0.24, 6)
+    - shilonite (0.22, 4)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-amoniibe-001
+language: tbz
+headword: Amɔniibɛ
+headword_ascii: amoniibe
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Ammon
+  definition_en: Ammon
+attested_forms:
+- form: Amɔniibɛ
+  source: bible-sim
+  count: 96
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.78
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Amɔniibɛ
+    verses: 94
+    dice: 0.775
+    candidates_fr:
+    - ammon (0.78, 62)
+    - ammonites (0.23, 11)
+    - jephthé (0.23, 12)
+    candidates_en:
+    - ammon (0.77, 58)
+    - ammonites (0.31, 15)
+    - jephthah (0.23, 12)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

@@ -10,8 +10,10 @@ Seules des données dérivées sont écrites ici, jamais un verset :
 
     data/langues/<code>/formes.tsv      chaque mot de la Bible : forme, clé sans tons, fréquence, nom propre
     data/langues/<code>/alignement.tsv  pour chaque mot, les meilleurs candidats français et anglais (score de Dice)
-    data/langues/<code>/entrees.json    mots proposés au dictionnaire (statut « proposed », à relire) :
-                                        noms propres, mots les plus sûrs, animaux et mots de tous les jours
+    data/langues/<code>/entries/*.yaml  une entrée par fichier, au format du gun (data/entries/) : noms propres, mots les
+                                        plus sûrs, animaux et mots de tous les jours, mots du Wiktionnaire.
+                                        Statut « proposed » : à relire. Un fichier passé en draft (corrigé à la main),
+                                        relu ou validé n'est plus jamais réécrit.
     data/langues/<code>/meta.json       source, licence, compteurs
 
 Score de Dice : 2 × versets(mot et candidat) / (versets(mot) + versets(candidat)). Une correspondance n'est retenue que
@@ -19,8 +21,8 @@ si elle est réciproque (le meilleur candidat du mot a ce mot pour meilleur cand
 une traduction sûre ; chaque mot reste « proposé » jusqu'à la relecture d'un locuteur.
 """
 import argparse
+import yaml
 import csv
-import hashlib
 import json
 import re
 import sys
@@ -136,8 +138,74 @@ def aligner(src: dict, cib: dict, refs: list, min_n: int = 2, top: int = 5) -> d
     return res
 
 
-def ident(code: str, mot: str, fr: str) -> str:
-    return f"{code}-" + hashlib.sha1(f"{sans_tons(mot)}={fr.lower()}".encode()).hexdigest()[:10]
+def slug(s: str) -> str:
+    d = sans_tons(s)
+    for x, y in (("ɛ", "e"), ("ɔ", "o"), ("ŋ", "n"), ("ɖ", "d")):
+        d = d.replace(x, y)
+    return re.sub(r"[^a-z0-9]+", "-", d).strip("-") or "mot"
+
+
+ENTETE = """# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : {nom} ({code})  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+"""
+
+
+def ecrire_entrees(code: str, nom: str, liste: list, source: str) -> int:
+    """Une entrée par fichier YAML, au format du gun. Garde tout fichier qui n'est plus « proposed » (corrigé, relu,
+    validé) ; retire les fichiers générés qui ne sont plus proposés. Renvoie le nombre de fichiers écrits ou modifiés."""
+    dossier = ROOT / "data" / "langues" / code / "entries"
+    dossier.mkdir(parents=True, exist_ok=True)
+    existants = {}
+    for p in sorted(dossier.glob("*.yaml")):
+        d = yaml.safe_load(p.read_text(encoding="utf-8")) or {}
+        existants[(sans_tons(d["headword"]), (d.get("senses") or [{}])[0].get("definition_fr", "").lower())] = (p, d)
+    pris = {p.stem for p, _ in existants.values()}
+    gardes, ecrits, aujourdhui = set(), 0, date.today().isoformat()
+    for e in liste:
+        p, ancien = existants.get((sans_tons(e["mot"]), e["sens"][0]["fr"].lower()), (None, None))
+        if ancien and ancien.get("status") != "proposed":
+            gardes.add(p)              # corrigé ou relu : on n'y touche plus
+            continue
+        if p is None:
+            n = 1
+            while f"{code}-{slug(e['mot'])}-{n:03d}" in pris:
+                n += 1
+            p = dossier / f"{code}-{slug(e['mot'])}-{n:03d}.yaml"
+            pris.add(p.stem)
+        gardes.add(p)
+        sens = [{"id": i + 1, "definition_fr": s["fr"], **({"definition_en": s["en"]} if s.get("en") else {}),
+                 **({"domain": s["domaine"]} if s.get("domaine") else {})} for i, s in enumerate(e["sens"])]
+        formes = [{"form": e["mot"], "source": "bible-sim", "count": e["frequence"]}] if e["frequence"] else []
+        if e["origine"] == "wiktionnaire":
+            formes.append({"form": e["mot"], "source": "wiktionnaire", "count": 0})
+        doc = {"id": p.stem, "language": code, "headword": e["mot"], "headword_ascii": slug(e["mot"]).replace("-", " "),
+               "pos": e["categorie"], "senses": sens, "attested_forms": formes,
+               "provenance": {"origin": e["origine"], "generator": "GunbleLangue", "assistant": "Claude Opus 5.5 (assistant pilote)",
+                              "confidence": e["confiance"],
+                              "open_questions": ["Sens tiré d'un alignement statistique avec Louis Segond et la King James : à confirmer."]
+                              if e["origine"] == "alignement" else ["Définition du Wiktionnaire : à confirmer par un locuteur."],
+                              "evidence": e["evidence"]},
+               "metadata": {"contributor": "Jules TODJINOU",
+                            "source": f"Bible {nom} de la SIM ({source}) : formes et fréquences seulement" if e["frequence"]
+                            else "Wiktionnaire (CC BY-SA)",
+                            "created_at": (ancien or {}).get("metadata", {}).get("created_at", aujourdhui),
+                            "updated_at": aujourdhui, "version": 1},
+               "status": "proposed", "tags": [code] + sorted({s["domaine"] for s in e["sens"] if s.get("domaine")})}
+        if ancien:
+            # même contenu : on ne touche pas au fichier (pas de date qui bouge pour rien)
+            doc["metadata"]["updated_at"] = ancien.get("metadata", {}).get("updated_at", aujourdhui)
+            if doc == ancien:
+                continue
+            doc["metadata"]["updated_at"] = aujourdhui
+        p.write_text(ENTETE.format(nom=nom, code=code) + yaml.safe_dump(doc, allow_unicode=True, sort_keys=False, width=120),
+                     encoding="utf-8", newline="\n")
+        ecrits += 1
+    for p, d in existants.values():
+        if p not in gardes and d.get("status") == "proposed":
+            p.unlink()               # plus proposé par l'outil, et jamais relu
+    return ecrits
 
 
 def main():
@@ -221,8 +289,7 @@ def main():
             s["en"] = en
         if domaine:
             s["domaine"] = domaine
-        entrees[cle] = {"id": ident(a.code, mot, fr), "mot": mot, "categorie": categorie, "statut": "proposed", "sens": [s],
-                        "frequence": freq[k], "sources": ["bible"], "preuve": preuve}
+        entrees[cle] = {"mot": mot, "categorie": categorie, "sens": [s], "frequence": freq[k], "preuve": {**preuve, "forme": k}}
 
     def anglais(k, propre):
         r = reciproque(k, al_en, inv_en)
@@ -263,7 +330,47 @@ def main():
         if r and r[1] >= 0.6 and r[2] >= 8 and r[0] not in fr_nom:
             ajouter(k, r[0], anglais(k, False), None, domaine_de.get(r[0]), {"dice": round(r[1], 3), "versets": r[2]})
 
+    # --- Wiktionnaire (relevé par scripts/wiktionnaire_langue.py) : preuve de plus, ou mot de plus ----------------------
+    wikt_f, trad_f = sortie / "wiktionnaire.json", sortie / "wiktionnaire-fr.json"
+    wikt = json.loads(wikt_f.read_text(encoding="utf-8")) if wikt_f.exists() else {}
+    trad = {k: v for k, v in json.loads(trad_f.read_text(encoding="utf-8")).items() if k != "_"} if trad_f.exists() else {}
+    natures = {"noun": "nom", "verb": "verbe", "adjective": "adjectif", "adverb": "adverbe", "proper noun": "nom_propre",
+               "nom propre": "nom_propre"}
+    par_mot = defaultdict(list)
+    for e in entrees.values():
+        par_mot[sans_tons(e["mot"])].append(e)
+    for titre, w in sorted(wikt.items()):
+        fr = trad.get(titre) or "; ".join(w["fr"][:3])
+        en = "; ".join(w["en"][:3])
+        preuve = {"corpus": f"wiktionnaire-{a.code}", "verdict": "confirme", "form": titre,
+                  **({"candidates_fr": w["fr"][:3]} if w["fr"] else {}), **({"candidates_en": w["en"][:3]} if w["en"] else {})}
+        meme = [e for e in par_mot.get(sans_tons(titre), []) if sans_tons(e["sens"][0]["fr"]) in sans_tons(fr)]
+        if meme:
+            meme[0]["wiktionnaire"] = preuve
+            continue
+        k = titre.lower()
+        entrees[(sans_tons(titre), fr.lower())] = {
+            "mot": titre, "categorie": natures.get(w.get("categorie") or "", w.get("categorie")),
+            "sens": [{"fr": fr, **({"en": en} if en else {})}], "frequence": freq.get(k, 0), "wiktionnaire": preuve}
+
     liste = sorted(entrees.values(), key=lambda e: (e["categorie"] == "nom_propre", sans_tons(e["mot"])))
+
+    def candidats(al, k):
+        return [f"{x} ({d:.2f}, {n})" for x, d, n in al.get(k, [])[:3]]
+
+    for e in liste:
+        ev = []
+        if "preuve" in e:
+            k = e["preuve"]["forme"]
+            ev.append({"corpus": f"bible-sim-{a.code}", "sense": 1, "verdict": "a_verifier", "form": e["mot"],
+                       "verses": versets[k], "dice": e["preuve"]["dice"],
+                       "candidates_fr": candidats(al_fr, k), "candidates_en": candidats(al_en, k)})
+        if "wiktionnaire" in e:
+            ev.append({"sense": 1, **e["wiktionnaire"]})
+        e["evidence"] = ev
+        e["confiance"] = round(min(0.9, e["preuve"]["dice"]) if "preuve" in e else 0.7, 2)
+        e["origine"] = "alignement" if "preuve" in e else "wiktionnaire"
+    n_yaml = ecrire_entrees(a.code, a.nom, liste, meta_bible.get("source", ""))
 
     # --- écriture ----------------------------------------------------------------------------------------------------------
     with open(sortie / "formes.tsv", "w", encoding="utf-8", newline="\n") as f:
@@ -277,12 +384,12 @@ def main():
         for k in sorted(al_fr, key=lambda x: (-freq[x], x)):
             w.writerow([jolie(k), freq[k], " ".join(f"{t}:{d:.2f}:{n}" for t, d, n in al_fr[k]),
                         " ".join(f"{t}:{d:.2f}:{n}" for t, d, n in al_en.get(k, []))])
-    (sortie / "entrees.json").write_text(json.dumps(liste, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
+    (sortie / "entrees.json").unlink(missing_ok=True)       # ancien format
     meta = {"langue": a.code, "nom": a.nom, "date": date.today().isoformat(),
             "source": meta_bible.get("source"), "licence_source": "Bible de la SIM, CC BY-NC-ND : texte jamais publié, "
             "seulement des formes, fréquences et correspondances", "versets": len(bib), "versets_alignes_fr": len(refs_fr),
             "versets_alignes_en": len(refs_en), "formes": len(freq), "noms_propres": sum(e["categorie"] == "nom_propre" for e in liste),
-            "entrees": len(liste),
+            "entrees": len(liste), "fichiers_ecrits": n_yaml,
             "par_domaine": dict(Counter(s.get("domaine") or "autre" for e in liste for s in e["sens"] if e["categorie"] != "nom_propre"))}
     (sortie / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
     print(f"[OK] {a.code} : {len(freq)} formes, {meta['noms_propres']} noms propres, {len(liste) - meta['noms_propres']} mots "

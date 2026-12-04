@@ -1,0 +1,48 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-baduki-001
+language: tbz
+headword: Baduki
+headword_ascii: baduki
+pos: nom_propre
+senses:
+- id: 1
+  definition_fr: Baruc
+  definition_en: Baruch
+attested_forms:
+- form: Baduki
+  source: bible-sim
+  count: 16
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.72
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: Baduki
+    verses: 16
+    dice: 0.722
+    candidates_fr:
+    - baruc (0.72, 13)
+    - nérija (0.58, 7)
+    - dictée (0.40, 4)
+    candidates_en:
+    - baruch (0.72, 13)
+    - neriah (0.58, 7)
+    - jehudi (0.24, 2)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz

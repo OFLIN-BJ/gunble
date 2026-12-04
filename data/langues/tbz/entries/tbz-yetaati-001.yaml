@@ -1,0 +1,49 @@
+# ENTRÉE GÉNÉRÉE par GunbleLangue (scripts/langue_bible.py), à relire par un locuteur.
+# Auteur : Jules TODJINOU  |  Langue : Ditammari (tbz)  |  Outil : GunbleLangue
+# Si vous corrigez ce fichier à la main, passez `status` à draft (sinon il sera régénéré).
+
+id: tbz-yetaati-001
+language: tbz
+headword: yɛ̀tããti
+headword_ascii: yetaati
+pos: null
+senses:
+- id: 1
+  definition_fr: trois
+  domain: nombres
+attested_forms:
+- form: yɛ̀tããti
+  source: bible-sim
+  count: 127
+provenance:
+  origin: alignement
+  generator: GunbleLangue
+  assistant: Claude Opus 5.5 (assistant pilote)
+  confidence: 0.36
+  open_questions:
+  - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  evidence:
+  - corpus: bible-sim-tbz
+    sense: 1
+    verdict: a_verifier
+    form: yɛ̀tããti
+    verses: 118
+    dice: 0.357
+    candidates_fr:
+    - trois (0.36, 78)
+    - tiers (0.16, 9)
+    - jours (0.14, 43)
+    candidates_en:
+    - three (0.36, 74)
+    - third (0.12, 13)
+    - days (0.12, 47)
+metadata:
+  contributor: Jules TODJINOU
+  source: 'Bible Ditammari de la SIM (https://ebible.org/details.php?id=tbzsim) : formes et fréquences seulement'
+  created_at: '2026-12-04'
+  updated_at: '2026-12-04'
+  version: 1
+status: proposed
+tags:
+- tbz
+- nombres
