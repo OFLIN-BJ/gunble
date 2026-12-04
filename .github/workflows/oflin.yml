@@ -1,11 +1,13 @@
 name: OFLIN
 
-# Chaque nuit : relève les réponses envoyées par l'application dans la base Supabase.
+# Chaque nuit : relève les réponses envoyées par l'application (base Supabase), décide par accord entre locuteurs
+# du statut des mots (scripts/oflin.py), republie le dictionnaire (dist/v1) et vide le cache du CDN.
 # Ce passage quotidien empêche aussi Supabase de mettre le projet gratuit en pause (au bout d'une semaine sans activité).
 #
 # Secrets du dépôt :
 #   SUPABASE_URL           adresse du projet (https://xxxx.supabase.co)
 #   SUPABASE_CLE_SECRETE   clé secrète (sb_secret_…), qui ne sert qu'ici
+#   OFLIN_RELECTEURS       identifiants des téléphones relecteurs (séparés par des virgules) : leur avis l'emporte
 
 on:
   schedule:
@@ -16,8 +18,10 @@ on:
     paths: [".github/workflows/oflin.yml", "scripts/oflin.py", "supabase/**"]
 
 permissions:
-  contents: read
+  contents: write  # pour publier le dictionnaire mis à jour
   actions: write   # pour se réactiver soi-même (voir la dernière étape)
+
+concurrency: oflin
 
 jobs:
   relever:
@@ -26,11 +30,25 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - name: Relever la base
+      - run: pip install -q pyyaml
+      - name: Relever la base et décider
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_CLE_SECRETE: ${{ secrets.SUPABASE_CLE_SECRETE }}
+          OFLIN_RELECTEURS: ${{ secrets.OFLIN_RELECTEURS }}
         run: python scripts/oflin.py
+      - name: Republier le dictionnaire
+        run: |
+          python scripts/api.py
+          git add data/communaute dist/v1
+          if git diff --cached --quiet; then echo "Rien de neuf."; exit 0; fi
+          git -c user.name="GunbleOFLIN" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -q -m "Relevé OFLIN du $(date -u +%F)"
+          git pull -q --rebase origin main
+          git push -q origin HEAD:main
+          for f in meta.json dictionnaire.json; do
+            curl -s -o /dev/null "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/dist/v1/$f" || true
+          done
       # GitHub coupe les tâches de nuit d'un dépôt resté 60 jours sans commit.
       # Les réactiver chaque nuit remet ce compteur à zéro : l'anti-pause ne s'arrête jamais.
       - name: Rester actif

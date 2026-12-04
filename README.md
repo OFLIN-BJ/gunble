@@ -106,6 +106,22 @@ Avant de contribuer, il est fortement recommandé de lire la documentation :
 - [Phonologie et Tons](data/phonology/phonologie-goun.md)
 - [Grammaire GOUN](data/grammar/grammaire-goun.md)
 
+## 🤝 Validation par la communauté OFLIN
+
+Les réponses de l'application arrivent dans une base Supabase. Chaque nuit, GunbleOFLIN (`scripts/oflin.py`,
+atelier `.github/workflows/oflin.yml`) les compte et décide, une voix par téléphone, les tons ne comptant pas :
+
+| État | Règle |
+|---|---|
+| en attente | un mot nouveau proposé par une seule personne : il est montré aux autres dans Vérifier |
+| proposé | au moins 2 voix pour, plus de pour que de contre : le mot nouveau entre dans le dictionnaire |
+| validé | au moins 3 voix, dont 80 % pour |
+| discuté | au moins 2 voix contre, sans validation : à trancher ([data/communaute/a-trancher.md](data/communaute/a-trancher.md)) |
+| relu | un téléphone relecteur (secret `OFLIN_RELECTEURS`) a dit juste : son avis l'emporte toujours |
+
+Le résultat (`data/communaute/etat.json`, sans aucun identifiant de téléphone) est publié dans le bloc `communaute` de
+`dictionnaire.json` : l'application y lit les mots à faire vérifier et l'état des réponses de chacun.
+
 ## 🔌 API
 
 Des fichiers JSON, sans serveur ni inscription :
@@ -149,6 +165,7 @@ Projet initié et mené par **Jules TODJINOU** — julestodjinou1@gmail.com
 | **GunbleWiktionnaire** | `scripts/wiktionnaire.py` | Compare le dictionnaire au Wiktionnaire gun : confirmations, prononciations, mots nouveaux |
 | **GunbleWikipedia** | `scripts/wikipedia.py` | Vocabulaire actuel de la Wikipédia en gun : titres traduits, mots à expliquer |
 | **GunbleAPI** | `scripts/api.py` | Produit l'API JSON publique (`dist/v1/`), sans les extraits de la Bible gun |
+| **GunbleOFLIN** | `scripts/oflin.py` | Chaque nuit : relève les réponses de l'application (base Supabase), décide par accord entre locuteurs du statut des mots, republie le dictionnaire |
 | **GunbleStats** | `scripts/stats.py` | Fait le point : volume, statuts, domaines, preuves, couverture des corpus ([STATS.md](STATS.md)) |
 
 Chaque entrée proposée indique l'outil qui l'a produite (`provenance.generator`) et l'assistant

@@ -46,6 +46,48 @@ def charger(dossier: str):
         yield yaml.load(p.read_text(encoding="utf-8"), LOADER) or {}
 
 
+def appliquer_communaute(entrees: list) -> dict:
+    """Décisions de la communauté OFLIN (data/communaute/etat.json, écrit chaque nuit par oflin.py).
+
+    - un mot validé par les locuteurs passe `validated` ; un mot relu par un relecteur passe `review` ;
+    - un mot contesté garde son statut et porte `discute: true` ;
+    - les mots nouveaux proposés ou validés entrent dans le dictionnaire (`origine: oflin`) ;
+    - le bloc `communaute` donne à l'application l'état de chaque vote : mots en attente à faire vérifier,
+      et de quoi dire à chacun où en sont ses réponses.
+    """
+    f = ROOT / "data" / "communaute" / "etat.json"
+    if not f.exists():
+        return {"mots": {}, "nouveaux": []}
+    c = json.loads(f.read_text(encoding="utf-8"))
+    for o in entrees:
+        v = c["mots"].get(o["id"])
+        if not v:
+            continue
+        if v["etat"] == "valide" and o["statut"] == "proposed":
+            o["statut"] = "validated"
+        elif v["etat"] == "relu":
+            o["statut"] = "review"
+            o["relu_par"] = sorted(set(o.get("relu_par") or []) | set(v.get("relu_par") or []))
+        elif v["etat"] == "discute":
+            o["discute"] = True
+    statut = {"propose": "proposed", "valide": "validated", "relu": "review"}
+    for n in c["nouveaux"]:
+        if n["etat"] not in statut:
+            continue
+        s = {"fr": n["fr"]}
+        if n.get("exemple"):
+            s["exemples"] = [{"gun": n["exemple"], "source": "OFLIN (locuteurs)"}]
+        o = {"id": n["id"], "mot": n["gun"], "categorie": None, "statut": statut[n["etat"]], "sens": [s], "frequence": 0,
+             "sources": ["oflin"], "origine": "oflin"}
+        if n.get("relu_par"):
+            o["relu_par"] = n["relu_par"]
+        entrees.append(o)
+    return {"date": c.get("date"), "regles": c["regles"], "contributeurs": c["contributeurs"],
+            "mots": {k: [v["etat"], v["pour"], v["contre"]] for k, v in c["mots"].items()},
+            "nouveaux": [{k: n[k] for k in ("cle", "id", "gun", "fr", "exemple", "etat", "pour", "contre") if k in n}
+                         for n in c["nouveaux"]]}
+
+
 def main():
     entrees = []
     for d in charger("entries"):
@@ -77,6 +119,8 @@ def main():
             o["confirme_par"] = ["wiktionnaire"]
         entrees.append(o)
 
+    communaute = appliquer_communaute(entrees)
+
     expressions = []
     for d in charger("phrases"):
         o = {"id": d["id"], "gun": d.get("goun_normalized") or d["goun"], "fr": d.get("fr", ""), "statut": d.get("status")}
@@ -97,7 +141,7 @@ def main():
 
     OUT.mkdir(parents=True, exist_ok=True)
     fichiers, empreinte = {}, hashlib.sha256()
-    for nom, contenu in (("dictionnaire.json", {"entrees": entrees, "expressions": expressions}),
+    for nom, contenu in (("dictionnaire.json", {"entrees": entrees, "expressions": expressions, "communaute": communaute}),
                          ("a-collecter.json", collecter), ("a-expliquer.json", expliquer)):
         b = json.dumps(contenu, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
         if b"bible-bwl23:" in b or "Bible gun 1923 (extrait)".encode() in b:
