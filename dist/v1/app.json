@@ -1,0 +1,86 @@
+{
+ "version": 1,
+ "langues": [
+  {
+   "code": "guw",
+   "nom": "Gun",
+   "local": "Gungbe",
+   "accroche": "LE GUN DANS TA POCHE"
+  },
+  {
+   "code": "bba",
+   "nom": "Bariba",
+   "local": "Baatɔnum",
+   "dossier": "bba",
+   "accroche": "LE BARIBA DANS TA POCHE",
+   "prete": false,
+   "lettres": [
+    "ɛ",
+    "ɔ",
+    "ŋ"
+   ],
+   "recherche": [
+    [
+     "ɛ",
+     "e"
+    ],
+    [
+     "ɔ",
+     "o"
+    ],
+    [
+     "ŋ",
+     "n"
+    ],
+    [
+     "'",
+     ""
+    ],
+    [
+     "’",
+     ""
+    ]
+   ]
+  },
+  {
+   "code": "tbz",
+   "nom": "Ditammari",
+   "local": "Ditammari",
+   "dossier": "tbz",
+   "accroche": "LE DITAMMARI DANS TA POCHE",
+   "prete": false,
+   "lettres": [
+    "ɛ",
+    "ɔ",
+    "ŋ"
+   ],
+   "recherche": [
+    [
+     "ɛ",
+     "e"
+    ],
+    [
+     "ɔ",
+     "o"
+    ],
+    [
+     "ŋ",
+     "n"
+    ],
+    [
+     "'",
+     ""
+    ],
+    [
+     "’",
+     ""
+    ]
+   ]
+  }
+ ],
+ "textes": {},
+ "annonces": [],
+ "emplacements": {},
+ "pages": {},
+ "version_app": null
+}

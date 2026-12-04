@@ -1,0 +1,28 @@
+name: Récepteur
+
+# app.json (langues, annonces, pages de l'application) vient d'être publié : on vide le cache de jsDelivr pour que les
+# téléphones le reçoivent tout de suite. Le fichier est scellé sur l'ordinateur d'OFLIN (scripts/sceller.py) ;
+# ici on vérifie seulement qu'il l'est bien, avec la clé publique.
+on:
+  push:
+    branches: [main]
+    paths: ["dist/v1/app.json", "dist/v1/app.json.sig"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Vérifier le sceau
+        run: |
+          xxd -r -p dist/v1/app.json.sig > "$RUNNER_TEMP/app.json.sig.bin"
+          openssl dgst -sha256 -verify scripts/sceau-public.pem -signature "$RUNNER_TEMP/app.json.sig.bin" dist/v1/app.json
+      - name: Vider le cache de jsDelivr
+        run: |
+          for f in app.json app.json.sig; do
+            curl -fsS "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/dist/v1/$f" > /dev/null && echo "purgé : $f"
+          done

@@ -6,6 +6,8 @@ du statut de chaque mot.
 Écrit (sans aucun identifiant de téléphone) :
     data/communaute/etat.json     statut de chaque mot voté et de chaque mot nouveau ; api.py le publie
     data/communaute/a-trancher.md ce qui attend la décision d'un relecteur
+    data/communaute/<code>/…      la même chose pour chaque autre langue de dist/v1/app.json (bariba, ditammari…) :
+                                  l'application y préfixe la clé de ses réponses par le code (« bba:… »)
 
 Règles (une voix par téléphone ; les tons ne comptent pas pour reconnaître un même mot) :
     en attente   un seul avis : le mot nouveau est montré aux autres dans Vérifier
@@ -190,6 +192,43 @@ def a_trancher(etat_: dict, remarques: dict) -> str:
     return "\n".join(lignes) + "\n"
 
 
+def langues() -> set:
+    """Codes des autres langues que le gun, d'après le récepteur de l'application (dist/v1/app.json)."""
+    f = ROOT / "dist" / "v1" / "app.json"
+    codes = {l.get("code", "") for l in json.loads(f.read_text(encoding="utf-8")).get("langues", [])} if f.exists() else set()
+    return {c for c in codes if re.fullmatch(r"[a-z]{3}", c)} - {"guw"}
+
+
+def par_langue(rep: list, codes: set) -> dict:
+    """Réponses rangées par langue ; la clé perd son préfixe « bba: »."""
+    groupes = defaultdict(list)
+    for r in rep:
+        code, _, reste = r["cle"].partition(":")
+        if code in codes and reste:
+            groupes[code].append({**r, "cle": reste})
+        else:
+            groupes["guw"].append(r)
+    return groupes
+
+
+def ecrire(dossier: Path, contributeurs: int, rep: list, gens: list):
+    contenu, remarques = decider(gens, rep)
+    contenu = {"regles": {"proposer": PROPOSER, "valider": VALIDER, "accord": ACCORD, "contester": CONTESTER},
+               "contributeurs": contributeurs, "reponses": len(rep), **contenu}
+    dossier.mkdir(parents=True, exist_ok=True)
+    fichier = dossier / "etat.json"
+    ancien = json.loads(fichier.read_text(encoding="utf-8")) if fichier.exists() else {}
+    # la date ne change que si le contenu change : pas de mise à jour inutile du dictionnaire
+    contenu = {"date": ancien.get("date") if {k: v for k, v in ancien.items() if k != "date"} == contenu else date.today().isoformat(),
+               **contenu}
+    fichier.write_text(json.dumps(contenu, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
+    (dossier / "a-trancher.md").write_text(a_trancher(contenu, remarques), encoding="utf-8", newline="\n")
+    ou = "" if dossier == SORTIE else f"[{dossier.name}] "
+    for nom, d in (("mots votés", Counter(v["etat"] for v in contenu["mots"].values())),
+                   ("mots nouveaux", Counter(n["etat"] for n in contenu["nouveaux"]))):
+        print(f"[OK] {ou}{nom} : " + (", ".join(f"{n} {e}" for e, n in sorted(d.items())) or "aucun"))
+
+
 def main():
     if not URL or not CLE:
         sys.exit("[ARRÊT] SUPABASE_URL et SUPABASE_CLE_SECRETE manquent (secrets du dépôt).")
@@ -199,20 +238,10 @@ def main():
     for (bloc, verdict), n in sorted(Counter((r["bloc"], r["verdict"]) for r in rep).items()):
         print(f"  {bloc:13} {verdict:9} {n}")
 
-    contenu, remarques = decider(gens, rep)
-    contenu = {"regles": {"proposer": PROPOSER, "valider": VALIDER, "accord": ACCORD, "contester": CONTESTER},
-               "contributeurs": len(gens), "reponses": len(rep), **contenu}
-    SORTIE.mkdir(parents=True, exist_ok=True)
-    fichier = SORTIE / "etat.json"
-    ancien = json.loads(fichier.read_text(encoding="utf-8")) if fichier.exists() else {}
-    # la date ne change que si le contenu change : pas de mise à jour inutile du dictionnaire
-    contenu = {"date": ancien.get("date") if {k: v for k, v in ancien.items() if k != "date"} == contenu else date.today().isoformat(),
-               **contenu}
-    fichier.write_text(json.dumps(contenu, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
-    (SORTIE / "a-trancher.md").write_text(a_trancher(contenu, remarques), encoding="utf-8", newline="\n")
-    for nom, d in (("mots votés", Counter(v["etat"] for v in contenu["mots"].values())),
-                   ("mots nouveaux", Counter(n["etat"] for n in contenu["nouveaux"]))):
-        print(f"[OK] {nom} : " + (", ".join(f"{n} {e}" for e, n in sorted(d.items())) or "aucun"))
+    groupes = par_langue(rep, langues())
+    ecrire(SORTIE, len(gens), groupes.pop("guw", []), gens)
+    for code, lignes in sorted(groupes.items()):
+        ecrire(SORTIE / code, len({r["appareil"] for r in lignes}), lignes, gens)
 
 
 if __name__ == "__main__":
