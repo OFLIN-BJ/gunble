@@ -28,6 +28,7 @@ provenance:
   confidence: 0
   open_questions:
   - Sens à trouver par un locuteur.
+  - 'Prononciation (phonetic) déduite de l''écriture par scripts/phonetique.py : tons pas toujours notés, à vérifier.'
   evidence:
   - corpus: bible-tbz
     sense: 1
@@ -48,4 +49,4 @@ status: a_definir
 tags:
 - tbz
 - sans-definition
-phonetic: null
+phonetic: /náːn.nɛ̀n.ní/

@@ -25,6 +25,7 @@ provenance:
   confidence: 0
   open_questions:
   - Sens à trouver par un locuteur.
+  - 'Prononciation (phonetic) déduite de l''écriture par scripts/phonetique.py : tons pas toujours notés, à vérifier.'
   evidence:
   - corpus: bible-gej
     sense: 1
@@ -51,4 +52,4 @@ status: a_definir
 tags:
 - gej
 - sans-definition
-phonetic: null
+phonetic: /ja.hsɛ̀l/

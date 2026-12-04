@@ -22,6 +22,7 @@ provenance:
   confidence: 0.6
   open_questions:
   - 'Sens tiré d''un alignement statistique avec Louis Segond et la King James : à confirmer.'
+  - 'Prononciation (phonetic) déduite de l''écriture par scripts/phonetique.py : tons pas toujours notés, à vérifier.'
   evidence:
   - corpus: bible-gej
     sense: 1
@@ -47,3 +48,4 @@ metadata:
 status: proposed
 tags:
 - gej
+phonetic: /xi.xe.a/

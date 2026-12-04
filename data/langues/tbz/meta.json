@@ -11,8 +11,8 @@
  "formes": 21798,
  "noms_propres": 832,
  "entrees": 1081,
- "fichiers_ecrits": 1081,
- "fiches_a_definir_ecrites": 16103,
+ "fichiers_ecrits": 249,
+ "fiches_a_definir_ecrites": 13505,
  "fiches_a_definir_retirees": 0,
  "par_domaine": {
   "autre": 127,

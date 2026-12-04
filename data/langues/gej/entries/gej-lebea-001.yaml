@@ -25,6 +25,7 @@ provenance:
   confidence: 0
   open_questions:
   - Sens à trouver par un locuteur.
+  - 'Prononciation (phonetic) déduite de l''écriture par scripts/phonetique.py : tons pas toujours notés, à vérifier.'
   evidence: []
 metadata:
   contributor: Jules TODJINOU
@@ -38,4 +39,4 @@ status: a_definir
 tags:
 - gej
 - sans-definition
-phonetic: null
+phonetic: /le.be.a/
