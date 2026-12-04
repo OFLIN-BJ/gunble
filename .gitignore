@@ -1,2 +1,6 @@
 __pycache__/
 *.pyc
+
+# fichiers locaux : clés, espace de travail
+.secret
+*.code-workspace

@@ -11,9 +11,13 @@ on:
   schedule:
     - cron: "17 3 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/oflin.yml", "scripts/oflin.py", "supabase/**"]
 
 permissions:
   contents: read
+  actions: write   # pour se réactiver soi-même (voir la dernière étape)
 
 jobs:
   relever:
@@ -27,3 +31,10 @@ jobs:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_CLE_SECRETE: ${{ secrets.SUPABASE_CLE_SECRETE }}
         run: python scripts/oflin.py
+      # GitHub coupe les tâches de nuit d'un dépôt resté 60 jours sans commit.
+      # Les réactiver chaque nuit remet ce compteur à zéro : l'anti-pause ne s'arrête jamais.
+      - name: Rester actif
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/oflin.yml/enable"
