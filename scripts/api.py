@@ -8,6 +8,7 @@ Produit l'API publique du dictionnaire : de simples fichiers JSON, servis par un
     dist/v1/dictionnaire.json    entrées et expressions
     dist/v1/a-collecter.json     mots français dont le gun manque
     dist/v1/a-expliquer.json     mots gun dont le sens manque
+    dist/v1/formes.json          mots de la Bible gun et des cantiques sans définition (formes et fréquences)
 
 Exemple : https://cdn.jsdelivr.net/gh/OFLIN-BJ/gunble@main/dist/v1/meta.json
 
@@ -88,6 +89,39 @@ def appliquer_communaute(entrees: list) -> dict:
                          for n in c["nouveaux"]]}
 
 
+def formes_sans_definition(entrees: list) -> dict:
+    """Tous les mots relevés dans la Bible gun 1923 et les cantiques ECC qui ne sont pas encore dans le dictionnaire.
+
+    Sans définition : on peut les chercher, les trouver, et proposer un sens. Seules les formes et leurs fréquences sont
+    publiées, jamais le texte. Les tons ne comptent pas pour reconnaître un mot (même clé que l'application).
+    """
+    from oflin import cle_gun
+    couverts = {cle_gun(f) for e in entrees for f in [e["mot"], *e.get("variantes", [])]}
+    noms = {cle_gun(r["forme_gun"]) for r in tsv("bible-bwl23/noms-propres.tsv")}
+    groupes = {}
+    for fichier, colonne, i in (("bible-bwl23/formes.tsv", "forme_base", 1), ("ecc-cantiques/formes.tsv", "forme_normalisee", 2)):
+        for r in tsv(fichier):
+            k = cle_gun(r[colonne])
+            if not k or k in couverts:
+                continue
+            g = groupes.setdefault(k, [{}, 0, 0])
+            g[0][r[colonne]] = g[0].get(r[colonne], 0) + int(r["frequence"])
+            g[i] += int(r["frequence"])
+    liste = []
+    for k, (graphies, bible, cantiques) in groupes.items():
+        mot = max(graphies.items(), key=lambda x: (x[1], x[0]))[0]   # la graphie la plus fréquente
+        liste.append([mot, bible, cantiques, 1] if k in noms else [mot, bible, cantiques])
+    liste.sort(key=lambda x: (-(x[1] + x[2]), x[0]))
+    return {"sources": {"bible": "Biblu Wiwe Lọ 1923 : formes et fréquences seulement", "cantiques": "Cantiques ECC"},
+            "colonnes": ["mot", "bible", "cantiques", "nom_propre"], "formes": liste}
+
+
+def tsv(chemin: str):
+    import csv
+    with open(ROOT / "data" / "corpus" / chemin, encoding="utf-8", newline="") as f:
+        yield from csv.DictReader(f, delimiter="\t")
+
+
 def main():
     entrees = []
     for d in charger("entries"):
@@ -142,7 +176,8 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     fichiers, empreinte = {}, hashlib.sha256()
     for nom, contenu in (("dictionnaire.json", {"entrees": entrees, "expressions": expressions, "communaute": communaute}),
-                         ("a-collecter.json", collecter), ("a-expliquer.json", expliquer)):
+                         ("a-collecter.json", collecter), ("a-expliquer.json", expliquer),
+                         ("formes.json", formes_sans_definition(entrees))):
         b = json.dumps(contenu, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
         if b"bible-bwl23:" in b or "Bible gun 1923 (extrait)".encode() in b:
             sys.exit(f"[ARRÊT] {nom} contient un extrait de la Bible gun.")
@@ -157,6 +192,7 @@ def main():
             "date": ancien.get("date") if ancien.get("version") == version else date.today().isoformat(),
             "entrees": len(entrees), "relues": sum(e["statut"] in ("review", "validated") for e in entrees),
             "expressions": len(expressions), "a_collecter": len(collecter), "a_expliquer": len(expliquer),
+            "formes_sans_definition": len(json.loads((OUT / "formes.json").read_bytes())["formes"]),
             "licence": "CC BY-SA 4.0", "attribution": "Gunble, Jules TODJINOU et contributeurs ; ECC-Cantiques, Wiktionnaire, Wikipédia en gun",
             "projet": "https://github.com/OFLIN-BJ/gunble", "fichiers": fichiers}
     meta_path.write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")

@@ -1,12 +1,13 @@
 {
   "api": 1,
-  "version": "f4fe07b32318",
+  "version": "0cd5da1d8269",
   "date": "2026-12-04",
   "entrees": 1785,
   "relues": 904,
   "expressions": 41,
   "a_collecter": 75,
   "a_expliquer": 300,
+  "formes_sans_definition": 14062,
   "licence": "CC BY-SA 4.0",
   "attribution": "Gunble, Jules TODJINOU et contributeurs ; ECC-Cantiques, Wiktionnaire, Wikipédia en gun",
   "projet": "https://github.com/OFLIN-BJ/gunble",
@@ -22,6 +23,10 @@
     "a-expliquer.json": {
       "octets": 91879,
       "sha256": "361cdc7afbb3356389df149f360a7a2ea2718494f0ffecfa2916d4f61254d521"
+    },
+    "formes.json": {
+      "octets": 237422,
+      "sha256": "c8ca294a0b46bdbd5553feadaa3202c1e93dd9d859a8223c195604a0f6427ad4"
     }
   }
 }
