@@ -1,0 +1,2250 @@
+{
+ "date": "2026-12-05",
+ "regles": {
+  "proposer": 2,
+  "valider": 3,
+  "accord": 0.8,
+  "contester": 2
+ },
+ "contributeurs": 1,
+ "reponses": 279,
+ "mots": {
+  "bba-009fc7c576": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-0118fca742": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-0135ada971": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-01917ea859": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-0286a1bb50": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-039c4ccc8a": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-04751a3876": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-0748b04da2": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-07584d2343": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-0b98121874": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-0c033faebb": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-0cf334d02e": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-0e04cd23ef": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-131e72cd92": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-138cfb8657": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-13b6bc1cc3": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-14b2d39e8a": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-1538f203ca": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-17c8939af4": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-1a125d104e": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-1c348cfa01": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-1c66c57c92": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-1c98e30543": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-1ca706d459": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-1cafad9cfe": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-1cb49f4ed8": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-1dc711b805": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-1df7a7f09e": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-1f405d8bdd": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-1fd6bd920d": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-2001ee5f83": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-20850b9473": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-20fae79afc": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-2163133491": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-21c504717c": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-22156b9794": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-2263b1dc16": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-22a1dfd82d": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-25ceed8f95": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-264f7d7e26": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-26ac993bb8": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-286ae75257": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-28e73f9e30": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-297786e1e4": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-2989409dcd": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-29eaab41be": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-2d20755509": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-2d4d840d16": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-2f335ef52d": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-319e7dca53": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-3787ffecb5": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-37f2abb3ed": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-38b6451561": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-39cb20d450": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-3b3986ed21": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-3c436a3a65": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-3da3df951b": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-3e352d34da": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-3e6de24da6": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-3fdcbfcb4f": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-3fe8617696": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-4185d53b4e": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-41b5c1d55d": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-41df1e194e": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-44171eeb52": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-443c2a8354": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-44acbae67b": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-472e94f6e8": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-486ad1c413": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-48a7c4fe1b": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-492c470903": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-4954272a22": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-4967aa34b0": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-49ec8a7578": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-4ab75a760c": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-4acbe16758": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-4c2c3a1f3c": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-4c7ac3aa53": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-4d0484a788": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-4dc28f3d85": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-50ebe57df5": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-53326d374f": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-5343408f43": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-538ffaed24": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-54075b129b": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-543117941f": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-55dd6b5275": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-55ecf472b7": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-57b95259ec": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-58cd15f7c9": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-59037dea69": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-59bcb5db56": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-59bf1c80f4": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-5a8d4cd356": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-5b4ceac461": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-5bca02c727": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-5c793f3e83": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-5f3e6dd2e0": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-5f81d43b03": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-5fcab37410": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-601157990b": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-610ea488f5": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-6181613de0": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-61c53e0489": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-6554e2b5c7": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-65f5f81721": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-6645315ff8": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-666d3fa872": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-6671075f51": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-66862f25b7": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-66b2578e03": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-67a17f5ec8": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-67c85af24c": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "aime": 1,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-69171a1525": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-6a3b3446dd": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-6a6d3a4073": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-6a93723640": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-6c0482f12a": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-6c55fb5d5f": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-6c961f13e8": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-6f9ca4de2b": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-7088bfb958": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-70966273de": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-70a1430f1c": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-71665d7d98": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-72c85e9a9e": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-72e1afeaf4": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-73544a87ab": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-73764cd03a": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-748b4ec428": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-75c34e055c": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-790609dd84": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-793eb6814c": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-79b3c3d2de": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-7aa547215b": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-7aacebbede": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-7b3a323722": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-7ba8910b91": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-7cf9558b9e": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-7d82cee8d5": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-7f121ef343": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-805d4be311": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-81c271f569": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-8404acdee2": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-84302aba42": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-85bb232dce": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-8691862d0f": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-87492772df": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-88c911b303": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-8a7e13a023": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-8ab3e54480": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-8bab8d4de8": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-8bd2c347df": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-8c3c62f259": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-8cda49cac1": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-8e02637bc5": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-8e4a644d71": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-8e4c479374": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-904702d860": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-90ff48d29d": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-91cdb7b1e8": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-920ef02843": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-92ee203342": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-93850d03a7": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-949a40ea44": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-97ec8bd16c": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-9a5f15b63d": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-9ac0f3c2cc": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-9d453949cd": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-9d6d0a701d": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-9d8b26480b": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-9df403dab2": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-9e3f2293ed": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-a06256677e": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-a0eddf136d": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-a13633186a": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-a221493f2f": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-a3077a3870": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-a35fd9a8e3": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-a70614b669": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-a72482521a": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-a7e479e925": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-aa8df22f85": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-ac2e36e8b7": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-ad0e764e42": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-ae2831d06c": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-ae53823cfe": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-aef4b40c99": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-b084f658b4": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-b0e0d8e2c0": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-b4bc9f741e": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "aime": 1,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-b4ec9bce1e": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-b4f5ecd5a1": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-b5b8472238": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-b6e9a47d72": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-b79e57acba": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-b84639df19": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-bc2c5ec83d": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-bc8d75ca6b": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-bd2ae8d366": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-be8d868db8": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-bec0b66dc4": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-bf7ac5bd47": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-c0afe62c25": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-c0b89d688d": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-c0e697a4f3": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-c46bed0330": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-c57ce66b88": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-c589cbd4ce": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-c757501e30": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-c7a63b0d6e": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-c82cd334c1": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-c84c789edd": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-c861c45c02": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-ca65158a49": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-ca82654ed3": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-caa918d571": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-cad9a1f9ae": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-cd3bd66a33": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-cee32a873e": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-cf0908a0e3": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-cf0fd528f8": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-cf966b4e02": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-cfaf4baf5b": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-cff3185fa9": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-d02ca4449f": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-d05e4de395": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-d0a2f65599": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-d1897d3d97": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-d29a105468": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-d46014d56f": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-d9fff804db": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-db008f8394": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-dbd89511f2": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-dcef10a3d3": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-dd6cfd778b": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-ddc9142156": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-deb377f557": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-dfda2d69e3": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-e057aa3790": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-e1048b6996": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-e111f9ccf4": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-e3435cf2bf": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-e4a2472db8": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-e4ab7ca8d1": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-e6bbb4e432": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-e78ca2637d": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-e79311378a": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-e7f448a3ef": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-e7fc0d620b": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-e89378e5bc": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-ea4062213c": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-edee0ca255": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-ef8dd82a3e": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-efa71523e7": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-efbe7e1e29": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-f0918ac678": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-f0c3b49924": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-f0fb3257f9": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-f151f33148": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-f26f54e230": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-f29bc529b6": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-f3357278dd": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-f40d1a6809": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-f490bac479": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-f61b0494a5": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-f690ef9329": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-f7f153fa6b": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-f96ed1a810": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-faacb3ddbf": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-fb417d7811": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-fbb15f60f5": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-fcc1a3f2ce": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-fd6147c219": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-fdccb925d1": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-fdecb15d28": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-feb3001a4d": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-wikt-21cc0ea2": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "aime": 1,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "bba-wikt-b864c2de": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "aime": 1,
+   "relu_par": [
+    "Jules"
+   ]
+  }
+ },
+ "nouveaux": []
+}

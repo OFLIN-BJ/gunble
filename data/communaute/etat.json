@@ -1,5 +1,5 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "regles": {
   "proposer": 2,
   "valider": 3,
@@ -7,9 +7,17 @@
   "contester": 2
  },
  "contributeurs": 1,
- "reponses": 353,
+ "reponses": 400,
  "mots": {
   "goun-aalon-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-abiatali-001": {
    "etat": "relu",
    "pour": 1,
    "contre": 0,
@@ -66,6 +74,14 @@
    ]
   },
   "goun-absalomi-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-ada-001": {
    "etat": "relu",
    "pour": 1,
    "contre": 0,
@@ -267,6 +283,22 @@
    ]
   },
   "goun-ahabi-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-ahasuelusi-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-ahazi-001": {
    "etat": "relu",
    "pour": 1,
    "contre": 0,
@@ -564,6 +596,14 @@
     "Jules"
    ]
   },
+  "goun-asafi-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
   "goun-ase-001": {
    "etat": "relu",
    "pour": 1,
@@ -777,6 +817,14 @@
     "Jules"
    ]
   },
+  "goun-baasa-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
   "goun-babiloni-001": {
    "etat": "relu",
    "pour": 1,
@@ -801,6 +849,22 @@
     "Jules"
    ]
   },
+  "goun-balnaba-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-baluki-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
   "goun-baptem-001": {
    "etat": "relu",
    "pour": 1,
@@ -818,6 +882,14 @@
    ]
   },
   "goun-bato-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-benaia-001": {
    "etat": "relu",
    "pour": 1,
    "contre": 0,
@@ -1001,6 +1073,14 @@
     "Jules"
    ]
   },
+  "goun-elami-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
   "goun-eleazali-001": {
    "etat": "relu",
    "pour": 1,
@@ -1090,6 +1170,14 @@
    ]
   },
   "goun-fie-002": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-filipi-001": {
    "etat": "relu",
    "pour": 1,
    "contre": 0,
@@ -1234,6 +1322,14 @@
     "Jules"
    ]
   },
+  "goun-gedalia-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
   "goun-gibea-001": {
    "etat": "relu",
    "pour": 1,
@@ -1267,6 +1363,14 @@
    ]
   },
   "goun-gle-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-gleki-001": {
    "etat": "relu",
    "pour": 1,
    "contre": 0,
@@ -1322,6 +1426,14 @@
     "Jules"
    ]
   },
+  "goun-hadadi-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
   "goun-hagbe-001": {
    "etat": "relu",
    "pour": 1,
@@ -1331,6 +1443,38 @@
    ]
   },
   "goun-hamani-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-hamati-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-hamoli-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-hanani-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-hanania-001": {
    "etat": "relu",
    "pour": 1,
    "contre": 0,
@@ -1387,6 +1531,22 @@
    ]
   },
   "goun-hia-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-hilkia-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-hitinu-001": {
    "etat": "relu",
    "pour": 1,
    "contre": 0,
@@ -1559,7 +1719,23 @@
     "Jules"
    ]
   },
+  "goun-jefta-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
   "goun-jehoiada-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-jehoiakimi-001": {
    "etat": "relu",
    "pour": 1,
    "contre": 0,
@@ -1613,6 +1789,22 @@
    ]
   },
   "goun-jelusalem-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-jesse-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-jezleeli-001": {
    "etat": "relu",
    "pour": 1,
    "contre": 0,
@@ -1711,6 +1903,14 @@
    ]
   },
   "goun-jodani-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-johanani-001": {
    "etat": "relu",
    "pour": 1,
    "contre": 0,
@@ -1822,6 +2022,14 @@
     "Jules"
    ]
   },
+  "goun-kalebi-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
   "goun-kan-001": {
    "etat": "discute",
    "pour": 0,
@@ -1889,6 +2097,14 @@
    ]
   },
   "goun-ko-002": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-kohati-001": {
    "etat": "relu",
    "pour": 1,
    "contre": 0,
@@ -1989,6 +2205,14 @@
     "Jules"
    ]
   },
+  "goun-lea-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
   "goun-lebanoni-001": {
    "etat": "relu",
    "pour": 1,
@@ -1997,7 +2221,23 @@
     "Jules"
    ]
   },
+  "goun-lebeka-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
   "goun-ledogbedevome-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-lehem-001": {
    "etat": "relu",
    "pour": 1,
    "contre": 0,
@@ -2076,6 +2316,14 @@
     "Jules"
    ]
   },
+  "goun-loti-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
   "goun-malia-001": {
    "etat": "relu",
    "pour": 1,
@@ -2116,6 +2364,14 @@
     "Jules"
    ]
   },
+  "goun-melali-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
   "goun-meplonto-001": {
    "etat": "relu",
    "pour": 1,
@@ -2140,6 +2396,14 @@
     "Jules"
    ]
   },
+  "goun-mika-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
   "goun-mile-001": {
    "etat": "relu",
    "pour": 1,
@@ -2149,6 +2413,14 @@
    ]
   },
   "goun-mile-002": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-mizpa-001": {
    "etat": "relu",
    "pour": 1,
    "contre": 0,
@@ -2273,6 +2545,14 @@
     "Jules"
    ]
   },
+  "goun-nuni-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
   "goun-nunina-001": {
    "etat": "relu",
    "pour": 1,
@@ -2287,6 +2567,14 @@
    "contre": 1
   },
   "goun-nusonu-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-obedi-001": {
    "etat": "relu",
    "pour": 1,
    "contre": 0,
@@ -2332,6 +2620,14 @@
    "contre": 1
   },
   "goun-paulu-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-pelsia-001": {
    "etat": "relu",
    "pour": 1,
    "contre": 0,
@@ -2408,6 +2704,22 @@
     "Jules"
    ]
   },
+  "goun-saulu-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-seili-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
   "goun-sekemi-001": {
    "etat": "relu",
    "pour": 1,
@@ -2424,6 +2736,30 @@
     "Jules"
    ]
   },
+  "goun-semaia-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-sesali-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-sihoni-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
   "goun-silia-001": {
    "etat": "relu",
    "pour": 1,
@@ -2433,6 +2769,14 @@
    ]
   },
   "goun-silianu-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-silo-001": {
    "etat": "relu",
    "pour": 1,
    "contre": 0,
@@ -2504,6 +2848,14 @@
     "Jules"
    ]
   },
+  "goun-tamali-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
   "goun-tiata-001": {
    "etat": "relu",
    "pour": 1,
@@ -2520,6 +2872,15 @@
     "Jules"
    ]
   },
+  "goun-to-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "aime": 1,
+   "relu_par": [
+    "Jules"
+   ]
+  },
   "goun-tohodido-001": {
    "etat": "relu",
    "pour": 1,
@@ -2529,6 +2890,22 @@
    ]
   },
   "goun-towhan-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-ulia-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "goun-ve-001": {
    "etat": "relu",
    "pour": 1,
    "contre": 0,
