@@ -1,0 +1,1070 @@
+{
+ "date": "2026-12-08",
+ "regles": {
+  "proposer": 2,
+  "valider": 3,
+  "accord": 0.8,
+  "contester": 2
+ },
+ "contributeurs": 1,
+ "reponses": 132,
+ "mots": {
+  "tbz-aasia-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-abarahammu-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-abarammu-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-abiataa-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-abikaii-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-abimedeki-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-abunee-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-abusadommu-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-aii-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-akabu-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-amadesiibe-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-amanni-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-amasia-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-amati-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-amoniibe-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-ananniya-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-anoo-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-asaa-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-asadia-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-asafu-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-asayeedi-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-asee-002": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-asidii-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-baadi-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-babidonni-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-badaki-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-badammu-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-bannabaasi-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-basaa-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-bennaya-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-bensamee-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-beteedi-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-dafiti-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-damaa-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-damaasi-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-danni-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-dea-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-debekaa-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-dimaa-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-dubenni-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-ebunoo-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-edammu-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-edeasaa-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-edii-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-edisee-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-edommu-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-efadaimmu-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-ekunoo-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-esaii-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-esayuu-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-esekiasi-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-esibonni-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-esitee-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-etiopii-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-idikiya-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-isakaa-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-isaki-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-isaku-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-isimayeeri-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-kabaoo-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-kadaadi-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-kadeesi-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-kadidee-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-kannahaa-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-kati-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-keati-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-kedadia-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-kibea-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-kidikaadi-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-kidiya-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-kodee-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-maadosee-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-maari-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-manansee-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-mandiyaabe-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-medadi-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-misee-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-misipaa-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-moabu-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-moyiisi-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-nansareti-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-naomii-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-nataa-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-nebukannesaa-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-nefutadii-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-ninifu-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-nowee-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-nunni-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-odoboammu-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-pidatii-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-sabunoo-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-sadoki-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-sadomoo-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-sakarii-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-sammarii-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-sammuyeeri-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-sansoo-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-saraa-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-sauri-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-sebaa-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-sebusiibe-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-sedeoo-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-sedesia-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-sedoboammu-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-seii-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-semmaya-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-sidoo-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-sifu-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-simmeoo-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-simoo-002": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-sinaii-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-sionni-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-sisedeedi-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-sisemmu-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-soabu-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-soasi-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-sodommu-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-sonnataa-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-sosafati-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-sosakimmu-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-sosiasi-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-sosuwee-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-sudaa-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-sudee-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-tamaa-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-tiiri-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-timontee-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-udii-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-yesu-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-yeu-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-yodammu-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  },
+  "tbz-yoyada-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "relu_par": [
+    "Jules"
+   ]
+  }
+ },
+ "nouveaux": []
+}

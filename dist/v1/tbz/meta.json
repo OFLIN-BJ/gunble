@@ -1,10 +1,10 @@
 {
   "api": 1,
   "langue": "tbz",
-  "version": "7ace4b546683",
-  "date": "2026-12-04",
+  "version": "9b48a1d853e7",
+  "date": "2026-12-08",
   "entrees": 1081,
-  "relues": 0,
+  "relues": 132,
   "expressions": 0,
   "a_collecter": 74,
   "a_expliquer": 300,
@@ -14,8 +14,8 @@
   "projet": "https://github.com/OFLIN-BJ/gunble",
   "fichiers": {
     "dictionnaire.json": {
-      "octets": 183178,
-      "sha256": "2cf270c25ff0ebf4bfb82de24f589551b675559dbc02c91768ca6df57e9091f6"
+      "octets": 190094,
+      "sha256": "c2dd299e593166c0f93a091d9b51c8d5656a942759dc9ca5e5d3a55255994d2c"
     },
     "a-collecter.json": {
       "octets": 5329,
