@@ -1,5 +1,5 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-17",
  "regles": {
   "proposer": 2,
   "valider": 3,
@@ -7,8 +7,17 @@
   "contester": 2
  },
  "contributeurs": 1,
- "reponses": 472,
+ "reponses": 473,
  "mots": {
+  "goun-a-001": {
+   "etat": "relu",
+   "pour": 1,
+   "contre": 0,
+   "aime": 1,
+   "relu_par": [
+    "Jules"
+   ]
+  },
   "goun-aalon-001": {
    "etat": "relu",
    "pour": 1,
